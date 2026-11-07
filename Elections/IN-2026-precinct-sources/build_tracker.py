@@ -381,6 +381,319 @@ SEED = {
                       "with no text layer, so it was read off a rendered page. "
                       "No precinct file published as of November 6"),
         verification="partial"),
+    "Switzerland": dict(
+        platform="state-hosted county site (in.gov/counties/switzerland)",
+        results_url="https://www.in.gov/counties/switzerland/",
+        precinct_data_url=("https://www.in.gov/counties/switzerland/files/"
+                           "Precinct%20Results-11-4-2026%2009-56-39%20AM.xlsx"),
+        format_notes=("LIVE 2026 general, per precinct, and the only XLSX so "
+                      "far -- a `Count_PrecinctResults` export, 17 sheets, one "
+                      "per reporting unit plus a document map, 420 KB. Note "
+                      "the literal spaces in the filename. The important part "
+                      "is that it reports BELOW the state's resolution: 15 "
+                      "reporting units over 12 precincts, because three "
+                      "precincts are split along a town line -- "
+                      "'JEFFERSON 1 - VEVAY' and 'JEFFERSON 1 - OUTSIDE' are "
+                      "both the state's JEFFERSON 01, likewise JEFFERSON 02, "
+                      "and 'POSEY 1 - PATRIOT' / 'POSEY 1 - OUTSIDE' are both "
+                      "POSEY 01. The halves must be SUMMED. A bijective "
+                      "matcher pairs one half and drops the other, which loses "
+                      "votes silently; validate_join.py now groups candidates "
+                      "before resolving them and prints the folds"),
+        verification="verified"),
+
+    # Two negative findings, recorded so the next pass does not re-spend the
+    # time. Both counties were reached in a real browser, not just crawled.
+    # --- Fifth pass, November 6, 2026 ------------------------------------
+    # This pass found the in.gov Solr index behind every county subsite's
+    # search box -- https://explore.in.gov/solr/locals/select, profile
+    # 'locals', q.op=AND, df=content, fq=type:application -- which searches the
+    # extracted TEXT of 43,300 indexed documents across all of them at once.
+    # It is the best discovery tool in the survey and it cannot find this
+    # election: the newest document in the index is dated October 28, 2026,
+    # six days before the election. So use it to learn WHERE a county puts
+    # things, never to conclude that a county has posted nothing.
+    #
+    # What it was good for: in.gov hosts a county's CLERK as a separate
+    # subsite under a slug no convention predicts. Clark's results live at
+    # /counties/clarkcountyclerkofcourts/, Gibson's at /counties/
+    # gibsoncountyclerk/, Jennings at /counties/jennings-courts/. The full list
+    # of county subsites is on https://www.in.gov/counties/ and there are only
+    # twenty of them.
+    "Clark": dict(
+        platform="state-hosted clerk subsite (in.gov/counties/clarkcountyclerkofcourts)",
+        results_url=("https://www.in.gov/counties/clarkcountyclerkofcourts/"
+                     "voting-and-elections/election-results/"),
+        precinct_data_url="",
+        format_notes=("2026 general not posted as of November 6, but the "
+                      "precinct habit is unmistakable: Clark splits every "
+                      "election into per-precinct-RANGE PDFs and the full set "
+                      "is up for the 2026 primary ('Bethlehem-to-Carr', "
+                      "'Charlestown-1-to-Charlestown-8', 'Jeff-1-to-Jeff-10' "
+                      "... 'Union-to-Wood'), for the 2024 general and for the "
+                      "2022 general, each alongside a separate "
+                      "Official-Summary. 74 precincts, the largest county "
+                      "still outstanding. Two traps. The host: the county site "
+                      "is clarkcounty.in.gov and has no results on it, while "
+                      "the clerk is a SEPARATE in.gov subsite at "
+                      "/counties/clarkcountyclerkofcourts/ -- no hostname "
+                      "convention reaches that, and three passes missed it. "
+                      "The URLs: files are dotCMS assets at /dA/<random "
+                      "hash>/<name>.pdf, so the 2026 general's path cannot be "
+                      "guessed from the 2024 one and has to be read off the "
+                      "page"),
+        verification="verified-pattern"),
+
+    # --- Fourth pass, November 6, 2026 -----------------------------------
+    "Monroe": dict(
+        platform="ArcGIS Experience + Dashboards (moco-gis.maps.arcgis.com)",
+        results_url=("https://experience.arcgis.com/experience/"
+                     "db5841d5240d448aa546c52c5ad54e6d"),
+        precinct_data_url=("https://services1.arcgis.com/nYfGJ9xFTKW6VPqW/"
+                           "arcgis/rest/services/Join_Features_to_MonroeCounty"
+                           "GeneralElection2026_Precincts_inner_view/"
+                           "FeatureServer/0"),
+        format_notes=("LIVE 2026 general, per precinct, and the best artifact "
+                      "in the state -- a queryable ArcGIS FeatureServer, 5,460 "
+                      "rows of precinct x contest x choice, with votes split "
+                      "into Absentee / Early / Election Day and each of those "
+                      "carrying its own overvotes, undervotes and invalid "
+                      "votes, plus the precinct polygon. No parsing, no OCR. "
+                      "An earlier pass recorded Monroe as 'nothing posted', "
+                      "which was WRONG: the county publishes nothing on its "
+                      "own website and everything on a GIS dashboard, so every "
+                      "crawl of in.gov/counties/monroe correctly found no "
+                      "results page. Trail: the Experience item's "
+                      "/sharing/rest/content/items/<id>/data names two "
+                      "dashboards, both reading web map "
+                      "f2edcaed3767449db2668663de949707, whose operational "
+                      "layer is the FeatureServer above. 103 reporting units "
+                      "over 83 precincts: eight are split ('Bean Blossom 1 - "
+                      "Co' / '- Town' / '- TS' are all BEAN BLOSSOM 01, and "
+                      "Richland 1 comes in five parts) and must be SUMMED, and "
+                      "'Bloom Federal 20' is not a place at all -- 0 "
+                      "registered voters, 241 real ballots, the federal-races-"
+                      "only ballot for overseas and military voters. Do not "
+                      "fold it into Bloomington 20"),
+        verification="verified"),
+    "Hancock": dict(
+        platform="county-hosted (CivicPlus, hancockin.gov)",
+        results_url="https://hancockin.gov/209/Election-Results",
+        precinct_data_url="https://hancockin.gov/DocumentCenter/View/3533/precinct",
+        format_notes=("LIVE 2026 general, per precinct. '2026 Midterm General "
+                      "Precinct Level Results (UNOFFICIAL)', 10 pages, real "
+                      "text layer -- and NOT the EMS layout: the header is "
+                      "'Summary Results Report / General Election / November "
+                      "3, 2026', a different vendor, with each precinct's code "
+                      "alone on a line above a Statistics block. Posted beside "
+                      "id=3532, the countywide summary, so the pair trap "
+                      "applies here too. Joins 47/47 on name once compass "
+                      "points are spelled out -- the report writes 'G-03 NE', "
+                      "'G-04 C', 'M-01 SE' where the geography writes "
+                      "NORTHEAST, CENTRAL, SOUTHEAST. The geography's other "
+                      "three precincts are NV-01/02/03, marked (NV), no "
+                      "registered voters. Host note: hancockcounty.org is a "
+                      "parked domain and the county is at hancockin.gov, which "
+                      "no convention predicts"),
+        verification="verified"),
+    "Fayette": dict(
+        platform="county-hosted (WordPress, co.fayette.in.us)",
+        results_url="https://co.fayette.in.us/",
+        precinct_data_url="",
+        format_notes=("LIVE 2026 general but COUNTYWIDE ONLY: "
+                      "'General-Election-Results-2026.pdf' is an ELECTION "
+                      "Summary Report, INFAYG26, 28 of 28 precincts reported, "
+                      "5 pages. Worth noting against the other scans -- this "
+                      "one is a RICOH MP C4504ex scan that DOES carry a text "
+                      "layer, 23 KB of it, because the copier ran OCR on the "
+                      "way out. So 'scanned' and 'unparseable' are not the "
+                      "same thing; check for text before reaching for OCR"),
+        verification="partial"),
+    "Vermillion": dict(
+        platform="county-hosted (WordPress, vermilliongov.us)",
+        results_url="https://www.vermilliongov.us/?p=25",
+        precinct_data_url="",
+        format_notes=("LIVE 2026 general but COUNTYWIDE ONLY: "
+                      "2026/11/2026-Final-Results2.pdf is an ELECTION Summary "
+                      "Report, INVERG26, 17 of 17 precincts, 6 pages, a "
+                      "PaperStream ClickScan scan with no text layer. The "
+                      "election page keeps results back to 2008 and has never "
+                      "posted a precinct breakdown, so do not expect one. Two "
+                      "host traps: the county is at vermilliongov.us (no 'county' "
+                      "in the name), and Vermilion County ILLINOIS is "
+                      "vercounty.org -- spelled with one L, which makes it "
+                      "easy to mistake for a typo rather than another state. "
+                      "The county is also moving to vote centers"),
+        verification="partial"),
+    "Pulaski": dict(
+        platform="county-hosted (WordPress, pulaskionline.org)",
+        results_url="https://pulaskionline.org/2026election/",
+        precinct_data_url=("https://pulaskionline.org/wp-content/uploads/"
+                           "2026/05/2026-Primary-Final0001.pdf"),
+        format_notes=("2026 general not posted as of November 6; the 2026 "
+                      "PRIMARY final results are up at that path and the "
+                      "general should follow the same /wp-content/uploads/"
+                      "2026/11/ convention. The host is the trap: "
+                      "pulaskicounty.org is Pulaski County VIRGINIA, "
+                      "pulaskigov.com is Pulaski County KENTUCKY, and an "
+                      "earlier crawl of this county returned "
+                      "elections.virginia.gov. Indiana's is pulaskionline.org"),
+        verification="verified-pattern"),
+    "Jennings": dict(
+        platform="state-hosted courts subsite (in.gov/counties/jennings-courts)",
+        results_url="",
+        precinct_data_url="",
+        format_notes=("CHECKED, NOTHING POSTED as of November 6. Host "
+                      "correction: jenningscounty-in.gov is the county, but "
+                      "the clerk material is on the in.gov subsite "
+                      "/counties/jennings-courts/ -- another of the twenty "
+                      "county subsites whose slug no convention predicts "
+                      "(compare clarkcountyclerkofcourts, gibsoncountyclerk, "
+                      "madison-courts). Neither carries a 2026 general "
+                      "results link"),
+        verification="not verified"),
+    # --- Seventh pass, November 6, 2026 ----------------------------------
+    # The statutory finding, which is worth more than any county row here.
+    #
+    # IC 3-12-4-10(a), the contents of the certified statement the circuit
+    # court clerk prepares for the county canvass:
+    #
+    #   "The statement prepared under section 9 of this chapter must contain:
+    #    (1) the name of each candidate; (2) the elected offices; (3) the
+    #    total number of votes received by each candidate; (4) THE TOTAL
+    #    NUMBER OF VOTES RECEIVED BY EACH CANDIDATE AND CAST FOR AND AGAINST
+    #    EACH PUBLIC QUESTION IN EACH PRECINCT; and (5) the total number of
+    #    votes cast at the election."
+    #
+    # So precinct-level results are not a thing some Indiana counties happen
+    # to publish. Every county must PRODUCE them for the canvass, vote-center
+    # counties included -- which matters because roughly two-thirds of the
+    # state now runs vote centers, and Bartholomew's election-night reporting
+    # by vote center reads like evidence that its precinct data does not
+    # exist. It does exist, or will by the canvass; what Bartholomew has made
+    # is a publishing choice.
+    #
+    # That changes what the remaining counties are. They are not a discovery
+    # problem to be crawled at. After noon November 16 every one of them holds
+    # a precinct-level statement by law, obtainable from the clerk for no more
+    # than $0.25 per page (IC 3-12-4-10(b)) -- so the last mile here is a
+    # records request, not a better crawler.
+    #
+    # Source: Justia's mirror of the 2025 Indiana Code, read in a browser
+    # because iga.in.gov serves its statutes through a JavaScript app and
+    # Justia and FindLaw both block scripted clients. Last amended
+    # P.L.98-2004, so the provision is long-standing. Worth re-reading on
+    # iga.in.gov before relying on it in print.
+
+    # --- Sixth pass, November 6, 2026 ------------------------------------
+    # The archive pass. `mine_wayback.py` asks the Internet Archive what a
+    # county site has ever served, which answers a question a live crawl
+    # cannot: not "what is up now" but "what does this county's results path
+    # look like when it posts one". It separates a county that has never
+    # published precinct results from one that publishes them every cycle and
+    # has not got to this one yet -- the first is a dead end, the second is a
+    # URL to re-check after the November 16 canvass. Six of twenty counties
+    # had a usable pattern in the archive.
+    "Bartholomew": dict(
+        platform="county-hosted (bartholomew.in.gov)",
+        results_url="https://bartholomew.in.gov/clerk.html#current-election-information",
+        precinct_data_url="",
+        format_notes=("LIVE 2026 general but COUNTYWIDE ONLY, and a CORRECTION "
+                      "to this file's earlier entry, which said nothing was "
+                      "posted. That was read off the homepage; the results are "
+                      "on clerk.html, behind a tab, as an EMS HTML export "
+                      "inlined into the page rather than a linked document -- "
+                      "invisible to a link-following crawler and to a glance "
+                      "at the homepage. Headed '** UNOFFICIAL RESULTS **'. "
+                      "What it reports is the structural problem, not a "
+                      "publishing delay: Bartholomew runs VOTE CENTERS and "
+                      "reports by vote center, listing all 15 as 'Reported' "
+                      "(Flintwood Wesleyan Church, St. Johns Masonic Lodge, "
+                      "Atterbury-Bakalar Air Museum ...), beside one countywide "
+                      "ElectionSummary. There is no precinct breakdown and "
+                      "there may never be one. Huntington proves a vote-center "
+                      "county CAN report by precinct, so this is worth asking "
+                      "the clerk rather than assuming either way. Host note: "
+                      "bartholomewcounty.org is Bartholomew County GEORGIA"),
+        verification="partial"),
+    "Morgan": dict(
+        platform="county-hosted (WordPress, morgancounty.in.gov)",
+        results_url="https://morgancounty.in.gov/",
+        precinct_data_url=("https://morgancounty.in.gov/wp-content/uploads/"
+                           "2026/<mm>/G26-Precinct-Summary-FINAL.pdf"),
+        format_notes=("2026 general not posted as of November 6. The archive "
+                      "holds 'wp-content/uploads/2020/12/G20-Precinct-Summary-"
+                      "FINAL.pdf', so the county does publish a precinct "
+                      "summary and names it for the election -- G26 should "
+                      "land the same way. Probed 2026/11 and 2026/12, both "
+                      "404. The December path in the 2020 case is worth "
+                      "noting: Morgan posted its FINAL more than a month "
+                      "after the election. The WordPress REST API is switched "
+                      "off here, so the uploads table cannot be listed"),
+        verification="verified-pattern"),
+    "Knox": dict(
+        platform="county-hosted (WordPress, knoxcounty.in.gov)",
+        results_url="https://knoxcounty.in.gov/county-departments/voter-registration",
+        precinct_data_url=("https://knoxcounty.in.gov/wp-content/uploads/"
+                           "2018/05/precinct-summary-report-november-16-2022.pdf"),
+        format_notes=("2026 general not posted as of November 6; the URL above "
+                      "is the 2022 file, kept as the pattern. Two things it "
+                      "tells you. The report is a 'precinct summary report', "
+                      "the right half of the EMS pair. And it is dated "
+                      "NOVEMBER 16 -- the statutory canvass deadline -- so "
+                      "Knox posts after the canvass rather than on election "
+                      "night, and re-checking before noon November 16 is "
+                      "wasted effort. Note the upload directory is 2018/05 "
+                      "regardless of the election, so the date in the path "
+                      "means nothing"),
+        verification="verified-pattern"),
+    "Franklin": dict(
+        platform="county-hosted (WordPress, franklincounty.in.gov)",
+        results_url="https://www.franklincounty.in.gov/",
+        precinct_data_url=("https://www.franklincounty.in.gov/wp-content/"
+                           "uploads/2024/12/2024-Results-for-upload.pdf"),
+        format_notes=("2026 general not posted as of November 6; the URL above "
+                      "is the 2024 file, kept as the pattern. Franklin has "
+                      "published precinct results since at least 2006 "
+                      "('election/2006PRIMARYPRECINCT.pdf', later "
+                      "'Unofficial-Results-all-precincts-reporting.pdf'), but "
+                      "the naming changes every cycle, so the 2026 file has to "
+                      "be found rather than guessed. The 2024 one went up in "
+                      "December"),
+        verification="verified-pattern"),
+    "Brown": dict(
+        platform="county-hosted (DotNetNuke, browncounty-in.gov)",
+        results_url="https://browncounty-in.gov/clerk",
+        precinct_data_url=("https://browncounty-in.gov/Portals/0/forms/clerk/"
+                           "2018%20General%20Official%20Results%20by%20"
+                           "Precincts.pdf"),
+        format_notes=("2026 general not posted as of November 6. The strongest "
+                      "archived pattern of any remaining county: Brown keeps "
+                      "'Portals/0/forms/clerk/<year> <Primary|General> "
+                      "Official Results by Precincts.pdf' for 2008, 2010, "
+                      "2012, 2014, 2016 and 2018, with literal spaces in the "
+                      "filename. A DotNetNuke Portals path, which no other "
+                      "Indiana county in this survey uses. Only 10 precincts"),
+        verification="verified-pattern"),
+    "Orange": dict(
+        platform="datapitstop shell only -- no county website",
+        results_url="",
+        precinct_data_url="",
+        format_notes=("CHECKED, NO WEBSITE AT ALL. Orange is the one county "
+                      "with no web presence beyond the datapitstop directory: "
+                      "orangecounty.in.gov redirects to gov.orangecounty59.us, "
+                      "and clerk.orangecounty59.us is a 6 KB contact card -- "
+                      "address, phone, and a login link to "
+                      "clerk--orange--in.datapitstop.us. No documents, no "
+                      "results, nothing to crawl. 22 precincts that will have "
+                      "to come from the clerk directly or from the Election "
+                      "Division after certification. An earlier pass scored "
+                      "this county's 'General Summary' as a results page; it "
+                      "is an Analog/Report Magic WEB-SERVER LOG report. Also "
+                      "note paolichamber.com, the county seat's chamber of "
+                      "commerce, is now a lapsed domain redirecting to a "
+                      "gambling site, the same way wellscounty.us does"),
+        verification="not verified"),
     "LaGrange": dict(
         platform="county-hosted (eGov, lagrangecounty.org)",
         results_url=("https://www.lagrangecounty.org/egov/apps/document/"

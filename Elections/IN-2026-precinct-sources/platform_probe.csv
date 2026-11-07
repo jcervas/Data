@@ -1,0 +1,25 @@
+county,site,rank,score,url,label,source,endpoints_ok
+Morgan,https://morgancounty.in.gov/,0,,,,,4
+Bartholomew,https://www.bartholomew.in.gov/,0,,,,,10
+Lawrence,https://www.lawrencecounty.in.gov/,0,,,,,2
+Putnam,https://co.putnam.in.us/,0,,,,,2
+Knox,https://knoxcounty.in.gov/,0,,,,,2
+Clinton,https://clintoncountyin.gov/,0,,,,,2
+Jennings,https://jenningscounty-in.gov/,0,,,,,2
+Franklin,https://www.franklincounty.in.gov/,1,8,https://www.franklincounty.in.gov/?s=2026+general+election,"Search Results for “2026 general election” – Franklin County img:is([sizes=""auto"" i], [sizes^=""auto,"" i]) { contain-intrinsic-size: 3000px 1500px } /* */ img.wp",site-search,6
+Franklin,https://www.franklincounty.in.gov/,2,6,https://www.franklincounty.in.gov/wp-content/uploads/2026/09/FRANKLIN-COUNTY-PARK-GENERAL-CAMPING-RULES-2026.pdf,FRANKLIN COUNTY PARK GENERAL CAMPING RULES 2026,wp-json,6
+Randolph,https://www.in.gov/counties/randolph/,0,,,,,2
+Sullivan,https://www.sullivancounty.in.gov/,0,,,,,4
+Perry,https://perrycounty.in.gov/,1,6,https://perrycounty.in.gov/wp-content/uploads/2026/07/General-Website-Job-Posting-for-PT-Auditor-Deputy.pdf,General Website&#8211;Job Posting for PT Auditor Deputy,wp-json,6
+Jay,https://www.in.gov/counties/jay/,0,,,,,2
+Newton,https://www.newtoncounty.in.gov/,0,,,,,4
+Parke,https://www.in.gov/counties/parke/,1,6,https://www.in.gov/counties/parke/files/2026/Clerk-Post.pdf,LEGAL NOTICE OF CERTIFICATION TEST FOR GENERAL ELECTION ,site-search,2
+Pike,https://www.pikecounty.in.gov/,0,,,,,4
+Martin,https://www.in.gov/counties/martin/,0,,,,,2
+Benton,https://www.bentoncounty.in.gov/,1,9,https://static.wixstatic.com/media/9bf4fe_01d794305ad34f3ca2939d8e935210db%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/9bf4fe_01d794305ad34f3ca2939d8e935210db%7Emv2.png,--> if (!window.Intl || !window.Intl.Segmenter) { (function() { var script = document.createElement('script'); script.src = 'https://static.parastorage.com/unpk,site-search,2
+Brown,https://browncounty-in.gov/,0,,,,,2
+Carroll,https://www.in.gov/counties/carroll/,0,,,,,2
+Clark,https://www.clarkcounty.in.gov/,0,,,,,2
+Fayette,https://co.fayette.in.us/,1,9,https://co.fayette.in.us/wp-content/uploads/2026/11/General-Election-Results-2026.pdf,General Election Results 2026,wp-json,6
+Monroe,https://www.in.gov/counties/monroe/,1,8,https://experience.arcgis.com/experience/db5841d5240d448aa546c52c5ad54e6d,Live Results for the 2026 Midterm General Election,site-search,10
+Shelby,https://www.in.gov/counties/shelby/,0,,,,,2

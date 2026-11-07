@@ -1,0 +1,16 @@
+# Third-party bulk downloads the scripts re-fetch on demand, so the repo does
+# not carry ~90 MB of somebody else's canonical data:
+#   census/  2020 block assignment + TIGER VTD and county subdivision layers,
+#            fetched by build_hb1032_blocks.py from www2.census.gov
+#   2024/    MEDSL 2024 precinct returns (60 MB, over GitHub's 50 MB warning
+#            threshold on its own) and the state's certified county file,
+#            fetched by build_2024_baseline.py
+# Both sources are stable and permanently hosted. hb1032.coms.pdf is kept in
+# the repo instead, because it is the one primary document here with no
+# durable home: iga.in.gov serves its bill PDFs through a client-side route
+# that returns the app shell, so it survives only on a third-party mirror.
+geo/downloads/census/
+geo/downloads/2024/
+
+__pycache__/
+*.pyc

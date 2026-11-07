@@ -1,27 +1,72 @@
 # 2026 precinct-level results: where to get them, for the other eight states
 
-Built and verified October 25, 2026, for the nine mid-decade redistricting
-states. Texas was surveyed separately and in more depth; see
+Built and verified October 25, 2026, for the nine states where a mid-decade
+congressional redraw was in play. **One of the nine, Indiana, did not redraw**
+— its Senate rejected the map 31–19 on December 11, 2025, after the House had
+passed it, so the 2023 districts stood for the midterm. That makes Indiana a
+control rather than a treatment here: the state that went through a special
+session under the same pressure as the others and came out the other side with
+the same map. Confirmed in the data as well as the record — of its 5,076
+precincts carrying both assignments, none is in a different district and not
+one person moved.
+
+**Indiana still has a counterfactual, and it is the map that lost.** HB 1032
+has no shapefile, but its SECTION 7 defines the nine districts as exact census
+geography — counties, townships, precincts, individual blocks — so the plan can
+be read straight out of the bill PDF and resolved into a block assignment. It
+reconstructs to within **one person** of equal population in every district,
+which is the proof it was read correctly. Run both maps against both
+elections:
+
+| map | 2024 president | 2026 secretary of state | lean spread |
+| --- | --- | --- | --- |
+| enacted | **7 R – 2 D** | **5 D – 4 R** | 39.3 / 34.9 |
+| HB 1032 | **9 R – 0 D** | **9 D – 0 R** | 4.9 / 5.5 |
+
+![Indiana's nine congressional districts by Democratic two-party vote share, under the enacted map and under the rejected HB 1032, in the 2024 presidential and 2026 secretary of state elections. The enacted map's districts spread across the chart; HB 1032's cluster tightly around the statewide result in both years, all nine on the Republican side in 2024 and all nine on the Democratic side in 2026.](../IN-2026-precinct-sources/in_2026_hb1032_vs_enacted.svg)
+
+The map drawn to produce nine Republican seats does produce them on the data
+it was drawn with — and loses all nine on the election it would have run in,
+because it left every district within a few points of the statewide average
+and so put the whole delegation inside a 4.9-point window of statewide vote
+share. The enacted map spreads the same nine thresholds over 39.3 points. The
+enacted column for 2024 is Indiana's actual delegation, and it agrees with
+Dave's Redistricting App to 0.03 of a point, which is the independent check on
+the reconstruction. See `../IN-2026-precinct-sources/`.
+
+Texas was surveyed separately and in more depth; see
 `../TX-2026-precinct-sources/`.
 
 Indiana was added November 5, 2026 and likewise surveyed separately; see
-`../IN-2026-precinct-sources/`. Its rows are in `sources.csv` and in the table
-below. It is the one state so far where the geography is the easy half — the
-state publishes a clean 5,121-precinct statewide layer, annually — and the one
-with no statewide precinct results path of any kind, not even an archived
-Clarity tier. Both of its statewide applications, the election-night feed and
-the historical archive, were fetched and shown to have no precinct field at
-all. Results come from 92 counties individually: as of November 6, **64 are
-resolved, covering 4,295 of 5,121 precincts**, and nine counties already have
-2026 general results up per precinct.
+`../IN-2026-precinct-sources/`.
 
-Indiana is also where the survey's running cost moved from finding results to
-finding *counties*. The counties that resisted two crawls were not the ones
-publishing nothing; they were the ones whose obvious hostname is wrong, in
-three ways that all answer `200 OK` — a parked domain, a lapsed domain
-redirecting off-site, and a shared platform shell that looks like a county
-homepage. Worth assuming the same of Ohio, Tennessee and Alabama before
-concluding their counties publish nothing.
+**Correction, November 6, 2026.** This file previously called Indiana "the one
+with no statewide precinct results path of any kind." That was wrong, and it
+was my error rather than a change at the state. Indiana publishes a single
+statewide precinct-level file:
+
+    https://enr.indianavoters.in.gov/site/download/AllOfficeResults.csv   (.xml, .json)
+
+195,057 rows, every one `DataEntryLevelName = Precinct`, all 92 counties,
+5,123 precincts, 3,992 offices. Summing its precinct rows reproduces the
+state's own published statewide totals **to the vote**, and it joins to the
+2026 precinct geography at **5,121 of 5,123, with nothing unmatched on the
+geography side**. It is linked from the words "Download Results" in the
+navigation of the state's election-night site. I had reverse-engineered that
+site's AngularJS data files, found them county-level — which they are — and
+never tried the `download/` path beside them.
+
+So Indiana is now the **second-best** state in this survey after North
+Carolina, not the worst. The 92-county survey is kept as a fallback and as an
+independent check, and because the traps it documents are real, but it is no
+longer the route.
+
+The lesson generalizes, and it is the main reason this paragraph is this long:
+**reverse-engineering a site's data layer can be strictly worse than reading
+its navigation.** Three of the nine states here were written off on the
+strength of an unresolved JavaScript app — Louisiana, Utah, and Indiana. One
+of those three turned out to have a plain download link. The other two deserve
+the same look before anyone trusts the "unresolved" verdict below.
 
 The purpose is a **counterfactual**: 2026 votes reaggregated onto the 2024
 district lines, to isolate what each redraw did. That works because the precinct
@@ -30,22 +75,76 @@ county-plus-county-precinct — the same namespace a county or state election fe
 reports in. Verified end to end on Denton County, TX: a county feed pushed
 through the crosswalk reproduced RDH's block-built district totals to the vote.
 
+## A rejected map is still a map
+
+Indiana is the reason to check, in every state where a redraw failed or was
+enjoined, whether the plan exists in statutory form. A bill that defines
+districts by enumerating census geography is **better** than a shapefile: it is
+exact, it is citable, it cannot be silently revised, and it reconstructs to the
+person. The sequence that worked:
+
+1. The legislature's own bill text, in its final printing. Indiana's
+   `iga.in.gov` serves PDFs through a client-side route, so the direct URL
+   returns the app shell; the `billtexts.s3.amazonaws.com` mirror serves the
+   same files. Compare printings — Indiana's House-passed and Senate committee
+   versions carry a byte-identical map, which settles which map was rejected.
+2. The 2020 census block assignment files, for block → VTD.
+3. The TIGER VTD and county subdivision layers, for VTD and township names.
+4. Equal population as the test. A congressional map is drawn to zero
+   deviation, so if the reconstruction does not come out within a person or two
+   per district, a rule in it is wrong.
+5. The election the map was drawn against as the second test. A plan built for
+   a particular result should reproduce that result; if it does not, the
+   reading is wrong, not the drafters. Indiana's rejected map comes out 9 R – 0
+   D on 2024 presidential votes, which is what its sponsors said it was for.
+
+For the election data to run through it, note that certified **county** totals
+plus precinct shares inside the handful of counties a map splits is usually
+enough, and is sturdier than hunting for a clean statewide precinct file: most
+counties are held whole, so most of the answer is the state's own certified
+number with no estimate in it at all.
+
+The redistricting pages that aggregate maps — the Lawyers' Committee's
+`redistricting.lls.edu`, the American Redistricting Project — carry PDFs and
+enacted-map shapefiles, and link a failed bill only to its status page. Do not
+stop there.
+
+## One statute worth checking in every state
+
+Indiana's canvass law, **IC 3-12-4-10(a)**, requires the certified county
+statement to contain "the total number of votes received by each candidate and
+cast for and against each public question **in each precinct**," and obliges
+the clerk to sell a copy for no more than $0.25 per page.
+
+That turns the hardest counties from a discovery problem into a records
+request. Roughly two-thirds of Indiana runs vote centers, and a vote-center
+county reporting only by vote center on election night looks exactly like a county
+whose precinct data does not exist — but the data must exist for the canvass
+regardless. The sixteen Indiana counties still unresolved below are not
+counties whose results have to be found; they are counties whose results have
+to be asked for after November 16.
+
+Worth looking for the equivalent provision in Ohio, Tennessee, Alabama,
+Louisiana and Utah before concluding that any of their counties cannot supply
+precinct results. A statutory floor is more reliable than a website.
+
 ## The answer per state
 
 | State | Election-night precinct source | Exact counterfactual available |
 |---|---|---|
 | **NC** | **statewide, machine-readable, live** | partially on election night; fully at canvass |
+| **IN** | **statewide, machine-readable, live** | n/a — no redraw; rollup validated exactly in all 9 districts |
 | **TX** | 32 Clarity counties (no state source) | election night, for Clarity counties |
 | **OH** | Hamilton County on Clarity; rest unresolved | after certification |
 | **FL** | not established | after counties submit (2024 files: July 2025) |
-| **IN** | none — 92 counties individually, no Clarity | 9 counties already live; certified files from noon Nov 16, 2026 |
 | **AL** | none found | after certification, **and partly modeled even then** |
 | **TN** | none found | after certification |
 | **LA** | unresolved (portal is a JS app) | unknown |
 | **UT** | unresolved (portal is a JS app) | unknown |
 | **CA** | none — 58 counties individually | months later, via Statewide Database |
 
-Nothing here is on statewide Clarity. Alabama, Florida and Ohio have Clarity
+Indiana and North Carolina are the two states with a real statewide
+machine-readable precinct feed. Nothing here is on statewide Clarity. Alabama, Florida and Ohio have Clarity
 sites for many counties, but in Alabama and Florida the latest staged elections
 are from 2006–2017: archives, not a live path. Only Ohio's Hamilton County has
 November 3, 2026 staged (EID 127473).
@@ -187,12 +286,25 @@ project and the least tractable for a fast counterfactual.
 
 ## What was actually fetched
 
-Indiana's own retrievals are listed in `../IN-2026-precinct-sources/README.md`;
-the join there is validated end to end on four counties (Jasper, Noble,
-Kosciusko and Warrick — 169 printed precincts, every one placed) by
-`validate_join.py`. The same script records what the *wrong* join would have
+Indiana's statewide precinct export was downloaded in all three formats and
+parsed: 195,057 rows, summed against the state's own published totals, and
+joined to the 2026 geography at 5,121 of 5,123 precincts. Its county-level
+retrievals are listed in `../IN-2026-precinct-sources/README.md`;
+the join there is validated end to end on seven counties (Jasper, Noble,
+Kosciusko, Warrick, Switzerland, Monroe and Hancock — 334 printed precincts,
+every one placed) by `validate_join.py`. The same script records what the *wrong* join would have
 done: on Kosciusko, multiplying the printed precinct ID by ten matches all 65
 crosswalk codes and puts 29 of them on the wrong precinct.
+
+Indiana also produced the first **many-to-one** precinct join in the project.
+Switzerland reports 15 units over 12 precincts and Monroe 103 over 83, both
+splitting precincts along town lines, and the parts have to be summed — a
+matcher that assumes a bijection pairs one part, drops the rest, and still
+reports a clean join. Monroe additionally reports `Bloom Federal 20`, zero
+registered voters and 241 ballots: the overseas and military federal-only
+ballot, which belongs to no polygon and sits one character from the real
+precinct `Bloomington 20`. That is the same species as North Carolina's
+county-level `EARLY VOTING` rows, and worth looking for in every state here.
 
 Verified by retrieval and parsing: the NC election-night zip, the NC
 `STATEWIDE` precinct-sort file (412 MB) plus Alamance and the ten counties that

@@ -56,6 +56,13 @@ White Whitley""".split()
 for i, n in enumerate(_ALPHA, start=1):
     COUNTY_NUM[n.lower().replace(".", "")] = i
 
+# Counties whose in.gov subsite is not named after the county. Read off
+# https://www.in.gov/counties/, which lists all twenty of them.
+IN_GOV_SUBSITE = {"clark": "clarkcountyclerkofcourts",
+                  "gibson": "gibsoncountyclerk",
+                  "jennings": "jennings-courts",
+                  "madison": "madison-courts"}
+
 PARKED = re.compile(r'location\.href\s*=\s*["\']/lander', re.I)
 COUNTYISH = re.compile(r"county|clerk|auditor|treasurer|commissioner|assessor",
                        re.I)
@@ -92,10 +99,19 @@ def candidates(name):
     `<slug>.in.gov`, Daviess is plain `daviess.org`, Tipton is `tiptongov.com`,
     and Orange is `orangecounty59.us` because Orange is the 59th county in
     alphabetical order.
+
+    in.gov also hosts a county's CLERK as a subsite of its own, under a slug
+    no rule predicts -- Clark's results are at
+    /counties/clarkcountyclerkofcourts/ while clarkcounty.in.gov has none, and
+    Jennings' are at /counties/jennings-courts/. There are only twenty such
+    subsites and https://www.in.gov/counties/ lists them, so IN_GOV_SUBSITE
+    below carries the ones that are not just the county name.
     """
     s = slug(name)
     n = COUNTY_NUM.get(s)
-    out = [f"https://www.{s}county.in.gov/", f"https://{s}county.in.gov/",
+    out = [f"https://www.in.gov/counties/{IN_GOV_SUBSITE[s]}/"] \
+        if s in IN_GOV_SUBSITE else []
+    out += [f"https://www.{s}county.in.gov/", f"https://{s}county.in.gov/",
            f"https://www.{s}.in.gov/", f"https://{s}.in.gov/",
            f"https://www.in.gov/counties/{s}/",
            f"https://co.{s}.in.us/", f"https://www.{s}county.org/",
@@ -192,8 +208,17 @@ def main():
                     continue
                 m = re.match(r"(\d+) bytes", note or "")
                 size = int(m.group(1)) if m else 0
-                if size >= CMS_MIN_BYTES and size > winners.get(c, (0, ""))[0]:
-                    winners[c] = (size, final)
+                if size < CMS_MIN_BYTES:
+                    continue
+                # An in.gov / .in.us / -in.gov host belongs to Indiana by
+                # construction, so prefer one over a bigger generic name even
+                # when the generic name passed the body check: `carroll.org`
+                # answered once and not again, and `parkecounty.org` is the
+                # county's covered-bridge tourism site, not its government.
+                host = re.sub(r"^www\.", "", final.split("/")[2]).lower()
+                key = (1 if IN_HOSTNAME.search(host) else 0, size)
+                if key > winners.get(c, ((0, 0), ""))[0]:
+                    winners[c] = (key, final)
             best = got[0] if got else None
             tag = f"{best[1]:9s} {best[2]}" if best else "nothing"
             print(f"{c:14s} {tag}")
@@ -203,8 +228,10 @@ def main():
         w.writerow(["county", "site", "elections_url", "results_url",
                     "results_label", "note"])
         for c in sorted(winners):
-            size, url = winners[c]
-            w.writerow([c, url, "", "", "", f"resolve_hosts.py, {size} bytes"])
+            (in_host, size), url = winners[c]
+            why = "in.gov-class host" if in_host else "body names Indiana"
+            w.writerow([c, url, "", "", "",
+                        f"resolve_hosts.py, {size} bytes, {why}"])
 
     print(f"\nwrote {OUT}", file=sys.stderr)
     print(f"wrote {SITES} ({len(winners)}/{len(todo)} counties with a real CMS "

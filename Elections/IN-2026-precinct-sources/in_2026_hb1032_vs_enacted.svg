@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 524" width="920" height="524" class="viz" role="img" aria-label="Indiana's nine congressional districts by Democratic two-party vote share, under the enacted map and under the rejected HB 1032, in the 2024 presidential and 2026 secretary of state elections.">
+<style>
+  .viz { --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --ink3:#8a887f;
+         --rule:#e7e6e1; --dem:#2a78d6; --rep:#e34948; }
+  @media (prefers-color-scheme: dark) {
+    .viz { --surface:#1a1a19; --ink:#f0efec; --ink2:#c3c2b7; --ink3:#8f8d84;
+           --rule:#33332f; --dem:#3987e5; --rep:#e66767; }
+  }
+  .bg    { fill: var(--surface); }
+  text   { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica,
+           Arial, sans-serif; fill: var(--ink2); }
+  .title { font-size: 19px; font-weight: 600; fill: var(--ink); }
+  .sub   { font-size: 13px; fill: var(--ink2); }
+  .block { font-size: 13px; font-weight: 600; fill: var(--ink); }
+  .blocksub { font-size: 11.5px; fill: var(--ink3); }
+  .row   { font-size: 13px; font-weight: 600; fill: var(--ink); }
+  .meta  { font-size: 11px; fill: var(--ink3); }
+  .seat  { font-size: 13px; font-weight: 600; fill: var(--ink); }
+  .tick  { font-size: 11px; fill: var(--ink3); font-variant-numeric: tabular-nums; }
+  .lbl   { font-size: 10.5px; fill: var(--ink2); }
+  .grid  { stroke: var(--rule); stroke-width: 1; }
+  .thr   { stroke: var(--ink3); stroke-width: 1; }
+  .range { stroke: var(--rule); stroke-width: 3; stroke-linecap: round; }
+  .dot   { stroke: var(--surface); stroke-width: 2; }
+  .d     { fill: var(--dem); }
+  .r     { fill: var(--rep); }
+</style>
+<rect class="bg" x="0" y="0" width="920" height="524"/>
+<text class="title" x="28" y="36">HB 1032 put all nine Indiana seats in one basket</text>
+<text class="sub" x="28" y="58">Each dot is a congressional district, placed by Democratic share of the two-party vote; left of the 50% rule it elects a Republican.</text>
+<text class="sub" x="28" y="76">HB 1032 leaves all nine within a few points of the statewide result, so the whole delegation turns together.</text>
+<circle class="dot d" cx="33" cy="102" r="5"/>
+<text class="meta" x="44" y="106">District won by the Democrat</text>
+<circle class="dot r" cx="223.79999999999998" cy="102" r="5"/>
+<text class="meta" x="234.79999999999998" y="106">won by the Republican</text>
+<line class="thr" x1="358.6" y1="124" x2="358.6" y2="468"/>
+<text class="meta" x="358.6" y="118" text-anchor="middle">50% · a seat changes hands</text>
+<line class="grid" x1="169.0" y1="124" x2="169.0" y2="468"/>
+<text class="tick" x="169.0" y="486" text-anchor="middle">30%</text>
+<line class="grid" x1="263.8" y1="124" x2="263.8" y2="468"/>
+<text class="tick" x="263.8" y="486" text-anchor="middle">40%</text>
+<text class="tick" x="358.6" y="486" text-anchor="middle">50%</text>
+<line class="grid" x1="453.4" y1="124" x2="453.4" y2="468"/>
+<text class="tick" x="453.4" y="486" text-anchor="middle">60%</text>
+<line class="grid" x1="548.3" y1="124" x2="548.3" y2="468"/>
+<text class="tick" x="548.3" y="486" text-anchor="middle">70%</text>
+<line class="grid" x1="643.1" y1="124" x2="643.1" y2="468"/>
+<text class="tick" x="643.1" y="486" text-anchor="middle">80%</text>
+<text class="meta" x="150" y="506">Democratic share of the two-party vote</text>
+<text class="block" x="28" y="128">2024 president</text>
+<text class="blocksub" x="28" y="143">the election HB 1032 was drawn against</text>
+<line x1="267.1" y1="148" x2="267.1" y2="250" stroke="var(--ink3)" stroke-width="1" stroke-opacity="0.55"/>
+<text class="meta" x="267.1" y="263" text-anchor="middle">statewide 40.3%</text>
+<text class="row" x="28" y="171">Enacted</text>
+<text class="meta" x="28" y="185">spread 39.3 pts</text>
+<line class="range" x1="185.7" y1="170" x2="558.5" y2="170"/>
+<circle class="dot r" cx="185.7" cy="170" r="5"><title>CD-08: 31.8% Democratic</title></circle>
+<circle class="dot r" cx="201.7" cy="170" r="5"><title>CD-06: 33.5% Democratic</title></circle>
+<circle class="dot r" cx="208.2" cy="155" r="5"><title>CD-03: 34.1% Democratic</title></circle>
+<circle class="dot r" cx="214.6" cy="185" r="5"><title>CD-09: 34.8% Democratic</title></circle>
+<circle class="dot r" cx="217.0" cy="170" r="5"><title>CD-04: 35.1% Democratic</title></circle>
+<circle class="dot r" cx="230.7" cy="155" r="5"><title>CD-02: 36.5% Democratic</title></circle>
+<circle class="dot r" cx="277.4" cy="170" r="5"><title>CD-05: 41.4% Democratic</title></circle>
+<circle class="dot d" cx="360.4" cy="170" r="5"><title>CD-01: 50.2% Democratic</title></circle>
+<circle class="dot d" cx="558.5" cy="170" r="5"><title>CD-07: 71.1% Democratic</title></circle>
+<text class="lbl" x="569.5" y="174" text-anchor="start">CD-07 71.1% · Indianapolis</text>
+<text class="seat" x="796" y="175">7 R – 2 D</text>
+<text class="row" x="28" y="223">HB 1032</text>
+<text class="meta" x="28" y="237">spread 4.9 pts</text>
+<line class="range" x1="254.6" y1="222" x2="300.7" y2="222"/>
+<circle class="dot r" cx="254.6" cy="222" r="5"><title>CD-03: 39.0% Democratic</title></circle>
+<circle class="dot r" cx="254.7" cy="207" r="5"><title>CD-09: 39.0% Democratic</title></circle>
+<circle class="dot r" cx="256.9" cy="237" r="5"><title>CD-08: 39.3% Democratic</title></circle>
+<circle class="dot r" cx="259.3" cy="222" r="5"><title>CD-06: 39.5% Democratic</title></circle>
+<circle class="dot r" cx="267.2" cy="207" r="5"><title>CD-07: 40.4% Democratic</title></circle>
+<circle class="dot r" cx="267.3" cy="237" r="5"><title>CD-05: 40.4% Democratic</title></circle>
+<circle class="dot r" cx="267.8" cy="222" r="5"><title>CD-04: 40.4% Democratic</title></circle>
+<circle class="dot r" cx="273.2" cy="207" r="5"><title>CD-02: 41.0% Democratic</title></circle>
+<circle class="dot r" cx="300.7" cy="222" r="5"><title>CD-01: 43.9% Democratic</title></circle>
+<text class="seat" x="796" y="227">9 R – 0 D</text>
+<text class="block" x="28" y="298">2026 secretary of state</text>
+<text class="blocksub" x="28" y="313">the election it would have run in</text>
+<line x1="404.8" y1="318" x2="404.8" y2="420" stroke="var(--ink3)" stroke-width="1" stroke-opacity="0.55"/>
+<text class="meta" x="404.8" y="433" text-anchor="middle">statewide 54.9%</text>
+<text class="row" x="28" y="341">Enacted</text>
+<text class="meta" x="28" y="355">spread 34.9 pts</text>
+<line class="range" x1="333.4" y1="340" x2="664.0" y2="340"/>
+<circle class="dot r" cx="333.4" cy="340" r="5"><title>CD-03: 47.3% Democratic</title></circle>
+<circle class="dot r" cx="335.2" cy="325" r="5"><title>CD-08: 47.5% Democratic</title></circle>
+<circle class="dot r" cx="343.6" cy="355" r="5"><title>CD-09: 48.4% Democratic</title></circle>
+<circle class="dot r" cx="355.0" cy="340" r="5"><title>CD-06: 49.6% Democratic</title></circle>
+<circle class="dot d" cx="362.3" cy="325" r="5"><title>CD-02: 50.4% Democratic</title></circle>
+<circle class="dot d" cx="366.5" cy="355" r="5"><title>CD-04: 50.8% Democratic</title></circle>
+<circle class="dot d" cx="402.2" cy="340" r="5"><title>CD-05: 54.6% Democratic</title></circle>
+<circle class="dot d" cx="481.6" cy="340" r="5"><title>CD-01: 63.0% Democratic</title></circle>
+<circle class="dot d" cx="664.0" cy="340" r="5"><title>CD-07: 82.2% Democratic</title></circle>
+<text class="lbl" x="653.0" y="344" text-anchor="end">CD-07 82.2% · Indianapolis</text>
+<text class="seat" x="796" y="345">4 R – 5 D</text>
+<text class="row" x="28" y="393">HB 1032</text>
+<text class="meta" x="28" y="407">spread 5.5 pts</text>
+<line class="range" x1="382.4" y1="392" x2="434.2" y2="392"/>
+<circle class="dot d" cx="382.4" cy="392" r="5"><title>CD-03: 52.5% Democratic</title></circle>
+<circle class="dot d" cx="391.6" cy="377" r="5"><title>CD-05: 53.5% Democratic</title></circle>
+<circle class="dot d" cx="395.8" cy="407" r="5"><title>CD-09: 53.9% Democratic</title></circle>
+<circle class="dot d" cx="398.2" cy="392" r="5"><title>CD-02: 54.2% Democratic</title></circle>
+<circle class="dot d" cx="400.3" cy="377" r="5"><title>CD-08: 54.4% Democratic</title></circle>
+<circle class="dot d" cx="408.6" cy="407" r="5"><title>CD-07: 55.3% Democratic</title></circle>
+<circle class="dot d" cx="414.1" cy="392" r="5"><title>CD-04: 55.8% Democratic</title></circle>
+<circle class="dot d" cx="416.8" cy="377" r="5"><title>CD-06: 56.1% Democratic</title></circle>
+<circle class="dot d" cx="434.2" cy="392" r="5"><title>CD-01: 58.0% Democratic</title></circle>
+<text class="seat" x="796" y="397">0 R – 9 D</text>
+</svg>
