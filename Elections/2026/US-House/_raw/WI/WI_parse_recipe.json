@@ -1,0 +1,66 @@
+{
+  "purpose": "Proven parse recipe for the WEC Canvass Reporting System 'Ward by Ward Report' XLSX. Validated end-to-end on the Nov 5 2024 General analog (see WI_2024_district_baseline_verified.json): ward-row sums equal every printed 'County Totals:' row (85 of 85 across the 8 CDs) and every printed 'Office Totals:' row (8 of 8). Apply unchanged to the Nov 3 2026 General workbook when WEC posts it.",
+  "validated_against": {
+    "file": "_raw/WI/format_reference/Ward_by_Ward_Report_Nov5_2024_General_Federal_and_State.xlsx",
+    "source_url": "https://elections.wi.gov/sites/default/files/documents/Ward%20by%20Ward%20Report_November%205%202024%20General%20Election_Federal%20and%20State%20Contests.xlsx",
+    "result": "8 districts, 3603 ward rows, 3325606 US House votes, all subtotal checks pass"
+  },
+  "workbook_shape": {
+    "sheets": "One sheet per contest plus a 'Document map' sheet listing contest titles in sheet order. 2024 file had 198 sheets. Sheet names are meaningless ('Sheet2'...'Sheet198'); identify a sheet by the contest title text in its own first ~10 rows, NOT by sheet name or position.",
+    "preamble": "Rows 1-8ish: 'WEC Canvass Reporting System', 'Ward by Ward Report', the election name, then the contest title (e.g. 'REPRESENTATIVE IN CONGRESS DISTRICT 3').",
+    "header_rows": "Two header rows immediately above the first data row: the upper one holds party codes (DEM/REP/CON/LIB/WGR/IND/NP, with 'Total Votes Cast' over column C), the lower one holds candidate names. Candidate cells are multi-line for ticket races (newline between the two names).",
+    "columns": "A = county name, B = reporting unit, C = Total Votes Cast, D.. = one column per candidate. Blank spacer columns occur mid-table and must be skipped, not treated as a candidate."
+  },
+  "critical_traps": [
+    {
+      "trap": "Preamble length VARIES BY SHEET, so a fixed header row index is wrong.",
+      "evidence": "In the 2024 file the regular CD sheets put candidate names on row 10, while the CD8 'Term ending Jan. 3, 2025' special-election sheet put them on row 11. Hard-coding row 11 silently consumed the first data row of every regular CD sheet, which both dropped a ward and left the first county block's name unset.",
+      "fix": "Find the first row whose column B matches the reporting-unit regex; candidate names are that row minus 1, party codes that row minus 2, and data starts at that row."
+    },
+    {
+      "trap": "Subtotal rows are interleaved with ward rows. Blind summing double counts.",
+      "evidence": "Each county block ends with a row whose column B is exactly 'County Totals:'. The sheet ends with a row whose column A is exactly 'Office Totals:' and whose column B is empty.",
+      "fix": "Classify every row: column B == 'County Totals:' -> county subtotal (use as a CHECK, never as data); column A == 'Office Totals:' -> grand total (use as a CHECK); column B matches the reporting-unit regex -> a real ward row. Emit only the third kind. Then assert ward sums equal both printed subtotals."
+    },
+    {
+      "trap": "Reporting-unit casing is INCONSISTENT, so a case-sensitive regex drops rows.",
+      "evidence": "The same 2024 sheet contains 'Town of EATON Wards 1-2', 'CITY OF APPLETON Ward 13', and 'VILLAGE OF Fox Crossing Ward 17'.",
+      "fix": "Use the case-insensitive regex ^\\s*(TOWN|CITY|VILLAGE)\\s+OF\\s+ . Verified to capture every ward row in the 2024 file."
+    },
+    {
+      "trap": "County name in column A is sparse, present only on the FIRST row of each county block.",
+      "fix": "Forward-fill column A down the block. Do not forward-fill onto the 'Office Totals:' row, whose column A holds that literal label rather than a county."
+    },
+    {
+      "trap": "Combined ward ranges are LEGITIMATE reporting units, not parse errors.",
+      "evidence": "'Town of ADAMS Wards 1-3', 'CITY OF MENASHA Wards 14-16', and comma forms like 'VILLAGE OF PULASKI Wards 4,7'.",
+      "fix": "Preserve the printed string verbatim in the `precinct` column. Do not split, expand, renumber, or pad it."
+    },
+    {
+      "trap": "Two sheets can carry the same district number.",
+      "evidence": "The 2024 file had both 'REPRESENTATIVE IN CONGRESS DISTRICT 8:  Term ending Jan. 3, 2025' (a special election to fill the Fitzgerald/Gallagher vacancy, 423431 votes) and 'REPRESENTATIVE IN CONGRESS DISTRICT 8 (Term Jan. 3, 2025 - Jan. 3, 2027)' (the regular general, 418978 votes).",
+      "fix": "Match the regular general only. Exclude any sheet whose title suffix begins with ':' or names a term ending before the next Congress. Check this for 2026 as well, since a special could again share a district number."
+    }
+  ],
+  "schema_mapping": {
+    "county": "Column A, forward-filled, Title Case (WEC prints it uppercase, e.g. 'ADAMS' -> 'Adams'). Join to WI_county_fips.csv.",
+    "county_fips": "From WI_county_fips.csv. 72 counties. VERIFIED pattern: 55001-55141 odd (71 values) PLUS 55078 Menominee, which is EVEN. 'odd only' would silently lose Menominee County.",
+    "precinct": "Column B verbatim, including the municipality prefix, which makes it unique within the county.",
+    "precinct_id": "NA - the Ward by Ward Report publishes no reporting-unit code.",
+    "district": "Parsed from the contest title.",
+    "candidate": "From the candidate header row. Source prints 'First Last'; convert to 'Last, First Middle' consistently. 'SCATTERING' is the write-in aggregate -> candidate 'Scattering', party WRITEIN.",
+    "party": "From the party header row. WGR = Wisconsin Green -> GRN. CON = Constitution -> CON. NP marks write-in / no-party columns -> WRITEIN or OTH as appropriate.",
+    "party_raw": "The party header cell verbatim.",
+    "votes": "The candidate's cell, 0 when blank.",
+    "not_a_candidate": "Column C 'Total Votes Cast' is a row total, NOT a candidate. Never emit it as a row; use it only to check that the candidate columns sum to it.",
+    "undervotes_overvotes": "The Ward by Ward Report does NOT publish undervotes or overvotes. Nothing to carry into UNDER / OVER."
+  },
+  "expected_2026_file": {
+    "note": "Name is not yet knowable. The 2026 naming style switched from the 2024 'November 5 2024 General Election' form to an election-name form ('Ward by Ward Report_Partisan Primary 2026_All State Contests.xlsx', 'Ward by Ward Report_Spring Election 2026_All State Contests.xlsx'), so the likely 2026 general name is 'Ward by Ward Report_General Election 2026_All State Contests.xlsx' - but 11 such guesses were probed on 2026-11-07 and all returned a clean 404. Do not guess; read the links off the results page.",
+    "watch_pages": [
+      "https://elections.wi.gov/elections/election-results",
+      "https://elections.wi.gov/elections/election-results/results-all"
+    ],
+    "note_on_fetching": "elections.wi.gov serves a Cloudflare challenge to curl and to WebFetch (HTTP 403 with Cf-Mitigated: challenge) on HTML pages, so the results index must be read with a real browser. Files under /sites/default/files/documents/ are NOT challenged and download fine with plain curl plus a browser User-Agent."
+  }
+}

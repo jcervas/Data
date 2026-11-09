@@ -1,0 +1,557 @@
+district,jurisdiction,candidate,party_raw,votes
+1,St. Louis,Paul Berry III,REP,23617
+1,St. Louis,Wesley Bell,DEM,118566
+1,St. Louis,Tom Schmitz,LIB,5489
+1,St. Louis City,Paul Berry III,REP,8691
+1,St. Louis City,Wesley Bell,DEM,70609
+1,St. Louis City,Tom Schmitz,LIB,5124
+2,Franklin,Ann Wagner,REP,23844
+2,Franklin,Fred Wellman,DEM,12986
+2,Franklin,Brandon Coulter Daugherty,LIB,1821
+2,St. Charles,Ann Wagner,REP,23211
+2,St. Charles,Fred Wellman,DEM,19053
+2,St. Charles,Brandon Coulter Daugherty,LIB,1216
+2,St. Louis,Ann Wagner,REP,100128
+2,St. Louis,Fred Wellman,DEM,134506
+2,St. Louis,Brandon Coulter Daugherty,LIB,5359
+2,Warren,Ann Wagner,REP,5949
+2,Warren,Fred Wellman,DEM,2932
+2,Warren,Brandon Coulter Daugherty,LIB,386
+3,Boone,Bob Onder,REP,13045
+3,Boone,Bethany E Mann,DEM,25235
+3,Boone,Jim Higgins,LIB,946
+3,Boone,WRITE-INS,WI,11
+3,Boone,Theo Brown Sr,WI,0
+3,Callaway,Bob Onder,REP,8463
+3,Callaway,Bethany E Mann,DEM,5070
+3,Callaway,Jim Higgins,LIB,504
+3,Callaway,WRITE-INS,WI,0
+3,Callaway,Theo Brown Sr,WI,0
+3,Camden,Bob Onder,REP,3104
+3,Camden,Bethany E Mann,DEM,1407
+3,Camden,Jim Higgins,LIB,103
+3,Camden,WRITE-INS,WI,0
+3,Camden,Theo Brown Sr,WI,0
+3,Cole,Bob Onder,REP,16205
+3,Cole,Bethany E Mann,DEM,11069
+3,Cole,Jim Higgins,LIB,977
+3,Cole,WRITE-INS,WI,0
+3,Cole,Theo Brown Sr,WI,0
+3,Cooper,Bob Onder,REP,3633
+3,Cooper,Bethany E Mann,DEM,1942
+3,Cooper,Jim Higgins,LIB,184
+3,Cooper,WRITE-INS,WI,2
+3,Cooper,Theo Brown Sr,WI,0
+3,Crawford,Bob Onder,REP,4722
+3,Crawford,Bethany E Mann,DEM,1676
+3,Crawford,Jim Higgins,LIB,189
+3,Crawford,WRITE-INS,WI,6
+3,Crawford,Theo Brown Sr,WI,0
+3,Gasconade,Bob Onder,REP,3727
+3,Gasconade,Bethany E Mann,DEM,1260
+3,Gasconade,Jim Higgins,LIB,117
+3,Gasconade,WRITE-INS,WI,0
+3,Gasconade,Theo Brown Sr,WI,0
+3,Jefferson,Bob Onder,REP,13960
+3,Jefferson,Bethany E Mann,DEM,9369
+3,Jefferson,Jim Higgins,LIB,676
+3,Jefferson,WRITE-INS,WI,0
+3,Jefferson,Theo Brown Sr,WI,0
+3,Maries,Bob Onder,REP,2402
+3,Maries,Bethany E Mann,DEM,613
+3,Maries,Jim Higgins,LIB,78
+3,Maries,WRITE-INS,WI,0
+3,Maries,Theo Brown Sr,WI,0
+3,Miller,Bob Onder,REP,5677
+3,Miller,Bethany E Mann,DEM,1687
+3,Miller,Jim Higgins,LIB,263
+3,Miller,WRITE-INS,WI,0
+3,Miller,Theo Brown Sr,WI,0
+3,Moniteau,Bob Onder,REP,3212
+3,Moniteau,Bethany E Mann,DEM,1092
+3,Moniteau,Jim Higgins,LIB,175
+3,Moniteau,WRITE-INS,WI,0
+3,Moniteau,Theo Brown Sr,WI,0
+3,Montgomery,Bob Onder,REP,2631
+3,Montgomery,Bethany E Mann,DEM,957
+3,Montgomery,Jim Higgins,LIB,128
+3,Montgomery,WRITE-INS,WI,4
+3,Montgomery,Theo Brown Sr,WI,0
+3,Osage,Bob Onder,REP,3937
+3,Osage,Bethany E Mann,DEM,968
+3,Osage,Jim Higgins,LIB,129
+3,Osage,WRITE-INS,WI,0
+3,Osage,Theo Brown Sr,WI,0
+3,St. Charles,Bob Onder,REP,57733
+3,St. Charles,Bethany E Mann,DEM,59935
+3,St. Charles,Jim Higgins,LIB,2927
+3,St. Charles,WRITE-INS,WI,0
+3,St. Charles,Theo Brown Sr,WI,0
+3,Warren,Bob Onder,REP,2631
+3,Warren,Bethany E Mann,DEM,1444
+3,Warren,Jim Higgins,LIB,134
+3,Warren,WRITE-INS,WI,0
+3,Warren,Theo Brown Sr,WI,0
+3,Washington,Bob Onder,REP,4157
+3,Washington,Bethany E Mann,DEM,1547
+3,Washington,Jim Higgins,LIB,170
+3,Washington,WRITE-INS,WI,6
+3,Washington,Theo Brown Sr,WI,0
+4,Barton,Mark Alford,REP,3020
+4,Barton,Jordan Herrera,DEM,580
+4,Barton,Thomas Holbrook,LIB,136
+4,Barton,WRITE-INS,WI,0
+4,Barton,KathleenMae Rogers,WI,2
+4,Bates,Mark Alford,REP,3773
+4,Bates,Jordan Herrera,DEM,1375
+4,Bates,Thomas Holbrook,LIB,176
+4,Bates,WRITE-INS,WI,4
+4,Bates,KathleenMae Rogers,WI,4
+4,Benton,Mark Alford,REP,5079
+4,Benton,Jordan Herrera,DEM,1736
+4,Benton,Thomas Holbrook,LIB,204
+4,Benton,WRITE-INS,WI,0
+4,Benton,KathleenMae Rogers,WI,0
+4,Boone,Mark Alford,REP,9503
+4,Boone,Jordan Herrera,DEM,15905
+4,Boone,Thomas Holbrook,LIB,725
+4,Boone,WRITE-INS,WI,18
+4,Boone,KathleenMae Rogers,WI,0
+4,Camden,Mark Alford,REP,8846
+4,Camden,Jordan Herrera,DEM,3200
+4,Camden,Thomas Holbrook,LIB,360
+4,Camden,WRITE-INS,WI,0
+4,Camden,KathleenMae Rogers,WI,0
+4,Cass,Mark Alford,REP,23214
+4,Cass,Jordan Herrera,DEM,17279
+4,Cass,Thomas Holbrook,LIB,1055
+4,Cass,WRITE-INS,WI,57
+4,Cass,KathleenMae Rogers,WI,0
+4,Cedar,Mark Alford,REP,3496
+4,Cedar,Jordan Herrera,DEM,860
+4,Cedar,Thomas Holbrook,LIB,105
+4,Cedar,WRITE-INS,WI,3
+4,Cedar,KathleenMae Rogers,WI,3
+4,Dade,Mark Alford,REP,2106
+4,Dade,Jordan Herrera,DEM,534
+4,Dade,Thomas Holbrook,LIB,79
+4,Dade,WRITE-INS,WI,0
+4,Dade,KathleenMae Rogers,WI,0
+4,Dallas,Mark Alford,REP,3857
+4,Dallas,Jordan Herrera,DEM,1133
+4,Dallas,Thomas Holbrook,LIB,177
+4,Dallas,WRITE-INS,WI,1
+4,Dallas,KathleenMae Rogers,WI,0
+4,Henry,Mark Alford,REP,4951
+4,Henry,Jordan Herrera,DEM,2020
+4,Henry,Thomas Holbrook,LIB,240
+4,Henry,WRITE-INS,WI,0
+4,Henry,KathleenMae Rogers,WI,4
+4,Hickory,Mark Alford,REP,2578
+4,Hickory,Jordan Herrera,DEM,743
+4,Hickory,Thomas Holbrook,LIB,106
+4,Hickory,WRITE-INS,WI,0
+4,Hickory,KathleenMae Rogers,WI,0
+4,Howard,Mark Alford,REP,2054
+4,Howard,Jordan Herrera,DEM,1160
+4,Howard,Thomas Holbrook,LIB,140
+4,Howard,WRITE-INS,WI,6
+4,Howard,KathleenMae Rogers,WI,0
+4,Jackson,Mark Alford,REP,14910
+4,Jackson,Jordan Herrera,DEM,13872
+4,Jackson,Thomas Holbrook,LIB,781
+4,Jackson,WRITE-INS,WI,62
+4,Jackson,KathleenMae Rogers,WI,0
+4,Johnson,Mark Alford,REP,9587
+4,Johnson,Jordan Herrera,DEM,5876
+4,Johnson,Thomas Holbrook,LIB,444
+4,Johnson,WRITE-INS,WI,18
+4,Johnson,KathleenMae Rogers,WI,7
+4,Laclede,Mark Alford,REP,8258
+4,Laclede,Jordan Herrera,DEM,2153
+4,Laclede,Thomas Holbrook,LIB,279
+4,Laclede,WRITE-INS,WI,18
+4,Laclede,KathleenMae Rogers,WI,0
+4,Lafayette,Mark Alford,REP,7644
+4,Lafayette,Jordan Herrera,DEM,3705
+4,Lafayette,Thomas Holbrook,LIB,282
+4,Lafayette,WRITE-INS,WI,11
+4,Lafayette,KathleenMae Rogers,WI,0
+4,Morgan,Mark Alford,REP,4528
+4,Morgan,Jordan Herrera,DEM,1493
+4,Morgan,Thomas Holbrook,LIB,229
+4,Morgan,WRITE-INS,WI,0
+4,Morgan,KathleenMae Rogers,WI,0
+4,Pettis,Mark Alford,REP,7660
+4,Pettis,Jordan Herrera,DEM,3823
+4,Pettis,Thomas Holbrook,LIB,346
+4,Pettis,WRITE-INS,WI,0
+4,Pettis,KathleenMae Rogers,WI,1
+4,Polk,Mark Alford,REP,7863
+4,Polk,Jordan Herrera,DEM,2497
+4,Polk,Thomas Holbrook,LIB,405
+4,Polk,WRITE-INS,WI,11
+4,Polk,KathleenMae Rogers,WI,0
+4,Pulaski,Mark Alford,REP,5992
+4,Pulaski,Jordan Herrera,DEM,2825
+4,Pulaski,Thomas Holbrook,LIB,348
+4,Pulaski,WRITE-INS,WI,0
+4,Pulaski,KathleenMae Rogers,WI,0
+4,Saline,Mark Alford,REP,3464
+4,Saline,Jordan Herrera,DEM,2291
+4,Saline,Thomas Holbrook,LIB,153
+4,Saline,WRITE-INS,WI,0
+4,Saline,KathleenMae Rogers,WI,0
+4,St. Clair,Mark Alford,REP,2429
+4,St. Clair,Jordan Herrera,DEM,769
+4,St. Clair,Thomas Holbrook,LIB,100
+4,St. Clair,WRITE-INS,WI,0
+4,St. Clair,KathleenMae Rogers,WI,0
+4,Vernon,Mark Alford,REP,3808
+4,Vernon,Jordan Herrera,DEM,1421
+4,Vernon,Thomas Holbrook,LIB,156
+4,Vernon,WRITE-INS,WI,11
+4,Vernon,KathleenMae Rogers,WI,0
+4,Webster,Mark Alford,REP,5616
+4,Webster,Jordan Herrera,DEM,1932
+4,Webster,Thomas Holbrook,LIB,263
+4,Webster,WRITE-INS,WI,0
+4,Webster,KathleenMae Rogers,WI,0
+5,Clay,Rick Brattin,REP,17687
+5,Clay,Emanuel Cleaver II,DEM,31737
+5,Clay,Randall Randy Langkraehr,LIB,1427
+5,Jackson,Rick Brattin,REP,41451
+5,Jackson,Emanuel Cleaver II,DEM,65035
+5,Jackson,Randall Randy Langkraehr,LIB,2940
+5,Kansas City,Rick Brattin,REP,13434
+5,Kansas City,Emanuel Cleaver II,DEM,82484
+5,Kansas City,Randall Randy Langkraehr,LIB,1761
+6,Adair,Chris Stigall,REP,3631
+6,Adair,Josh Smead,DEM,2719
+6,Adair,Andy Maidment,LIB,135
+6,Adair,WRITE-INS,WI,1
+6,Adair,Kimberly Niffen,WI,0
+6,Andrew,Chris Stigall,REP,4253
+6,Andrew,Josh Smead,DEM,2031
+6,Andrew,Andy Maidment,LIB,141
+6,Andrew,WRITE-INS,WI,0
+6,Andrew,Kimberly Niffen,WI,0
+6,Atchison,Chris Stigall,REP,1141
+6,Atchison,Josh Smead,DEM,386
+6,Atchison,Andy Maidment,LIB,45
+6,Atchison,WRITE-INS,WI,1
+6,Atchison,Kimberly Niffen,WI,0
+6,Audrain,Chris Stigall,REP,4060
+6,Audrain,Josh Smead,DEM,2055
+6,Audrain,Andy Maidment,LIB,154
+6,Audrain,WRITE-INS,WI,0
+6,Audrain,Kimberly Niffen,WI,0
+6,Buchanan,Chris Stigall,REP,12829
+6,Buchanan,Josh Smead,DEM,10765
+6,Buchanan,Andy Maidment,LIB,593
+6,Buchanan,WRITE-INS,WI,0
+6,Buchanan,Kimberly Niffen,WI,0
+6,Caldwell,Chris Stigall,REP,2174
+6,Caldwell,Josh Smead,DEM,802
+6,Caldwell,Andy Maidment,LIB,75
+6,Caldwell,WRITE-INS,WI,2
+6,Caldwell,Kimberly Niffen,WI,0
+6,Carroll,Chris Stigall,REP,2164
+6,Carroll,Josh Smead,DEM,685
+6,Carroll,Andy Maidment,LIB,49
+6,Carroll,WRITE-INS,WI,0
+6,Carroll,Kimberly Niffen,WI,0
+6,Chariton,Chris Stigall,REP,1695
+6,Chariton,Josh Smead,DEM,780
+6,Chariton,Andy Maidment,LIB,52
+6,Chariton,WRITE-INS,WI,0
+6,Chariton,Kimberly Niffen,WI,0
+6,Clark,Chris Stigall,REP,1359
+6,Clark,Josh Smead,DEM,482
+6,Clark,Andy Maidment,LIB,43
+6,Clark,WRITE-INS,WI,0
+6,Clark,Kimberly Niffen,WI,0
+6,Clay,Chris Stigall,REP,22300
+6,Clay,Josh Smead,DEM,22071
+6,Clay,Andy Maidment,LIB,1068
+6,Clay,WRITE-INS,WI,51
+6,Clay,Kimberly Niffen,WI,0
+6,Clinton,Chris Stigall,REP,4740
+6,Clinton,Josh Smead,DEM,2597
+6,Clinton,Andy Maidment,LIB,202
+6,Clinton,WRITE-INS,WI,0
+6,Clinton,Kimberly Niffen,WI,0
+6,Daviess,Chris Stigall,REP,1701
+6,Daviess,Josh Smead,DEM,682
+6,Daviess,Andy Maidment,LIB,62
+6,Daviess,WRITE-INS,WI,2
+6,Daviess,Kimberly Niffen,WI,0
+6,De Kalb,Chris Stigall,REP,2143
+6,De Kalb,Josh Smead,DEM,815
+6,De Kalb,Andy Maidment,LIB,93
+6,De Kalb,WRITE-INS,WI,0
+6,De Kalb,Kimberly Niffen,WI,0
+6,Gentry,Chris Stigall,REP,1439
+6,Gentry,Josh Smead,DEM,593
+6,Gentry,Andy Maidment,LIB,44
+6,Gentry,WRITE-INS,WI,0
+6,Gentry,Kimberly Niffen,WI,0
+6,Grundy,Chris Stigall,REP,2087
+6,Grundy,Josh Smead,DEM,699
+6,Grundy,Andy Maidment,LIB,66
+6,Grundy,WRITE-INS,WI,3
+6,Grundy,Kimberly Niffen,WI,0
+6,Harrison,Chris Stigall,REP,1876
+6,Harrison,Josh Smead,DEM,502
+6,Harrison,Andy Maidment,LIB,39
+6,Harrison,WRITE-INS,WI,0
+6,Harrison,Kimberly Niffen,WI,0
+6,Holt,Chris Stigall,REP,1112
+6,Holt,Josh Smead,DEM,357
+6,Holt,Andy Maidment,LIB,24
+6,Holt,WRITE-INS,WI,0
+6,Holt,Kimberly Niffen,WI,0
+6,Jackson,Chris Stigall,REP,2630
+6,Jackson,Josh Smead,DEM,1731
+6,Jackson,Andy Maidment,LIB,119
+6,Jackson,WRITE-INS,WI,7
+6,Jackson,Kimberly Niffen,WI,0
+6,Knox,Chris Stigall,REP,821
+6,Knox,Josh Smead,DEM,252
+6,Knox,Andy Maidment,LIB,11
+6,Knox,WRITE-INS,WI,0
+6,Knox,Kimberly Niffen,WI,0
+6,Lewis,Chris Stigall,REP,1968
+6,Lewis,Josh Smead,DEM,682
+6,Lewis,Andy Maidment,LIB,57
+6,Lewis,WRITE-INS,WI,0
+6,Lewis,Kimberly Niffen,WI,0
+6,Lincoln,Chris Stigall,REP,13407
+6,Lincoln,Josh Smead,DEM,5981
+6,Lincoln,Andy Maidment,LIB,534
+6,Lincoln,WRITE-INS,WI,23
+6,Lincoln,Kimberly Niffen,WI,2
+6,Linn,Chris Stigall,REP,2323
+6,Linn,Josh Smead,DEM,1151
+6,Linn,Andy Maidment,LIB,63
+6,Linn,WRITE-INS,WI,2
+6,Linn,Kimberly Niffen,WI,0
+6,Livingston,Chris Stigall,REP,2970
+6,Livingston,Josh Smead,DEM,1253
+6,Livingston,Andy Maidment,LIB,67
+6,Livingston,WRITE-INS,WI,0
+6,Livingston,Kimberly Niffen,WI,0
+6,Macon,Chris Stigall,REP,3583
+6,Macon,Josh Smead,DEM,1215
+6,Macon,Andy Maidment,LIB,89
+6,Macon,WRITE-INS,WI,0
+6,Macon,Kimberly Niffen,WI,0
+6,Marion,Chris Stigall,REP,5586
+6,Marion,Josh Smead,DEM,2313
+6,Marion,Andy Maidment,LIB,167
+6,Marion,WRITE-INS,WI,0
+6,Marion,Kimberly Niffen,WI,0
+6,Mercer,Chris Stigall,REP,891
+6,Mercer,Josh Smead,DEM,201
+6,Mercer,Andy Maidment,LIB,19
+6,Mercer,WRITE-INS,WI,1
+6,Mercer,Kimberly Niffen,WI,0
+6,Monroe,Chris Stigall,REP,1879
+6,Monroe,Josh Smead,DEM,716
+6,Monroe,Andy Maidment,LIB,54
+6,Monroe,WRITE-INS,WI,0
+6,Monroe,Kimberly Niffen,WI,0
+6,Nodaway,Chris Stigall,REP,4071
+6,Nodaway,Josh Smead,DEM,2383
+6,Nodaway,Andy Maidment,LIB,144
+6,Nodaway,WRITE-INS,WI,4
+6,Nodaway,Kimberly Niffen,WI,0
+6,Pike,Chris Stigall,REP,3327
+6,Pike,Josh Smead,DEM,1311
+6,Pike,Andy Maidment,LIB,87
+6,Pike,WRITE-INS,WI,0
+6,Pike,Kimberly Niffen,WI,5
+6,Platte,Chris Stigall,REP,18969
+6,Platte,Josh Smead,DEM,24314
+6,Platte,Andy Maidment,LIB,1090
+6,Platte,WRITE-INS,WI,54
+6,Platte,Kimberly Niffen,WI,3
+6,Putnam,Chris Stigall,REP,1051
+6,Putnam,Josh Smead,DEM,294
+6,Putnam,Andy Maidment,LIB,18
+6,Putnam,WRITE-INS,WI,0
+6,Putnam,Kimberly Niffen,WI,0
+6,Ralls,Chris Stigall,REP,2808
+6,Ralls,Josh Smead,DEM,1054
+6,Ralls,Andy Maidment,LIB,74
+6,Ralls,WRITE-INS,WI,0
+6,Ralls,Kimberly Niffen,WI,0
+6,Randolph,Chris Stigall,REP,4473
+6,Randolph,Josh Smead,DEM,2158
+6,Randolph,Andy Maidment,LIB,172
+6,Randolph,WRITE-INS,WI,0
+6,Randolph,Kimberly Niffen,WI,0
+6,Ray,Chris Stigall,REP,4838
+6,Ray,Josh Smead,DEM,2665
+6,Ray,Andy Maidment,LIB,257
+6,Ray,WRITE-INS,WI,0
+6,Ray,Kimberly Niffen,WI,0
+6,Schuyler,Chris Stigall,REP,863
+6,Schuyler,Josh Smead,DEM,284
+6,Schuyler,Andy Maidment,LIB,29
+6,Schuyler,WRITE-INS,WI,0
+6,Schuyler,Kimberly Niffen,WI,0
+6,Scotland,Chris Stigall,REP,837
+6,Scotland,Josh Smead,DEM,411
+6,Scotland,Andy Maidment,LIB,20
+6,Scotland,WRITE-INS,WI,0
+6,Scotland,Kimberly Niffen,WI,0
+6,Shelby,Chris Stigall,REP,1495
+6,Shelby,Josh Smead,DEM,466
+6,Shelby,Andy Maidment,LIB,30
+6,Shelby,WRITE-INS,WI,0
+6,Shelby,Kimberly Niffen,WI,0
+6,Sullivan,Chris Stigall,REP,1174
+6,Sullivan,Josh Smead,DEM,375
+6,Sullivan,Andy Maidment,LIB,26
+6,Sullivan,WRITE-INS,WI,0
+6,Sullivan,Kimberly Niffen,WI,0
+6,Worth,Chris Stigall,REP,551
+6,Worth,Josh Smead,DEM,185
+6,Worth,Andy Maidment,LIB,16
+6,Worth,WRITE-INS,WI,0
+6,Worth,Kimberly Niffen,WI,0
+7,Barry,Eric W. Burlison,REP,7625
+7,Barry,Missi Hesketh,DEM,2530
+7,Barry,Kevin Craig,LIB,267
+7,Barry,WRITE-INS,WI,3
+7,Barry,Kevin VanStory,WI,3
+7,Christian,Eric W. Burlison,REP,23419
+7,Christian,Missi Hesketh,DEM,10307
+7,Christian,Kevin Craig,LIB,883
+7,Christian,WRITE-INS,WI,0
+7,Christian,Kevin VanStory,WI,0
+7,Greene,Eric W. Burlison,REP,53306
+7,Greene,Missi Hesketh,DEM,48753
+7,Greene,Kevin Craig,LIB,2493
+7,Greene,WRITE-INS,WI,90
+7,Greene,Kevin VanStory,WI,6
+7,Jasper,Eric W. Burlison,REP,20388
+7,Jasper,Missi Hesketh,DEM,10866
+7,Jasper,Kevin Craig,LIB,776
+7,Jasper,WRITE-INS,WI,28
+7,Jasper,Kevin VanStory,WI,0
+7,Lawrence,Eric W. Burlison,REP,8563
+7,Lawrence,Missi Hesketh,DEM,2778
+7,Lawrence,Kevin Craig,LIB,324
+7,Lawrence,WRITE-INS,WI,12
+7,Lawrence,Kevin VanStory,WI,0
+7,McDonald,Eric W. Burlison,REP,4443
+7,McDonald,Missi Hesketh,DEM,1244
+7,McDonald,Kevin Craig,LIB,143
+7,McDonald,WRITE-INS,WI,0
+7,McDonald,Kevin VanStory,WI,0
+7,Newton,Eric W. Burlison,REP,13231
+7,Newton,Missi Hesketh,DEM,4857
+7,Newton,Kevin Craig,LIB,412
+7,Newton,WRITE-INS,WI,20
+7,Newton,Kevin VanStory,WI,0
+7,Stone,Eric W. Burlison,REP,9994
+7,Stone,Missi Hesketh,DEM,2853
+7,Stone,Kevin Craig,LIB,267
+7,Stone,WRITE-INS,WI,0
+7,Stone,Kevin VanStory,WI,0
+7,Taney,Eric W. Burlison,REP,12793
+7,Taney,Missi Hesketh,DEM,4375
+7,Taney,Kevin Craig,LIB,368
+7,Taney,WRITE-INS,WI,0
+7,Taney,Kevin VanStory,WI,1
+7,Webster,Eric W. Burlison,REP,3837
+7,Webster,Missi Hesketh,DEM,1147
+7,Webster,Kevin Craig,LIB,167
+7,Webster,WRITE-INS,WI,0
+7,Webster,Kevin VanStory,WI,0
+8,Bollinger,Jason T. Smith,REP,2884
+8,Bollinger,Chris Reichard,DEM,551
+8,Bollinger,Rebecca Sharpe Lombard,LIB,85
+8,Butler,Jason T. Smith,REP,7568
+8,Butler,Chris Reichard,DEM,2351
+8,Butler,Rebecca Sharpe Lombard,LIB,260
+8,Cape Girardeau,Jason T. Smith,REP,18117
+8,Cape Girardeau,Chris Reichard,DEM,8378
+8,Cape Girardeau,Rebecca Sharpe Lombard,LIB,988
+8,Carter,Jason T. Smith,REP,1514
+8,Carter,Chris Reichard,DEM,307
+8,Carter,Rebecca Sharpe Lombard,LIB,36
+8,Dent,Jason T. Smith,REP,3518
+8,Dent,Chris Reichard,DEM,932
+8,Dent,Rebecca Sharpe Lombard,LIB,169
+8,Douglas,Jason T. Smith,REP,3866
+8,Douglas,Chris Reichard,DEM,766
+8,Douglas,Rebecca Sharpe Lombard,LIB,130
+8,Dunklin,Jason T. Smith,REP,3627
+8,Dunklin,Chris Reichard,DEM,1364
+8,Dunklin,Rebecca Sharpe Lombard,LIB,118
+8,Howell,Jason T. Smith,REP,8385
+8,Howell,Chris Reichard,DEM,2322
+8,Howell,Rebecca Sharpe Lombard,LIB,313
+8,Iron,Jason T. Smith,REP,1809
+8,Iron,Chris Reichard,DEM,659
+8,Iron,Rebecca Sharpe Lombard,LIB,75
+8,Jefferson,Jason T. Smith,REP,29243
+8,Jefferson,Chris Reichard,DEM,21887
+8,Jefferson,Rebecca Sharpe Lombard,LIB,1882
+8,Madison,Jason T. Smith,REP,2414
+8,Madison,Chris Reichard,DEM,794
+8,Madison,Rebecca Sharpe Lombard,LIB,101
+8,Mississippi,Jason T. Smith,REP,2199
+8,Mississippi,Chris Reichard,DEM,719
+8,Mississippi,Rebecca Sharpe Lombard,LIB,128
+8,New Madrid,Jason T. Smith,REP,2531
+8,New Madrid,Chris Reichard,DEM,986
+8,New Madrid,Rebecca Sharpe Lombard,LIB,145
+8,Oregon,Jason T. Smith,REP,2224
+8,Oregon,Chris Reichard,DEM,571
+8,Oregon,Rebecca Sharpe Lombard,LIB,58
+8,Ozark,Jason T. Smith,REP,2439
+8,Ozark,Chris Reichard,DEM,555
+8,Ozark,Rebecca Sharpe Lombard,LIB,72
+8,Pemiscot,Jason T. Smith,REP,1894
+8,Pemiscot,Chris Reichard,DEM,903
+8,Pemiscot,Rebecca Sharpe Lombard,LIB,55
+8,Perry,Jason T. Smith,REP,4252
+8,Perry,Chris Reichard,DEM,1289
+8,Perry,Rebecca Sharpe Lombard,LIB,136
+8,Phelps,Jason T. Smith,REP,7813
+8,Phelps,Chris Reichard,DEM,4487
+8,Phelps,Rebecca Sharpe Lombard,LIB,420
+8,Reynolds,Jason T. Smith,REP,1394
+8,Reynolds,Chris Reichard,DEM,369
+8,Reynolds,Rebecca Sharpe Lombard,LIB,48
+8,Ripley,Jason T. Smith,REP,2484
+8,Ripley,Chris Reichard,DEM,597
+8,Ripley,Rebecca Sharpe Lombard,LIB,94
+8,Scott,Jason T. Smith,REP,7073
+8,Scott,Chris Reichard,DEM,2645
+8,Scott,Rebecca Sharpe Lombard,LIB,320
+8,Shannon,Jason T. Smith,REP,1886
+8,Shannon,Chris Reichard,DEM,516
+8,Shannon,Rebecca Sharpe Lombard,LIB,71
+8,St. Francois,Jason T. Smith,REP,10391
+8,St. Francois,Chris Reichard,DEM,5549
+8,St. Francois,Rebecca Sharpe Lombard,LIB,512
+8,Ste. Genevieve,Jason T. Smith,REP,3830
+8,Ste. Genevieve,Chris Reichard,DEM,2068
+8,Ste. Genevieve,Rebecca Sharpe Lombard,LIB,138
+8,Stoddard,Jason T. Smith,REP,5952
+8,Stoddard,Chris Reichard,DEM,1444
+8,Stoddard,Rebecca Sharpe Lombard,LIB,219
+8,Texas,Jason T. Smith,REP,5831
+8,Texas,Chris Reichard,DEM,1371
+8,Texas,Rebecca Sharpe Lombard,LIB,214
+8,Wayne,Jason T. Smith,REP,2762
+8,Wayne,Chris Reichard,DEM,575
+8,Wayne,Rebecca Sharpe Lombard,LIB,80
+8,Wright,Jason T. Smith,REP,4777
+8,Wright,Chris Reichard,DEM,796
+8,Wright,Rebecca Sharpe Lombard,LIB,129

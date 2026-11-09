@@ -1,0 +1,79 @@
+IA 2026 US House - reconciliation of precinct rows against the state's published totals
+precinct source : 99 per-county Clarity sites, electionresults.iowa.gov/IA/<County>/<EID>/<ver>/reports/detailxml.zip
+control totals  : statewide Clarity aggregate, EID 127077, version 385624 (json/en/summary.json + json/details.json)
+
+A. BY DISTRICT
+  CD    precinct rows  SoS published    diff
+  1           345,826        345,826      +0
+  2           346,406        346,401      +5
+  3           353,855        353,527    +328
+  4           303,205        303,137     +68
+  ALL       1,349,292      1,348,891    +401
+
+B. BY DISTRICT x CANDIDATE
+  CD1 Mariannette Miller-Meeks             150,471   150,471     +0
+  CD1 Christina Bohannan                   182,396   182,396     +0
+  CD1 Michael Bridgford                     12,603    12,603     +0
+  CD1 Write-in                                 356       356     +0
+  CD2 Joe Mitchell                         157,724   157,722     +2
+  CD2 Lindsay James                        171,486   171,484     +2
+  CD2 Rick Stewart                           9,500     9,500     +0
+  CD2 Dave Bushaw                            7,470     7,469     +1
+  CD2 Write-in                                 226       226     +0
+  CD3 Zach Nunn                            163,635   163,441   +194
+  CD3 Sarah Trone Garriott                 189,351   189,217   +134
+  CD3 Write-in                                 869       869     +0
+  CD4 Chris McGowan                        178,856   178,845    +11
+  CD4 Dave Dawson                          123,947   123,940     +7
+  CD4 Write-in                                 402       352    +50
+
+C. EXPLANATION OF THE DIFFERENCE
+  Counties whose own Clarity version is NEWER than the state aggregate's 385624: 17
+     Audubon          ver=385878  tabulator timestamp 11/6/2026 10:06:11 AM CST
+     Butler           ver=385926  tabulator timestamp 11/6/2026 11:28:47 AM CST
+     Cherokee         ver=385850  tabulator timestamp 11/6/2026 8:34:16 AM CST
+     Clay             ver=385995  tabulator timestamp 11/6/2026 2:52:36 PM CST
+     Decatur          ver=385974  tabulator timestamp 11/6/2026 2:01:39 PM CST
+     Fayette          ver=385949  tabulator timestamp 11/6/2026 12:53:51 PM CST
+     Fremont          ver=386019  tabulator timestamp 11/6/2026 4:24:13 PM CST
+     Howard           ver=385753  tabulator timestamp 11/5/2026 1:42:22 PM CST
+     Jasper           ver=385736  tabulator timestamp 11/5/2026 11:21:46 AM CST
+     Jones            ver=385842  tabulator timestamp 11/6/2026 8:20:20 AM CST
+     Madison          ver=385629  tabulator timestamp 11/4/2026 12:57:36 PM CST
+     Monroe           ver=385935  tabulator timestamp 11/6/2026 12:00:42 PM CST
+     O'Brien          ver=385776  tabulator timestamp 11/5/2026 3:53:46 PM CST
+     Palo Alto        ver=385771  tabulator timestamp 11/5/2026 3:39:19 PM CST
+     Pottawattamie    ver=385964  tabulator timestamp 11/6/2026 1:44:23 PM CST
+     Union            ver=385913  tabulator timestamp 11/6/2026 11:02:49 AM CST
+     Wright           ver=385653  tabulator timestamp 11/4/2026 3:18:21 PM CST
+  Counties with any county x candidate mismatch: 10 -> ['Audubon', 'Decatur', 'Fayette', 'Fremont', 'Howard', 'Madison', 'Monroe', 'Palo Alto', 'Pottawattamie', 'Union']
+  Mismatching counties that are NOT ahead of the state snapshot: []
+
+  RESTRICTED TEST: over the 82 counties at or below version 385624, precinct rows
+  match the state's published county x candidate numbers in all 4 CDs with 0 mismatches.
+
+D. COUNTY x CANDIDATE MISMATCHES (precinct rows minus state snapshot)
+  CD2 Fayette         Dave Bushaw                  1,096   1,095    +1
+  CD2 Fayette         Joe Mitchell                 3,843   3,842    +1
+  CD2 Fayette         Lindsay James                2,704   2,702    +2
+  CD2 Howard          Joe Mitchell                 2,067   2,066    +1
+  CD3 Decatur         Zach Nunn                    1,898   1,897    +1
+  CD3 Madison         Sarah Trone Garriott         2,902   2,770  +132
+  CD3 Madison         Zach Nunn                    5,179   4,989  +190
+  CD3 Monroe          Sarah Trone Garriott           908     907    +1
+  CD3 Monroe          Zach Nunn                    2,140   2,139    +1
+  CD3 Union           Sarah Trone Garriott         1,755   1,754    +1
+  CD3 Union           Zach Nunn                    2,869   2,867    +2
+  CD4 Audubon         Chris McGowan                1,459   1,458    +1
+  CD4 Audubon         Dave Dawson                    855     854    +1
+  CD4 Audubon         Write-in                         6       5    +1
+  CD4 Fremont         Chris McGowan                1,656   1,651    +5
+  CD4 Fremont         Dave Dawson                    914     912    +2
+  CD4 Fremont         Write-in                         6       5    +1
+  CD4 Palo Alto       Chris McGowan                2,650   2,649    +1
+  CD4 Pottawattamie   Chris McGowan               17,332  17,328    +4
+  CD4 Pottawattamie   Dave Dawson                 15,904  15,900    +4
+  CD4 Pottawattamie   Write-in                        48       0   +48
+
+Numbers were never adjusted to fit. The precinct file carries the later measurement;
+the state's aggregate snapshot is stale by 10 county republishes (401 votes, 0.030%).

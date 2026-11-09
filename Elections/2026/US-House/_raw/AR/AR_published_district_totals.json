@@ -1,0 +1,17 @@
+{
+  "state": "AR",
+  "office": "US House",
+  "_what": "Contest-level TotalVotes as published by the state's own feed, one per congressional district. AR_build.py reads THIS file and refuses to write the CSV unless the precinct rows sum to these numbers exactly. Derived by AR_fetch.py; never edited by hand, and never adjusted to make a build pass.",
+  "source_url": "https://results.tally-enr.com/results/arkansas/11b07106-031e-4d7c-911a-d01fb473d6dd/FullDataFile.json",
+  "election_id": "11b07106-031e-4d7c-911a-d01fb473d6dd",
+  "retrieved": "2026-11-07T22:57:43Z",
+  "official": false,
+  "snapshot": "snapshots/20261107T225743Z_631161f8c188",
+  "district_totals": {
+    "1": 194184,
+    "2": 250548,
+    "3": 231928,
+    "4": 200496
+  },
+  "total_votes": 877156
+}

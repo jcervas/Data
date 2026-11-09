@@ -1,0 +1,34 @@
+county,county_fips,kind,clarity_slug,eid,expected_house_contests,known_districts
+Bastrop,48021,clarity,Bastrop,127476,2,10 27
+Bell,48027,clarity,Bell,127475,2,17 31
+Bexar,48029,clarity,Bexar,127291,4,20 21 23 35
+Clay,48077,clarity,Clay,,0,
+Comal,48091,clarity,Comal,,0,
+Dallas,48113,clarity,Dallas,127396,6,5 6 24 30 32 33
+Denton,48121,clarity,Denton,127398,3,4 13 26
+El Paso,48141,clarity,El_Paso,127348,2,16 23
+Fort Bend,48157,clarity,Fort_Bend,127480,4,7 14 18 22
+Galveston,48167,clarity,Galveston,127478,1,14
+Gregg,48183,clarity,Gregg,127493,1,1
+Guadalupe,48187,clarity,Guadalupe,,0,
+Harris,48201,harris,,,9,2 7 8 9 18 22 29 36 38
+Hidalgo,48215,clarity,Hidalgo,127350,2,15 28
+Hood,48221,clarity,Hood,127400,1,25
+Hunt,48231,clarity,Hunt,127589,2,3 32
+Jefferson,48245,clarity,Jefferson,127579,2,14 36
+Kaufman,48257,clarity,Kaufman,127485,1,5
+Kendall,48259,clarity,Kendall,127404,1,21
+Lamar,48277,clarity,Lamar,127484,1,4
+Lubbock,48303,clarity,Lubbock,127477,1,19
+Midland,48329,clarity,Midland,127299,1,11
+Montague,48337,clarity,Montague,,0,
+Nueces,48355,clarity,Nueces,127557,2,27 34
+Parker,48367,clarity,Parker,127479,2,12 25
+Robertson,48395,clarity,Robertson,127573,1,17
+Rockwall,48397,clarity,Rockwall,127294,1,32
+Rusk,48401,clarity,Rusk,127574,1,1
+Tarrant,48439,clarity,Tarrant,127297,5,6 12 24 25 30
+Travis,48453,clarity,Travis,127492,4,10 11 27 37
+Victoria,48469,clarity,Victoria,127359,1,27
+Williamson,48491,clarity,Williamson,127488,3,11 17 31
+Wood,48499,clarity,Wood,127355,1,32

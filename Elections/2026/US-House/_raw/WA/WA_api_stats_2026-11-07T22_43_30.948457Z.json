@@ -1,0 +1,542 @@
+{
+ "data": [
+  {
+   "id": "01000000-e026-b29a-7f5d-08df1f358b6d",
+   "name": [
+    {
+     "languageId": "en",
+     "text": "Estimated Ballots Left to Count - The following is an estimation of how many ballots are left to count by county."
+    }
+   ],
+   "description": null,
+   "viewBy": 1,
+   "groups": [
+    {
+     "id": "01000000-e026-b29a-0caf-08df1f358f97",
+     "name": [
+      {
+       "languageId": "en",
+       "text": "Estimated Ballots Left to Count"
+      }
+     ],
+     "value": null,
+     "order": 1,
+     "lastUpdated": null,
+     "children": [
+      {
+       "id": "01000000-f977-1a83-b33e-08ddd6a09ca6",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Adams County"
+        }
+       ],
+       "value": 200.0,
+       "order": 1,
+       "lastUpdated": "2026-11-05T21:29:26.18+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-8b66-08ddd6a09ca8",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Asotin County"
+        }
+       ],
+       "value": 2.0,
+       "order": 1,
+       "lastUpdated": "2026-11-05T23:46:06.9766667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-4559-08ddd6a09ca9",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Benton County"
+        }
+       ],
+       "value": 15000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-04T04:11:49.8866667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-f99e-08ddd6a09ca9",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Chelan County"
+        }
+       ],
+       "value": 184.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T01:08:15.3433333+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-ad30-08ddd6a09caa",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Clallam County"
+        }
+       ],
+       "value": 15000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T00:15:23.66+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-56b4-08ddd6a09cab",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Clark County"
+        }
+       ],
+       "value": 2500.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T00:18:07.62+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-0277-08ddd6a09cac",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Columbia County"
+        }
+       ],
+       "value": 5.0,
+       "order": 1,
+       "lastUpdated": "2026-11-04T22:56:17.06+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-ac95-08ddd6a09cac",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Cowlitz County"
+        }
+       ],
+       "value": 300.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T00:29:45.6366667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-5bf7-08ddd6a09cad",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Douglas County"
+        }
+       ],
+       "value": 1450.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T00:26:24.66+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-0502-08ddd6a09cae",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Ferry County"
+        }
+       ],
+       "value": 600.0,
+       "order": 1,
+       "lastUpdated": "2026-11-04T04:25:01.4233333+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-b165-08ddd6a09cae",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Franklin County"
+        }
+       ],
+       "value": 1501.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T03:06:58.2+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-5b77-08ddd6a09caf",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Garfield County"
+        }
+       ],
+       "value": 10.0,
+       "order": 1,
+       "lastUpdated": "2026-11-04T23:01:28.48+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-0a73-08ddd6a09cb0",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Grant County"
+        }
+       ],
+       "value": 4000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T00:59:59.24+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-b7d1-08ddd6a09cb0",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Grays Harbor County"
+        }
+       ],
+       "value": 3700.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T23:36:40.5166667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-6425-08ddd6a09cb1",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Island County"
+        }
+       ],
+       "value": 1100.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T01:03:00.8533333+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-1d0e-08ddd6a09cb2",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Jefferson County"
+        }
+       ],
+       "value": 1470.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T00:47:41.01+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-d40f-08ddd6a09cb2",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "King County"
+        }
+       ],
+       "value": 140000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T23:53:11.9666667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-8682-08ddd6a09cb3",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Kitsap County"
+        }
+       ],
+       "value": 32000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-04T23:31:32.3933333+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-38ad-08ddd6a09cb4",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Kittitas County"
+        }
+       ],
+       "value": 402.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T21:25:26.7466667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-eddf-08ddd6a09cb4",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Klickitat County"
+        }
+       ],
+       "value": 1455.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T00:54:42.2066667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-a581-08ddd6a09cb5",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Lewis County"
+        }
+       ],
+       "value": 42.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T00:39:38.7633333+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-5c13-08ddd6a09cb6",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Lincoln County"
+        }
+       ],
+       "value": 53.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T20:35:24.73+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-420f-08ddd6a09cb7",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Mason County"
+        }
+       ],
+       "value": 9000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T00:56:08.95+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-6c66-08ddd6a09cb8",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Okanogan County"
+        }
+       ],
+       "value": 300.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T01:11:00.3+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-37cd-08ddd6a09cb9",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Pacific County"
+        }
+       ],
+       "value": 2382.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T01:06:13.3766667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-0a9a-08ddd6a09cba",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Pend Oreille County"
+        }
+       ],
+       "value": 1.0,
+       "order": 1,
+       "lastUpdated": "2026-11-04T22:15:01.2566667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-f161-08ddd6a09cba",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Pierce County"
+        }
+       ],
+       "value": 2000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T00:28:55.4833333+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-b520-08ddd6a09cbb",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "San Juan County"
+        }
+       ],
+       "value": 2300.0,
+       "order": 1,
+       "lastUpdated": "2026-11-05T01:09:02.0766667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-8590-08ddd6a09cbc",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Skagit County"
+        }
+       ],
+       "value": 13000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T00:35:06.2166667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-6920-08ddd6a09cbd",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Skamania County"
+        }
+       ],
+       "value": 125.0,
+       "order": 1,
+       "lastUpdated": "2026-11-05T00:21:00.9233333+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-262f-08ddd6a09cbe",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Snohomish County"
+        }
+       ],
+       "value": 5000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T00:31:57.29+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-f298-08ddd6a09cbe",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Spokane County"
+        }
+       ],
+       "value": 29000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T01:16:59.9933333+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-ae0a-08ddd6a09cbf",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Stevens County"
+        }
+       ],
+       "value": 10000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-04T04:31:05.5466667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-605b-08ddd6a09cc0",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Thurston County"
+        }
+       ],
+       "value": 30000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T01:40:58.1033333+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-0cbd-08ddd6a09cc1",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Wahkiakum County"
+        }
+       ],
+       "value": 40.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T18:07:10.3666667+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-b406-08ddd6a09cc1",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Walla Walla County"
+        }
+       ],
+       "value": 12586.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T00:11:09.84+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-5d8a-08ddd6a09cc2",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Whatcom County"
+        }
+       ],
+       "value": 21.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T00:19:26.0433333+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-0a29-08ddd6a09cc3",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Whitman County"
+        }
+       ],
+       "value": 4000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-07T03:22:07.3033333+00:00",
+       "children": null
+      },
+      {
+       "id": "01000000-f977-1a83-f3fc-08ddd6a09cc3",
+       "name": [
+        {
+         "languageId": "en",
+         "text": "Yakima County"
+        }
+       ],
+       "value": 10000.0,
+       "order": 1,
+       "lastUpdated": "2026-11-06T23:21:50.35+00:00",
+       "children": null
+      }
+     ]
+    }
+   ],
+   "includeInWidget": false
+  }
+ ],
+ "limit": 0,
+ "offset": 0,
+ "totalRecordCount": 1
+}

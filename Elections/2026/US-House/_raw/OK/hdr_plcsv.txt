@@ -1,0 +1,14 @@
+HTTP/2 200 
+date: Sat, 07 Nov 2026 21:54:25 GMT
+content-type: application/zip
+content-length: 1024277
+set-cookie: AWSALB=IqbCxhj8370y7E0BJMURxic3kPuW09cVozZ3QOtJf1lAlWmUPgvOg78y4cmZFSpZYX2EVZnSqhqKqQjr7lgKowaarHk/UK1QU7db+EH5TCL2z8HEUb0V5+j4RVFy; Expires=Sat, 14 Nov 2026 21:54:24 GMT; Path=/
+set-cookie: AWSALBCORS=IqbCxhj8370y7E0BJMURxic3kPuW09cVozZ3QOtJf1lAlWmUPgvOg78y4cmZFSpZYX2EVZnSqhqKqQjr7lgKowaarHk/UK1QU7db+EH5TCL2z8HEUb0V5+j4RVFy; Expires=Sat, 14 Nov 2026 21:54:24 GMT; Path=/; SameSite=None; Secure
+cache-control: no-cache
+pragma: no-cache
+expires: -1
+content-disposition: attachment; filename=20261103_PrecinctResults_csv.zip
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+

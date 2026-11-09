@@ -1,0 +1,26 @@
+{
+  "election_id": "2882",
+  "official": true,
+  "precinct_counts": {
+    "1": 773,
+    "2": 656,
+    "3": 747
+  },
+  "races": {
+    "1": {
+      "osn": "190",
+      "raceID": "9795"
+    },
+    "2": {
+      "osn": "190",
+      "raceID": "9793"
+    },
+    "3": {
+      "osn": "190",
+      "raceID": "9794"
+    }
+  },
+  "retrieved": "2026-11-07T23:05:36Z",
+  "service_root": "https://nmresultswebservice.azurewebsites.us",
+  "snapshot": "/Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NM/snapshots/eid2882_2024general_certified_probe"
+}

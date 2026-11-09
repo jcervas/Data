@@ -1,0 +1,71 @@
+{
+  "state": "AR",
+  "run_utc": "2026-11-07T22:57:43Z",
+  "ok": true,
+  "source_url": "https://results.tally-enr.com/results/arkansas/11b07106-031e-4d7c-911a-d01fb473d6dd/FullDataFile.json",
+  "site": "https://arkansas.tally-enr.com",
+  "results_base": "https://results.tally-enr.com",
+  "api_base": "https://enr-results-api.totalresults.com",
+  "client_id": "arkansas",
+  "client_id_note": "the /results/ path segment is the CLIENT id, not the state name; both are 'arkansas' for AR but MO's is 'stl'",
+  "election_id": "11b07106-031e-4d7c-911a-d01fb473d6dd",
+  "election_id_source": "archive CDX: 10 captures",
+  "snapshot": "snapshots/20261107T225743Z_631161f8c188",
+  "sha256": "631161f8c188f235ecd01c16c39f314c399090abc84e64ba011e7e1069f925c6",
+  "bytes": 55644729,
+  "stats": {
+    "n_contests": 1315,
+    "total_ballots_cast": 893382,
+    "precincts_reporting": 2768,
+    "total_precincts": 2768,
+    "is_official": false,
+    "election_id": "11b07106-031e-4d7c-911a-d01fb473d6dd",
+    "n_counties": 75,
+    "n_precincts": 2768,
+    "published_district_totals": {
+      "1": 194184,
+      "2": 250548,
+      "3": 231928,
+      "4": 200496
+    }
+  },
+  "prod_api_up": false,
+  "chain": [
+    {
+      "step": "appConfig",
+      "url": "https://arkansas.tally-enr.com/appConfig.json",
+      "status": 200,
+      "note": "{\"totalResultsBaseUrl\": \"https://enr-results-api.totalresults.com\", \"publicResultsBaseUrl\": \"https://results.tally-enr.com\", \"gisDataUrl\": \"https://gis.tally-enr.com\", \"publicFilesBaseUrl\": \"https://results.tally-enr.com\"}"
+    },
+    {
+      "step": "client config",
+      "url": "https://enr-results-api.totalresults.com/Client/GetClientConfig?cId=arkansas",
+      "status": 503,
+      "note": "HTTP 503"
+    },
+    {
+      "step": "prod election list",
+      "url": "https://enr-results-api.totalresults.com/Election/GetElectionList?cid=arkansas",
+      "status": 503,
+      "note": "HTTP 503"
+    },
+    {
+      "step": "archive CDX",
+      "url": "http://web.archive.org/cdx/search/cdx?url=arkansas.tally-enr.com*&output=text&fl=original,timestamp&collapse=urlkey&limit=20000",
+      "status": 200,
+      "note": "3 distinct election UUIDs in captures"
+    },
+    {
+      "step": "export",
+      "url": "https://results.tally-enr.com/results/arkansas/11b07106-031e-4d7c-911a-d01fb473d6dd/FullDataFile.json",
+      "status": 200,
+      "note": "55,644,729 bytes"
+    },
+    {
+      "step": "prod election info",
+      "url": "https://enr-results-api.totalresults.com/Election/GetElectionInfo?cid=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd",
+      "status": 503,
+      "note": "HTTP 503"
+    }
+  ]
+}

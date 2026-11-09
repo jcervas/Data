@@ -1,0 +1,16 @@
+Alabama 2026 General -- US House district totals, from the SoS election-night
+county-level export (Export Data -> sosEnrExport.xlsx), ecode=1001305.
+Source: https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305
+Site "Last Updated": 11/04/2026 11:16:06 AM. Counties reported 67 of 67.
+Retrieved 2026-11-07T21:44:40Z. UNOFFICIAL. County level only -- no precinct detail.
+These are the figures the December precinct file must reconcile to.
+
+CD1 total=232131  Jerry Carl(REP)=137016  Clyde Jones(DEM)=94925  Write-In(NON)=190
+CD2 total=231809  Shomari C. Figures(DEM)=124422  Rhett Marques(REP)=107049  Write-In(NON)=338
+CD3 total=222032  Mike Rogers(REP)=141800  Lee McInnis(DEM)=79926  Write-In(NON)=306
+CD4 total=213912  Robert B. Aderholt(REP)=160008  Amanda N. Pusczek(DEM)=53633  Write-In(NON)=271
+CD5 total=267136  Dale W. Strong(REP)=142080  Andrew Sneed(DEM)=124763  Write-In(NON)=293
+CD6 total=261135  Gary Palmer(REP)=149921  Maurice Mercer(DEM)=110957  Write-In(NON)=257
+CD7 total=252081  Terri Sewell(DEM)=174823  Ammie Akin(REP)=77085  Write-In(NON)=173
+US House statewide total = 1680236
+Statewide ballots cast (all contests) = 1693621 of 3852947 registered (43.96%)

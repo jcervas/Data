@@ -1,0 +1,114 @@
+{
+ "CD1": {
+  "candidates": [
+   {
+    "candidate": "Lauren Reinhold",
+    "published": 95911,
+    "county_sum": 95911,
+    "diff": 0
+   },
+   {
+    "candidate": "Tracey Mann",
+    "published": 150544,
+    "county_sum": 150544,
+    "diff": 0
+   },
+   {
+    "candidate": "Steven Jacob",
+    "published": 6863,
+    "county_sum": 6863,
+    "diff": 0
+   }
+  ],
+  "published_total": 253318,
+  "county_sum_total": 253318,
+  "total_diff": 0,
+  "published_precincts": 1403,
+  "county_sum_precincts": 1403,
+  "precinct_diff": 0
+ },
+ "CD2": {
+  "candidates": [
+   {
+    "candidate": "Don Coover",
+    "published": 110677,
+    "county_sum": 110677,
+    "diff": 0
+   },
+   {
+    "candidate": "Derek Schmidt",
+    "published": 125843,
+    "county_sum": 125843,
+    "diff": 0
+   },
+   {
+    "candidate": "John Hauer",
+    "published": 9201,
+    "county_sum": 9201,
+    "diff": 0
+   }
+  ],
+  "published_total": 245721,
+  "county_sum_total": 245721,
+  "total_diff": 0,
+  "published_precincts": 1089,
+  "county_sum_precincts": 1089,
+  "precinct_diff": 0
+ },
+ "CD3": {
+  "candidates": [
+   {
+    "candidate": "Sharice L. Davids",
+    "published": 201050,
+    "county_sum": 201050,
+    "diff": 0
+   },
+   {
+    "candidate": "Eric Jenkins",
+    "published": 129537,
+    "county_sum": 129537,
+    "diff": 0
+   },
+   {
+    "candidate": "Steven A Hohe",
+    "published": 6922,
+    "county_sum": 6922,
+    "diff": 0
+   }
+  ],
+  "published_total": 337509,
+  "county_sum_total": 337509,
+  "total_diff": 0,
+  "published_precincts": 735,
+  "county_sum_precincts": 735,
+  "precinct_diff": 0
+ },
+ "CD4": {
+  "candidates": [
+   {
+    "candidate": "Katy Tyndell",
+    "published": 114568,
+    "county_sum": 114568,
+    "diff": 0
+   },
+   {
+    "candidate": "Ron Estes",
+    "published": 139155,
+    "county_sum": 139155,
+    "diff": 0
+   },
+   {
+    "candidate": "Drew Cranmer",
+    "published": 6187,
+    "county_sum": 6187,
+    "diff": 0
+   }
+  ],
+  "published_total": 259910,
+  "county_sum_total": 259910,
+  "total_diff": 0,
+  "published_precincts": 942,
+  "county_sum_precincts": 942,
+  "precinct_diff": 0
+ }
+}

@@ -1,0 +1,5 @@
+# probe 2026-11-07, ohiosos.gov family
+403 text/html; charset=UTF-8  https://www.ohiosos.gov/elections/election-results-and-data/  <title>Ohio Secretary of State's Office Website Maintenance</title>
+403 text/html; charset=UTF-8  https://www.ohiosos.gov/globalassets/elections/2026/gen/official/statewide-races-precint-level.xlsx  <title>Ohio Secretary of State's Office Website Maintenance</title>
+403 text/html; charset=UTF-8  https://data.ohiosos.gov/portal/past-election-results  <title>Ohio Secretary of State's Office Website Maintenance</title>
+403 text/html; charset=UTF-8  https://liveresults.ohiosos.gov/  <title>Ohio Secretary of State's Office Website Maintenance</title>

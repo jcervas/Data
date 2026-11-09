@@ -1,0 +1,25 @@
+[
+  {
+    "snapshot": "snapshot_20261107T225941Z",
+    "retrieved": "2026-11-07T22:59:41Z",
+    "election_id": "348",
+    "version_id": "v75",
+    "is_official": false,
+    "last_updated_feed": "2026-11-07T22:50:11.4759636Z",
+    "source_url": "https://resultsnd.sos.nd.gov/results/north-dakota/348/FullDataFile.json",
+    "total_votes": 234595,
+    "n_counties": 53,
+    "n_precincts": 358,
+    "by_choice": {
+      "Julie Fedorchak": 134477,
+      "Trygve Hammer": 85892,
+      "Charles Tuttle": 9282,
+      "Helene Neville": 4604,
+      "write-in": 340
+    },
+    "control_channel_agrees": true,
+    "notes": [
+      "contest resolved by name to ContestID 22055"
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+district,race_id,precincts_reported,precincts_total,candidate,party_raw,votes,pct
+1,100,656,656,Paul Berry III,Republican,32308,13.920%
+1,100,656,656,Wesley Bell,Democratic,189175,81.507%
+1,100,656,656,Tom Schmitz,Libertarian,10613,4.573%
+2,101,595,595,Ann Wagner,Republican,153132,46.209%
+2,101,595,595,Fred Wellman,Democratic,169477,51.141%
+2,101,595,595,Brandon Coulter Daugherty,Libertarian,8782,2.650%
+3,102,339,339,Bob Onder,Republican,149239,52.877%
+3,102,339,339,Bethany E Mann,Democratic,125271,44.385%
+3,102,339,339,Jim Higgins,Libertarian,7700,2.728%
+3,102,339,339,WRITE-INS,Write-in,29,0.010%
+3,102,339,339,Theo Brown Sr,Write-in,0,0.000%
+4,750025606,351,351,Mark Alford,Republican,154236,61.461%
+4,750025606,351,351,Jordan Herrera,Democratic,89182,35.538%
+4,750025606,351,351,Thomas Holbrook,Libertarian,7289,2.905%
+4,750025606,351,351,WRITE-INS,Write-in,220,0.088%
+4,750025606,351,351,KathleenMae Rogers,Write-in,21,0.008%
+5,104,201,201,Rick Brattin,Republican,72572,28.133%
+5,104,201,201,"Emanuel Cleaver, II",Democratic,179256,69.491%
+5,104,201,201,Randall (Randy) Langkraehr,Libertarian,6128,2.376%
+6,105,438,438,Chris Stigall,Republican,151219,58.652%
+6,105,438,438,Josh Smead,Democratic,100416,38.947%
+6,105,438,438,Andy Maidment,Libertarian,6028,2.338%
+6,105,438,438,WRITE-INS,Write-in,151,0.059%
+6,105,438,438,Kimberly Niffen,Write-in,10,0.004%
+7,106,287,287,Eric W. Burlison,Republican,157599,62.152%
+7,106,287,287,Missi Hesketh,Democratic,89710,35.379%
+7,106,287,287,Kevin Craig,Libertarian,6100,2.406%
+7,106,287,287,WRITE-INS,Write-in,153,0.060%
+7,106,287,287,Kevin VanStory,Write-in,10,0.004%
+8,107,385,385,Jason T. Smith,Republican,152677,67.729%
+8,107,385,385,Chris Reichard,Democratic,65751,29.168%
+8,107,385,385,Rebecca Sharpe Lombard,Libertarian,6996,3.103%

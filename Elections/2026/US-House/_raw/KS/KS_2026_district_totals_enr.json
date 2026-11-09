@@ -1,0 +1,65 @@
+{
+  "state": "KS",
+  "office": "US House",
+  "source_name": "Kansas Secretary of State, Unofficial Kansas Election Results (KSENR), Congressional Races page",
+  "source_url": "https://ent.sos.ks.gov/national.html",
+  "retrieved": "2026-11-07T22:01:26Z",
+  "page_last_update": "11/07/2026 3:55 PM (Central)",
+  "official": false,
+  "level": "statewide district totals (county-level feed; NO precinct detail on the state site)",
+  "notes": [
+    "Host is behind Cloudflare 'under attack' interception: curl/WebFetch receive HTTP 403 with a JS challenge shell. Retrieved through a real browser engine.",
+    "Page footnote: 'These unofficial results on election night are incomplete and do not include provisional ballots. Provisional ballots will be counted during the county canvass no later than November 16, 2026. These results are unofficial until the State Board of Canvassers certify the results of the General Election on December 1, 2026, deeming the results official.'",
+    "Party prefixes used by the state: D=Democratic, R=Republican, L=Libertarian, UK=United Kansas, i=independent.",
+    "Statewide US Senate line on the same page reports 4168 of 4168 precincts, while the four US House races sum to 4169 (1403+1089+735+942). The 1-precinct difference is in the state's own statewide denominator, not in the House rows; do not reconcile it away."
+  ],
+  "districts": {
+    "1": {
+      "precincts_reporting": 1403,
+      "precincts_total": 1403,
+      "total_votes": 253318,
+      "candidates": [
+        {"candidate": "Lauren Reinhold", "party_raw": "D", "party": "DEM", "votes": 95911},
+        {"candidate": "Tracey Mann", "party_raw": "R", "party": "REP", "votes": 150544},
+        {"candidate": "Steven Jacob", "party_raw": "L", "party": "LIB", "votes": 6863}
+      ]
+    },
+    "2": {
+      "precincts_reporting": 1089,
+      "precincts_total": 1089,
+      "total_votes": 245721,
+      "candidates": [
+        {"candidate": "Don Coover", "party_raw": "D", "party": "DEM", "votes": 110677},
+        {"candidate": "Derek Schmidt", "party_raw": "R", "party": "REP", "votes": 125843},
+        {"candidate": "John Hauer", "party_raw": "L", "party": "LIB", "votes": 9201}
+      ]
+    },
+    "3": {
+      "precincts_reporting": 735,
+      "precincts_total": 735,
+      "total_votes": 337509,
+      "candidates": [
+        {"candidate": "Sharice L. Davids", "party_raw": "D", "party": "DEM", "votes": 201050},
+        {"candidate": "Eric Jenkins", "party_raw": "R", "party": "REP", "votes": 129537},
+        {"candidate": "Steven A Hohe", "party_raw": "L", "party": "LIB", "votes": 6922}
+      ]
+    },
+    "4": {
+      "precincts_reporting": 942,
+      "precincts_total": 942,
+      "total_votes": 259910,
+      "candidates": [
+        {"candidate": "Katy Tyndell", "party_raw": "D", "party": "DEM", "votes": 114568},
+        {"candidate": "Ron Estes", "party_raw": "R", "party": "REP", "votes": 139155},
+        {"candidate": "Drew Cranmer", "party_raw": "L", "party": "LIB", "votes": 6187}
+      ]
+    }
+  },
+  "statewide_house_total_votes": 1096458,
+  "counties_split_between_districts": {
+    "Douglas": [1, 2],
+    "Jackson": [1, 2],
+    "Pawnee": [1, 4],
+    "Wyandotte": [2, 3]
+  }
+}

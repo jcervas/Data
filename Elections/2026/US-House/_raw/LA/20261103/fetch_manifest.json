@@ -1,0 +1,67 @@
+{
+  "blob_folder": "20261103",
+  "bytes": {
+    "ByParish_70195.csv": 865,
+    "ByParish_70196.csv": 1153,
+    "ByParish_70197.csv": 1326,
+    "ByParish_70198.csv": 1589,
+    "ByParish_70199.csv": 3134,
+    "ByParish_70200.csv": 1716,
+    "ByPrecinct_70195.csv": 52797,
+    "ByPrecinct_70196.csv": 63930,
+    "ByPrecinct_70197.csv": 62714,
+    "ByPrecinct_70198.csv": 71115,
+    "ByPrecinct_70199.csv": 98487,
+    "ByPrecinct_70200.csv": 72732,
+    "ElectionDates.json": 91491,
+    "ElectionRaces.json": 102830,
+    "ParishesInElection.json": 5851,
+    "RacesCandidates_Multiparish.json": 51488,
+    "Votes_Multiparish.json": 32769
+  },
+  "election_date": "2026-11-03",
+  "endpoint": "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=<path>",
+  "note": "retrieved is the timestamp of the original 2026-11-07 pull, which is what LA_2026_house_precinct.csv carries. LA_fetch.py has been re-run against the same blob folder and every file came back byte-identical, so this manifest describes those pulls too.",
+  "official": false,
+  "pk_election_id": "344",
+  "races": [
+    {
+      "by_parish_blob": "20261103/csv/ByParish_70195.csv",
+      "by_precinct_blob": "20261103/csv/ByPrecinct_70195.csv",
+      "district": 1,
+      "race_id": "70195"
+    },
+    {
+      "by_parish_blob": "20261103/csv/ByParish_70196.csv",
+      "by_precinct_blob": "20261103/csv/ByPrecinct_70196.csv",
+      "district": 2,
+      "race_id": "70196"
+    },
+    {
+      "by_parish_blob": "20261103/csv/ByParish_70197.csv",
+      "by_precinct_blob": "20261103/csv/ByPrecinct_70197.csv",
+      "district": 3,
+      "race_id": "70197"
+    },
+    {
+      "by_parish_blob": "20261103/csv/ByParish_70198.csv",
+      "by_precinct_blob": "20261103/csv/ByPrecinct_70198.csv",
+      "district": 4,
+      "race_id": "70198"
+    },
+    {
+      "by_parish_blob": "20261103/csv/ByParish_70199.csv",
+      "by_precinct_blob": "20261103/csv/ByPrecinct_70199.csv",
+      "district": 5,
+      "race_id": "70199"
+    },
+    {
+      "by_parish_blob": "20261103/csv/ByParish_70200.csv",
+      "by_precinct_blob": "20261103/csv/ByPrecinct_70200.csv",
+      "district": 6,
+      "race_id": "70200"
+    }
+  ],
+  "retrieved": "2026-11-07T21:45:00Z",
+  "state": "LA"
+}

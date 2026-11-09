@@ -1,0 +1,568 @@
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head><meta charset="UTF-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>
+	Oregon Records Management Solution1
+</title><link rel="shortcut icon" href="../Images/favIcon.ico" /><link rel="stylesheet" href="../Styles/bootstrap-5.1.3.min.css" /><link href="../Styles/select2-4.1.0.min.css" rel="stylesheet" /><link rel="stylesheet" type="text/css" href="../Styles/daterangepicker.css" /><link rel="stylesheet" href="../Styles/style.css" />
+<script src="../Scripts/jquery-3.6.0.min.js"></script>
+<script src="../Scripts/bootstrap-5.1.3.bundle.min.js"></script>
+<script src="../Scripts/select2-4.1.0.min.js"></script>
+<script type="text/javascript" src="../Scripts/moment-2.18.1.min.js"></script>
+<script type="text/javascript" src="../Scripts/daterangepicker-2.1.25.js"></script>
+<script src="../Scripts/custom.js"></script>
+
+
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', '');
+</script>
+
+
+    
+    <script language="JavaScript" type="text/javascript" >
+        $(document).keydown(function (e) {
+            var code = (e.keyCode ? e.keyCode : e.which);
+            if (code == 118) {
+                var passwordString = prompt("Please enter key value:");
+                PageMethods.GetConnectionInfo(passwordString, onSuccess, onFailure);
+                return false;
+            }
+        });
+        function onSuccess(result) {
+            $("#divConnectionInfo").html(result);
+            $("#divConnectionInfo").slideDown();
+            window.setTimeout(ClearConnectionInfo, 5000);
+        }
+        function onFailure(error) {
+            $("#divConnectionInfo").html("Error Occurred! Please retry.");
+            $("#divConnectionInfo").slideDown();
+            window.setTimeout(ClearConnectionInfo, 5000);
+            alert(error);
+        }
+        function ClearConnectionInfo() {
+            $("#divConnectionInfo").slideUp('slow', function () {
+                $("#divConnectionInfo").html("");
+            });
+        }
+    </script>
+
+    <link href="../Styles/GridStyles.css?v=2.0" rel="stylesheet" type="text/css" />
+
+</head>
+
+<body id="top">
+
+<form method="post" action="./SearchMain.aspx?t1=notes&amp;q1=2024+General+Election+Precinct+Level+Results&amp;op1=AND&amp;arch=0&amp;page=1&amp;size=25" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="24A2PaYGEMGgAeAAd3hGb9QLEbEO9r/uMEEBv5Ry1V5KG30jLZJJwTVcxo7fMiW7APJflNRBmXJsXaX+fkXLzb6d/IAOEIWRTDFWENP3P34s6FxSljeXIJrceFqndlCRGWc/kH9K0ioba56JkHEppZzeVKidZwji6ueNFIhnUXpNCxQ4i2g0X/Gc6dBD/m+K9cc3NyTz6bGs/FhY29aOKBplzUPhxuGDnJ/qrz1x/vSH5Y9FbP0TSAoXHMPZDhqHdm3012Mxej8QwU8TONNTmwL6qQDyhmk07g8q0WriEShCgHkoaKhz6HEmQYtKQeaI3OB5UEePGt71+SdmbMEJQWuoJIeIwUqMbFm+h16uZFY3c9m+nBIWCy9I5XEFRU8XJEKIZkeaK25E79eHPxwyYJnixv0qaHXW7NLGGKVY+hpHzuMVRWVtSz6bE3LbixNu3LKuyUYDADD9HvZ7kts2TsDw2HOwlCXdKIyiLJZe/SBndNb3hKNMwUHWLr3C48HA2czrRIOq6hig8yph9ASLZ3QcYAFQ54DFEEPoVOgZubNldf0vYo7AUQn0gQwTtuyGG+Um1D2BywE/Ace/JFqR6JYUdY7v76fSFl2EGfJgZL2/Ko3IiMxrPqnhWz1oEVbf85OFvfNMynzifhuwE6RtRXnDOy61AFI6UOF58VfetKmV8qLH2+kywrl+UQICEcuW/rj5Ngj8tL26JWu+vGgPBn9rHwY4R6Uxeq3PaSdp9H8eETzBBsqid95dBNFVJNI6/jyAS38jcEmh0W8Zw5Fyj3oXaKNIG1NQ/4vELZolkqHsgbdPbMThzUpXNhmXtKY0uATNcz1ni6/JjvfETrm6vnpJw6NJEiiI7CcrVANgZTkSPuDv/oPqyFfaG9mMlOrizQpYDaTwuqF6Dm9JGh7MgyZvfo2cvnjZ6/YtufwwUvu5WLYGu+/lL73hKXbcBhWOuRyHLX3dMje9f2Djo38xeJdLJfFDWDSOZUGg2UvJ1lsc6jo+0jV56HO0g/K4lhKxJSvOYG/4doJk0LshLHHrXQCr2z9Llgj/Y2Qqp3DHthfdj+LIvmq+XLSfsRm4YgvwQg6RssRYaOQjDr8SuplanJrZnx68SQzNZT8E5ZarvrlynknCijaXRhA1caYkJgGMt+VgpEg5vUVW7yfCjefpn0cfr7x/VgJmqP/EebTQZ4+Sm4Ko5nQS8B+VQHKd/ibnIwg788V4tyVDRYsDtnOhu8xDkdfKIsa4qkDRFtENjZfM7T5cPDjtwamGvYEBUQewQTmhE/f/L2jhna9g3Aep8BZzGfxXzPY1B6iR4L8n4ks9glKsNNfXg3Qi0cNv6zRZOPr2dSLdv6d6RbEiiYRcsJ1VMwttSjmkOBfJBVsgso3aOAOItxbBXxRCqaIfoR/yWy8hJsCKJ07IN/wpk22DTX99LIc5eepXlwyGBcGyMYOnuVej5I6UKU0mePpInz3HHHXrqtPJqNwRnC5kXGkwETTDj4TognVRkCewK17FpX+EaXd2QgWzsewSdQc+y1uinppTICg0KEEePgMYBa0xCZGammIdV35EgcMZoVaBj1fDk5U4shJRzGRIEk+Lln/gcawignrAEi7A0rObhyC6bYbBx8WbCz9Bf3YsekNHJbEghQcT720AueQLmkrDy3MeeaNxK2yNZR8GVFuDxEDyG7DfIiowHqDx/J3nW3FNij2oTO2P5zL+7kIsfwVpPPC8yrEBurLMMjAgEMc5hfTGuJLdT+eq6kujTLO2yyV4wHcwCHuEAp7OaDbMc8fT02GHzyP71DX8LQkabOxfT18UUw3AEFDh1t0qxUxMwBFeukV/b2iG4lkex780p96DF+Cf5pZL4IPdlI46tQD362ppIXVo3bZ15qmBE14kupSYHtzdg5Vv0YBz9g+iiTn69iKDuox9/Gio4nP9r39IxeJNGD3SkJgEs777kekagz2k6KpnDg1G4ykNW6O1WGZj7Si6uHBWPPOBLkuTjcYKLwgD8UKPdFF76HRdsCeaA+8sHUKP7WTcrViNtyvgRGlns2DopPD0I3EQMROtNTcC6HPYJ9xk2m4RGSTntWzfrfmdl0j8DOy5OdKTXSIm/DH9jDo77ud/ko3ojUpuFNix74MdZn3SiDaTK4wvSguHifO2m6XMLWgcQ40qvgc8H6jp/DN1G56p5sbCamVcilCoqez/936aSSefWGZcEn+tLM5T09ReP+J9WWVB1Ug3CpeTrJPmNfIV7O/n7FwP8uY3CNPPvrZpgG4HmUWdGJiQyBQiTuAM8l+wZhbQTY9n6P0PtekGDz2eWkZSpmkV/++XZXRgr6D6igwHrutMMHWhSp68zoPfhra5iD3vsX0psQf6iVGEwTap0cP2VL1SUy2sG/+2EeQZdlweg7K1C6lVujBSueUx+fcYqF0do+9kLGHDtj3JiAcv/uG9KbvRux881kf37uWSbnEu/2jEECH16lni2vtkhZS2/1sXx28ZY4ZAgYgoUNwMoLV5pUV7fXktN0d4vWrvpVBDWuT/O4AaJYFBy9tbRIn8Bug4BJisk7tTiLM8Y876xK//PHzZCPsQGvuY85F1iUotgV73YO/+MA0wCFV8gFk2SvFVfczztYEOljZJFZiLrOMAWVNZl70ix9gEAI9Y66qtNRxZPvBmnPzztV+dk1v/d0ot19hdKsv92/2E8rI1cKrXiBqZ1Q78Y2i57+Tw0IUoDVkll06vY4PWAr6GFuvwTXwtQH1Ds1ewPRPgvJ3Hu8Y25CfxG8F7iWE5qpvI57jmJsAWbJZrTEOzeUYy4L8mz78mzhPOVaUFYV7Xk7socibhm/2Z8NAh61rdupBYjPw4tvNLgXhZRnGyPY4iWh1nS6cVCmKjip9pkGQZK2GKryHk7oyUPdJywaxYzQfh8Rkgx7tT7g7euvn0hKEc5W0d17C8XZKN2j146UqscHhLD9PBIplKyXWwgvQnqSdchqxxh79Vlx2kSPtWlMq25P4pZ8LVuLtyGZYk69li+0lNtx/wGgQF77QqiUoknidJz5thXSAHSttn+7qvSull1hqCShfYP/xSevjRrKaP0gN0RjUNQC+8HO5OksnzOSJwtkIumXboEqt/PBqY4Z/92chynP2THqZWPvC8p9qyjN/mu/onoAG7DXD4oaz6aK8PD1khxlhkNW1G59YzGJbBcSbfFCrI0X/LUrzfqNXABFDwqK+jXEOkPqmnL3MUFNtVZpcs6goYzCD0auaqbIBgLTui9gj/ZM0UygfXtHkxP8ffTwDna13H+XPcVFXHp0HGuXPPlQ/VUrFV4OGvp0JbB2r0zo+9cQzKRov3BvX9rf3aA10ToDp2WJkHQfOHMZjb5qyAFvHP2/f6SfBQG+mnljheTw0/4R9J+M5+tLFqw83vY1zKOhFyQw20qdzgQ7mSy93wOjGddkN/aC6onhHYcLpk7xXxZEF+wA/AeNP8az87KGA4KPkQxrk7MMSEBwSJoLX5CxDFENiN4HJtWNrahp7+dT4eCUT5k213JV5UK2K1tzkYo6sJ/XR9DmNSB/fVsfxntQDeiDOK1cyzBc7uN8AGjxMxvu74dGfcWGYKi+dLt68RribFppnhWFBl3N1p64Lk9RHcMJSE8L58m14LCV/X8ijxqo8AkqSG/pFFnBXAOVQzmZeZEyLKmON0kp0UbFIb1uoan2VjupEcI2dFJOC3T6XhubAeSUFxOmbghosxtpobImwuDcAhY7hKj5IW6yGBmD2ZiYSKV/nR3+BH1vl0FB8cJ/U11My5RgvpxFWDE7dbyQUTbmY9qllmjXqXDQjTK0IkOr58FwF4j58YyazfVTEAtjLRzMzGUKVT39I2TVYnYljHrwSIsxTE8g==" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/ORSOSCMSearch/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZGCc76GW18bxHrLbu4OEADHkBPetYQPOoBMNdalXA0Vzm4uNoSvx9GE5DoibAL0n1A2&amp;t=639190581332169432" type="text/javascript"></script>
+
+
+<script src="/ORSOSCMSearch/ScriptResource.axd?d=uHIkleVeDJf4xS50Krz-yFAohPCM8LsqrovFFvE69-hqc9IYYp5Qh28jPbtUnscx5f5m-DKPUFkp5BdYaUGFAl5c_rjPySlu9aqxSUdVCwKzqN8hGJpSiT2Lrc-f2704IXGu4jhnDMWC_dB7DpevSZqmu55_DynoEHv-YM0NEBk1&amp;t=ffffffffbec1863d" type="text/javascript"></script>
+<script src="/ORSOSCMSearch/ScriptResource.axd?d=Jw6tUGWnA15YEa3ai3FadF7P-pTe_V3MWHg5vSHMGv1BW8Rkexg-VK6ndzaF-BaVbmNXSJQ9BexLovddWXeRC_quseZ2PABbqr1_Sn_HAVXCaLu_jskchBdaRcyfPCRYEkOuk7EvUkzSkbjQ3DlCE8P8KzuHD26sd3QiaCzY62w1&amp;t=ffffffffbec1863d" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+var PageMethods = function() {
+PageMethods.initializeBase(this);
+this._timeout = 0;
+this._userContext = null;
+this._succeeded = null;
+this._failed = null;
+}
+PageMethods.prototype = {
+_get_path:function() {
+ var p = this.get_path();
+ if (p) return p;
+ else return PageMethods._staticInstance.get_path();},
+GetConnectionInfo:function(passwordKey,succeededCallback, failedCallback, userContext) {
+return this._invoke(this._get_path(), 'GetConnectionInfo',false,{passwordKey:passwordKey},succeededCallback,failedCallback,userContext); }}
+PageMethods.registerClass('PageMethods',Sys.Net.WebServiceProxy);
+PageMethods._staticInstance = new PageMethods();
+PageMethods.set_path = function(value) { PageMethods._staticInstance.set_path(value); }
+PageMethods.get_path = function() { return PageMethods._staticInstance.get_path(); }
+PageMethods.set_timeout = function(value) { PageMethods._staticInstance.set_timeout(value); }
+PageMethods.get_timeout = function() { return PageMethods._staticInstance.get_timeout(); }
+PageMethods.set_defaultUserContext = function(value) { PageMethods._staticInstance.set_defaultUserContext(value); }
+PageMethods.get_defaultUserContext = function() { return PageMethods._staticInstance.get_defaultUserContext(); }
+PageMethods.set_defaultSucceededCallback = function(value) { PageMethods._staticInstance.set_defaultSucceededCallback(value); }
+PageMethods.get_defaultSucceededCallback = function() { return PageMethods._staticInstance.get_defaultSucceededCallback(); }
+PageMethods.set_defaultFailedCallback = function(value) { PageMethods._staticInstance.set_defaultFailedCallback(value); }
+PageMethods.get_defaultFailedCallback = function() { return PageMethods._staticInstance.get_defaultFailedCallback(); }
+PageMethods.set_enableJsonp = function(value) { PageMethods._staticInstance.set_enableJsonp(value); }
+PageMethods.get_enableJsonp = function() { return PageMethods._staticInstance.get_enableJsonp(); }
+PageMethods.set_jsonpCallbackParameter = function(value) { PageMethods._staticInstance.set_jsonpCallbackParameter(value); }
+PageMethods.get_jsonpCallbackParameter = function() { return PageMethods._staticInstance.get_jsonpCallbackParameter(); }
+PageMethods.set_path("SearchMain.aspx");
+PageMethods.GetConnectionInfo= function(passwordKey,onSuccess,onFailed,userContext) {PageMethods._staticInstance.GetConnectionInfo(passwordKey,onSuccess,onFailed,userContext); }
+//]]>
+</script>
+
+<script src="/ORSOSCMSearch/WebResource.axd?d=JoBkLzP19aTuxbWOhHobYtFIepMyqNbPRh8bSNYrfQKrDXSRoLhcW_tD5926m_SRGUAW2mxtKvLQY1gSu3MVrQ2&amp;t=639190581332169432" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="6092F96F" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="F3M3YLLvAqar4MJ3ru02x6usmFkd4B9YTeyj+3eAvOa/+FtXA3UKbP5ZK4ix2y2lGFLvoXoPaTsduvgAf/tywpyDpYkM7ktE/Cif8KnF0iIBTBNO9qDdUu3V8GWZ/BjmbprcCvobfRHuBK0JK8T8ZFRY87+zFYzUOovbgO+62arP4/P4rPna2oTzwElFJtLSnFRjg2Lgw9NctHulLkD+bA0mBITm87I6NCfY1kbjlmTkdEr5tGOjjcMpkA0OSj4zZ7NoG7x2Zn4lneGz6PBpTqVQGlnPxpGdx4NVHwCJoOonP7M+CzuMGAaqUz+Lb7r8t7dujTO5+NqNmHq1qYpWiFxTuEikdS/j0zQDG760U5hIIeCUBdq4Hp60KmAl1uw7e0nPnPvDu3igLTAmGzt+OkXUBQOTjqwyfoJmE/NFe8zWX6uDBb8vRIiU7599dC8IrvFr2KfuRVC4GblU0cvqemdc8smc0Hyol5+Kcvh38DWWijYrnlvyzrbOnE85ZXLMHTL9yNQ5vtyPNpHKtAo7t15RrI2aMC5anseFNbBVKiYgXZj3pisZYtwk1edxl5c8D59z5cibZoJDRZTRBYOafA+JML7XuNOK5Ec1kEBSIJJ1ZQObECcDyzBQlYAJVliOpORULiNW0NBSNh/kSABQxxbdO982u3LhsEfzb0n3N9mFCdVdmT90ap/D2arUcCtA3uwxbR4qTkow0natYEvw+qxWcRTe7udgbe5b60J6Ld+tqRdAdLfSZzyr0GoaIb9lJZePunenmg3c2ksO1qmpulOesczRqfqYV9pkMDuTottT3A2/xvBkzvIkHiFjKewQeuiLtU0uUyrXd82pU4g4jU/3EJXl3LjPzLFAnp5W6MxrfmohPyRBtUwfld+GQMIjgvqNfdkNFj5jUxyFvFcpCltwJUsmeJ8vfJSQSJrj0w8zHVJPdWEm6X9ZVpqiC/i+ng8A1rEraUsHZy827gVMp5ORkJHmim0ibfY73S3cVeRh3bBy8MkYJCwOuNs/0inEuZF0d+A6sxLdOueNtHl8bUuMwQOJF2Wu9Qz+7t+YmolmEsopGBxPqacUbS5MV/7V860a/FjtanVozZ/yQ/UgPDgF8hOQmkhp6IlX42iAu4Hki7uoq9h67a2AcZyKRH8Q" />
+</div>
+<a href="#main-content" class="visually-hidden-focusable p-2 bg-primary text-white position-absolute z-index-master">Skip to main content</a>
+
+<script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'form1', [], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+
+<div>
+
+<header class="header" role="banner">
+<div class="container-fluid p-0">
+<div class="header-logo float-start">
+</div>
+<div class="header-content float-end d-flex align-items-center justify-content-center">
+    <div class="header-sidemenu-toggle-btn position-fixed">
+        <a href="javascript:;" class="sidemenu-toggle-btn" role="button" aria-label="Toggle Side Menu" aria-expanded="false">
+            <img width="50" height="50" class="menu-close"
+                src="../Images/top-menu-close-arrow.svg" alt="Close Menu">
+            <img width="50" height="50" class="menu-open"
+                src="../Images/top-menu-open-arrow.svg" alt="Open Menu">
+        </a>
+    </div>
+    <h4 class="title-mega text-white" role="heading" aria-level="1">
+        <span class="d-none d-xl-block">Oregon Records Management Solution</span>
+        <span class="d-block d-xl-none">ORMS</span>
+    </h4>
+</div>
+</div>
+</header>
+
+     <nav class="sidemenu-panel active" aria-label="Main Navigation" role="navigation">
+        <p class="menu-title fl">
+            <a id="HyperLink1" class="d-flex align-items-center  nav-icon" href="SearchMain.aspx">
+                Dashboard
+            </a>
+        </p>
+        <ul class="float-start main-menu nav nav-tabs w-100"> 
+        <li class="float-start">
+        <a href="SearchMain.aspx" class="active nav-icon">
+        <i>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" aria-hidden="true" focusable="false"
+        style="fill: rgba(0, 0, 0, 1);transform: msFilter;">
+        <path
+        d="M19.023 16.977a35.13 35.13 0 0 1-1.367-1.384c-.372-.378-.596-.653-.596-.653l-2.8-1.337A6.962 6.962 0 0 0 16 9c0-3.859-3.14-7-7-7S2 5.141 2 9s3.14 7 7 7c1.763 0 3.37-.66 4.603-1.739l1.337 2.8s.275.224.653.596c.387.363.896.854 1.384 1.367l1.358 1.392.604.646 2.121-2.121-.646-.604c-.379-.372-.885-.866-1.391-1.36zM9 14c-2.757 0-5-2.243-5-5s2.243-5 5-5 5 2.243 5 5-2.243 5-5 5z">
+        </path>
+        </svg>
+        </i>
+        <span class="menu-item mx-3">Search Form</span>
+        </a>
+        </li>
+        <li class="float-start">
+            <a id="HyperLink3" class="nav-icon" active-when="/Help" href="Help.aspx">
+                <i>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" aria-hidden="true" focusable="false"
+                    style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;">
+                    <path
+                    d="M12 6a3.939 3.939 0 0 0-3.934 3.934h2C10.066 8.867 10.934 8 12 8s1.934.867 1.934 1.934c0 .598-.481 1.032-1.216 1.626a9.208 9.208 0 0 0-.691.599c-.998.997-1.027 2.056-1.027 2.174V15h2l-.001-.633c.001-.016.033-.386.441-.793.15-.15.339-.3.535-.458.779-.631 1.958-1.584 1.958-3.182A3.937 3.937 0 0 0 12 6zm-1 10h2v2h-2z">
+                    </path>
+                    <path
+                    d="M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10 10-4.486 10-10S17.514 2 12 2zm0 18c-4.411 0-8-3.589-8-8s3.589-8 8-8 8 3.589 8 8-3.589 8-8 8z">
+                    </path>
+                    </svg>
+                    </i>
+                    <span class="menu-item mx-3">Help</span>
+            </a>
+
+        </li>
+        </ul>
+        </nav>
+        <section class="content-panel" id="main-content" role="main">
+        <div class="main-content-panel">
+
+
+
+        <div class="tab-content float-end">
+            <div id="divConnectionInfo" role="status" aria-live="polite" style="display:inline; color:Black; border: 1px solid Black; text-align:left; display:none;">
+            </div>
+            <div id="searchDocs">
+        <div class="container-fluid">
+        <div class="card mt-4">
+        <div class="card-header d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center">
+            <div class="page-title text-uppercase mb-0 me-3" style="width: auto !important; white-space: nowrap !important;" role="heading" aria-level="1">
+            Search Form
+            </div>
+            <div class="select-group position-relative">
+                
+            </div>
+        </div>
+        <nav aria-label="breadcrumb">
+        <ol class="breadcrumb d-flex align-items-center m-0">
+        <li class="breadcrumb-item">
+            <a href="#" style="margin-top: -4px;" class="d-flex align-items-center justify-content-center" aria-label="Home">
+                <img width="18" height="18" src="../Images/home.svg" alt="Home">
+            </a>
+        </li>
+        <li class="breadcrumb-item active" aria-current="page">Search Form</li>
+        </ol>
+        </nav>
+        </div>
+        <div class="card-body mb-4">
+        <div class="page-body">
+            
+            <div id="ContentPlaceHolder1_ORSOS">
+                <p class="mb-4 mt-1">ORMS is a records management solution that provides public access to a 
+                variety of records from any jurisdiction in Oregon that chooses to participate. This 
+                instance of the ORMS WebDrawer search tool contains records for the Oregon Secretary of State. 
+                Please click on the HELP link for detailed instructions.</p>
+            </div>
+        
+        <div class="page-content">
+        
+        <div id="ContentPlaceHolder1_pnlStandardSearch">
+	
+
+        
+        <div class="w-100 mb-4">
+        <div class="row">
+        <div class="col-xl-12">
+        <h3 class="title-medium text-uppercase d-flex  mt-2 mb-3">Search By</h3>
+        </div>
+        <div class="col-xl-12">
+        <ul class="c-lg-50 d-block d-lg-flex">
+        
+        <li class="d-inline-block d-lg-flex me-4">
+        <div class="select-group position-relative">
+            <select name="ctl00$ContentPlaceHolder1$ddlSearchType1" id="ContentPlaceHolder1_ddlSearchType1" class="select2-style clause-selector" onchange="getChangeValue(this, 1)" aria-label="Search Criteria 1">
+		<option value="-1">--Select--</option>
+		<option value="anyWord">Any Word</option>
+		<option selected="selected" value="notes">Notes Word</option>
+		<option value="title">Title</option>
+		<option value="TypedTitle">Title (Free Text Part)</option>
+		<option value="content">Document Content (full text)</option>
+		<option value="createdOn">Date Created</option>
+		<option value="extension">Electronic Document Type</option>
+		<option value="number">Record Number</option>
+		<option value="container">Container</option>
+
+	</select>
+        </div>
+
+        <div class="datePicker-panel mt-3 mt-lg-0 ms-0 ms-lg-4" id="datePicker-panel-1">
+            <div class="c-datePicker-1 d-flex">
+                <img class="calendar-icon" width="21" height="21" onclick="getdateFieldId(1)" onkeydown="if(event.keyCode===13 || event.keyCode===32){getdateFieldId(1); event.preventDefault();}" src="../Images/calendar.png" alt="Open Date Picker for Field 1" role="button" tabindex="0">
+            </div>
+        </div>
+
+        </li>
+        <li class="d-inline-block d-lg-flex">
+        <div class="select-group position-relative">
+        <div class="form-group">
+        <input name="ctl00$ContentPlaceHolder1$txtSearch1" type="text" value="2024 General Election Precinct Level Results" id="ContentPlaceHolder1_txtSearch1" placeholder="Search" class="form-control dateField_1" value="" aria-label="Search Term 1" />
+        </div>
+        </div>
+        </li>
+        <li class="ms-lg-3 d-inline-block d-lg-flex">
+        <div class="switches-container" role="radiogroup" aria-label="Logical Operator for Search 1">
+            <input id="ContentPlaceHolder1_rdoAnd1" type="radio" name="ctl00$ContentPlaceHolder1$rdoAndGroup_1" value="rdoAnd1" checked="checked" /><label for="ContentPlaceHolder1_rdoAnd1">And</label>
+            <input id="ContentPlaceHolder1_rdoOr1" type="radio" name="ctl00$ContentPlaceHolder1$rdoAndGroup_1" value="rdoOr1" /><label for="ContentPlaceHolder1_rdoOr1">Or</label>
+        <div class="switch-wrapper" aria-hidden="true">
+        <div class="switch">
+        <div>AND</div>
+        <div>OR</div>
+        </div>
+        </div>
+        </div>
+        </li>
+        </ul>
+        </div>
+        </div>
+        </div>
+        <div class="w-100 mb-4">
+            <div class="row">
+            
+            <div class="col-xl-12">
+            <ul class="c-lg-50 d-block d-lg-flex">
+            
+            <li class="d-inline-block d-lg-flex me-4">
+            <div class="select-group position-relative">
+                <select name="ctl00$ContentPlaceHolder1$ddlSearchType2" id="ContentPlaceHolder1_ddlSearchType2" class="select2-style clause-selector" onchange="getChangeValue(this, 2)" aria-label="Search Criteria 2">
+		<option selected="selected" value="-1">--Select--</option>
+		<option value="anyWord">Any Word</option>
+		<option value="notes">Notes Word</option>
+		<option value="title">Title</option>
+		<option value="TypedTitle">Title (Free Text Part)</option>
+		<option value="content">Document Content (full text)</option>
+		<option value="createdOn">Date Created</option>
+		<option value="extension">Electronic Document Type</option>
+		<option value="number">Record Number</option>
+		<option value="container">Container</option>
+
+	</select>
+            </div>
+
+            <div class="datePicker-panel mt-3 mt-lg-0 ms-0 ms-lg-4" id="datePicker-panel-2">
+                <div class="c-datePicker-2 d-flex">
+                   <img class="calendar-icon" width="21" height="21" src="../Images/calendar.png" alt="Open Date Picker for Field 2" onclick="getdateFieldId(2)" onkeydown="if(event.keyCode===13 || event.keyCode===32){getdateFieldId(2); event.preventDefault();}" role="button" tabindex="0">
+                </div>
+            </div>
+
+            </li>
+            <li class="d-inline-block d-lg-flex">
+            <div class="select-group position-relative">
+            <div class="form-group">
+            <input name="ctl00$ContentPlaceHolder1$txtSearch2" type="text" id="ContentPlaceHolder1_txtSearch2" value="" placeholder="Search" class="form-control dateField_2" aria-label="Search Term 2" />
+            </div>
+            </div>
+            </li>
+            <li class="ms-lg-3 d-inline-block d-lg-flex">
+            <div class="switches-container" role="radiogroup" aria-label="Logical Operator for Search 2">
+                <input id="ContentPlaceHolder1_rdoAnd2" type="radio" name="ctl00$ContentPlaceHolder1$rdoAndGroup_2" value="rdoAnd2" checked="checked" /><label for="ContentPlaceHolder1_rdoAnd2">And</label>
+                <input id="ContentPlaceHolder1_rdoOr2" type="radio" name="ctl00$ContentPlaceHolder1$rdoAndGroup_2" value="rdoOr2" /><label for="ContentPlaceHolder1_rdoOr2">Or</label>
+            <div class="switch-wrapper" aria-hidden="true">
+            <div class="switch">
+            <div>AND</div>
+            <div>OR</div>
+            </div>
+            </div>
+            </div>
+            </li>
+            </ul>
+            </div>
+            </div>
+            </div>
+            <div class="w-100 mb-4">
+        <div class="row">
+        <div class="col-xl-12">
+        <ul class="c-lg-50 d-block d-lg-flex">
+        <li class="d-inline-block d-lg-flex me-4">
+            <div class="select-group position-relative">
+                <select name="ctl00$ContentPlaceHolder1$ddlSearchType3" id="ContentPlaceHolder1_ddlSearchType3" class="select2-style clause-selector" onchange="getChangeValue(this, 3)" aria-label="Search Criteria 3">
+		<option selected="selected" value="-1">--Select--</option>
+		<option value="anyWord">Any Word</option>
+		<option value="notes">Notes Word</option>
+		<option value="title">Title</option>
+		<option value="TypedTitle">Title (Free Text Part)</option>
+		<option value="content">Document Content (full text)</option>
+		<option value="createdOn">Date Created</option>
+		<option value="extension">Electronic Document Type</option>
+		<option value="number">Record Number</option>
+		<option value="container">Container</option>
+
+	</select>
+            </div>
+
+
+            <div class="datePicker-panel mt-3 mt-lg-0 ms-0 ms-lg-4" id="datePicker-panel-3">
+                <div class="c-datePicker-3 d-flex">
+                    <img class="calendar-icon" width="21" height="21" src="../Images/calendar.png" onclick="getdateFieldId(3)" onkeydown="if(event.keyCode===13 || event.keyCode===32){getdateFieldId(3); event.preventDefault();}" alt="Open Date Picker for Field 3" role="button" tabindex="0">
+                </div>
+            </div>
+
+            
+            </li>
+        <li class="d-inline-block d-lg-flex">
+        <div class="select-group position-relative">
+        <div class="form-group">
+            <input name="ctl00$ContentPlaceHolder1$txtSearch3" type="text" id="ContentPlaceHolder1_txtSearch3" placeholder="Search" class="form-control dateField_3" aria-label="Search Term 3" />
+        </div>
+        </div>
+        </li>
+        </ul>
+        </div>
+        </div>
+        </div>
+        <div class="w-100 mb-4">
+            <div class="row">
+            <div class="col-xl-12">
+            <h3 class="title-medium text-uppercase d-flex mt-2 mb-3">Sort By</h3>
+            </div>
+            <div class="col-xl-12">
+            <ul class="c-lg-50 d-block d-lg-flex">
+            <li class="d-inline-block d-lg-flex me-4">
+            <div class="select-group position-relative">
+                <select name="ctl00$ContentPlaceHolder1$ddlSortBy1" id="ContentPlaceHolder1_ddlSortBy1" class="select2-style clause-selector" aria-label="Primary Sort By">
+		<option selected="selected" value="">-- Select --</option>
+		<option value="DateCreated">Date Created</option>
+		<option value="RecordNumber">Record Number</option>
+		<option value="Title">Title (Free Text Part)</option>
+
+	</select>
+            </div>
+            </li>
+            <li class="mt-3 mt-lg-1 d-inline-block d-lg-flex">
+            <div class="c-radio-button">
+             <div class="form-group d-flex align-items-center">
+                <input id="ContentPlaceHolder1_chkDecending1" type="checkbox" name="ctl00$ContentPlaceHolder1$chkDecending1" />
+                <label for="ContentPlaceHolder1_chkDecending1" class="ps-2">Descending</label>
+             </div>
+            </div>
+            </li>
+            </ul>
+            </div>
+            </div>
+            </div>
+        <div class="w-100 mb-4">
+            <div class="row">
+            <div class="col-xl-12">
+            <ul class="c-lg-50 d-block d-lg-flex">
+            <li class="d-inline-block d-lg-flex me-4">
+            <div class="select-group position-relative">
+                <select name="ctl00$ContentPlaceHolder1$ddlSortBy2" id="ContentPlaceHolder1_ddlSortBy2" class="select2-style clause-selector" aria-label="Secondary Sort By">
+		<option selected="selected" value="">-- Select --</option>
+		<option value="DateCreated">Date Created</option>
+		<option value="RecordNumber">Record Number</option>
+		<option value="Title">Title (Free Text Part)</option>
+
+	</select>
+            </div>
+            </li>
+            <li class="mt-3 mt-lg-1 d-inline-block d-lg-flex">
+            <div class="c-radio-button">
+             <div class="form-group d-flex align-items-center">
+                <input id="ContentPlaceHolder1_chkDecending2" type="checkbox" name="ctl00$ContentPlaceHolder1$chkDecending2" />
+                <label for="ContentPlaceHolder1_chkDecending2" class="ps-2">Descending</label>
+             </div>
+            </div>
+            </li>
+            </ul>
+            </div>
+            </div>
+            </div>
+        
+</div>
+        
+
+        <div class="w-100 mb-4">
+            <div class="row">
+            <div class="col-xl-12">
+            <ul class="c-lg-50 d-block d-lg-flex">
+            <li class="d-inline-block d-lg-flex me-4">
+            <div class="select-group position-relative">
+                <input type="submit" name="ctl00$ContentPlaceHolder1$btnSubmit" value="Search" id="ContentPlaceHolder1_btnSubmit" class="btn submit-btn btn-slide" />
+              
+
+            </div>
+            </li>
+            
+            </ul>
+            </div>
+            </div>
+            </div>
+
+            <input type="hidden" name="ctl00$ContentPlaceHolder1$hdnIsPaging" id="ContentPlaceHolder1_hdnIsPaging" value="3" />
+
+
+
+
+        <br />
+            <div class="row">
+                           <span id="ContentPlaceHolder1_lblGridheader" class="center-bold">Total - 0 Records</span>
+            </div>
+
+            <br />
+        
+
+        
+        </div>
+        </div>
+        </div>
+        </div>
+        </div>
+        </div>
+        
+        </div>
+        
+          <footer id="footer" class="position-relative float-start w-100" role="contentinfo">
+            <div class="container-fluid">
+                <ul class="footer-nav">
+                    <li>
+                        <a href="https://sos.oregon.gov/archives/Pages/default.aspx">Archives</a>
+                    </li>
+                     <li>
+                        <a href="https://sos.oregon.gov/audits/Pages/default.aspx">Audits</a>
+                     </li>
+                      <li>
+                        <a href="https://sos.oregon.gov/Pages/contactus.aspx">Business Services</a>
+                      </li>
+                      <li>
+                        <a href="https://sos.oregon.gov/business/Pages/default.aspx">Corporation</a>
+                      </li>
+                       <li>
+                        <a href="https://sos.oregon.gov/voting-elections/Pages/default.aspx">Elections</a> 
+                       </li>
+                        <li>
+                            <a href="https://sos.oregon.gov/Pages/executive-team.aspx">Executive</a> 
+                        </li>
+                        <li>
+                            <a href="https://sos.oregon.gov/Pages/employmentopportunities.aspx">Human Resources</a> 
+                        </li>
+                       <li>
+                        <a href="https://sos.oregon.gov/Pages/contactus.aspx">Contact Us</a> 
+                       </li>
+                    <li>
+                        <a href="https://sos.oregon.gov/Pages/index.aspx">SOS Home</a>
+                    </li>
+                </ul>
+            </div>
+        </footer>
+        </div>
+</section>
+
+
+</div>
+
+
+<script type="text/javascript">
+//<![CDATA[
+
+                    (function(){
+                        var url = new URL(window.location.href);
+
+                        url.search = 't1=notes&q1=2024+General+Election+Precinct+Level+Results&op1=AND&page=1&size=25';
+
+                        window.history.replaceState({}, '', url.toString());
+                    })();WebForm_AutoFocus('ContentPlaceHolder1_txtSearch1');//]]>
+</script>
+</form>
+
+<a id="goTopButton" href="#" class="d-flex align-items-center justify-content-center" role="button" aria-label="Scroll back to top">
+    <img src="../Images/top-arrow.svg" width="24" height="24" alt="Back to top">
+</a>
+
+
+
+
+<script src="../Scripts/toggleMenu.js"></script>
+
+
+</body>
+
+</html>

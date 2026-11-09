@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Election Results - Election Results</title>
+
+    
+    
+        <link href="/lib/font-awesome/css/all.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="/css/site.css" />
+    
+    
+    
+        <script src="/lib/jquery/jquery.min.js"></script>
+        <script src="/lib/jquery-validate/jquery.validate.min.js"></script>
+        <script src="/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+        <script src="/lib/bootstrap/js/bootstrap.bundle.js"></script>
+        <script src="/lib/font-awesome/js/all.min.js"></script>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="d-flex flex-column h-100">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-dark border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand" href="https://www.woodcountywi.gov">
+                    <img src="/img/Wood County Logo.png" class="img-fluid wclogo" alt="Wood County Logo" />
+                </a>
+                <a class="navbar-brand" style="" href="/">
+                    <span class="app-icon rounded d-inline-block">
+                        <i class="fas fa-check"></i>
+                    </span>
+                    <span>Election Results</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse justify-content-between">
+                    <ul class="navbar-nav navbar-horizontal mb-2 mb-md-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://www.woodcountywi.gov/">
+                                <i class="fas fa-home"></i>
+                                Wood County Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/">
+                                <i class="fas fa-home"></i>
+                                Election Results
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main role="main" class="flex-shrink-0">
+        <div class="container">
+            <style type="text/css">
+    .card-title {
+        font-size: 1.2em;
+        font-weight: bold;
+    }
+</style>
+
+<h1 class="text-center mb-5">Wood County Election Results</h1>
+
+    <div class="row">
+        <div class="col-12 col-lg-8">
+            <div class="mb-4 row">
+                <div class="col-md-8">
+                    <h2 class="mb-3">Results for General Election</h2>
+                    <h3 class="lead">Tuesday, November 3, 2026</h3>
+                </div>
+                <div class="col-md-4 d-flex justify-content-between flex-md-column justify-content-md-end">
+                    <div class="mb-md-2 d-flex justify-content-md-end">
+                        <a class="btn btn-sm btn-primary" href="/Results/PrecinctList?ElectionId=17">Precinct Results</a>
+                    </div>
+                    <div class="d-flex justify-content-md-end">
+                        <span id="refreshText" class="text-success" style="font-size: 0.8em; margin-right: 5px; line-height: 2.4em;"></span>
+                        <a href="" id="btnRefreshToggle" class="btn btn-sm btn-outline-success">Turn auto-refresh on</a>
+                    </div>
+                </div>
+            </div>
+
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Governor/Lieutenant Governor</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 50 / 50
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=1">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        REP Tiffany / Varnam (Republican)
+                                    </td>
+                                    <td class="text-end">18242</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        DEM Crowley / Godlewski (Democratic)
+                                    </td>
+                                    <td class="text-end">13880</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        Mark Grimek/no Lt Governor &nbsp&nbsp; <span class="badge bg-secondary">Write-in</span>
+                                    </td>
+                                    <td class="text-end">2</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        Jamie Jo Carothers/No Lt Governor &nbsp&nbsp; <span class="badge bg-secondary">Write-in</span>
+                                    </td>
+                                    <td class="text-end">1</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        David D. King / no Lt. Governor &nbsp&nbsp; <span class="badge bg-secondary">Write-in</span>
+                                    </td>
+                                    <td class="text-end">3</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Attorney General</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 50 / 50
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=2">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        REP Eric Toney (Republican)
+                                    </td>
+                                    <td class="text-end">17672</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        DEM Josh Kaul (Democratic)
+                                    </td>
+                                    <td class="text-end">14315</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Secretary of State</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 50 / 50
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=3">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        REP Jay Schroeder (Republican)
+                                    </td>
+                                    <td class="text-end">17873</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        DEM JoCasta Zamarripa (Democratic)
+                                    </td>
+                                    <td class="text-end">12927</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        WGR Pete Karas (Wisconsin Green)
+                                    </td>
+                                    <td class="text-end">1109</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">State Treasurer</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 50 / 50
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=4">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        REP John S. Leiber (Republican)
+                                    </td>
+                                    <td class="text-end">18676</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        DEM Yee Leng Xiong (Democratic)
+                                    </td>
+                                    <td class="text-end">13132</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Representative in Congress Dist 3</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 23 / 23
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=5">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        REP Derrick Van Orden (Republican)
+                                    </td>
+                                    <td class="text-end">10339</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        DEM Rebecca Cooke (Democratic)
+                                    </td>
+                                    <td class="text-end">8484</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        IND Alexander Valiensi Kent (Independent)
+                                    </td>
+                                    <td class="text-end">239</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        IND Rustin Provance (Independent)
+                                    </td>
+                                    <td class="text-end">106</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Representative in Congress Dist 7</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 27 / 27
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=6">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        REP Michael Alfonso (Republican)
+                                    </td>
+                                    <td class="text-end">7047</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        DEM Fred Clark (Democratic)
+                                    </td>
+                                    <td class="text-end">5989</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">State Senator Dist 29</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 31 / 31
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=7">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        REP Cory Tomczyk (Republican)
+                                    </td>
+                                    <td class="text-end">8536</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        DEM Gillian Battino (Democratic)
+                                    </td>
+                                    <td class="text-end">6382</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Representative to the Assembly Dist 72</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 19 / 19
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=8">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        REP Scott Krug (Republican)
+                                    </td>
+                                    <td class="text-end">9804</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        DEM Christine Maltese (Democratic)
+                                    </td>
+                                    <td class="text-end">7146</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Representative to the Assembly Dist 86</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 31 / 31
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=9">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        REP John Spiros (Republican)
+                                    </td>
+                                    <td class="text-end">8658</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        DEM Andy Wuethrich (Democratic)
+                                    </td>
+                                    <td class="text-end">6317</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Sheriff</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 50 / 50
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=10">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        REP Shawn Becker (Republican)
+                                    </td>
+                                    <td class="text-end">26189</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Coroner</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 50 / 50
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=11">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        DEM David A. Patton (Democratic)
+                                    </td>
+                                    <td class="text-end">23407</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Clerk of Circuit Court</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 50 / 50
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=12">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        REP Kimberly A. Stimac (Republican)
+                                    </td>
+                                    <td class="text-end">25654</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Marshfield Area Municipal Court Judge Marshfield Area Municipal Court Judge</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 10 / 10
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=13">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Candidate</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        Krista J. James (None)
+                                    </td>
+                                    <td class="text-end">3556</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        Alanna Feddick-Goodwin (None)
+                                    </td>
+                                    <td class="text-end">2604</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">State Referendum Partial Veto</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 50 / 50
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=14">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                            <p class="mb-3">
+                                QUESTION 1: &#x201C;Partial veto. Shall section 10 (1) (c) of article V of the constitution be amended to prohibit the governor, in exercising his or her partial veto authority, from creating or increasing or authorizing the creation or increase of any tax or fee?&#x201D;
+                            </p>
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Choice</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        Yes 
+                                    </td>
+                                    <td class="text-end">18372</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        No 
+                                    </td>
+                                    <td class="text-end">12733</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">State Referendum Worship</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 50 / 50
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=15">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                            <p class="mb-3">
+                                QUESTION 2: &#x201C;Freedom to gather in places of worship during an emergency. Shall section 18 of article I of the constitution, which deals with religious liberty, be amended to prohibit the state or a political subdivision of the state from ordering the closure of, or forbidding gatherings in, places of worship in response to a state of emergency, including a public health emergency?&#x201D;
+                            </p>
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Choice</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        Yes 
+                                    </td>
+                                    <td class="text-end">18057</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        No 
+                                    </td>
+                                    <td class="text-end">13196</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">State Referendum Discrimination</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 50 / 50
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=16">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                            <p class="mb-3">
+                                QUESTION 3: &#x201C;Governmental entity discrimination prohibited. Shall section 27 of article I of the constitution be created to prohibit governmental entities in the state from discriminating against, or granting preferential treatment to, any individual or group on the basis of race, sex, color, ethnicity, or national origin in public employment, public education, public contracting, or public administration?&#x201D;
+                            </p>
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Choice</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        Yes 
+                                    </td>
+                                    <td class="text-end">20034</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        No 
+                                    </td>
+                                    <td class="text-end">11020</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">T Auburndale Caucus Paper</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 1 / 1
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=17">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                            <p class="mb-3">
+                                Shall all candidates in the town of Auburndale for elective town offices be nominated at a nonpartisan primary?
+                            </p>
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Choice</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        Yes 
+                                    </td>
+                                    <td class="text-end">269</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        No 
+                                    </td>
+                                    <td class="text-end">85</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <span class="card-title">Grand Rapids Exceed Levy Limit</span>&nbsp;
+                        <span class="card-subtitle">(Vote for ONE)</span><br />
+                        <span>
+                            Precincts Reporting: 1 / 1
+                            <a href="/Results/ContestResults?ElectionId=17&amp;ContestId=18">Details</a>
+                        </span>
+                    </div>
+                    <div class="card-body">
+                            <p class="mb-3">
+                                Under state law, the increase in the levy of the Town of Grand Rapids for the tax to be imposed for the next fiscal year, 2027, is limited to .949% (based on actual data or the Town&#x27;s best estimate), which results in a levy of $1,888,036. Shall the Town of Grand Rapids be allowed to exceed this limit and increase the levy for the next fiscal year, 2027, for the purpose of maintaining and providing general town operations and public safety services, including police protection, fire protection, and emergency services, by a total of 15.890%, which results in a levy of $2,188,036, and on an ongoing basis, include the increase of $300,000 for each fiscal year going forward?
+                            </p>
+                        <table class="table table-sm table-borderless pb-0 mb-0">
+                            <tr>
+                                <th>Choice</th>
+                                <th class="text-end">Votes</th>
+                            </tr>
+                                <tr>
+                                    <td>
+                                        Yes 
+                                    </td>
+                                    <td class="text-end">1350</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        No 
+                                    </td>
+                                    <td class="text-end">2654</td>
+                                </tr>
+                        </table>
+                    </div>
+                </div>
+        </div>
+        <div class="col-lg-4">
+            <h3>Election Info</h3>
+            <ul>
+                <li>General Election</li>
+                <li>Date: Tuesday, November 3, 2026</li>
+                <li>Results are unofficial until the canvass is complete by the respective districts and municipalities.</li>
+                <li>To get results for write-in candidates, contact your <a href="https://www.woodcountywi.gov/Municipalities.aspx">local municipal clerk</a>.</li>
+                <li>Results Updated 11/7/2026 1:48:06 PM</li>
+                <li>Total Ballots Cast: 32459</li>
+                <li>Outstanding Provisional Ballots: 1</li>
+            </ul>
+            
+<h3>Upcoming Elections</h3>
+<ul>
+</ul>
+
+            <h3>Election History</h3>
+            <p>
+                <a class="btn btn-primary" href="/Results/History">Election History</a>
+            </p>
+            <h3>Questions or Comments</h3>
+            <p>
+                Please contact the Wood County <a href="https://www.woodcountywi.gov/Departments/Clerk/">County Clerk's Office</a>.
+            </p>
+        </div>
+    </div>
+
+<script type="text/javascript">
+    var autorefresh = false;
+    $(document).ready(function () {
+        if (location.hash == '#refresh') {
+            autorefresh = true;
+            $('#refreshText').text('Auto-refresh ON (60s).  ');
+            $('#btnRefreshToggle').text('Turn off');
+            setInterval(function () {
+                location.reload();
+            }, 60000);
+        }
+        else {
+            autorefresh = false;
+            $('#refreshText').text('');
+            $('#btnRefreshToggle').text('Turn auto-refresh on');
+            clearInterval();
+        }
+    });
+    $('#btnRefreshToggle').click(function (e) {
+        if (autorefresh) {
+            location.replace(location.origin + location.pathname + location.search);
+        }
+        else {
+            location.replace(location.origin + location.pathname + location.search + '#refresh');
+            location.reload();
+        }
+        e.preventDefault();
+    });
+</script>
+
+        </div>
+    </main>
+
+    <footer class="footer py-3 my-4 text-muted border-top mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col text-start">Wood County Election Results</div>
+                <div class="col text-center">
+                    <span>&copy; 2026 - Wood County</span>
+                </div>
+                <div class="col text-end"><a href="https://www.woodcountywi.gov">Official Wood County Website</a></div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    
+</body>
+</html>

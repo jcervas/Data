@@ -1,0 +1,34 @@
+{
+ "probed": "20261107T225952Z",
+ "certification_due": "2026-11-10",
+ "statute": "W.S. 22-16-118",
+ "artifacts": {
+  "2026_Wyoming_General_Results.zip": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Results.zip",
+   "http_status": 404,
+   "content_type": "text/html",
+   "present": false,
+   "detail": "HTTP 404",
+   "sha256": null,
+   "bytes": null
+  },
+  "2026_Wyoming_General_Election_Results.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Election_Results.pdf",
+   "http_status": 404,
+   "content_type": "text/html",
+   "present": false,
+   "detail": "HTTP 404",
+   "sha256": null,
+   "bytes": null
+  },
+  "2026_General_State_Canvassing_Board_Minutes.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf",
+   "http_status": 404,
+   "content_type": "text/html",
+   "present": false,
+   "detail": "HTTP 404",
+   "sha256": null,
+   "bytes": null
+  }
+ }
+}

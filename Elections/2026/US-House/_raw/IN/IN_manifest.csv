@@ -1,0 +1,6 @@
+stamp,name,url,bytes,content_md5_header,last_modified_header,local_md5_base64,write_time,fetched_utc
+20261107T214144Z,AllOfficeResults.csv,https://enr.indianavoters.in.gov/site/download/AllOfficeResults.csv,35169123,nsiQyGt9xvTi6JJyzejf4w==,"Sat, 07 Nov 2026 20:35:55 GMT",nsiQyGt9xvTi6JJyzejf4w==,,2026-11-07T21:41:44Z
+20261107T214144Z,district_totals_1005_20261107T214144Z.json,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json,116481,,,bBSEPK+15D9WwzxXoNwz0Q==,2026-11-07T16:02:40.393,2026-11-07T21:45:00Z
+20261107T221546Z,AllOfficeResults_20261107T221546Z.csv,https://enr.indianavoters.in.gov/site/download/AllOfficeResults.csv,35169123,nsiQyGt9xvTi6JJyzejf4w==,"Sat, 07 Nov 2026 20:35:55 GMT",nsiQyGt9xvTi6JJyzejf4w==,,2026-11-07T22:15:47Z
+20261107T221546Z,district_totals_1005_20261107T221546Z.json,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json,116481,bBSEPK+15D9WwzxXoNwz0Q==,"Sat, 07 Nov 2026 21:02:42 GMT",bBSEPK+15D9WwzxXoNwz0Q==,2026-11-07T16:02:40.393,2026-11-07T22:15:48Z
+20261107T221546Z,settings_20261107T221546Z.json,https://enr.indianavoters.in.gov/site/data/settings.json,3578,4FTJynFRbPT33SpNyJWQ2A==,"Sat, 07 Nov 2026 22:04:23 GMT",4FTJynFRbPT33SpNyJWQ2A==,2026-11-07T17:04:23.683,2026-11-07T22:15:48Z

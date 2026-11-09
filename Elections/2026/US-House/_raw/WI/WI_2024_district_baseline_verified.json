@@ -1,0 +1,449 @@
+{
+  "8": {
+    "contest_title_in_sheet": "REPRESENTATIVE IN CONGRESS DISTRICT 8 (Term Jan. 3, 2025 - Jan. 3, 2027)",
+    "sheet": "Sheet5",
+    "ward_rows": 389,
+    "counties": [
+      "BROWN",
+      "CALUMET",
+      "DOOR",
+      "KEWAUNEE",
+      "MARINETTE",
+      "MENOMINEE",
+      "OCONTO",
+      "OUTAGAMIE",
+      "SHAWANO",
+      "WAUPACA",
+      "WINNEBAGO"
+    ],
+    "total_votes_cast": 418978,
+    "ward_sum_equals_printed_county_totals": true,
+    "ward_sum_equals_printed_office_totals": true,
+    "columns": [
+      {
+        "col": 2,
+        "party_raw": "Total Votes Cast",
+        "candidate": "",
+        "votes": 418978
+      },
+      {
+        "col": 3,
+        "party_raw": "DEM",
+        "candidate": "Kristin Lyerly",
+        "votes": 178666
+      },
+      {
+        "col": 4,
+        "party_raw": "REP",
+        "candidate": "Tony Wied",
+        "votes": 240040
+      },
+      {
+        "col": 5,
+        "party_raw": "",
+        "candidate": "SCATTERING",
+        "votes": 272
+      }
+    ],
+    "sample_reporting_units": [
+      "Town of EATON Wards 1-2",
+      "Town of GLENMORE Wards 1-2",
+      "Town of GREEN BAY Wards 1-3",
+      "Town of HOLLAND Wards 1-2",
+      "Town of HUMBOLDT Wards 1-2"
+    ]
+  },
+  "1": {
+    "contest_title_in_sheet": "REPRESENTATIVE IN CONGRESS DISTRICT 1",
+    "sheet": "Sheet6",
+    "ward_rows": 376,
+    "counties": [
+      "KENOSHA",
+      "MILWAUKEE",
+      "RACINE",
+      "ROCK",
+      "WALWORTH"
+    ],
+    "total_votes_cast": 393493,
+    "ward_sum_equals_printed_county_totals": true,
+    "ward_sum_equals_printed_office_totals": true,
+    "columns": [
+      {
+        "col": 2,
+        "party_raw": "Total Votes Cast",
+        "candidate": "",
+        "votes": 393493
+      },
+      {
+        "col": 3,
+        "party_raw": "DEM",
+        "candidate": "Peter Barca",
+        "votes": 172402
+      },
+      {
+        "col": 4,
+        "party_raw": "REP",
+        "candidate": "Bryan Steil",
+        "votes": 212515
+      },
+      {
+        "col": 5,
+        "party_raw": "WGR",
+        "candidate": "Chester Todd, Jr.",
+        "votes": 8191
+      },
+      {
+        "col": 6,
+        "party_raw": "",
+        "candidate": "SCATTERING",
+        "votes": 385
+      }
+    ],
+    "sample_reporting_units": [
+      "Town of BRIGHTON Wards 1-4",
+      "Town of PARIS Wards 1-2",
+      "Town of RANDALL Wards 1-6",
+      "Town of SOMERS Wards 1-4",
+      "Town of WHEATLAND Wards 1-5"
+    ]
+  },
+  "2": {
+    "contest_title_in_sheet": "REPRESENTATIVE IN CONGRESS DISTRICT 2",
+    "sheet": "Sheet7",
+    "ward_rows": 410,
+    "counties": [
+      "DANE",
+      "GREEN",
+      "IOWA",
+      "LAFAYETTE",
+      "ROCK",
+      "SAUK"
+    ],
+    "total_votes_cast": 457257,
+    "ward_sum_equals_printed_county_totals": true,
+    "ward_sum_equals_printed_office_totals": true,
+    "columns": [
+      {
+        "col": 2,
+        "party_raw": "Total Votes Cast",
+        "candidate": "",
+        "votes": 457257
+      },
+      {
+        "col": 3,
+        "party_raw": "DEM",
+        "candidate": "Mark Pocan",
+        "votes": 320317
+      },
+      {
+        "col": 4,
+        "party_raw": "REP",
+        "candidate": "Erik Olsen",
+        "votes": 136357
+      },
+      {
+        "col": 5,
+        "party_raw": "",
+        "candidate": "SCATTERING",
+        "votes": 583
+      }
+    ],
+    "sample_reporting_units": [
+      "Town of ALBION Wards 1,4",
+      "Town of ALBION Wards 2-3",
+      "Town of BERRY Wards 1-2",
+      "Town of BLACK EARTH Ward 1",
+      "Town of BLOOMING GROVE Wards 1-2"
+    ]
+  },
+  "3": {
+    "contest_title_in_sheet": "REPRESENTATIVE IN CONGRESS DISTRICT 3",
+    "sheet": "Sheet8",
+    "ward_rows": 588,
+    "counties": [
+      "ADAMS",
+      "BUFFALO",
+      "CHIPPEWA",
+      "CRAWFORD",
+      "DUNN",
+      "EAU CLAIRE",
+      "GRANT",
+      "JACKSON",
+      "JUNEAU",
+      "LA CROSSE",
+      "MONROE",
+      "PEPIN",
+      "PIERCE",
+      "PORTAGE",
+      "RICHLAND",
+      "SAUK",
+      "TREMPEALEAU",
+      "VERNON",
+      "WOOD"
+    ],
+    "total_votes_cast": 413181,
+    "ward_sum_equals_printed_county_totals": true,
+    "ward_sum_equals_printed_office_totals": true,
+    "columns": [
+      {
+        "col": 2,
+        "party_raw": "Total Votes Cast",
+        "candidate": "",
+        "votes": 413181
+      },
+      {
+        "col": 3,
+        "party_raw": "DEM",
+        "candidate": "Rebecca Cooke",
+        "votes": 200808
+      },
+      {
+        "col": 4,
+        "party_raw": "REP",
+        "candidate": "Derrick Van Orden",
+        "votes": 212064
+      },
+      {
+        "col": 5,
+        "party_raw": "",
+        "candidate": "SCATTERING",
+        "votes": 309
+      }
+    ],
+    "sample_reporting_units": [
+      "Town of ADAMS Wards 1-3",
+      "Town of BIG FLATS Wards 1-2",
+      "Town of COLBURN Ward 1",
+      "Town of DELL PRAIRIE Wards 1-2",
+      "Town of EASTON Ward 1"
+    ]
+  },
+  "4": {
+    "contest_title_in_sheet": "REPRESENTATIVE IN CONGRESS DISTRICT 4",
+    "sheet": "Sheet9",
+    "ward_rows": 433,
+    "counties": [
+      "MILWAUKEE"
+    ],
+    "total_votes_cast": 334282,
+    "ward_sum_equals_printed_county_totals": true,
+    "ward_sum_equals_printed_office_totals": true,
+    "columns": [
+      {
+        "col": 2,
+        "party_raw": "Total Votes Cast",
+        "candidate": "",
+        "votes": 334282
+      },
+      {
+        "col": 3,
+        "party_raw": "DEM",
+        "candidate": "Gwen S. Moore",
+        "votes": 249938
+      },
+      {
+        "col": 4,
+        "party_raw": "REP",
+        "candidate": "Tim Rogers",
+        "votes": 74921
+      },
+      {
+        "col": 5,
+        "party_raw": "IND",
+        "candidate": "Robert R. Raymond",
+        "votes": 8792
+      },
+      {
+        "col": 6,
+        "party_raw": "NP",
+        "candidate": "Micah Leavitt (write-in)",
+        "votes": 13
+      },
+      {
+        "col": 8,
+        "party_raw": "",
+        "candidate": "SCATTERING",
+        "votes": 618
+      }
+    ],
+    "sample_reporting_units": [
+      "Village of BAYSIDE Wards 1,3",
+      "Village of BAYSIDE Wards 2,4-5",
+      "Village of BROWN DEER Wards 1-2",
+      "Village of BROWN DEER Ward 3",
+      "Village of BROWN DEER Wards 4,7"
+    ]
+  },
+  "5": {
+    "contest_title_in_sheet": "REPRESENTATIVE IN CONGRESS DISTRICT 5",
+    "sheet": "Sheet10",
+    "ward_rows": 332,
+    "counties": [
+      "DODGE",
+      "JEFFERSON",
+      "MILWAUKEE",
+      "WALWORTH",
+      "WASHINGTON",
+      "WAUKESHA"
+    ],
+    "total_votes_cast": 466682,
+    "ward_sum_equals_printed_county_totals": true,
+    "ward_sum_equals_printed_office_totals": true,
+    "columns": [
+      {
+        "col": 2,
+        "party_raw": "Total Votes Cast",
+        "candidate": "",
+        "votes": 466682
+      },
+      {
+        "col": 3,
+        "party_raw": "DEM",
+        "candidate": "Ben Steinhoff",
+        "votes": 165653
+      },
+      {
+        "col": 4,
+        "party_raw": "REP",
+        "candidate": "Scott Fitzgerald",
+        "votes": 300521
+      },
+      {
+        "col": 5,
+        "party_raw": "",
+        "candidate": "SCATTERING",
+        "votes": 508
+      }
+    ],
+    "sample_reporting_units": [
+      "Town of ASHIPPUN Wards 1-4",
+      "Town of BEAVER DAM Wards 3-6",
+      "Town of CALAMUS Wards 1-2",
+      "Town of CLYMAN Ward 1",
+      "Town of ELBA Wards 1-2"
+    ]
+  },
+  "6": {
+    "contest_title_in_sheet": "REPRESENTATIVE IN CONGRESS DISTRICT 6",
+    "sheet": "Sheet11",
+    "ward_rows": 391,
+    "counties": [
+      "CALUMET",
+      "COLUMBIA",
+      "DODGE",
+      "FOND DU LAC",
+      "GREEN LAKE",
+      "MANITOWOC",
+      "MARQUETTE",
+      "OZAUKEE",
+      "SHEBOYGAN",
+      "WAUSHARA",
+      "WINNEBAGO"
+    ],
+    "total_votes_cast": 411349,
+    "ward_sum_equals_printed_county_totals": true,
+    "ward_sum_equals_printed_office_totals": true,
+    "columns": [
+      {
+        "col": 2,
+        "party_raw": "Total Votes Cast",
+        "candidate": "",
+        "votes": 411349
+      },
+      {
+        "col": 3,
+        "party_raw": "DEM",
+        "candidate": "John Zarbano",
+        "votes": 159042
+      },
+      {
+        "col": 4,
+        "party_raw": "REP",
+        "candidate": "Glenn Grothman",
+        "votes": 251889
+      },
+      {
+        "col": 5,
+        "party_raw": "",
+        "candidate": "SCATTERING",
+        "votes": 418
+      }
+    ],
+    "sample_reporting_units": [
+      "Town of BROTHERTOWN Wards 1-2",
+      "Town of NEW HOLSTEIN Wards 1-2",
+      "CITY OF KIEL Ward 7",
+      "City of NEW HOLSTEIN Wards 1-5",
+      "Town of ARLINGTON Ward 1"
+    ]
+  },
+  "7": {
+    "contest_title_in_sheet": "REPRESENTATIVE IN CONGRESS DISTRICT 7",
+    "sheet": "Sheet12",
+    "ward_rows": 684,
+    "counties": [
+      "ASHLAND",
+      "BARRON",
+      "BAYFIELD",
+      "BURNETT",
+      "CHIPPEWA",
+      "CLARK",
+      "DOUGLAS",
+      "FLORENCE",
+      "FOREST",
+      "IRON",
+      "JACKSON",
+      "JUNEAU",
+      "LANGLADE",
+      "LINCOLN",
+      "MARATHON",
+      "MONROE",
+      "ONEIDA",
+      "POLK",
+      "PRICE",
+      "RUSK",
+      "SAWYER",
+      "ST. CROIX",
+      "TAYLOR",
+      "VILAS",
+      "WASHBURN",
+      "WOOD"
+    ],
+    "total_votes_cast": 430384,
+    "ward_sum_equals_printed_county_totals": true,
+    "ward_sum_equals_printed_office_totals": true,
+    "columns": [
+      {
+        "col": 2,
+        "party_raw": "Total Votes Cast",
+        "candidate": "",
+        "votes": 430384
+      },
+      {
+        "col": 3,
+        "party_raw": "DEM",
+        "candidate": "Kyle Kilbourn",
+        "votes": 156524
+      },
+      {
+        "col": 4,
+        "party_raw": "REP",
+        "candidate": "Tom Tiffany",
+        "votes": 273553
+      },
+      {
+        "col": 5,
+        "party_raw": "",
+        "candidate": "SCATTERING",
+        "votes": 307
+      }
+    ],
+    "sample_reporting_units": [
+      "Town of AGENDA Ward 1",
+      "Town of ASHLAND Ward 1",
+      "Town of CHIPPEWA Ward 1",
+      "Town of GINGLES Wards 1-2",
+      "Town of GORDON Ward 1"
+    ]
+  }
+}

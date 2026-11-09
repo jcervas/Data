@@ -1,0 +1,1253 @@
+{
+ "Atlantic": {
+  "county": "Atlantic",
+  "eid": "127487",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "385042",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Atlantic/127487/385042/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 39762,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Atlantic/127487/385042/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 57581,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Atlantic/127487/385042/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 6812,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "385042",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "House of Representatives 2nd Cong"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Burlington": {
+  "county": "Burlington",
+  "eid": "127582",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "386001",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Burlington/127582/386001/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 532641,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Burlington/127582/386001/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 333021,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Burlington/127582/386001/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 70941,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "386001",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "Member of Congress - 1st Congressional District",
+   "Member of Congress - 3rd Congressional District"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "SUBCATKEY",
+   "SUBCAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Cape_May": {
+  "county": "Cape_May",
+  "eid": "127585",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "384905",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Cape_May/127585/384905/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 33460,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Cape_May/127585/384905/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 34751,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Cape_May/127585/384905/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 5148,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "384905",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "Member of the House of Representatives"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "SUBCATKEY",
+   "SUBCAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Cumberland": {
+  "county": "Cumberland",
+  "eid": "127562",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "385873",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/385873/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 50507,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/385873/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 63497,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/385873/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 12969,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "385873",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "United States House of Representatives"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Essex": {
+  "county": "Essex",
+  "eid": "127486",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "385950",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Essex/127486/385950/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 126262,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Essex/127486/385950/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 46190,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Essex/127486/385950/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 7342,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "385950",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "Member of the House of Representatives (8th Congressional District)",
+   "Member of the House of Representatives (10th Congressional District)",
+   "Member of the House of Representatives (11th Congressional District)"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Gloucester": {
+  "county": "Gloucester",
+  "eid": "127298",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "385861",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Gloucester/127298/385861/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 61317,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Gloucester/127298/385861/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 72390,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Gloucester/127298/385861/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 38,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "385861",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "HOUSE OF REPRESENTATIVES - CD 1",
+   "HOUSE OF REPRESENTATIVES - CD 2"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Hudson": {
+  "county": "Hudson",
+  "eid": "127495",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "385633",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Hudson/127495/385633/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 106436,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Hudson/127495/385633/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 34845,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Hudson/127495/385633/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 4959,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "385633",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "Member of the House of Representatives- 8th Congressional",
+   "Member of the House of Representatives- 9th Congressional",
+   "Member of the House of Representatives- 10th Congressional"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "SUBCATKEY",
+   "SUBCAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Mercer": {
+  "county": "Mercer",
+  "eid": "127554",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "385756",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Mercer/127554/385756/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 147176,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Mercer/127554/385756/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 35980,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Mercer/127554/385756/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 12250,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "385756",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "U.S. House of Representatives - 3rd Congressional District",
+   "U.S. House of Representatives - 12th Congressional District"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Middlesex": {
+  "county": "Middlesex",
+  "eid": "127580",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "386004",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Middlesex/127580/386004/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 154892,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Middlesex/127580/386004/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 61913,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Middlesex/127580/386004/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 9085,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "386004",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "House of Representatives CD6",
+   "House of Representatives CD12"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Monmouth": {
+  "county": "Monmouth",
+  "eid": "127586",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "386042",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Monmouth/127586/386042/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 132876,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Monmouth/127586/386042/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 135042,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Monmouth/127586/386042/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 38,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "386042",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "US House of Representatives 3rd Congressional District",
+   "US House of Representatives 4th Congressional District",
+   "US House of Representatives 6th Congressional District"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Morris": {
+  "county": "Morris",
+  "eid": "127576",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "385735",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Morris/127576/385735/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 94705,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Morris/127576/385735/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 92784,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Morris/127576/385735/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 15234,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "385735",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "HOUSE OF REPRESENTATIVES 7TH CONGRESSIONAL",
+   "HOUSE OF REPRESENTATIVES 11TH CONGRESSIONAL"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Ocean": {
+  "county": "Ocean",
+  "eid": "127556",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "385980",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Ocean/127556/385980/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 103876,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Ocean/127556/385980/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 81319,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Ocean/127556/385980/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 12767,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "385980",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "HOUSE OF REPRESENTATIVES 2ND CONGRESSIONAL DISTRICT",
+   "HOUSE OF REPRESENTATIVES 4TH CONGRESSIONAL DISTRICT"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Passaic": {
+  "county": "Passaic",
+  "eid": "127401",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "385729",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Passaic/127401/385729/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 78020,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Passaic/127401/385729/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 49731,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Passaic/127401/385729/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 38,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "385729",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "Member of the House of Reps - 5th Cong",
+   "Member of the House of Reps - 9th Cong",
+   "Member of the House of Reps - 11th Cong"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Somerset": {
+  "county": "Somerset",
+  "eid": "127569",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "386046",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Somerset/127569/386046/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 62238,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Somerset/127569/386046/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 55023,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Somerset/127569/386046/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 38,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "386046",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ },
+ "Union": {
+  "county": "Union",
+  "eid": "127567",
+  "probes": {
+   "current_ver.txt": {
+    "status": 200,
+    "bytes": 6,
+    "value": "385982",
+    "looks_like_ver": true
+   },
+   "json/ALL.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Union/127567/385982/json/ALL.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 125420,
+    "first_byte": "{",
+    "json_ok": true
+   },
+   "json/en/summary.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Union/127567/385982/json/en/summary.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 67296,
+    "first_byte": "[",
+    "json_ok": true
+   },
+   "json/vt.json": {
+    "url": "https://results.enr.clarityelections.com/NJ/Union/127567/385982/json/vt.json",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 9760,
+    "first_byte": "{",
+    "json_ok": true
+   }
+  },
+  "ver": "385982",
+  "all_json_type": "dict",
+  "all_top_keys": [
+   "Contests"
+  ],
+  "house_contests": [
+   "Member of House of Representatives 7th Congressional District",
+   "Member of House of Representatives 8th Congressional District",
+   "Member of House of Representatives 10th Congressional District",
+   "Member of House of Representatives 12th Congressional District"
+  ],
+  "summary_contest_keys": [
+   "CATKEY",
+   "CAT",
+   "C",
+   "K",
+   "AggID",
+   "regvoters",
+   "BCxContest",
+   "VF",
+   "TP",
+   "PR",
+   "TV",
+   "BC",
+   "RC",
+   "RO",
+   "CH",
+   "CHAggId",
+   "P",
+   "PCT",
+   "V",
+   "RCVRoundVGain",
+   "RCVRoundPCTGain",
+   "T",
+   "RCVExhaustedBallots",
+   "RCVBallotsCast",
+   "RCVOverVotes",
+   "W",
+   "CRC",
+   "CRO",
+   "IsCumulative",
+   "CumulativeVotes",
+   "CumulativeChoices",
+   "CumulativePercentages",
+   "IsContestNoChoice",
+   "IsRCV",
+   "RCVAwaitingResults",
+   "RCVRounds"
+  ]
+ }
+}

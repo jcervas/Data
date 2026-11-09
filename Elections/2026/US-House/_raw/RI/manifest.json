@@ -1,0 +1,422 @@
+[
+ {
+  "district": 1,
+  "locality_short": "barrington-ri",
+  "locality_name": "Barrington",
+  "locality_vote_total": 7876,
+  "local_ballot_item_id": "01000000-59ac-daed-3545-08df1e2799ad",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/barrington-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-3545-08df1e2799ad",
+  "file": "loc_cd1_barrington-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "bristol-ri",
+  "locality_name": "Bristol",
+  "locality_vote_total": 8310,
+  "local_ballot_item_id": "01000000-59ac-daed-06f0-08df1e279a3c",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/bristol-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-06f0-08df1e279a3c",
+  "file": "loc_cd1_bristol-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "central-falls-ri",
+  "locality_name": "Central Falls",
+  "locality_vote_total": 2262,
+  "local_ballot_item_id": "01000000-59ac-daed-4ceb-08df1e279ab6",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/central-falls-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-4ceb-08df1e279ab6",
+  "file": "loc_cd1_central-falls-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "cumberland-ri",
+  "locality_name": "Cumberland",
+  "locality_vote_total": 12570,
+  "local_ballot_item_id": "01000000-59ac-daed-8039-08df1e279bee",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/cumberland-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-8039-08df1e279bee",
+  "file": "loc_cd1_cumberland-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "east-providence-ri",
+  "locality_name": "East Providence",
+  "locality_vote_total": 16774,
+  "local_ballot_item_id": "01000000-59ac-daed-567e-08df1e279c2e",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/east-providence-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-567e-08df1e279c2e",
+  "file": "loc_cd1_east-providence-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "federal-ri",
+  "locality_name": "Federal",
+  "locality_vote_total": 447,
+  "local_ballot_item_id": "01000000-59ac-daed-f671-08df1e27a1f6",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/federal-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-f671-08df1e27a1f6",
+  "file": "loc_cd1_federal-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "jamestown-ri",
+  "locality_name": "Jamestown",
+  "locality_vote_total": 3241,
+  "local_ballot_item_id": "01000000-59ac-daed-d8e8-08df1e279d30",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/jamestown-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-d8e8-08df1e279d30",
+  "file": "loc_cd1_jamestown-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "lincoln-ri",
+  "locality_name": "Lincoln",
+  "locality_vote_total": 8966,
+  "local_ballot_item_id": "01000000-59ac-daed-771a-08df1e279da3",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/lincoln-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-771a-08df1e279da3",
+  "file": "loc_cd1_lincoln-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "little-compton-ri",
+  "locality_name": "Little Compton",
+  "locality_vote_total": 2133,
+  "local_ballot_item_id": "01000000-59ac-daed-d8a7-08df1e279dc9",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/little-compton-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-d8a7-08df1e279dc9",
+  "file": "loc_cd1_little-compton-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "middletown-ri",
+  "locality_name": "Middletown",
+  "locality_vote_total": 5698,
+  "local_ballot_item_id": "01000000-59ac-daed-da36-08df1e279de7",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/middletown-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-da36-08df1e279de7",
+  "file": "loc_cd1_middletown-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "newport-ri",
+  "locality_name": "Newport",
+  "locality_vote_total": 7255,
+  "local_ballot_item_id": "01000000-59ac-daed-d5b2-08df1e279e38",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/newport-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-d5b2-08df1e279e38",
+  "file": "loc_cd1_newport-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "north-providence-ri",
+  "locality_name": "North Providence",
+  "locality_vote_total": 10458,
+  "local_ballot_item_id": "01000000-59ac-daed-9d03-08df1e279e9e",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/north-providence-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-9d03-08df1e279e9e",
+  "file": "loc_cd1_north-providence-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "north-smithfield-ri",
+  "locality_name": "North Smithfield",
+  "locality_vote_total": 4910,
+  "local_ballot_item_id": "01000000-59ac-daed-183c-08df1e279ec5",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/north-smithfield-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-183c-08df1e279ec5",
+  "file": "loc_cd1_north-smithfield-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "pawtucket-ri",
+  "locality_name": "Pawtucket",
+  "locality_vote_total": 15808,
+  "local_ballot_item_id": "01000000-59ac-daed-7598-08df1e279eff",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/pawtucket-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-7598-08df1e279eff",
+  "file": "loc_cd1_pawtucket-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "portsmouth-ri",
+  "locality_name": "Portsmouth",
+  "locality_vote_total": 7831,
+  "local_ballot_item_id": "01000000-59ac-daed-2525-08df1e279f4e",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/portsmouth-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-2525-08df1e279f4e",
+  "file": "loc_cd1_portsmouth-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "providence-ri",
+  "locality_name": "Providence",
+  "locality_vote_total": 21642,
+  "local_ballot_item_id": "01000000-59ac-daed-b01b-08df1e279f93",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/providence-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-b01b-08df1e279f93",
+  "file": "loc_cd1_providence-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "smithfield-ri",
+  "locality_name": "Smithfield",
+  "locality_vote_total": 8284,
+  "local_ballot_item_id": "01000000-59ac-daed-ba6a-08df1e27a020",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/smithfield-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-ba6a-08df1e27a020",
+  "file": "loc_cd1_smithfield-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "tiverton-ri",
+  "locality_name": "Tiverton",
+  "locality_vote_total": 6256,
+  "local_ballot_item_id": "01000000-59ac-daed-d387-08df1e27a086",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/tiverton-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-d387-08df1e27a086",
+  "file": "loc_cd1_tiverton-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "warren-ri",
+  "locality_name": "Warren",
+  "locality_vote_total": 4222,
+  "local_ballot_item_id": "01000000-59ac-daed-e13a-08df1e27a0ca",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/warren-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-e13a-08df1e27a0ca",
+  "file": "loc_cd1_warren-ri.json"
+ },
+ {
+  "district": 1,
+  "locality_short": "woonsocket-ri",
+  "locality_name": "Woonsocket",
+  "locality_vote_total": 8117,
+  "local_ballot_item_id": "01000000-59ac-daed-07c9-08df1e27a1ca",
+  "statewide_ballot_item_id": "01000000-59ac-daed-f559-08df1e27a28f",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/woonsocket-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-07c9-08df1e27a1ca",
+  "file": "loc_cd1_woonsocket-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "burrillville-ri",
+  "locality_name": "Burrillville",
+  "locality_vote_total": 5918,
+  "local_ballot_item_id": "01000000-59ac-daed-61df-08df1e279a79",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/burrillville-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-61df-08df1e279a79",
+  "file": "loc_cd2_burrillville-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "charlestown-ri",
+  "locality_name": "Charlestown",
+  "locality_vote_total": 4141,
+  "local_ballot_item_id": "01000000-59ac-daed-90aa-08df1e279b00",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/charlestown-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-90aa-08df1e279b00",
+  "file": "loc_cd2_charlestown-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "coventry-ri",
+  "locality_name": "Coventry",
+  "locality_vote_total": 13710,
+  "local_ballot_item_id": "01000000-59ac-daed-38dd-08df1e279b43",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/coventry-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-38dd-08df1e279b43",
+  "file": "loc_cd2_coventry-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "cranston-ri",
+  "locality_name": "Cranston",
+  "locality_vote_total": 28427,
+  "local_ballot_item_id": "01000000-59ac-daed-1b6b-08df1e279b98",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/cranston-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-1b6b-08df1e279b98",
+  "file": "loc_cd2_cranston-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "east-greenwich-ri",
+  "locality_name": "East Greenwich",
+  "locality_vote_total": 6457,
+  "local_ballot_item_id": "01000000-59ac-daed-02a0-08df1e279c0e",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/east-greenwich-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-02a0-08df1e279c0e",
+  "file": "loc_cd2_east-greenwich-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "exeter-ri",
+  "locality_name": "Exeter",
+  "locality_vote_total": 2982,
+  "local_ballot_item_id": "01000000-59ac-daed-8655-08df1e279c6b",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/exeter-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-8655-08df1e279c6b",
+  "file": "loc_cd2_exeter-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "federal-ri",
+  "locality_name": "Federal",
+  "locality_vote_total": 309,
+  "local_ballot_item_id": "01000000-59ac-daed-fd39-08df1e27a1f6",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/federal-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-fd39-08df1e27a1f6",
+  "file": "loc_cd2_federal-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "foster-ri",
+  "locality_name": "Foster",
+  "locality_vote_total": 2097,
+  "local_ballot_item_id": "01000000-59ac-daed-127b-08df1e279c8b",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/foster-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-127b-08df1e279c8b",
+  "file": "loc_cd2_foster-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "glocester-ri",
+  "locality_name": "Glocester",
+  "locality_vote_total": 4503,
+  "local_ballot_item_id": "01000000-59ac-daed-345d-08df1e279cdb",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/glocester-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-345d-08df1e279cdb",
+  "file": "loc_cd2_glocester-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "hopkinton-ri",
+  "locality_name": "Hopkinton",
+  "locality_vote_total": 3672,
+  "local_ballot_item_id": "01000000-59ac-daed-3cb8-08df1e279d09",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/hopkinton-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-3cb8-08df1e279d09",
+  "file": "loc_cd2_hopkinton-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "johnston-ri",
+  "locality_name": "Johnston",
+  "locality_vote_total": 9762,
+  "local_ballot_item_id": "01000000-59ac-daed-c0e1-08df1e279d68",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/johnston-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-c0e1-08df1e279d68",
+  "file": "loc_cd2_johnston-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "narragansett-ri",
+  "locality_name": "Narragansett",
+  "locality_vote_total": 6781,
+  "local_ballot_item_id": "01000000-59ac-daed-06e0-08df1e279e0e",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/narragansett-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-06e0-08df1e279e0e",
+  "file": "loc_cd2_narragansett-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "new-shoreham-ri",
+  "locality_name": "New Shoreham",
+  "locality_vote_total": 683,
+  "local_ballot_item_id": "01000000-59ac-daed-be8b-08df1e279e59",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/new-shoreham-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-be8b-08df1e279e59",
+  "file": "loc_cd2_new-shoreham-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "north-kingstown-ri",
+  "locality_name": "North Kingstown",
+  "locality_vote_total": 12876,
+  "local_ballot_item_id": "01000000-59ac-daed-4f0c-08df1e279e7d",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/north-kingstown-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-4f0c-08df1e279e7d",
+  "file": "loc_cd2_north-kingstown-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "providence-ri",
+  "locality_name": "Providence",
+  "locality_vote_total": 18193,
+  "local_ballot_item_id": "01000000-59ac-daed-b74e-08df1e279f93",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/providence-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-b74e-08df1e279f93",
+  "file": "loc_cd2_providence-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "richmond-ri",
+  "locality_name": "Richmond",
+  "locality_vote_total": 3635,
+  "local_ballot_item_id": "01000000-59ac-daed-cdcb-08df1e279fde",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/richmond-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-cdcb-08df1e279fde",
+  "file": "loc_cd2_richmond-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "scituate-ri",
+  "locality_name": "Scituate",
+  "locality_vote_total": 4565,
+  "local_ballot_item_id": "01000000-59ac-daed-6a16-08df1e279fff",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/scituate-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-6a16-08df1e279fff",
+  "file": "loc_cd2_scituate-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "south-kingstown-ri",
+  "locality_name": "South Kingstown",
+  "locality_vote_total": 12712,
+  "local_ballot_item_id": "01000000-59ac-daed-85bf-08df1e27a05f",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/south-kingstown-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-85bf-08df1e27a05f",
+  "file": "loc_cd2_south-kingstown-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "warwick-ri",
+  "locality_name": "Warwick",
+  "locality_vote_total": 32422,
+  "local_ballot_item_id": "01000000-59ac-daed-4cb6-08df1e27a0fb",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/warwick-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-4cb6-08df1e27a0fb",
+  "file": "loc_cd2_warwick-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "west-greenwich-ri",
+  "locality_name": "West Greenwich",
+  "locality_vote_total": 2861,
+  "local_ballot_item_id": "01000000-59ac-daed-e2d9-08df1e27a167",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/west-greenwich-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-e2d9-08df1e27a167",
+  "file": "loc_cd2_west-greenwich-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "west-warwick-ri",
+  "locality_name": "West Warwick",
+  "locality_vote_total": 9501,
+  "local_ballot_item_id": "01000000-59ac-daed-c27e-08df1e27a18e",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/west-warwick-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-c27e-08df1e27a18e",
+  "file": "loc_cd2_west-warwick-ri.json"
+ },
+ {
+  "district": 2,
+  "locality_short": "westerly-ri",
+  "locality_name": "Westerly",
+  "locality_vote_total": 8934,
+  "local_ballot_item_id": "01000000-59ac-daed-adbe-08df1e27a13b",
+  "statewide_ballot_item_id": "01000000-59ac-daed-5006-08df1e27a757",
+  "url": "https://electionresults.ri.gov/results/public/api/elections/westerly-ri/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-adbe-08df1e27a13b",
+  "file": "loc_cd2_westerly-ri.json"
+ }
+]

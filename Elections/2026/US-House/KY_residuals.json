@@ -1,0 +1,50 @@
+{
+  "state": "KY",
+  "office": "US House",
+  "generated_by": "KY_build.py",
+  "published_totals_source": "KY_district_totals_enr_20261107.csv",
+  "ballot_listed_candidates": {
+    "n": 18,
+    "all_exact": true,
+    "note": "All 18 ballot-listed candidates in all 6 districts match the Secretary of State's published district totals exactly. The build refuses to write the CSV otherwise."
+  },
+  "write_in": {
+    "reconciles": false,
+    "by_district": {
+      "1": {
+        "built_from_precincts": 0,
+        "published_enr_statewide": 0,
+        "delta": 0
+      },
+      "2": {
+        "built_from_precincts": 7,
+        "published_enr_statewide": 0,
+        "delta": 7
+      },
+      "3": {
+        "built_from_precincts": 334,
+        "published_enr_statewide": 0,
+        "delta": 334
+      },
+      "4": {
+        "built_from_precincts": 253,
+        "published_enr_statewide": 15,
+        "delta": 238
+      },
+      "5": {
+        "built_from_precincts": 64,
+        "published_enr_statewide": 8,
+        "delta": 56
+      },
+      "6": {
+        "built_from_precincts": 239,
+        "published_enr_statewide": 208,
+        "delta": 31
+      }
+    },
+    "total_built": 897,
+    "total_published": 231,
+    "total_delta": 666,
+    "note": "NOT a parse error and NOT adjusted. The precinct rows carry each county's own write-in reporting, summing to 0/7/334/253/64/239 for CD1-6. The ENR statewide page shows a single 'Write-In' line per district of 0/0/0/15/8/208, which is therefore not the sum of county write-in reporting - most likely only write-ins for candidates who filed the required write-in declaration are credited statewide, while counties print every write-in line their ballot definition contains. Several counties also print the same write-in candidate under different spellings, which are kept verbatim. Re-check this against the certified per-county CSVs expected on/after 2026-11-23 (KRS 118.425(5)): if it closes, the ENR line was provisional; if it persists, the two measure different things and the collection should say so."
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "state": "ND",
+  "retrieved": "2026-11-07T22:59:41Z",
+  "finished": "2026-11-07T23:00:23Z",
+  "snapshot": "snapshot_20261107T225941Z",
+  "election_id": "348",
+  "election": {
+    "electionID": "348",
+    "electionName": "2026 General Election",
+    "electionDate": "2026-11-03T00:00:00",
+    "isDefault": true
+  },
+  "version_id": "v75",
+  "is_official": false,
+  "last_updated_feed": "2026-11-07T22:50:11.4759636Z",
+  "client_id": "north-dakota",
+  "api_base": "https://api.resultsnd.sos.nd.gov",
+  "file_bases": [
+    "https://resultsnd.sos.nd.gov",
+    "https://api.resultsnd.sos.nd.gov"
+  ],
+  "app_config": {
+    "clientId": "north-dakota",
+    "totalResultsBaseUrl": "https://api.resultsnd.sos.nd.gov",
+    "publicResultsBaseUrl": "https://resultsnd.sos.nd.gov",
+    "gisDataUrl": "https://resultsnd.sos.nd.gov",
+    "publicFilesBaseUrl": "https://resultsnd.sos.nd.gov"
+  },
+  "source_url": "https://resultsnd.sos.nd.gov/results/north-dakota/348/FullDataFile.json",
+  "decoy_host_check": {
+    "reachable": true,
+    "status": 200,
+    "years_advertised": [
+      "2024"
+    ],
+    "still_parked_on_prior_cycle": true
+  },
+  "cms_discovery_check": {
+    "reachable": true,
+    "status": 200,
+    "linked_election_ids": [
+      "346",
+      "348"
+    ]
+  },
+  "verification": {
+    "contest_id": "22055",
+    "contest_name": "Representative in Congress",
+    "n_counties": 53,
+    "n_precincts": 358,
+    "total_votes": 234595,
+    "precincts_reporting": 358,
+    "total_precincts": 358,
+    "is_official": false,
+    "election_message": "",
+    "ballots_cast_turnout_feed": 239057,
+    "unpublished_undervote": 4462,
+    "by_choice": {
+      "37665": {
+        "name": "Julie Fedorchak",
+        "party_id": "REP",
+        "votes": 134477
+      },
+      "37763": {
+        "name": "Trygve Hammer",
+        "party_id": "DEM",
+        "votes": 85892
+      },
+      "37935": {
+        "name": "Charles Tuttle",
+        "party_id": "IND",
+        "votes": 9282
+      },
+      "37939": {
+        "name": "Helene Neville",
+        "party_id": "IND",
+        "votes": 4604
+      },
+      "9901": {
+        "name": "write-in",
+        "party_id": "NON",
+        "votes": 340
+      }
+    },
+    "single_precinct_vbm_counties": {
+      "38001": "Adams",
+      "38021": "Dickey",
+      "38031": "Foster",
+      "38033": "Golden Valley",
+      "38065": "Oliver",
+      "38073": "Ransom",
+      "38083": "Sheridan",
+      "38103": "Wells"
+    },
+    "single_precinct_vbm_votes": 9173,
+    "single_precinct_vbm_share": 0.0391,
+    "zero_vote_precincts": [
+      "38105:530140",
+      "38105:530151",
+      "38105:530220"
+    ]
+  },
+  "control_channel": {
+    "channel": "Contest/GetSingleContestResults",
+    "counties_checked": 53,
+    "precincts_checked": 358,
+    "agreement": "exact at county and precinct level"
+  },
+  "gis_precinct_layer_template": "https://resultsnd.sos.nd.gov/gis/states/north-dakota/counties-precincts/{county_fips}-precincts.json",
+  "notes": [
+    "contest resolved by name to ContestID 22055"
+  ]
+}

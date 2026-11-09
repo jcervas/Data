@@ -1,0 +1,39 @@
+{
+  "_comment": "DECLARED residuals: known, diagnosed gaps between the precinct rows in ID_2026_house_precinct.csv and the published district totals in ID_published_district_totals.json. This file is an analyst declaration, not source data, and is the ONLY tolerance ID_build.py will accept. The build fails if an undeclared residual appears, or if a declared one grows, in either the statewide or the per-county check. A residual that SHRINKS or closes is not a failure -- it is the expected outcome of the certified republish -- but the build says so loudly so this file gets updated.",
+  "declared_as_of": "2026-11-07T22:05:00Z",
+  "source_snapshot": {
+    "export_url": "https://results.voteidaho.gov/cdn/results/id/export-nov2026.json",
+    "export_created_at": "2026-11-07T00:35:16.5963565Z",
+    "official": false
+  },
+  "residuals": [
+    {
+      "district": 2,
+      "candidate": "Simpson, Mike",
+      "party": "REP",
+      "shortfall": 4,
+      "direction": "precinct rows are BELOW the published district total",
+      "by_county_fips": {
+        "16011": 2,
+        "16013": 2
+      },
+      "by_county_name": {
+        "16011": "Bingham",
+        "16013": "Blaine"
+      },
+      "diagnosis": "Two ballots in Bingham County and two in Blaine County are carried at county scope only, with no reporting unit attached. The gap is internal to the Idaho SoS feed and is present at BOTH scopes, so it is not a parse artifact: in the per-locality ballot-item payload for Bingham (api/elections/bingham-county-id/nov2026/data/ballot-item/<item id>), that same payload's county summaryResults give Simpson 10,280 while its own 28 breakdownResults rows sum to 10,278; the sum of the 28 per-precinct published voteTotal controls is 15,155 against a contest voteTotal of 15,157. Every one of the 28 precincts' candidate sums equals that precinct's own published voteTotal exactly, so the two votes are not hiding in a precinct that was misread, mis-joined, or dropped. Blaine behaves identically. NOT a null-redaction artifact: see null_semantics below. County-level option totals summed over all 44 counties equal the statewide published totals exactly for every candidate in both districts, so the loss sits strictly between county scope and precinct scope in these two counties. Nothing was adjusted to close it.",
+      "expected_resolution": "Re-run ID_fetch.py then ID_build.py after the State Board of Canvassers meets (Idaho Code 34-1211, within 21 days of the general election, i.e. by 2026-11-24). If the certified republish reconciles these two counties, the build will report the residual as CLOSED and this entry should be deleted."
+    }
+  ],
+  "null_semantics": {
+    "_comment": "Resolved explicitly, because the two known readings disagree and both reconcile at district level while being wrong per precinct. On Enhanced Voting, Washington found voteCount null means REDACTED for precincts under roughly 10 ballots. On Tally ENR, Missouri found null means ZERO. Idaho's 4-vote gap is exactly the size a redaction rule would explain, so this had to be settled against each precinct's own published total rather than assumed.",
+    "verdict": "NULL MEANS ZERO (the Missouri reading). Redaction is ruled out.",
+    "evidence": [
+      "The bulk export contains NO nulls at all: 0 null voteCount across 62,776 precinct rows and 2,768 ballot options, over all 145 contests. Zero-vote precincts are published as an explicit integer 0.",
+      "Small precincts are published with their true values rather than suppressed: Shoshone 'Avery' 7 votes, Bingham 'ATOMIC CITY 26' 8, Lewis '008 Slickpoo' 10, Owyhee 'Three Creek' 11. A sub-10 redaction rule would have hidden the first three.",
+      "Where null DOES occur -- the per-locality ballot-item payload -- it coincides with a published per-precinct voteTotal of 0, not with a suppressed positive number. Bingham \"MORGAN'S PASTURE 28\" returns voteCount null for all five candidates and voteTotal 0, and the export reports an explicit 0 for each of those same five candidates in that same precinct. Treating null as 0 makes the precinct's option sum equal its own published voteTotal; treating it as redacted would not.",
+      "Under the null-means-zero reading, every precinct in the two residual counties reconciles to its own published voteTotal exactly, which is what proves the 4-vote residual is NOT a redaction artifact."
+    ],
+    "enforced_by": "ID_build.py asserts (a) zero nulls in the export, and (b) for every precinct in the per-locality payloads, that the null-as-zero option sum equals that precinct's own published voteTotal, and that no null ever coincides with a voteTotal greater than zero. A null appearing against a positive voteTotal would mean the redaction reading had become correct, and fails the build."
+  }
+}

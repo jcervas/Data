@@ -1,0 +1,2 @@
+county,county_fips,status,ver,sha256,bytes,districts,url,snapshot,detail
+Montague,48337,WOULD_CHANGE,384427,6e8b947016b57f520027195898543d73167ce5aacd134f9b48a3891b8f468037,183522,13,https://results.enr.clarityelections.com/TX/Montague/127481/384427/reports/detailxml.zip,,differs from the recorded bytes -- re-run without --check-only to take it

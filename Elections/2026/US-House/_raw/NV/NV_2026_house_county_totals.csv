@@ -1,0 +1,75 @@
+district,county,county_fips,candidate,party,party_raw,votes
+1,Clark,32003,"Buck, Carrie Ann",REP,Republican,89698
+1,Clark,32003,"Khan, Afzal ""Bobby""",NPP,No Political Party,3261
+1,Clark,32003,"St John, Steven ""Chap""",NPP,No Political Party,4112
+1,Clark,32003,"Titus, Dina",DEM,Democratic,140847
+2,Carson City,32510,"Benitez-Thompson, Teresa F.",DEM,Democratic,12572
+2,Carson City,32510,"Chapman, Lynn",IAP,Independent American,1638
+2,Carson City,32510,"Flippo, David",REP,Republican,10534
+2,Churchill,32001,"Benitez-Thompson, Teresa F.",DEM,Democratic,2720
+2,Churchill,32001,"Chapman, Lynn",IAP,Independent American,785
+2,Churchill,32001,"Flippo, David",REP,Republican,6036
+2,Douglas,32005,"Benitez-Thompson, Teresa F.",DEM,Democratic,10475
+2,Douglas,32005,"Chapman, Lynn",IAP,Independent American,1675
+2,Douglas,32005,"Flippo, David",REP,Republican,16485
+2,Elko,32007,"Benitez-Thompson, Teresa F.",DEM,Democratic,4126
+2,Elko,32007,"Chapman, Lynn",IAP,Independent American,1189
+2,Elko,32007,"Flippo, David",REP,Republican,9567
+2,Eureka,32011,"Benitez-Thompson, Teresa F.",DEM,Democratic,87
+2,Eureka,32011,"Chapman, Lynn",IAP,Independent American,92
+2,Eureka,32011,"Flippo, David",REP,Republican,583
+2,Humboldt,32013,"Benitez-Thompson, Teresa F.",DEM,Democratic,1514
+2,Humboldt,32013,"Chapman, Lynn",IAP,Independent American,443
+2,Humboldt,32013,"Flippo, David",REP,Republican,3517
+2,Lander,32015,"Benitez-Thompson, Teresa F.",DEM,Democratic,450
+2,Lander,32015,"Chapman, Lynn",IAP,Independent American,181
+2,Lander,32015,"Flippo, David",REP,Republican,1347
+2,Lincoln,32017,"Benitez-Thompson, Teresa F.",DEM,Democratic,
+2,Lincoln,32017,"Chapman, Lynn",IAP,Independent American,
+2,Lincoln,32017,"Flippo, David",REP,Republican,
+2,Lyon,32019,"Benitez-Thompson, Teresa F.",DEM,Democratic,7863
+2,Lyon,32019,"Chapman, Lynn",IAP,Independent American,1814
+2,Lyon,32019,"Flippo, David",REP,Republican,14248
+2,Pershing,32027,"Benitez-Thompson, Teresa F.",DEM,Democratic,425
+2,Pershing,32027,"Chapman, Lynn",IAP,Independent American,124
+2,Pershing,32027,"Flippo, David",REP,Republican,1117
+2,Storey,32029,"Benitez-Thompson, Teresa F.",DEM,Democratic,745
+2,Storey,32029,"Chapman, Lynn",IAP,Independent American,159
+2,Storey,32029,"Flippo, David",REP,Republican,1296
+2,Washoe,32031,"Benitez-Thompson, Teresa F.",DEM,Democratic,119310
+2,Washoe,32031,"Chapman, Lynn",IAP,Independent American,9221
+2,Washoe,32031,"Flippo, David",REP,Republican,75402
+2,White Pine,32033,"Benitez-Thompson, Teresa F.",DEM,Democratic,779
+2,White Pine,32033,"Chapman, Lynn",IAP,Independent American,225
+2,White Pine,32033,"Flippo, David",REP,Republican,2038
+3,Clark,32003,"Kamerath, Jon",IAP,Independent American,6344
+3,Clark,32003,"Lee, Susie",DEM,Democratic,161340
+3,Clark,32003,"O'Donnell, Marty",REP,Republican,103158
+4,Churchill,32001,"Best, Russell",IAP,Independent American,0
+4,Churchill,32001,"Horsford, Steven A.",DEM,Democratic,1
+4,Churchill,32001,"Johnson, William",NPP,No Political Party,0
+4,Churchill,32001,"Whipple, Cody K.",REP,Republican,0
+4,Clark,32003,"Best, Russell",IAP,Independent American,2073
+4,Clark,32003,"Horsford, Steven A.",DEM,Democratic,144293
+4,Clark,32003,"Johnson, William",NPP,No Political Party,1960
+4,Clark,32003,"Whipple, Cody K.",REP,Republican,78198
+4,Esmeralda,32009,"Best, Russell",IAP,Independent American,12
+4,Esmeralda,32009,"Horsford, Steven A.",DEM,Democratic,72
+4,Esmeralda,32009,"Johnson, William",NPP,No Political Party,4
+4,Esmeralda,32009,"Whipple, Cody K.",REP,Republican,294
+4,Lincoln,32017,"Best, Russell",IAP,Independent American,43
+4,Lincoln,32017,"Horsford, Steven A.",DEM,Democratic,272
+4,Lincoln,32017,"Johnson, William",NPP,No Political Party,27
+4,Lincoln,32017,"Whipple, Cody K.",REP,Republican,1584
+4,Lyon,32019,"Best, Russell",IAP,Independent American,2
+4,Lyon,32019,"Horsford, Steven A.",DEM,Democratic,33
+4,Lyon,32019,"Johnson, William",NPP,No Political Party,0
+4,Lyon,32019,"Whipple, Cody K.",REP,Republican,150
+4,Mineral,32021,"Best, Russell",IAP,Independent American,33
+4,Mineral,32021,"Horsford, Steven A.",DEM,Democratic,566
+4,Mineral,32021,"Johnson, William",NPP,No Political Party,31
+4,Mineral,32021,"Whipple, Cody K.",REP,Republican,970
+4,Nye,32023,"Best, Russell",IAP,Independent American,352
+4,Nye,32023,"Horsford, Steven A.",DEM,Democratic,6667
+4,Nye,32023,"Johnson, William",NPP,No Political Party,245
+4,Nye,32023,"Whipple, Cody K.",REP,Republican,13520

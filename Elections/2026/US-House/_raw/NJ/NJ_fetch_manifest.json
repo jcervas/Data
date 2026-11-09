@@ -1,0 +1,1179 @@
+{
+ "state": "NJ",
+ "retrieved": "2026-11-07T22:55:47Z",
+ "election_date": "11/3/2026",
+ "state_page": "https://nj.gov/state/elections/election-night-results.shtml",
+ "clarity_host": "https://results.enr.clarityelections.com",
+ "counties": {
+  "Atlantic": {
+   "host": "clarity",
+   "slug": "Atlantic",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Atlantic/127487/web.345435/#/summary",
+   "eid": "127487",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "385042"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Atlantic/127487/385042/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 24017,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Atlantic/127487/385042/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 57581,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Atlantic/127487/385042/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 39762,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Atlantic/127487/385042/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 6812,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 200,
+     "content_type": "application/zip",
+     "bytes": 62729,
+     "first_bytes": "PK",
+     "ok": true
+    }
+   },
+   "version": "385042",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 General Election",
+   "website_updated_at": "11/3/2026 11:14:31 PM EST",
+   "n_precinct_elements": 145,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Burlington": {
+   "host": "clarity",
+   "slug": "Burlington",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Burlington/127582/web.345435/#/summary",
+   "eid": "127582",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "386001"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Burlington/127582/386001/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 45402,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Burlington/127582/386001/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 333021,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Burlington/127582/386001/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 532641,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Burlington/127582/386001/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 70941,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 200,
+     "content_type": "application/zip",
+     "bytes": 2255378,
+     "first_bytes": "PK",
+     "ok": true
+    }
+   },
+   "version": "386001",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 General Election",
+   "website_updated_at": "11/6/2026 4:10:42 PM EST",
+   "n_precinct_elements": 445,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Cape May": {
+   "host": "clarity",
+   "slug": "Cape_May",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Cape_May/127585/web.345435/#/summary",
+   "eid": "127585",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "384905"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Cape_May/127585/384905/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 32679,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Cape_May/127585/384905/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 34751,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Cape_May/127585/384905/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 33460,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Cape_May/127585/384905/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 5148,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 200,
+     "content_type": "application/zip",
+     "bytes": 57844,
+     "first_bytes": "PK",
+     "ok": true
+    }
+   },
+   "version": "384905",
+   "electiondate": "10/29/2026",
+   "internalname": "2026 General Election",
+   "website_updated_at": "11/3/2026 10:47:50 PM EST",
+   "electiondate_mismatch_accepted": true,
+   "n_precinct_elements": 129,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Cumberland": {
+   "host": "clarity",
+   "slug": "Cumberland",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/web.345435/#/summary",
+   "eid": "127562",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "385873"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/385873/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 29314,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/385873/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 63497,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/385873/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 50507,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/385873/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 12969,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 404,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 1001,
+     "first_bytes": "\u001f\u008b",
+     "ok": false,
+     "note": "no detail report generated for this county (expected; ALL.json is the precinct source)"
+    }
+   },
+   "version": "385873",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 GENERAL ELECTION",
+   "website_updated_at": "11/6/2026 11:05:56 AM EST",
+   "n_precinct_elements": 106,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Essex": {
+   "host": "clarity",
+   "slug": "Essex",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Essex/127486/web.345435/#/summary",
+   "eid": "127486",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "385950"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Essex/127486/385950/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 36720,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Essex/127486/385950/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 46190,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Essex/127486/385950/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 126262,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Essex/127486/385950/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 7342,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 200,
+     "content_type": "application/zip",
+     "bytes": 313653,
+     "first_bytes": "PK",
+     "ok": true
+    }
+   },
+   "version": "385950",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 General Election",
+   "website_updated_at": "11/6/2026 2:00:17 PM EST",
+   "n_precinct_elements": 578,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Gloucester": {
+   "host": "clarity",
+   "slug": "Gloucester",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Gloucester/127298/web.345435/#/summary",
+   "eid": "127298",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "385861"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Gloucester/127298/385861/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 33349,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Gloucester/127298/385861/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 72390,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Gloucester/127298/385861/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 61317,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Gloucester/127298/385861/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 38,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 404,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 1001,
+     "first_bytes": "\u001f\u008b",
+     "ok": false,
+     "note": "no detail report generated for this county (expected; ALL.json is the precinct source)"
+    }
+   },
+   "version": "385861",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 General Election",
+   "website_updated_at": "11/6/2026 10:23:09 AM EST",
+   "n_precinct_elements": 231,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Hudson": {
+   "host": "clarity",
+   "slug": "Hudson",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Hudson/127495/web.345435/#/summary",
+   "eid": "127495",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "385633"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Hudson/127495/385633/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 41798,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Hudson/127495/385633/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 34845,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Hudson/127495/385633/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 106436,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Hudson/127495/385633/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 4959,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 200,
+     "content_type": "application/zip",
+     "bytes": 194611,
+     "first_bytes": "PK",
+     "ok": true
+    }
+   },
+   "version": "385633",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 General Election",
+   "website_updated_at": "11/4/2026 2:44:26 PM EST",
+   "n_precinct_elements": 468,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Mercer": {
+   "host": "clarity",
+   "slug": "Mercer",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Mercer/127554/web.345435/#/summary",
+   "eid": "127554",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "385756"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Mercer/127554/385756/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 32210,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Mercer/127554/385756/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 35980,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Mercer/127554/385756/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 147176,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Mercer/127554/385756/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 12250,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 200,
+     "content_type": "application/zip",
+     "bytes": 80790,
+     "first_bytes": "PK",
+     "ok": true
+    }
+   },
+   "version": "385756",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 General Election",
+   "website_updated_at": "11/5/2026 3:10:49 PM EST",
+   "n_precinct_elements": 266,
+   "has_county_aggregate": true,
+   "protected": true
+  },
+  "Middlesex": {
+   "host": "clarity",
+   "slug": "Middlesex",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Middlesex/127580/web.345435/#/summary",
+   "eid": "127580",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "386057"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Middlesex/127580/386057/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 42647,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Middlesex/127580/386057/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 61913,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Middlesex/127580/386057/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 154892,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Middlesex/127580/386057/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 9085,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 404,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 1001,
+     "first_bytes": "\u001f\u008b",
+     "ok": false,
+     "note": "no detail report generated for this county (expected; ALL.json is the precinct source)"
+    }
+   },
+   "version": "386057",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 - General Election",
+   "website_updated_at": "11/7/2026 5:39:10 PM EST",
+   "n_precinct_elements": 649,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Monmouth": {
+   "host": "clarity",
+   "slug": "Monmouth",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Monmouth/127586/web.345435/#/summary",
+   "eid": "127586",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "386042"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Monmouth/127586/386042/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 41239,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Monmouth/127586/386042/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 135042,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Monmouth/127586/386042/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 132876,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Monmouth/127586/386042/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 38,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 404,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 1001,
+     "first_bytes": "\u001f\u008b",
+     "ok": false,
+     "note": "no detail report generated for this county (expected; ALL.json is the precinct source)"
+    }
+   },
+   "version": "386042",
+   "electiondate": "11/3/2026",
+   "internalname": "2026-11-03 General Election",
+   "website_updated_at": "11/6/2026 8:30:13 PM EST",
+   "n_precinct_elements": 488,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Morris": {
+   "host": "clarity",
+   "slug": "Morris",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Morris/127576/web.345435/#/summary",
+   "eid": "127576",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "385735"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Morris/127576/385735/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 29934,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Morris/127576/385735/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 92784,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Morris/127576/385735/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 94705,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Morris/127576/385735/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 15234,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 404,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 1001,
+     "first_bytes": "\u001f\u008b",
+     "ok": false,
+     "note": "no detail report generated for this county (expected; ALL.json is the precinct source)"
+    }
+   },
+   "version": "385735",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 General",
+   "website_updated_at": "11/5/2026 12:24:44 PM EST",
+   "n_precinct_elements": 400,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Ocean": {
+   "host": "clarity",
+   "slug": "Ocean",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Ocean/127556/web.345435/#/summary",
+   "eid": "127556",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "385980"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Ocean/127556/385980/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 28666,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Ocean/127556/385980/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 81319,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Ocean/127556/385980/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 103876,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Ocean/127556/385980/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 12767,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 200,
+     "content_type": "application/zip",
+     "bytes": 177506,
+     "first_bytes": "PK",
+     "ok": true
+    }
+   },
+   "version": "385980",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 General Election",
+   "website_updated_at": "11/6/2026 3:27:49 PM EST",
+   "n_precinct_elements": 420,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Passaic": {
+   "host": "clarity",
+   "slug": "Passaic",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Passaic/",
+   "eid": "127401",
+   "eid_source": "elections.json 11/3/2026",
+   "probes": {
+    "elections.json": {
+     "url": "https://results.enr.clarityelections.com/NJ/Passaic/elections.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 4490,
+     "first_byte": "[",
+     "ok": true,
+     "discovered_eid": "127401"
+    },
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "385729"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Passaic/127401/385729/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 27479,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Passaic/127401/385729/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 49731,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Passaic/127401/385729/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 78020,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Passaic/127401/385729/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 38,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 404,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 1001,
+     "first_bytes": "\u001f\u008b",
+     "ok": false,
+     "note": "no detail report generated for this county (expected; ALL.json is the precinct source)"
+    }
+   },
+   "version": "385729",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 General Election",
+   "website_updated_at": "11/5/2026 11:35:40 AM EST",
+   "n_precinct_elements": 283,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Somerset": {
+   "host": "clarity",
+   "slug": "Somerset",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Somerset/",
+   "eid": "127569",
+   "eid_source": "elections.json 11/3/2026",
+   "probes": {
+    "elections.json": {
+     "url": "https://results.enr.clarityelections.com/NJ/Somerset/elections.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 6677,
+     "first_byte": "[",
+     "ok": true,
+     "discovered_eid": "127569"
+    },
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "386046"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Somerset/127569/386046/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 30630,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Somerset/127569/386046/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 55023,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Somerset/127569/386046/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 62238,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Somerset/127569/386046/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 38,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 404,
+     "content_type": "text/html; charset=utf-8",
+     "bytes": 1001,
+     "first_bytes": "\u001f\u008b",
+     "ok": false,
+     "note": "no detail report generated for this county (expected; ALL.json is the precinct source)"
+    }
+   },
+   "version": "386046",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 General Election",
+   "website_updated_at": "11/7/2026 10:09:05 AM EST",
+   "n_precinct_elements": 267,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Union": {
+   "host": "clarity",
+   "slug": "Union",
+   "state_page_url": "https://results.enr.clarityelections.com/NJ/Union/127567/web.345435/#/summary",
+   "eid": "127567",
+   "eid_source": "state page",
+   "probes": {
+    "current_ver.txt": {
+     "status": 200,
+     "bytes": 6,
+     "value": "385982"
+    },
+    "json/electionsettings": {
+     "url": "https://results.enr.clarityelections.com/NJ/Union/127567/385982/json/en/electionsettings.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 40289,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/summary": {
+     "url": "https://results.enr.clarityelections.com/NJ/Union/127567/385982/json/en/summary.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 67296,
+     "first_byte": "[",
+     "ok": true
+    },
+    "json/ALL": {
+     "url": "https://results.enr.clarityelections.com/NJ/Union/127567/385982/json/ALL.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 125420,
+     "first_byte": "{",
+     "ok": true
+    },
+    "json/vt": {
+     "url": "https://results.enr.clarityelections.com/NJ/Union/127567/385982/json/vt.json",
+     "status": 200,
+     "content_type": "application/json",
+     "bytes": 9760,
+     "first_byte": "{",
+     "ok": true
+    },
+    "reports/detailxml.zip": {
+     "status": 200,
+     "content_type": "application/zip",
+     "bytes": 224095,
+     "first_bytes": "PK",
+     "ok": true
+    }
+   },
+   "version": "385982",
+   "electiondate": "11/3/2026",
+   "internalname": "2026 General Election",
+   "website_updated_at": "11/6/2026 3:17:03 PM EST",
+   "n_precinct_elements": 438,
+   "has_county_aggregate": true,
+   "protected": false
+  },
+  "Bergen": {
+   "host": "county-site",
+   "usable_by_build": false,
+   "reason": "county site; results widget is an unrendered AngularJS template",
+   "state_page_url": null
+  },
+  "Camden": {
+   "host": "county-site",
+   "usable_by_build": false,
+   "reason": "county site; election-district x candidate results in a PDF 'District Table Report' (PDF is last-resort under SCHEMA)",
+   "state_page_url": null
+  },
+  "Hunterdon": {
+   "host": "county-site",
+   "usable_by_build": false,
+   "reason": "county site; municipality is the finest geography published",
+   "state_page_url": null
+  },
+  "Salem": {
+   "host": "county-site",
+   "usable_by_build": false,
+   "reason": "LiveVoterTurnout HTML; election-district results inline",
+   "state_page_url": null
+  },
+  "Sussex": {
+   "host": "county-site",
+   "usable_by_build": false,
+   "reason": "county site; countywide summary PDFs only",
+   "state_page_url": null
+  },
+  "Warren": {
+   "host": "county-site",
+   "usable_by_build": false,
+   "reason": "county site; returns HTTP 403 to automated fetch",
+   "state_page_url": null
+  }
+ },
+ "failures": [],
+ "nj_gov_templated": {
+  "2026-official-general-results-us-house.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3880,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district1.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3913,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district2.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3894,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district3.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3880,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district4.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3878,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district5.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3882,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district6.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3881,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district7.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3912,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district8.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3893,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district9.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3891,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district10.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3881,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district11.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3894,
+   "is_pdf": false
+  },
+  "2026-official-general-results-us-house-district12.pdf": {
+   "status": 404,
+   "content_type": "text/html",
+   "bytes": 3895,
+   "is_pdf": false
+  }
+ },
+ "notes": [
+  "Cape May: electiondate is '10/29/2026', not '11/3/2026', but internalname is '2026 General Election' -- accepted as the 2026 general on that corroboration. VERIFY if this county ever looks wrong."
+ ],
+ "state_page_directory": {
+  "Atlantic": {
+   "url": "https://results.enr.clarityelections.com/NJ/Atlantic/127487/web.345435/#/summary",
+   "slug": "Atlantic",
+   "eid": "127487",
+   "host": "clarity"
+  },
+  "Burlington": {
+   "url": "https://results.enr.clarityelections.com/NJ/Burlington/127582/web.345435/#/summary",
+   "slug": "Burlington",
+   "eid": "127582",
+   "host": "clarity"
+  },
+  "Cape May": {
+   "url": "https://results.enr.clarityelections.com/NJ/Cape_May/127585/web.345435/#/summary",
+   "slug": "Cape_May",
+   "eid": "127585",
+   "host": "clarity"
+  },
+  "Cumberland": {
+   "url": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/web.345435/#/summary",
+   "slug": "Cumberland",
+   "eid": "127562",
+   "host": "clarity"
+  },
+  "Essex": {
+   "url": "https://results.enr.clarityelections.com/NJ/Essex/127486/web.345435/#/summary",
+   "slug": "Essex",
+   "eid": "127486",
+   "host": "clarity"
+  },
+  "Gloucester": {
+   "url": "https://results.enr.clarityelections.com/NJ/Gloucester/127298/web.345435/#/summary",
+   "slug": "Gloucester",
+   "eid": "127298",
+   "host": "clarity"
+  },
+  "Hudson": {
+   "url": "https://results.enr.clarityelections.com/NJ/Hudson/127495/web.345435/#/summary",
+   "slug": "Hudson",
+   "eid": "127495",
+   "host": "clarity"
+  },
+  "Mercer": {
+   "url": "https://results.enr.clarityelections.com/NJ/Mercer/127554/web.345435/#/summary",
+   "slug": "Mercer",
+   "eid": "127554",
+   "host": "clarity"
+  },
+  "Middlesex": {
+   "url": "https://results.enr.clarityelections.com/NJ/Middlesex/127580/web.345435/#/summary",
+   "slug": "Middlesex",
+   "eid": "127580",
+   "host": "clarity"
+  },
+  "Monmouth": {
+   "url": "https://results.enr.clarityelections.com/NJ/Monmouth/127586/web.345435/#/summary",
+   "slug": "Monmouth",
+   "eid": "127586",
+   "host": "clarity"
+  },
+  "Morris": {
+   "url": "https://results.enr.clarityelections.com/NJ/Morris/127576/web.345435/#/summary",
+   "slug": "Morris",
+   "eid": "127576",
+   "host": "clarity"
+  },
+  "Ocean": {
+   "url": "https://results.enr.clarityelections.com/NJ/Ocean/127556/web.345435/#/summary",
+   "slug": "Ocean",
+   "eid": "127556",
+   "host": "clarity"
+  },
+  "Passaic": {
+   "url": "https://results.enr.clarityelections.com/NJ/Passaic/",
+   "slug": "Passaic",
+   "eid": null,
+   "host": "clarity"
+  },
+  "Somerset": {
+   "url": "https://results.enr.clarityelections.com/NJ/Somerset/",
+   "slug": "Somerset",
+   "eid": null,
+   "host": "clarity"
+  },
+  "Union": {
+   "url": "https://results.enr.clarityelections.com/NJ/Union/127567/web.345435/#/summary",
+   "slug": "Union",
+   "eid": "127567",
+   "host": "clarity"
+  }
+ },
+ "cands_pdf": {
+  "url": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-candidates-us-house-0904.pdf",
+  "status": 200,
+  "bytes": 78319,
+  "ok": true
+ },
+ "counties_usable_by_build": [
+  "Atlantic",
+  "Burlington",
+  "Cape May",
+  "Cumberland",
+  "Essex",
+  "Gloucester",
+  "Hudson",
+  "Middlesex",
+  "Monmouth",
+  "Morris",
+  "Ocean",
+  "Passaic",
+  "Somerset",
+  "Union"
+ ],
+ "counties_not_usable_by_build": [
+  "Bergen",
+  "Camden",
+  "Hunterdon",
+  "Mercer",
+  "Salem",
+  "Sussex",
+  "Warren"
+ ],
+ "mercer_status": "Mercer STILL PROTECTED: every precinct value in ALL.json is the literal string 'protected'. Nothing in electionsettings.json flags it (precinctdatahidden='0'), so the string is the only detector. Excluded by NJ_build.py; county totals must NOT be substituted."
+}

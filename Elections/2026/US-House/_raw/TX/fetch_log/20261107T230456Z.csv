@@ -1,0 +1,4 @@
+county,county_fips,status,ver,sha256,bytes,districts,url,snapshot,detail
+Gregg,48183,UNCHANGED,384600,6da01b7f008c4dfaa5b8912a25aa44678c870fd4178a76b412d09943c3cf588d,396022,1,https://results.enr.clarityelections.com/TX/Gregg/127493/384600/reports/detailxml.zip,,same bytes as 20261107T125700Z-poller
+Harris,48201,UNCHANGED,,,,2 7 8 9 18 22 29 36 38,,,same bytes as the recorded snapshot
+Rusk,48401,UNCHANGED,384354,a11079473e593bdba748fb8c6c4c134e069951c229c3027068470e6b6667e344,286753,1,https://results.enr.clarityelections.com/TX/Rusk/127574/384354/reports/detailxml.zip,,same bytes as 20261107T125700Z-poller

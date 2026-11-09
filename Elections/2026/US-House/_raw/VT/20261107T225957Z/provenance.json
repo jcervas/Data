@@ -1,0 +1,29 @@
+{
+  "state": "VT",
+  "retrieved": "2026-11-07T23:00:16Z",
+  "portal_url": "https://electionresults.vermont.gov/",
+  "bundle": "main-WOJMB3BU.js",
+  "base_url": "https://static.electionresults.vermont.gov",
+  "catalog_url": "https://static.electionresults.vermont.gov/elections/elections.json",
+  "election_guid": "68d61e96-1d28-4210-8c1d-8e90512ae105",
+  "election_name": "2026 GENERAL ELECTION",
+  "official": false,
+  "manifest_url": "https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105.json",
+  "manifest_last_updated": "11/07/2026 05:53 PM",
+  "towns_reporting": "247 OF 247",
+  "report_is_enable": false,
+  "source_url": "https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-f-20261107175312.json",
+  "feed_urls": {
+    "federal": "https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-f-20261107175312.json",
+    "stateWide": "https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-s-20261107175312.json",
+    "senate": "https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-sn-20261107175312.json",
+    "house": "https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-h-20261107175312.json",
+    "county": "https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-cty-20261107175312.json",
+    "town": "https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-t-20261107175312.json",
+    "turnOut": "https://static.electionresults.vermont.gov/elections/68d61e96-1d28-4210-8c1d-8e90512ae105-turnout-20261107175312.json"
+  },
+  "census_url": "https://www2.census.gov/geo/docs/reference/codes2020/national_county2020.txt",
+  "n_towns": 247,
+  "n_units": 283,
+  "total_votes": 311510
+}

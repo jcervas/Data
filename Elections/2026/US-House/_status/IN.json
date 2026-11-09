@@ -1,0 +1,35 @@
+{
+  "state": "IN",
+  "status": "collected",
+  "precinct_level_available": true,
+  "source_name": "Indiana SoS election-night STATEWIDE PRECINCT export (Download Results)",
+  "source_url": "https://enr.indianavoters.in.gov/site/download/AllOfficeResults.csv",
+  "format": "CSV, 35,169,123 bytes, 13 columns, 195,057 rows, every row DataEntryLevelName=Precinct; one row per precinct x office x candidate across 3,992 offices. DataEntryJurisdictionName is the precinct; JurisdictionName is the district number for the US House rows.",
+  "retrieved": "2026-11-07T21:41:44Z",
+  "official": false,
+  "n_precincts": 5123,
+  "n_counties": 92,
+  "n_districts": 9,
+  "n_rows": 14608,
+  "total_votes": 1934393,
+  "validation": "precinct rows sum to SoS published district totals exactly for all 9 CDs, and to all 26 published candidate x district totals exactly; statewide 1,934,393 both sides. Control is the state's own district summary feed https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json (StatewideSummary.Race, WriteTime 2026-11-07T16:02:40.393), which is a separate publication path from the precinct download.",
+  "county_level_share": 0.0,
+  "expected_precinct_date": null,
+  "revisit_after": "2026-11-24",
+  "county_site_fallback": false,
+  "scripts": {
+    "fetch": "IN_fetch.py",
+    "build": "IN_build.py",
+    "rebuild_command": "python3 -I IN_fetch.py   # writes a timestamped snapshot set into _raw/IN/ and prints the exact IN_build.py command for it",
+    "raw_inputs": [
+      "_raw/IN/AllOfficeResults_<stamp>.csv",
+      "_raw/IN/district_totals_1005_<stamp>.json",
+      "_raw/IN/settings_<stamp>.json",
+      "_raw/IN/national_county2020.txt"
+    ],
+    "manifest": "_raw/IN/IN_manifest.csv",
+    "latest_pointer": "_raw/IN/IN_latest.json",
+    "reproduces_current_csv": true
+  },
+  "notes": "REPRODUCIBLE: IN_fetch.py + IN_build.py rebuild this CSV from scratch. A clean re-run of the 2026-11-07T21:41:44Z snapshot reproduces IN_2026_house_precinct.csv byte for byte (md5 cd237071a64e7a16d74bc62a474b6321). IN_build.py reconciles in memory and refuses to write if any district or candidate total disagrees with the published summary -- verified by tampering one vote (exit 1, no file written) and by pointing it at the stale 2020 feed (exit 1). Pass --retrieved to reproduce an archived build exactly; the default is the snapshot's mtime. Filtered on OfficeCategory == 'US Representative' (14,608 of 195,057 rows). The Office strings are 'United States Representative, <Ordinal> District' with the ordinal spelled out (First..Ninth); district was taken from the JurisdictionName column, which carries the bare district number 1-9, and the two were required to agree on every row (0 disagreements). county_fips joined from the Census national_county2020.txt gazetteer on the normalized county name, 92/92 matched, no unmatched rows -- true FIPS, not an alphabetical index (Indiana's 18001-18183 odds happen to coincide with alphabetical order, but the join does not rely on that). ELECTION-NIGHT FILE, NOT CERTIFIED: settings.json reports Certified:F, VersionCode 20261107_160046; the download's Last-Modified was 2026-11-07T20:35:55Z. Counts are still moving -- against the Nov 6 snapshot in ../../IN-2026-precinct-sources/in_2026_district_results_ushouse.csv, CD1 has grown 201,396 -> 223,232 and CD2 183,220 -> 192,747, while CD6/7/8/9 are unchanged. Re-download after the noon Nov 16 clerk filings and the Nov 24 certification and diff. NO MODE SPLITS: the source carries a single TotalVotes per precinct x candidate with early/absentee/election-day already folded in, so no _bymode sidecar was written. NO POOLED COUNTYWIDE ROWS: nothing is reported above precinct, so county_level_share is 0; every vote in the file carries a precinct label. 65 of the 5,123 precincts total 0 US House votes; most are explicit non-voting placeholders (an 'Nv' / '(Nv)' / 'Non-Voting' marker, plus Lake and Porter counties' 'Lake Michigan Nv'), the rest are zero-turnout precincts the state still reports. They are kept as published -- not dropped, not merged. PARTY: the source's PoliticalParty is one of Republican/Democratic/Libertarian/Independent/Other, mapped to REP/DEM/LIB/IND/OTH; party_raw keeps the source string. The five declared write-in candidates carry a real party in the source (Independent, or 'Other' for Prescription Dope Deaths Johnson, Jr) rather than a generic write-in bucket, so they are coded to that party and keep the source's '(W/I)' marker in the candidate name; no row was coded WRITEIN. No UNDER/OVER rows exist -- this export publishes no undervote or overvote counts, so a precinct's ballots-cast cannot be reconciled from it. CANDIDATE NAMES are the source's NameonBallot verbatim, per schema, including its mechanical title-casing: the precinct export prints 'J.d. Ford' and 'Patrick Mcauley' where the state's own district summary feed prints 'J.D. Ford' and 'Patrick McAuley'. Vote totals are identical; only the casing differs. Left verbatim as the provenance string rather than silently corrected. Raw download kept at _raw/IN/AllOfficeResults.csv with its response headers; later pulls are timestamped side by side (AllOfficeResults_<stamp>.csv) and logged with their Content-MD5 and Last-Modified in _raw/IN/IN_manifest.csv, never overwritten, so the Nov 16 and Nov 24 snapshots can be diffed against this one. The 22:15:46Z re-pull was byte-identical to the 21:41:44Z one (same Last-Modified, 2026-11-07T20:35:55Z), although the ENR VersionCode had advanced 20261107_160046 -> 20261107_170046 -- so the VersionCode moves without the download blob changing, and the blob's Last-Modified is the field to diff on. The host 403s urllib's default user agent; both scripts set an explicit browser UA. PDF ROUTE FORMALLY RETIRED: the 92-county clerk-PDF harvest documented in ../../IN-2026-precinct-sources/ is not a planned route and should not be parsed; it is kept only as an independent check on the state's numbers, per the SCHEMA rule preferring the structured statewide file even when it lands later."
+}
