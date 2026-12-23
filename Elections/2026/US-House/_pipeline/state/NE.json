@@ -1,0 +1,46 @@
+{
+  "last_probe": "2026-12-02T04:56:20Z",
+  "last_result": {
+    "probe_id": "cg-page-official-label",
+    "found": true,
+    "blocked": false,
+    "official": true,
+    "fingerprint": "sha256:0ef41403ac9c4128fc07e50d177497d07b96ec3343e9cea68d79c4e838c54991",
+    "version": null,
+    "timestamp": null,
+    "detail": "HTTP 200 text/html; charset=utf-8",
+    "url": "https://electionresults.nebraska.gov/resultsSW.aspx?type=CG&map=DIST"
+  },
+  "probes": [
+    {
+      "at": "2026-11-30T04:40:38Z",
+      "probe_id": "cg-page-official-label",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /(?<![Uu]n)Official Results/ not on page"
+    },
+    {
+      "at": "2026-12-01T04:50:02Z",
+      "probe_id": "cg-page-official-label",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /(?<![Uu]n)Official Results/ not on page"
+    },
+    {
+      "at": "2026-12-02T04:56:20Z",
+      "probe_id": "cg-page-official-label",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:0ef41403ac9c4128fc07e50d177497d07b96ec3343e9cea68d79c4e838c54991",
+      "detail": "HTTP 200 text/html; charset=utf-8"
+    }
+  ],
+  "built_fingerprint": "sha256:0ef41403ac9c4128fc07e50d177497d07b96ec3343e9cea68d79c4e838c54991",
+  "built_at": "2026-12-02T04:56:37Z",
+  "built_level": "certified"
+}

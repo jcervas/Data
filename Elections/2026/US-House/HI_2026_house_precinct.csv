@@ -1,0 +1,1211 @@
+state,state_fips,county,county_fips,precinct,precinct_id,district,office,candidate,party,party_raw,votes,source_url,retrieved
+HI,15,Hawaii,15001,01-01,01-01,2,US House,"AWA, Brenton",REP,R,819,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-01,01-01,2,US House,"TOKUDA, Jill N.",DEM,D,2228,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-01,01-01,2,US House,Undervotes,UNDER,NA,89,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-01,01-01,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-02,01-02,2,US House,"AWA, Brenton",REP,R,527,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-02,01-02,2,US House,"TOKUDA, Jill N.",DEM,D,1534,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-02,01-02,2,US House,Undervotes,UNDER,NA,54,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-02,01-02,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-03,01-03,2,US House,"AWA, Brenton",REP,R,782,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-03,01-03,2,US House,"TOKUDA, Jill N.",DEM,D,2306,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-03,01-03,2,US House,Undervotes,UNDER,NA,56,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-03,01-03,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-04,01-04,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-04,01-04,2,US House,"TOKUDA, Jill N.",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-04,01-04,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,01-04,01-04,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-01,02-01,2,US House,"AWA, Brenton",REP,R,1066,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-01,02-01,2,US House,"TOKUDA, Jill N.",DEM,D,3637,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-01,02-01,2,US House,Undervotes,UNDER,NA,171,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-01,02-01,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-02,02-02,2,US House,"AWA, Brenton",REP,R,33,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-02,02-02,2,US House,"TOKUDA, Jill N.",DEM,D,97,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-02,02-02,2,US House,Undervotes,UNDER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-02,02-02,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-03,02-03,2,US House,"AWA, Brenton",REP,R,947,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-03,02-03,2,US House,"TOKUDA, Jill N.",DEM,D,2840,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-03,02-03,2,US House,Undervotes,UNDER,NA,135,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-03,02-03,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-04,02-04,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-04,02-04,2,US House,"TOKUDA, Jill N.",DEM,D,5,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-04,02-04,2,US House,Undervotes,UNDER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,02-04,02-04,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-01,03-01,2,US House,"AWA, Brenton",REP,R,30,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-01,03-01,2,US House,"TOKUDA, Jill N.",DEM,D,88,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-01,03-01,2,US House,Undervotes,UNDER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-01,03-01,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-02,03-02,2,US House,"AWA, Brenton",REP,R,767,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-02,03-02,2,US House,"TOKUDA, Jill N.",DEM,D,1742,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-02,03-02,2,US House,Undervotes,UNDER,NA,80,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-02,03-02,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-03,03-03,2,US House,"AWA, Brenton",REP,R,62,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-03,03-03,2,US House,"TOKUDA, Jill N.",DEM,D,167,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-03,03-03,2,US House,Undervotes,UNDER,NA,10,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-03,03-03,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-04,03-04,2,US House,"AWA, Brenton",REP,R,46,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-04,03-04,2,US House,"TOKUDA, Jill N.",DEM,D,49,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-04,03-04,2,US House,Undervotes,UNDER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-04,03-04,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-05,03-05,2,US House,"AWA, Brenton",REP,R,1184,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-05,03-05,2,US House,"TOKUDA, Jill N.",DEM,D,2622,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-05,03-05,2,US House,Undervotes,UNDER,NA,154,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,03-05,03-05,2,US House,Overvotes,OVER,NA,9,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-01,04-01,2,US House,"AWA, Brenton",REP,R,189,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-01,04-01,2,US House,"TOKUDA, Jill N.",DEM,D,276,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-01,04-01,2,US House,Undervotes,UNDER,NA,18,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-01,04-01,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-02,04-02,2,US House,"AWA, Brenton",REP,R,1463,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-02,04-02,2,US House,"TOKUDA, Jill N.",DEM,D,3283,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-02,04-02,2,US House,Undervotes,UNDER,NA,194,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-02,04-02,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-03,04-03,2,US House,"AWA, Brenton",REP,R,449,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-03,04-03,2,US House,"TOKUDA, Jill N.",DEM,D,1551,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-03,04-03,2,US House,Undervotes,UNDER,NA,99,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-03,04-03,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-04,04-04,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-04,04-04,2,US House,"TOKUDA, Jill N.",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-04,04-04,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,04-04,04-04,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-01,05-01,2,US House,"AWA, Brenton",REP,R,1498,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-01,05-01,2,US House,"TOKUDA, Jill N.",DEM,D,3376,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-01,05-01,2,US House,Undervotes,UNDER,NA,206,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-01,05-01,2,US House,Overvotes,OVER,NA,10,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-02,05-02,2,US House,"AWA, Brenton",REP,R,8,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-02,05-02,2,US House,"TOKUDA, Jill N.",DEM,D,34,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-02,05-02,2,US House,Undervotes,UNDER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-02,05-02,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-03,05-03,2,US House,"AWA, Brenton",REP,R,716,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-03,05-03,2,US House,"TOKUDA, Jill N.",DEM,D,1553,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-03,05-03,2,US House,Undervotes,UNDER,NA,93,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-03,05-03,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-04,05-04,2,US House,"AWA, Brenton",REP,R,2,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-04,05-04,2,US House,"TOKUDA, Jill N.",DEM,D,5,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-04,05-04,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-04,05-04,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-05,05-05,2,US House,"AWA, Brenton",REP,R,111,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-05,05-05,2,US House,"TOKUDA, Jill N.",DEM,D,350,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-05,05-05,2,US House,Undervotes,UNDER,NA,13,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-05,05-05,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-06,05-06,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-06,05-06,2,US House,"TOKUDA, Jill N.",DEM,D,1,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-06,05-06,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-06,05-06,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-07,05-07,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-07,05-07,2,US House,"TOKUDA, Jill N.",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-07,05-07,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-07,05-07,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-08,05-08,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-08,05-08,2,US House,"TOKUDA, Jill N.",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-08,05-08,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-08,05-08,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-09,05-09,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-09,05-09,2,US House,"TOKUDA, Jill N.",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-09,05-09,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-09,05-09,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-10,05-10,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-10,05-10,2,US House,"TOKUDA, Jill N.",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-10,05-10,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,05-10,05-10,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-01,06-01,2,US House,"AWA, Brenton",REP,R,431,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-01,06-01,2,US House,"TOKUDA, Jill N.",DEM,D,1155,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-01,06-01,2,US House,Undervotes,UNDER,NA,46,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-01,06-01,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-02,06-02,2,US House,"AWA, Brenton",REP,R,563,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-02,06-02,2,US House,"TOKUDA, Jill N.",DEM,D,1324,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-02,06-02,2,US House,Undervotes,UNDER,NA,45,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-02,06-02,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-03,06-03,2,US House,"AWA, Brenton",REP,R,1439,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-03,06-03,2,US House,"TOKUDA, Jill N.",DEM,D,2772,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-03,06-03,2,US House,Undervotes,UNDER,NA,82,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-03,06-03,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-04,06-04,2,US House,"AWA, Brenton",REP,R,135,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-04,06-04,2,US House,"TOKUDA, Jill N.",DEM,D,206,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-04,06-04,2,US House,Undervotes,UNDER,NA,7,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,06-04,06-04,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-01,07-01,2,US House,"AWA, Brenton",REP,R,68,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-01,07-01,2,US House,"TOKUDA, Jill N.",DEM,D,183,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-01,07-01,2,US House,Undervotes,UNDER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-01,07-01,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-02,07-02,2,US House,"AWA, Brenton",REP,R,591,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-02,07-02,2,US House,"TOKUDA, Jill N.",DEM,D,958,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-02,07-02,2,US House,Undervotes,UNDER,NA,35,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-02,07-02,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-03,07-03,2,US House,"AWA, Brenton",REP,R,94,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-03,07-03,2,US House,"TOKUDA, Jill N.",DEM,D,174,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-03,07-03,2,US House,Undervotes,UNDER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-03,07-03,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-04,07-04,2,US House,"AWA, Brenton",REP,R,1389,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-04,07-04,2,US House,"TOKUDA, Jill N.",DEM,D,2505,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-04,07-04,2,US House,Undervotes,UNDER,NA,99,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-04,07-04,2,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-05,07-05,2,US House,"AWA, Brenton",REP,R,140,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-05,07-05,2,US House,"TOKUDA, Jill N.",DEM,D,293,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-05,07-05,2,US House,Undervotes,UNDER,NA,8,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-05,07-05,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-06,07-06,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-06,07-06,2,US House,"TOKUDA, Jill N.",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-06,07-06,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-06,07-06,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-07,07-07,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-07,07-07,2,US House,"TOKUDA, Jill N.",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-07,07-07,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,07-07,07-07,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-01,08-01,2,US House,"AWA, Brenton",REP,R,584,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-01,08-01,2,US House,"TOKUDA, Jill N.",DEM,D,1563,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-01,08-01,2,US House,Undervotes,UNDER,NA,84,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-01,08-01,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-02,08-02,2,US House,"AWA, Brenton",REP,R,1126,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-02,08-02,2,US House,"TOKUDA, Jill N.",DEM,D,2543,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-02,08-02,2,US House,Undervotes,UNDER,NA,124,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-02,08-02,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-03,08-03,2,US House,"AWA, Brenton",REP,R,256,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-03,08-03,2,US House,"TOKUDA, Jill N.",DEM,D,480,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-03,08-03,2,US House,Undervotes,UNDER,NA,23,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-03,08-03,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-04,08-04,2,US House,"AWA, Brenton",REP,R,388,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-04,08-04,2,US House,"TOKUDA, Jill N.",DEM,D,724,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-04,08-04,2,US House,Undervotes,UNDER,NA,31,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Hawaii,15001,08-04,08-04,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-01,09-01,2,US House,"AWA, Brenton",REP,R,355,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-01,09-01,2,US House,"TOKUDA, Jill N.",DEM,D,1018,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-01,09-01,2,US House,Undervotes,UNDER,NA,128,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-01,09-01,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-02,09-02,2,US House,"AWA, Brenton",REP,R,476,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-02,09-02,2,US House,"TOKUDA, Jill N.",DEM,D,1209,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-02,09-02,2,US House,Undervotes,UNDER,NA,120,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-02,09-02,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-03,09-03,2,US House,"AWA, Brenton",REP,R,299,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-03,09-03,2,US House,"TOKUDA, Jill N.",DEM,D,839,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-03,09-03,2,US House,Undervotes,UNDER,NA,78,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-03,09-03,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-04,09-04,2,US House,"AWA, Brenton",REP,R,340,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-04,09-04,2,US House,"TOKUDA, Jill N.",DEM,D,820,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-04,09-04,2,US House,Undervotes,UNDER,NA,84,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-04,09-04,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-05,09-05,2,US House,"AWA, Brenton",REP,R,238,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-05,09-05,2,US House,"TOKUDA, Jill N.",DEM,D,395,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-05,09-05,2,US House,Undervotes,UNDER,NA,42,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,09-05,09-05,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-01,10-01,2,US House,"AWA, Brenton",REP,R,278,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-01,10-01,2,US House,"TOKUDA, Jill N.",DEM,D,400,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-01,10-01,2,US House,Undervotes,UNDER,NA,40,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-01,10-01,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-02,10-02,2,US House,"AWA, Brenton",REP,R,184,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-02,10-02,2,US House,"TOKUDA, Jill N.",DEM,D,456,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-02,10-02,2,US House,Undervotes,UNDER,NA,54,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-02,10-02,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-03,10-03,2,US House,"AWA, Brenton",REP,R,904,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-03,10-03,2,US House,"TOKUDA, Jill N.",DEM,D,2256,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-03,10-03,2,US House,Undervotes,UNDER,NA,266,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-03,10-03,2,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-04,10-04,2,US House,"AWA, Brenton",REP,R,327,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-04,10-04,2,US House,"TOKUDA, Jill N.",DEM,D,714,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-04,10-04,2,US House,Undervotes,UNDER,NA,84,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-04,10-04,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-05,10-05,2,US House,"AWA, Brenton",REP,R,529,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-05,10-05,2,US House,"TOKUDA, Jill N.",DEM,D,1080,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-05,10-05,2,US House,Undervotes,UNDER,NA,146,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-05,10-05,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-06,10-06,2,US House,"AWA, Brenton",REP,R,186,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-06,10-06,2,US House,"TOKUDA, Jill N.",DEM,D,455,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-06,10-06,2,US House,Undervotes,UNDER,NA,53,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-06,10-06,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-07,10-07,2,US House,"AWA, Brenton",REP,R,341,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-07,10-07,2,US House,"TOKUDA, Jill N.",DEM,D,764,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-07,10-07,2,US House,Undervotes,UNDER,NA,101,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,10-07,10-07,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-01,11-01,2,US House,"AWA, Brenton",REP,R,670,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-01,11-01,2,US House,"TOKUDA, Jill N.",DEM,D,1537,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-01,11-01,2,US House,Undervotes,UNDER,NA,225,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-01,11-01,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-02,11-02,2,US House,"AWA, Brenton",REP,R,529,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-02,11-02,2,US House,"TOKUDA, Jill N.",DEM,D,1177,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-02,11-02,2,US House,Undervotes,UNDER,NA,157,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-02,11-02,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-03,11-03,2,US House,"AWA, Brenton",REP,R,848,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-03,11-03,2,US House,"TOKUDA, Jill N.",DEM,D,1811,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-03,11-03,2,US House,Undervotes,UNDER,NA,222,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-03,11-03,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-04,11-04,2,US House,"AWA, Brenton",REP,R,329,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-04,11-04,2,US House,"TOKUDA, Jill N.",DEM,D,991,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-04,11-04,2,US House,Undervotes,UNDER,NA,95,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,11-04,11-04,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-01,12-01,2,US House,"AWA, Brenton",REP,R,584,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-01,12-01,2,US House,"TOKUDA, Jill N.",DEM,D,1243,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-01,12-01,2,US House,Undervotes,UNDER,NA,181,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-01,12-01,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-02,12-02,2,US House,"AWA, Brenton",REP,R,393,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-02,12-02,2,US House,"TOKUDA, Jill N.",DEM,D,977,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-02,12-02,2,US House,Undervotes,UNDER,NA,119,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-02,12-02,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-03,12-03,2,US House,"AWA, Brenton",REP,R,823,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-03,12-03,2,US House,"TOKUDA, Jill N.",DEM,D,1964,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-03,12-03,2,US House,Undervotes,UNDER,NA,261,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-03,12-03,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-04,12-04,2,US House,"AWA, Brenton",REP,R,1047,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-04,12-04,2,US House,"TOKUDA, Jill N.",DEM,D,2492,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-04,12-04,2,US House,Undervotes,UNDER,NA,360,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-04,12-04,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-05,12-05,2,US House,"AWA, Brenton",REP,R,26,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-05,12-05,2,US House,"TOKUDA, Jill N.",DEM,D,53,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-05,12-05,2,US House,Undervotes,UNDER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,12-05,12-05,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-01,13-01,2,US House,"AWA, Brenton",REP,R,271,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-01,13-01,2,US House,"TOKUDA, Jill N.",DEM,D,696,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-01,13-01,2,US House,Undervotes,UNDER,NA,90,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-01,13-01,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-02,13-02,2,US House,"AWA, Brenton",REP,R,932,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-02,13-02,2,US House,"TOKUDA, Jill N.",DEM,D,2462,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-02,13-02,2,US House,Undervotes,UNDER,NA,340,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-02,13-02,2,US House,Overvotes,OVER,NA,9,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-03,13-03,2,US House,"AWA, Brenton",REP,R,190,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-03,13-03,2,US House,"TOKUDA, Jill N.",DEM,D,401,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-03,13-03,2,US House,Undervotes,UNDER,NA,62,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-03,13-03,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-04,13-04,2,US House,"AWA, Brenton",REP,R,194,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-04,13-04,2,US House,"TOKUDA, Jill N.",DEM,D,458,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-04,13-04,2,US House,Undervotes,UNDER,NA,54,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-04,13-04,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-05,13-05,2,US House,"AWA, Brenton",REP,R,81,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-05,13-05,2,US House,"TOKUDA, Jill N.",DEM,D,175,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-05,13-05,2,US House,Undervotes,UNDER,NA,25,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-05,13-05,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-06,13-06,2,US House,"AWA, Brenton",REP,R,324,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-06,13-06,2,US House,"TOKUDA, Jill N.",DEM,D,539,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-06,13-06,2,US House,Undervotes,UNDER,NA,88,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-06,13-06,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-07,13-07,2,US House,"AWA, Brenton",REP,R,71,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-07,13-07,2,US House,"TOKUDA, Jill N.",DEM,D,107,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-07,13-07,2,US House,Undervotes,UNDER,NA,13,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-07,13-07,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-08,13-08,2,US House,"AWA, Brenton",REP,R,173,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-08,13-08,2,US House,"TOKUDA, Jill N.",DEM,D,294,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-08,13-08,2,US House,Undervotes,UNDER,NA,42,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-08,13-08,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-09,13-09,2,US House,"AWA, Brenton",REP,R,3,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-09,13-09,2,US House,"TOKUDA, Jill N.",DEM,D,6,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-09,13-09,2,US House,Undervotes,UNDER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,13-09,13-09,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-01,14-01,2,US House,"AWA, Brenton",REP,R,304,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-01,14-01,2,US House,"TOKUDA, Jill N.",DEM,D,671,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-01,14-01,2,US House,Undervotes,UNDER,NA,91,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-01,14-01,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-02,14-02,2,US House,"AWA, Brenton",REP,R,283,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-02,14-02,2,US House,"TOKUDA, Jill N.",DEM,D,494,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-02,14-02,2,US House,Undervotes,UNDER,NA,68,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-02,14-02,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-03,14-03,2,US House,"AWA, Brenton",REP,R,299,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-03,14-03,2,US House,"TOKUDA, Jill N.",DEM,D,463,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-03,14-03,2,US House,Undervotes,UNDER,NA,48,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-03,14-03,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-04,14-04,2,US House,"AWA, Brenton",REP,R,1050,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-04,14-04,2,US House,"TOKUDA, Jill N.",DEM,D,1799,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-04,14-04,2,US House,Undervotes,UNDER,NA,350,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-04,14-04,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-05,14-05,2,US House,"AWA, Brenton",REP,R,533,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-05,14-05,2,US House,"TOKUDA, Jill N.",DEM,D,773,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-05,14-05,2,US House,Undervotes,UNDER,NA,100,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Maui,15009,14-05,14-05,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-01,15-01,2,US House,"AWA, Brenton",REP,R,368,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-01,15-01,2,US House,"TOKUDA, Jill N.",DEM,D,915,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-01,15-01,2,US House,Undervotes,UNDER,NA,124,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-01,15-01,2,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-02,15-02,2,US House,"AWA, Brenton",REP,R,387,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-02,15-02,2,US House,"TOKUDA, Jill N.",DEM,D,913,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-02,15-02,2,US House,Undervotes,UNDER,NA,109,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-02,15-02,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-03,15-03,2,US House,"AWA, Brenton",REP,R,276,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-03,15-03,2,US House,"TOKUDA, Jill N.",DEM,D,501,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-03,15-03,2,US House,Undervotes,UNDER,NA,59,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-03,15-03,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-04,15-04,2,US House,"AWA, Brenton",REP,R,990,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-04,15-04,2,US House,"TOKUDA, Jill N.",DEM,D,1876,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-04,15-04,2,US House,Undervotes,UNDER,NA,242,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-04,15-04,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-05,15-05,2,US House,"AWA, Brenton",REP,R,338,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-05,15-05,2,US House,"TOKUDA, Jill N.",DEM,D,663,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-05,15-05,2,US House,Undervotes,UNDER,NA,76,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,15-05,15-05,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-01,16-01,2,US House,"AWA, Brenton",REP,R,853,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-01,16-01,2,US House,"TOKUDA, Jill N.",DEM,D,1657,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-01,16-01,2,US House,Undervotes,UNDER,NA,189,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-01,16-01,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-02,16-02,2,US House,"AWA, Brenton",REP,R,341,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-02,16-02,2,US House,"TOKUDA, Jill N.",DEM,D,739,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-02,16-02,2,US House,Undervotes,UNDER,NA,76,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-02,16-02,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-03,16-03,2,US House,"AWA, Brenton",REP,R,528,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-03,16-03,2,US House,"TOKUDA, Jill N.",DEM,D,1215,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-03,16-03,2,US House,Undervotes,UNDER,NA,194,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-03,16-03,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-04,16-04,2,US House,"AWA, Brenton",REP,R,694,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-04,16-04,2,US House,"TOKUDA, Jill N.",DEM,D,1487,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-04,16-04,2,US House,Undervotes,UNDER,NA,247,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-04,16-04,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-05,16-05,2,US House,"AWA, Brenton",REP,R,77,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-05,16-05,2,US House,"TOKUDA, Jill N.",DEM,D,166,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-05,16-05,2,US House,Undervotes,UNDER,NA,23,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,16-05,16-05,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-01,17-01,2,US House,"AWA, Brenton",REP,R,639,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-01,17-01,2,US House,"TOKUDA, Jill N.",DEM,D,1221,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-01,17-01,2,US House,Undervotes,UNDER,NA,175,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-01,17-01,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-02,17-02,2,US House,"AWA, Brenton",REP,R,871,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-02,17-02,2,US House,"TOKUDA, Jill N.",DEM,D,1633,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-02,17-02,2,US House,Undervotes,UNDER,NA,254,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-02,17-02,2,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-03,17-03,2,US House,"AWA, Brenton",REP,R,488,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-03,17-03,2,US House,"TOKUDA, Jill N.",DEM,D,1170,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-03,17-03,2,US House,Undervotes,UNDER,NA,174,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-03,17-03,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-04,17-04,2,US House,"AWA, Brenton",REP,R,186,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-04,17-04,2,US House,"TOKUDA, Jill N.",DEM,D,449,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-04,17-04,2,US House,Undervotes,UNDER,NA,76,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-04,17-04,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-05,17-05,2,US House,"AWA, Brenton",REP,R,303,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-05,17-05,2,US House,"TOKUDA, Jill N.",DEM,D,617,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-05,17-05,2,US House,Undervotes,UNDER,NA,103,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-05,17-05,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-06,17-06,2,US House,"AWA, Brenton",REP,R,14,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-06,17-06,2,US House,"TOKUDA, Jill N.",DEM,D,7,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-06,17-06,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Kauai,15007,17-06,17-06,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-01,18-01,1,US House,"BERNING, Nathan M.",NPA,N,17,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-01,18-01,1,US House,"CASE, Ed",DEM,D,1854,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-01,18-01,1,US House,"CONLEY, Jordan S.",GRN,G,86,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-01,18-01,1,US House,"LAM, Adriel C.",REP,R,456,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-01,18-01,1,US House,Undervotes,UNDER,NA,148,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-01,18-01,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-02,18-02,1,US House,"BERNING, Nathan M.",NPA,N,15,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-02,18-02,1,US House,"CASE, Ed",DEM,D,1082,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-02,18-02,1,US House,"CONLEY, Jordan S.",GRN,G,70,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-02,18-02,1,US House,"LAM, Adriel C.",REP,R,339,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-02,18-02,1,US House,Undervotes,UNDER,NA,100,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-02,18-02,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-03,18-03,1,US House,"BERNING, Nathan M.",NPA,N,26,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-03,18-03,1,US House,"CASE, Ed",DEM,D,1777,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-03,18-03,1,US House,"CONLEY, Jordan S.",GRN,G,71,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-03,18-03,1,US House,"LAM, Adriel C.",REP,R,546,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-03,18-03,1,US House,Undervotes,UNDER,NA,149,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-03,18-03,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-04,18-04,1,US House,"BERNING, Nathan M.",NPA,N,23,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-04,18-04,1,US House,"CASE, Ed",DEM,D,1520,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-04,18-04,1,US House,"CONLEY, Jordan S.",GRN,G,74,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-04,18-04,1,US House,"LAM, Adriel C.",REP,R,470,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-04,18-04,1,US House,Undervotes,UNDER,NA,113,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-04,18-04,1,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-05,18-05,1,US House,"BERNING, Nathan M.",NPA,N,27,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-05,18-05,1,US House,"CASE, Ed",DEM,D,1756,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-05,18-05,1,US House,"CONLEY, Jordan S.",GRN,G,105,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-05,18-05,1,US House,"LAM, Adriel C.",REP,R,491,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-05,18-05,1,US House,Undervotes,UNDER,NA,166,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,18-05,18-05,1,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-01,19-01,1,US House,"BERNING, Nathan M.",NPA,N,31,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-01,19-01,1,US House,"CASE, Ed",DEM,D,1894,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-01,19-01,1,US House,"CONLEY, Jordan S.",GRN,G,85,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-01,19-01,1,US House,"LAM, Adriel C.",REP,R,581,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-01,19-01,1,US House,Undervotes,UNDER,NA,170,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-01,19-01,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-02,19-02,1,US House,"BERNING, Nathan M.",NPA,N,41,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-02,19-02,1,US House,"CASE, Ed",DEM,D,2519,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-02,19-02,1,US House,"CONLEY, Jordan S.",GRN,G,157,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-02,19-02,1,US House,"LAM, Adriel C.",REP,R,756,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-02,19-02,1,US House,Undervotes,UNDER,NA,268,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-02,19-02,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-03,19-03,1,US House,"BERNING, Nathan M.",NPA,N,32,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-03,19-03,1,US House,"CASE, Ed",DEM,D,3419,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-03,19-03,1,US House,"CONLEY, Jordan S.",GRN,G,147,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-03,19-03,1,US House,"LAM, Adriel C.",REP,R,733,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-03,19-03,1,US House,Undervotes,UNDER,NA,294,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-03,19-03,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-04,19-04,1,US House,"BERNING, Nathan M.",NPA,N,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-04,19-04,1,US House,"CASE, Ed",DEM,D,107,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-04,19-04,1,US House,"CONLEY, Jordan S.",GRN,G,2,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-04,19-04,1,US House,"LAM, Adriel C.",REP,R,24,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-04,19-04,1,US House,Undervotes,UNDER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,19-04,19-04,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-01,20-01,1,US House,"BERNING, Nathan M.",NPA,N,15,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-01,20-01,1,US House,"CASE, Ed",DEM,D,1268,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-01,20-01,1,US House,"CONLEY, Jordan S.",GRN,G,63,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-01,20-01,1,US House,"LAM, Adriel C.",REP,R,306,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-01,20-01,1,US House,Undervotes,UNDER,NA,138,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-01,20-01,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-02,20-02,1,US House,"BERNING, Nathan M.",NPA,N,29,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-02,20-02,1,US House,"CASE, Ed",DEM,D,1465,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-02,20-02,1,US House,"CONLEY, Jordan S.",GRN,G,78,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-02,20-02,1,US House,"LAM, Adriel C.",REP,R,341,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-02,20-02,1,US House,Undervotes,UNDER,NA,151,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-02,20-02,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-03,20-03,1,US House,"BERNING, Nathan M.",NPA,N,25,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-03,20-03,1,US House,"CASE, Ed",DEM,D,1221,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-03,20-03,1,US House,"CONLEY, Jordan S.",GRN,G,102,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-03,20-03,1,US House,"LAM, Adriel C.",REP,R,302,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-03,20-03,1,US House,Undervotes,UNDER,NA,91,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-03,20-03,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-04,20-04,1,US House,"BERNING, Nathan M.",NPA,N,21,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-04,20-04,1,US House,"CASE, Ed",DEM,D,1075,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-04,20-04,1,US House,"CONLEY, Jordan S.",GRN,G,76,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-04,20-04,1,US House,"LAM, Adriel C.",REP,R,296,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-04,20-04,1,US House,Undervotes,UNDER,NA,133,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-04,20-04,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-05,20-05,1,US House,"BERNING, Nathan M.",NPA,N,31,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-05,20-05,1,US House,"CASE, Ed",DEM,D,1289,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-05,20-05,1,US House,"CONLEY, Jordan S.",GRN,G,90,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-05,20-05,1,US House,"LAM, Adriel C.",REP,R,275,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-05,20-05,1,US House,Undervotes,UNDER,NA,104,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,20-05,20-05,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-01,21-01,1,US House,"BERNING, Nathan M.",NPA,N,28,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-01,21-01,1,US House,"CASE, Ed",DEM,D,2434,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-01,21-01,1,US House,"CONLEY, Jordan S.",GRN,G,186,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-01,21-01,1,US House,"LAM, Adriel C.",REP,R,507,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-01,21-01,1,US House,Undervotes,UNDER,NA,189,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-01,21-01,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-02,21-02,1,US House,"BERNING, Nathan M.",NPA,N,29,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-02,21-02,1,US House,"CASE, Ed",DEM,D,1367,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-02,21-02,1,US House,"CONLEY, Jordan S.",GRN,G,137,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-02,21-02,1,US House,"LAM, Adriel C.",REP,R,299,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-02,21-02,1,US House,Undervotes,UNDER,NA,126,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-02,21-02,1,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-03,21-03,1,US House,"BERNING, Nathan M.",NPA,N,23,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-03,21-03,1,US House,"CASE, Ed",DEM,D,1342,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-03,21-03,1,US House,"CONLEY, Jordan S.",GRN,G,63,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-03,21-03,1,US House,"LAM, Adriel C.",REP,R,271,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-03,21-03,1,US House,Undervotes,UNDER,NA,92,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-03,21-03,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-04,21-04,1,US House,"BERNING, Nathan M.",NPA,N,24,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-04,21-04,1,US House,"CASE, Ed",DEM,D,1155,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-04,21-04,1,US House,"CONLEY, Jordan S.",GRN,G,78,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-04,21-04,1,US House,"LAM, Adriel C.",REP,R,225,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-04,21-04,1,US House,Undervotes,UNDER,NA,109,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,21-04,21-04,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-01,22-01,1,US House,"BERNING, Nathan M.",NPA,N,1,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-01,22-01,1,US House,"CASE, Ed",DEM,D,46,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-01,22-01,1,US House,"CONLEY, Jordan S.",GRN,G,2,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-01,22-01,1,US House,"LAM, Adriel C.",REP,R,8,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-01,22-01,1,US House,Undervotes,UNDER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-01,22-01,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-02,22-02,1,US House,"BERNING, Nathan M.",NPA,N,6,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-02,22-02,1,US House,"CASE, Ed",DEM,D,313,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-02,22-02,1,US House,"CONLEY, Jordan S.",GRN,G,45,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-02,22-02,1,US House,"LAM, Adriel C.",REP,R,73,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-02,22-02,1,US House,Undervotes,UNDER,NA,34,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-02,22-02,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-03,22-03,1,US House,"BERNING, Nathan M.",NPA,N,13,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-03,22-03,1,US House,"CASE, Ed",DEM,D,789,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-03,22-03,1,US House,"CONLEY, Jordan S.",GRN,G,64,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-03,22-03,1,US House,"LAM, Adriel C.",REP,R,106,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-03,22-03,1,US House,Undervotes,UNDER,NA,57,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-03,22-03,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-04,22-04,1,US House,"BERNING, Nathan M.",NPA,N,51,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-04,22-04,1,US House,"CASE, Ed",DEM,D,3023,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-04,22-04,1,US House,"CONLEY, Jordan S.",GRN,G,181,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-04,22-04,1,US House,"LAM, Adriel C.",REP,R,451,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-04,22-04,1,US House,Undervotes,UNDER,NA,263,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-04,22-04,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-05,22-05,1,US House,"BERNING, Nathan M.",NPA,N,40,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-05,22-05,1,US House,"CASE, Ed",DEM,D,2361,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-05,22-05,1,US House,"CONLEY, Jordan S.",GRN,G,189,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-05,22-05,1,US House,"LAM, Adriel C.",REP,R,500,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-05,22-05,1,US House,Undervotes,UNDER,NA,194,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,22-05,22-05,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-01,23-01,1,US House,"BERNING, Nathan M.",NPA,N,6,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-01,23-01,1,US House,"CASE, Ed",DEM,D,213,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-01,23-01,1,US House,"CONLEY, Jordan S.",GRN,G,12,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-01,23-01,1,US House,"LAM, Adriel C.",REP,R,54,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-01,23-01,1,US House,Undervotes,UNDER,NA,12,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-01,23-01,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-02,23-02,1,US House,"BERNING, Nathan M.",NPA,N,36,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-02,23-02,1,US House,"CASE, Ed",DEM,D,1758,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-02,23-02,1,US House,"CONLEY, Jordan S.",GRN,G,145,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-02,23-02,1,US House,"LAM, Adriel C.",REP,R,395,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-02,23-02,1,US House,Undervotes,UNDER,NA,137,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-02,23-02,1,US House,Overvotes,OVER,NA,7,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-03,23-03,1,US House,"BERNING, Nathan M.",NPA,N,11,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-03,23-03,1,US House,"CASE, Ed",DEM,D,616,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-03,23-03,1,US House,"CONLEY, Jordan S.",GRN,G,51,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-03,23-03,1,US House,"LAM, Adriel C.",REP,R,181,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-03,23-03,1,US House,Undervotes,UNDER,NA,50,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-03,23-03,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-04,23-04,1,US House,"BERNING, Nathan M.",NPA,N,30,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-04,23-04,1,US House,"CASE, Ed",DEM,D,1139,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-04,23-04,1,US House,"CONLEY, Jordan S.",GRN,G,89,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-04,23-04,1,US House,"LAM, Adriel C.",REP,R,341,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-04,23-04,1,US House,Undervotes,UNDER,NA,67,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-04,23-04,1,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-05,23-05,1,US House,"BERNING, Nathan M.",NPA,N,6,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-05,23-05,1,US House,"CASE, Ed",DEM,D,521,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-05,23-05,1,US House,"CONLEY, Jordan S.",GRN,G,26,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-05,23-05,1,US House,"LAM, Adriel C.",REP,R,128,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-05,23-05,1,US House,Undervotes,UNDER,NA,43,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,23-05,23-05,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-01,24-01,1,US House,"BERNING, Nathan M.",NPA,N,37,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-01,24-01,1,US House,"CASE, Ed",DEM,D,1636,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-01,24-01,1,US House,"CONLEY, Jordan S.",GRN,G,144,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-01,24-01,1,US House,"LAM, Adriel C.",REP,R,556,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-01,24-01,1,US House,Undervotes,UNDER,NA,96,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-01,24-01,1,US House,Overvotes,OVER,NA,7,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-02,24-02,1,US House,"BERNING, Nathan M.",NPA,N,35,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-02,24-02,1,US House,"CASE, Ed",DEM,D,1383,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-02,24-02,1,US House,"CONLEY, Jordan S.",GRN,G,102,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-02,24-02,1,US House,"LAM, Adriel C.",REP,R,523,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-02,24-02,1,US House,Undervotes,UNDER,NA,94,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-02,24-02,1,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-03,24-03,1,US House,"BERNING, Nathan M.",NPA,N,7,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-03,24-03,1,US House,"CASE, Ed",DEM,D,462,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-03,24-03,1,US House,"CONLEY, Jordan S.",GRN,G,33,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-03,24-03,1,US House,"LAM, Adriel C.",REP,R,161,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-03,24-03,1,US House,Undervotes,UNDER,NA,31,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-03,24-03,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-04,24-04,1,US House,"BERNING, Nathan M.",NPA,N,32,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-04,24-04,1,US House,"CASE, Ed",DEM,D,898,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-04,24-04,1,US House,"CONLEY, Jordan S.",GRN,G,71,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-04,24-04,1,US House,"LAM, Adriel C.",REP,R,194,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-04,24-04,1,US House,Undervotes,UNDER,NA,52,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,24-04,24-04,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-01,25-01,1,US House,"BERNING, Nathan M.",NPA,N,50,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-01,25-01,1,US House,"CASE, Ed",DEM,D,2276,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-01,25-01,1,US House,"CONLEY, Jordan S.",GRN,G,104,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-01,25-01,1,US House,"LAM, Adriel C.",REP,R,551,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-01,25-01,1,US House,Undervotes,UNDER,NA,145,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-01,25-01,1,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-02,25-02,1,US House,"BERNING, Nathan M.",NPA,N,5,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-02,25-02,1,US House,"CASE, Ed",DEM,D,336,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-02,25-02,1,US House,"CONLEY, Jordan S.",GRN,G,29,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-02,25-02,1,US House,"LAM, Adriel C.",REP,R,107,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-02,25-02,1,US House,Undervotes,UNDER,NA,33,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-02,25-02,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-03,25-03,1,US House,"BERNING, Nathan M.",NPA,N,17,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-03,25-03,1,US House,"CASE, Ed",DEM,D,833,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-03,25-03,1,US House,"CONLEY, Jordan S.",GRN,G,64,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-03,25-03,1,US House,"LAM, Adriel C.",REP,R,209,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-03,25-03,1,US House,Undervotes,UNDER,NA,84,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-03,25-03,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-04,25-04,1,US House,"BERNING, Nathan M.",NPA,N,28,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-04,25-04,1,US House,"CASE, Ed",DEM,D,2459,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-04,25-04,1,US House,"CONLEY, Jordan S.",GRN,G,161,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-04,25-04,1,US House,"LAM, Adriel C.",REP,R,529,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-04,25-04,1,US House,Undervotes,UNDER,NA,155,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,25-04,25-04,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-01,26-01,1,US House,"BERNING, Nathan M.",NPA,N,54,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-01,26-01,1,US House,"CASE, Ed",DEM,D,2682,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-01,26-01,1,US House,"CONLEY, Jordan S.",GRN,G,212,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-01,26-01,1,US House,"LAM, Adriel C.",REP,R,690,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-01,26-01,1,US House,Undervotes,UNDER,NA,220,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-01,26-01,1,US House,Overvotes,OVER,NA,6,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-02,26-02,1,US House,"BERNING, Nathan M.",NPA,N,36,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-02,26-02,1,US House,"CASE, Ed",DEM,D,1689,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-02,26-02,1,US House,"CONLEY, Jordan S.",GRN,G,146,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-02,26-02,1,US House,"LAM, Adriel C.",REP,R,395,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-02,26-02,1,US House,Undervotes,UNDER,NA,158,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-02,26-02,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-03,26-03,1,US House,"BERNING, Nathan M.",NPA,N,16,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-03,26-03,1,US House,"CASE, Ed",DEM,D,477,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-03,26-03,1,US House,"CONLEY, Jordan S.",GRN,G,47,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-03,26-03,1,US House,"LAM, Adriel C.",REP,R,127,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-03,26-03,1,US House,Undervotes,UNDER,NA,37,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-03,26-03,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-04,26-04,1,US House,"BERNING, Nathan M.",NPA,N,14,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-04,26-04,1,US House,"CASE, Ed",DEM,D,434,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-04,26-04,1,US House,"CONLEY, Jordan S.",GRN,G,37,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-04,26-04,1,US House,"LAM, Adriel C.",REP,R,126,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-04,26-04,1,US House,Undervotes,UNDER,NA,46,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,26-04,26-04,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-01,27-01,1,US House,"BERNING, Nathan M.",NPA,N,6,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-01,27-01,1,US House,"CASE, Ed",DEM,D,138,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-01,27-01,1,US House,"CONLEY, Jordan S.",GRN,G,11,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-01,27-01,1,US House,"LAM, Adriel C.",REP,R,55,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-01,27-01,1,US House,Undervotes,UNDER,NA,14,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-01,27-01,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-02,27-02,1,US House,"BERNING, Nathan M.",NPA,N,21,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-02,27-02,1,US House,"CASE, Ed",DEM,D,1552,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-02,27-02,1,US House,"CONLEY, Jordan S.",GRN,G,91,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-02,27-02,1,US House,"LAM, Adriel C.",REP,R,409,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-02,27-02,1,US House,Undervotes,UNDER,NA,150,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-02,27-02,1,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-03,27-03,1,US House,"BERNING, Nathan M.",NPA,N,47,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-03,27-03,1,US House,"CASE, Ed",DEM,D,3712,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-03,27-03,1,US House,"CONLEY, Jordan S.",GRN,G,227,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-03,27-03,1,US House,"LAM, Adriel C.",REP,R,833,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-03,27-03,1,US House,Undervotes,UNDER,NA,348,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-03,27-03,1,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-04,27-04,1,US House,"BERNING, Nathan M.",NPA,N,16,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-04,27-04,1,US House,"CASE, Ed",DEM,D,1176,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-04,27-04,1,US House,"CONLEY, Jordan S.",GRN,G,70,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-04,27-04,1,US House,"LAM, Adriel C.",REP,R,268,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-04,27-04,1,US House,Undervotes,UNDER,NA,103,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,27-04,27-04,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-01,28-01,1,US House,"BERNING, Nathan M.",NPA,N,43,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-01,28-01,1,US House,"CASE, Ed",DEM,D,1840,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-01,28-01,1,US House,"CONLEY, Jordan S.",GRN,G,135,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-01,28-01,1,US House,"LAM, Adriel C.",REP,R,580,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-01,28-01,1,US House,Undervotes,UNDER,NA,138,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-01,28-01,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-02,28-02,1,US House,"BERNING, Nathan M.",NPA,N,35,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-02,28-02,1,US House,"CASE, Ed",DEM,D,1003,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-02,28-02,1,US House,"CONLEY, Jordan S.",GRN,G,68,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-02,28-02,1,US House,"LAM, Adriel C.",REP,R,329,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-02,28-02,1,US House,Undervotes,UNDER,NA,41,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-02,28-02,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-03,28-03,1,US House,"BERNING, Nathan M.",NPA,N,3,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-03,28-03,1,US House,"CASE, Ed",DEM,D,51,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-03,28-03,1,US House,"CONLEY, Jordan S.",GRN,G,2,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-03,28-03,1,US House,"LAM, Adriel C.",REP,R,39,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-03,28-03,1,US House,Undervotes,UNDER,NA,7,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-03,28-03,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-04,28-04,1,US House,"BERNING, Nathan M.",NPA,N,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-04,28-04,1,US House,"CASE, Ed",DEM,D,5,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-04,28-04,1,US House,"CONLEY, Jordan S.",GRN,G,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-04,28-04,1,US House,"LAM, Adriel C.",REP,R,1,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-04,28-04,1,US House,Undervotes,UNDER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,28-04,28-04,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-01,29-01,1,US House,"BERNING, Nathan M.",NPA,N,19,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-01,29-01,1,US House,"CASE, Ed",DEM,D,797,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-01,29-01,1,US House,"CONLEY, Jordan S.",GRN,G,52,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-01,29-01,1,US House,"LAM, Adriel C.",REP,R,206,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-01,29-01,1,US House,Undervotes,UNDER,NA,45,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-01,29-01,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-02,29-02,1,US House,"BERNING, Nathan M.",NPA,N,27,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-02,29-02,1,US House,"CASE, Ed",DEM,D,1376,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-02,29-02,1,US House,"CONLEY, Jordan S.",GRN,G,68,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-02,29-02,1,US House,"LAM, Adriel C.",REP,R,476,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-02,29-02,1,US House,Undervotes,UNDER,NA,101,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-02,29-02,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-03,29-03,1,US House,"BERNING, Nathan M.",NPA,N,6,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-03,29-03,1,US House,"CASE, Ed",DEM,D,284,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-03,29-03,1,US House,"CONLEY, Jordan S.",GRN,G,10,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-03,29-03,1,US House,"LAM, Adriel C.",REP,R,130,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-03,29-03,1,US House,Undervotes,UNDER,NA,19,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-03,29-03,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-04,29-04,1,US House,"BERNING, Nathan M.",NPA,N,16,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-04,29-04,1,US House,"CASE, Ed",DEM,D,563,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-04,29-04,1,US House,"CONLEY, Jordan S.",GRN,G,28,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-04,29-04,1,US House,"LAM, Adriel C.",REP,R,192,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-04,29-04,1,US House,Undervotes,UNDER,NA,22,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,29-04,29-04,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-01,30-01,1,US House,"BERNING, Nathan M.",NPA,N,38,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-01,30-01,1,US House,"CASE, Ed",DEM,D,970,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-01,30-01,1,US House,"CONLEY, Jordan S.",GRN,G,41,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-01,30-01,1,US House,"LAM, Adriel C.",REP,R,265,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-01,30-01,1,US House,Undervotes,UNDER,NA,65,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-01,30-01,1,US House,Overvotes,OVER,NA,8,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-02,30-02,1,US House,"BERNING, Nathan M.",NPA,N,3,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-02,30-02,1,US House,"CASE, Ed",DEM,D,273,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-02,30-02,1,US House,"CONLEY, Jordan S.",GRN,G,16,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-02,30-02,1,US House,"LAM, Adriel C.",REP,R,91,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-02,30-02,1,US House,Undervotes,UNDER,NA,21,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-02,30-02,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-03,30-03,1,US House,"BERNING, Nathan M.",NPA,N,19,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-03,30-03,1,US House,"CASE, Ed",DEM,D,733,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-03,30-03,1,US House,"CONLEY, Jordan S.",GRN,G,30,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-03,30-03,1,US House,"LAM, Adriel C.",REP,R,254,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-03,30-03,1,US House,Undervotes,UNDER,NA,49,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-03,30-03,1,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-04,30-04,1,US House,"BERNING, Nathan M.",NPA,N,8,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-04,30-04,1,US House,"CASE, Ed",DEM,D,225,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-04,30-04,1,US House,"CONLEY, Jordan S.",GRN,G,16,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-04,30-04,1,US House,"LAM, Adriel C.",REP,R,139,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-04,30-04,1,US House,Undervotes,UNDER,NA,13,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,30-04,30-04,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-01,31-01,1,US House,"BERNING, Nathan M.",NPA,N,8,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-01,31-01,1,US House,"CASE, Ed",DEM,D,173,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-01,31-01,1,US House,"CONLEY, Jordan S.",GRN,G,19,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-01,31-01,1,US House,"LAM, Adriel C.",REP,R,70,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-01,31-01,1,US House,Undervotes,UNDER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-01,31-01,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-02,31-02,1,US House,"BERNING, Nathan M.",NPA,N,34,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-02,31-02,1,US House,"CASE, Ed",DEM,D,1659,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-02,31-02,1,US House,"CONLEY, Jordan S.",GRN,G,69,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-02,31-02,1,US House,"LAM, Adriel C.",REP,R,518,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-02,31-02,1,US House,Undervotes,UNDER,NA,127,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-02,31-02,1,US House,Overvotes,OVER,NA,7,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-03,31-03,1,US House,"BERNING, Nathan M.",NPA,N,39,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-03,31-03,1,US House,"CASE, Ed",DEM,D,1933,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-03,31-03,1,US House,"CONLEY, Jordan S.",GRN,G,100,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-03,31-03,1,US House,"LAM, Adriel C.",REP,R,606,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-03,31-03,1,US House,Undervotes,UNDER,NA,142,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-03,31-03,1,US House,Overvotes,OVER,NA,7,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-04,31-04,1,US House,"BERNING, Nathan M.",NPA,N,6,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-04,31-04,1,US House,"CASE, Ed",DEM,D,293,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-04,31-04,1,US House,"CONLEY, Jordan S.",GRN,G,15,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-04,31-04,1,US House,"LAM, Adriel C.",REP,R,113,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-04,31-04,1,US House,Undervotes,UNDER,NA,16,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,31-04,31-04,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-01,32-01,1,US House,"BERNING, Nathan M.",NPA,N,1,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-01,32-01,1,US House,"CASE, Ed",DEM,D,59,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-01,32-01,1,US House,"CONLEY, Jordan S.",GRN,G,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-01,32-01,1,US House,"LAM, Adriel C.",REP,R,29,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-01,32-01,1,US House,Undervotes,UNDER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-01,32-01,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-02,32-02,1,US House,"BERNING, Nathan M.",NPA,N,19,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-02,32-02,1,US House,"CASE, Ed",DEM,D,1795,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-02,32-02,1,US House,"CONLEY, Jordan S.",GRN,G,63,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-02,32-02,1,US House,"LAM, Adriel C.",REP,R,505,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-02,32-02,1,US House,Undervotes,UNDER,NA,171,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-02,32-02,1,US House,Overvotes,OVER,NA,6,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-03,32-03,1,US House,"BERNING, Nathan M.",NPA,N,4,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-03,32-03,1,US House,"CASE, Ed",DEM,D,389,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-03,32-03,1,US House,"CONLEY, Jordan S.",GRN,G,20,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-03,32-03,1,US House,"LAM, Adriel C.",REP,R,115,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-03,32-03,1,US House,Undervotes,UNDER,NA,28,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-03,32-03,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-04,32-04,1,US House,"BERNING, Nathan M.",NPA,N,25,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-04,32-04,1,US House,"CASE, Ed",DEM,D,1502,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-04,32-04,1,US House,"CONLEY, Jordan S.",GRN,G,86,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-04,32-04,1,US House,"LAM, Adriel C.",REP,R,532,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-04,32-04,1,US House,Undervotes,UNDER,NA,110,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-04,32-04,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-05,32-05,1,US House,"BERNING, Nathan M.",NPA,N,24,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-05,32-05,1,US House,"CASE, Ed",DEM,D,1007,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-05,32-05,1,US House,"CONLEY, Jordan S.",GRN,G,46,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-05,32-05,1,US House,"LAM, Adriel C.",REP,R,413,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-05,32-05,1,US House,Undervotes,UNDER,NA,74,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,32-05,32-05,1,US House,Overvotes,OVER,NA,6,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-01,33-01,1,US House,"BERNING, Nathan M.",NPA,N,49,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-01,33-01,1,US House,"CASE, Ed",DEM,D,2413,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-01,33-01,1,US House,"CONLEY, Jordan S.",GRN,G,107,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-01,33-01,1,US House,"LAM, Adriel C.",REP,R,734,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-01,33-01,1,US House,Undervotes,UNDER,NA,199,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-01,33-01,1,US House,Overvotes,OVER,NA,8,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-02,33-02,1,US House,"BERNING, Nathan M.",NPA,N,38,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-02,33-02,1,US House,"CASE, Ed",DEM,D,3399,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-02,33-02,1,US House,"CONLEY, Jordan S.",GRN,G,97,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-02,33-02,1,US House,"LAM, Adriel C.",REP,R,888,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-02,33-02,1,US House,Undervotes,UNDER,NA,274,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-02,33-02,1,US House,Overvotes,OVER,NA,9,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-03,33-03,1,US House,"BERNING, Nathan M.",NPA,N,15,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-03,33-03,1,US House,"CASE, Ed",DEM,D,510,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-03,33-03,1,US House,"CONLEY, Jordan S.",GRN,G,26,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-03,33-03,1,US House,"LAM, Adriel C.",REP,R,205,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-03,33-03,1,US House,Undervotes,UNDER,NA,38,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-03,33-03,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-04,33-04,1,US House,"BERNING, Nathan M.",NPA,N,9,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-04,33-04,1,US House,"CASE, Ed",DEM,D,711,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-04,33-04,1,US House,"CONLEY, Jordan S.",GRN,G,29,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-04,33-04,1,US House,"LAM, Adriel C.",REP,R,231,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-04,33-04,1,US House,Undervotes,UNDER,NA,44,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,33-04,33-04,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-01,34-01,1,US House,"BERNING, Nathan M.",NPA,N,11,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-01,34-01,1,US House,"CASE, Ed",DEM,D,269,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-01,34-01,1,US House,"CONLEY, Jordan S.",GRN,G,16,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-01,34-01,1,US House,"LAM, Adriel C.",REP,R,113,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-01,34-01,1,US House,Undervotes,UNDER,NA,11,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-01,34-01,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-02,34-02,1,US House,"BERNING, Nathan M.",NPA,N,25,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-02,34-02,1,US House,"CASE, Ed",DEM,D,1690,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-02,34-02,1,US House,"CONLEY, Jordan S.",GRN,G,69,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-02,34-02,1,US House,"LAM, Adriel C.",REP,R,502,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-02,34-02,1,US House,Undervotes,UNDER,NA,119,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-02,34-02,1,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-03,34-03,1,US House,"BERNING, Nathan M.",NPA,N,38,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-03,34-03,1,US House,"CASE, Ed",DEM,D,2386,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-03,34-03,1,US House,"CONLEY, Jordan S.",GRN,G,81,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-03,34-03,1,US House,"LAM, Adriel C.",REP,R,775,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-03,34-03,1,US House,Undervotes,UNDER,NA,203,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-03,34-03,1,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-04,34-04,1,US House,"BERNING, Nathan M.",NPA,N,11,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-04,34-04,1,US House,"CASE, Ed",DEM,D,1061,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-04,34-04,1,US House,"CONLEY, Jordan S.",GRN,G,30,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-04,34-04,1,US House,"LAM, Adriel C.",REP,R,300,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-04,34-04,1,US House,Undervotes,UNDER,NA,94,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,34-04,34-04,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-01,35-01,1,US House,"BERNING, Nathan M.",NPA,N,1,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-01,35-01,1,US House,"CASE, Ed",DEM,D,85,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-01,35-01,1,US House,"CONLEY, Jordan S.",GRN,G,9,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-01,35-01,1,US House,"LAM, Adriel C.",REP,R,53,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-01,35-01,1,US House,Undervotes,UNDER,NA,9,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-01,35-01,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-02,35-02,1,US House,"BERNING, Nathan M.",NPA,N,4,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-02,35-02,1,US House,"CASE, Ed",DEM,D,174,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-02,35-02,1,US House,"CONLEY, Jordan S.",GRN,G,3,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-02,35-02,1,US House,"LAM, Adriel C.",REP,R,72,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-02,35-02,1,US House,Undervotes,UNDER,NA,6,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-02,35-02,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-03,35-03,1,US House,"BERNING, Nathan M.",NPA,N,24,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-03,35-03,1,US House,"CASE, Ed",DEM,D,934,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-03,35-03,1,US House,"CONLEY, Jordan S.",GRN,G,51,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-03,35-03,1,US House,"LAM, Adriel C.",REP,R,301,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-03,35-03,1,US House,Undervotes,UNDER,NA,41,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-03,35-03,1,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-04,35-04,1,US House,"BERNING, Nathan M.",NPA,N,26,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-04,35-04,1,US House,"CASE, Ed",DEM,D,1101,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-04,35-04,1,US House,"CONLEY, Jordan S.",GRN,G,49,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-04,35-04,1,US House,"LAM, Adriel C.",REP,R,336,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-04,35-04,1,US House,Undervotes,UNDER,NA,77,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-04,35-04,1,US House,Overvotes,OVER,NA,7,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-05,35-05,1,US House,"BERNING, Nathan M.",NPA,N,12,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-05,35-05,1,US House,"CASE, Ed",DEM,D,696,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-05,35-05,1,US House,"CONLEY, Jordan S.",GRN,G,38,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-05,35-05,1,US House,"LAM, Adriel C.",REP,R,325,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-05,35-05,1,US House,Undervotes,UNDER,NA,52,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-05,35-05,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-06,35-06,1,US House,"BERNING, Nathan M.",NPA,N,20,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-06,35-06,1,US House,"CASE, Ed",DEM,D,1197,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-06,35-06,1,US House,"CONLEY, Jordan S.",GRN,G,48,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-06,35-06,1,US House,"LAM, Adriel C.",REP,R,406,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-06,35-06,1,US House,Undervotes,UNDER,NA,81,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,35-06,35-06,1,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-01,36-01,1,US House,"BERNING, Nathan M.",NPA,N,32,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-01,36-01,1,US House,"CASE, Ed",DEM,D,1489,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-01,36-01,1,US House,"CONLEY, Jordan S.",GRN,G,68,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-01,36-01,1,US House,"LAM, Adriel C.",REP,R,460,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-01,36-01,1,US House,Undervotes,UNDER,NA,84,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-01,36-01,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-02,36-02,1,US House,"BERNING, Nathan M.",NPA,N,26,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-02,36-02,1,US House,"CASE, Ed",DEM,D,936,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-02,36-02,1,US House,"CONLEY, Jordan S.",GRN,G,53,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-02,36-02,1,US House,"LAM, Adriel C.",REP,R,330,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-02,36-02,1,US House,Undervotes,UNDER,NA,49,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-02,36-02,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-03,36-03,1,US House,"BERNING, Nathan M.",NPA,N,3,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-03,36-03,1,US House,"CASE, Ed",DEM,D,130,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-03,36-03,1,US House,"CONLEY, Jordan S.",GRN,G,4,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-03,36-03,1,US House,"LAM, Adriel C.",REP,R,33,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-03,36-03,1,US House,Undervotes,UNDER,NA,6,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-03,36-03,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-04,36-04,1,US House,"BERNING, Nathan M.",NPA,N,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-04,36-04,1,US House,"CASE, Ed",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-04,36-04,1,US House,"CONLEY, Jordan S.",GRN,G,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-04,36-04,1,US House,"LAM, Adriel C.",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-04,36-04,1,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,36-04,36-04,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-01,37-01,1,US House,"BERNING, Nathan M.",NPA,N,34,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-01,37-01,1,US House,"CASE, Ed",DEM,D,1855,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-01,37-01,1,US House,"CONLEY, Jordan S.",GRN,G,62,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-01,37-01,1,US House,"LAM, Adriel C.",REP,R,657,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-01,37-01,1,US House,Undervotes,UNDER,NA,127,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-01,37-01,1,US House,Overvotes,OVER,NA,7,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-02,37-02,1,US House,"BERNING, Nathan M.",NPA,N,80,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-02,37-02,1,US House,"CASE, Ed",DEM,D,3343,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-02,37-02,1,US House,"CONLEY, Jordan S.",GRN,G,106,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-02,37-02,1,US House,"LAM, Adriel C.",REP,R,1344,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-02,37-02,1,US House,Undervotes,UNDER,NA,221,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-02,37-02,1,US House,Overvotes,OVER,NA,8,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-03,37-03,1,US House,"BERNING, Nathan M.",NPA,N,27,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-03,37-03,1,US House,"CASE, Ed",DEM,D,2103,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-03,37-03,1,US House,"CONLEY, Jordan S.",GRN,G,59,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-03,37-03,1,US House,"LAM, Adriel C.",REP,R,683,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-03,37-03,1,US House,Undervotes,UNDER,NA,159,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-03,37-03,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-04,37-04,1,US House,"BERNING, Nathan M.",NPA,N,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-04,37-04,1,US House,"CASE, Ed",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-04,37-04,1,US House,"CONLEY, Jordan S.",GRN,G,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-04,37-04,1,US House,"LAM, Adriel C.",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-04,37-04,1,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,37-04,37-04,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-01,38-01,1,US House,"BERNING, Nathan M.",NPA,N,20,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-01,38-01,1,US House,"CASE, Ed",DEM,D,841,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-01,38-01,1,US House,"CONLEY, Jordan S.",GRN,G,33,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-01,38-01,1,US House,"LAM, Adriel C.",REP,R,282,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-01,38-01,1,US House,Undervotes,UNDER,NA,36,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-01,38-01,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-02,38-02,1,US House,"BERNING, Nathan M.",NPA,N,24,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-02,38-02,1,US House,"CASE, Ed",DEM,D,1557,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-02,38-02,1,US House,"CONLEY, Jordan S.",GRN,G,72,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-02,38-02,1,US House,"LAM, Adriel C.",REP,R,763,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-02,38-02,1,US House,Undervotes,UNDER,NA,82,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-02,38-02,1,US House,Overvotes,OVER,NA,6,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-03,38-03,1,US House,"BERNING, Nathan M.",NPA,N,41,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-03,38-03,1,US House,"CASE, Ed",DEM,D,2150,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-03,38-03,1,US House,"CONLEY, Jordan S.",GRN,G,75,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-03,38-03,1,US House,"LAM, Adriel C.",REP,R,733,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-03,38-03,1,US House,Undervotes,UNDER,NA,138,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-03,38-03,1,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-04,38-04,1,US House,"BERNING, Nathan M.",NPA,N,24,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-04,38-04,1,US House,"CASE, Ed",DEM,D,1802,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-04,38-04,1,US House,"CONLEY, Jordan S.",GRN,G,72,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-04,38-04,1,US House,"LAM, Adriel C.",REP,R,680,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-04,38-04,1,US House,Undervotes,UNDER,NA,128,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,38-04,38-04,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-01,39-01,1,US House,"BERNING, Nathan M.",NPA,N,3,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-01,39-01,1,US House,"CASE, Ed",DEM,D,376,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-01,39-01,1,US House,"CONLEY, Jordan S.",GRN,G,12,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-01,39-01,1,US House,"LAM, Adriel C.",REP,R,168,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-01,39-01,1,US House,Undervotes,UNDER,NA,33,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-01,39-01,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-02,39-02,2,US House,"AWA, Brenton",REP,R,1419,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-02,39-02,2,US House,"TOKUDA, Jill N.",DEM,D,2300,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-02,39-02,2,US House,Undervotes,UNDER,NA,201,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-02,39-02,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-03,39-03,1,US House,"BERNING, Nathan M.",NPA,N,6,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-03,39-03,1,US House,"CASE, Ed",DEM,D,213,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-03,39-03,1,US House,"CONLEY, Jordan S.",GRN,G,8,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-03,39-03,1,US House,"LAM, Adriel C.",REP,R,95,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-03,39-03,1,US House,Undervotes,UNDER,NA,15,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-03,39-03,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-04,39-04,1,US House,"BERNING, Nathan M.",NPA,N,8,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-04,39-04,1,US House,"CASE, Ed",DEM,D,553,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-04,39-04,1,US House,"CONLEY, Jordan S.",GRN,G,37,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-04,39-04,1,US House,"LAM, Adriel C.",REP,R,278,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-04,39-04,1,US House,Undervotes,UNDER,NA,36,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-04,39-04,1,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-05,39-05,1,US House,"BERNING, Nathan M.",NPA,N,4,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-05,39-05,1,US House,"CASE, Ed",DEM,D,276,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-05,39-05,1,US House,"CONLEY, Jordan S.",GRN,G,6,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-05,39-05,1,US House,"LAM, Adriel C.",REP,R,135,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-05,39-05,1,US House,Undervotes,UNDER,NA,17,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-05,39-05,1,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-06,39-06,1,US House,"BERNING, Nathan M.",NPA,N,23,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-06,39-06,1,US House,"CASE, Ed",DEM,D,785,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-06,39-06,1,US House,"CONLEY, Jordan S.",GRN,G,62,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-06,39-06,1,US House,"LAM, Adriel C.",REP,R,411,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-06,39-06,1,US House,Undervotes,UNDER,NA,50,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,39-06,39-06,1,US House,Overvotes,OVER,NA,8,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-01,40-01,1,US House,"BERNING, Nathan M.",NPA,N,21,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-01,40-01,1,US House,"CASE, Ed",DEM,D,1166,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-01,40-01,1,US House,"CONLEY, Jordan S.",GRN,G,37,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-01,40-01,1,US House,"LAM, Adriel C.",REP,R,592,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-01,40-01,1,US House,Undervotes,UNDER,NA,88,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-01,40-01,1,US House,Overvotes,OVER,NA,19,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-02,40-02,1,US House,"BERNING, Nathan M.",NPA,N,26,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-02,40-02,1,US House,"CASE, Ed",DEM,D,819,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-02,40-02,1,US House,"CONLEY, Jordan S.",GRN,G,41,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-02,40-02,1,US House,"LAM, Adriel C.",REP,R,540,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-02,40-02,1,US House,Undervotes,UNDER,NA,36,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-02,40-02,1,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-03,40-03,1,US House,"BERNING, Nathan M.",NPA,N,15,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-03,40-03,1,US House,"CASE, Ed",DEM,D,806,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-03,40-03,1,US House,"CONLEY, Jordan S.",GRN,G,32,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-03,40-03,1,US House,"LAM, Adriel C.",REP,R,394,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-03,40-03,1,US House,Undervotes,UNDER,NA,56,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-03,40-03,1,US House,Overvotes,OVER,NA,6,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-04,40-04,1,US House,"BERNING, Nathan M.",NPA,N,17,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-04,40-04,1,US House,"CASE, Ed",DEM,D,677,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-04,40-04,1,US House,"CONLEY, Jordan S.",GRN,G,43,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-04,40-04,1,US House,"LAM, Adriel C.",REP,R,355,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-04,40-04,1,US House,Undervotes,UNDER,NA,35,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,40-04,40-04,1,US House,Overvotes,OVER,NA,7,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-01,41-01,1,US House,"BERNING, Nathan M.",NPA,N,55,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-01,41-01,1,US House,"CASE, Ed",DEM,D,2687,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-01,41-01,1,US House,"CONLEY, Jordan S.",GRN,G,149,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-01,41-01,1,US House,"LAM, Adriel C.",REP,R,1568,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-01,41-01,1,US House,Undervotes,UNDER,NA,113,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-01,41-01,1,US House,Overvotes,OVER,NA,22,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-02,41-02,1,US House,"BERNING, Nathan M.",NPA,N,19,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-02,41-02,1,US House,"CASE, Ed",DEM,D,777,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-02,41-02,1,US House,"CONLEY, Jordan S.",GRN,G,42,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-02,41-02,1,US House,"LAM, Adriel C.",REP,R,484,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-02,41-02,1,US House,Undervotes,UNDER,NA,31,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-02,41-02,1,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-03,41-03,1,US House,"BERNING, Nathan M.",NPA,N,10,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-03,41-03,1,US House,"CASE, Ed",DEM,D,428,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-03,41-03,1,US House,"CONLEY, Jordan S.",GRN,G,36,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-03,41-03,1,US House,"LAM, Adriel C.",REP,R,234,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-03,41-03,1,US House,Undervotes,UNDER,NA,29,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-03,41-03,1,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-04,41-04,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-04,41-04,2,US House,"TOKUDA, Jill N.",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-04,41-04,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-04,41-04,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-05,41-05,2,US House,"AWA, Brenton",REP,R,18,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-05,41-05,2,US House,"TOKUDA, Jill N.",DEM,D,14,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-05,41-05,2,US House,Undervotes,UNDER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,41-05,41-05,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-01,42-01,1,US House,"BERNING, Nathan M.",NPA,N,5,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-01,42-01,1,US House,"CASE, Ed",DEM,D,354,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-01,42-01,1,US House,"CONLEY, Jordan S.",GRN,G,32,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-01,42-01,1,US House,"LAM, Adriel C.",REP,R,190,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-01,42-01,1,US House,Undervotes,UNDER,NA,20,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-01,42-01,1,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-02,42-02,1,US House,"BERNING, Nathan M.",NPA,N,27,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-02,42-02,1,US House,"CASE, Ed",DEM,D,1101,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-02,42-02,1,US House,"CONLEY, Jordan S.",GRN,G,61,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-02,42-02,1,US House,"LAM, Adriel C.",REP,R,544,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-02,42-02,1,US House,Undervotes,UNDER,NA,55,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-02,42-02,1,US House,Overvotes,OVER,NA,10,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-03,42-03,1,US House,"BERNING, Nathan M.",NPA,N,35,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-03,42-03,1,US House,"CASE, Ed",DEM,D,2015,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-03,42-03,1,US House,"CONLEY, Jordan S.",GRN,G,117,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-03,42-03,1,US House,"LAM, Adriel C.",REP,R,1151,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-03,42-03,1,US House,Undervotes,UNDER,NA,154,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-03,42-03,1,US House,Overvotes,OVER,NA,26,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-04,42-04,1,US House,"BERNING, Nathan M.",NPA,N,1,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-04,42-04,1,US House,"CASE, Ed",DEM,D,74,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-04,42-04,1,US House,"CONLEY, Jordan S.",GRN,G,7,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-04,42-04,1,US House,"LAM, Adriel C.",REP,R,50,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-04,42-04,1,US House,Undervotes,UNDER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,42-04,42-04,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-01,43-01,1,US House,"BERNING, Nathan M.",NPA,N,24,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-01,43-01,1,US House,"CASE, Ed",DEM,D,1275,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-01,43-01,1,US House,"CONLEY, Jordan S.",GRN,G,75,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-01,43-01,1,US House,"LAM, Adriel C.",REP,R,715,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-01,43-01,1,US House,Undervotes,UNDER,NA,75,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-01,43-01,1,US House,Overvotes,OVER,NA,17,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-02,43-02,2,US House,"AWA, Brenton",REP,R,546,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-02,43-02,2,US House,"TOKUDA, Jill N.",DEM,D,691,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-02,43-02,2,US House,Undervotes,UNDER,NA,43,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-02,43-02,2,US House,Overvotes,OVER,NA,8,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-03,43-03,2,US House,"AWA, Brenton",REP,R,849,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-03,43-03,2,US House,"TOKUDA, Jill N.",DEM,D,964,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-03,43-03,2,US House,Undervotes,UNDER,NA,46,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-03,43-03,2,US House,Overvotes,OVER,NA,7,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-04,43-04,2,US House,"AWA, Brenton",REP,R,928,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-04,43-04,2,US House,"TOKUDA, Jill N.",DEM,D,1174,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-04,43-04,2,US House,Undervotes,UNDER,NA,63,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,43-04,43-04,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-01,44-01,2,US House,"AWA, Brenton",REP,R,180,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-01,44-01,2,US House,"TOKUDA, Jill N.",DEM,D,246,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-01,44-01,2,US House,Undervotes,UNDER,NA,10,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-01,44-01,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-02,44-02,2,US House,"AWA, Brenton",REP,R,716,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-02,44-02,2,US House,"TOKUDA, Jill N.",DEM,D,722,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-02,44-02,2,US House,Undervotes,UNDER,NA,46,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-02,44-02,2,US House,Overvotes,OVER,NA,7,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-03,44-03,2,US House,"AWA, Brenton",REP,R,490,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-03,44-03,2,US House,"TOKUDA, Jill N.",DEM,D,501,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-03,44-03,2,US House,Undervotes,UNDER,NA,43,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-03,44-03,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-04,44-04,2,US House,"AWA, Brenton",REP,R,1076,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-04,44-04,2,US House,"TOKUDA, Jill N.",DEM,D,959,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-04,44-04,2,US House,Undervotes,UNDER,NA,73,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,44-04,44-04,2,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-01,45-01,2,US House,"AWA, Brenton",REP,R,559,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-01,45-01,2,US House,"TOKUDA, Jill N.",DEM,D,487,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-01,45-01,2,US House,Undervotes,UNDER,NA,31,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-01,45-01,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-02,45-02,2,US House,"AWA, Brenton",REP,R,600,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-02,45-02,2,US House,"TOKUDA, Jill N.",DEM,D,713,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-02,45-02,2,US House,Undervotes,UNDER,NA,58,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-02,45-02,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-03,45-03,2,US House,"AWA, Brenton",REP,R,389,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-03,45-03,2,US House,"TOKUDA, Jill N.",DEM,D,403,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-03,45-03,2,US House,Undervotes,UNDER,NA,30,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-03,45-03,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-04,45-04,2,US House,"AWA, Brenton",REP,R,551,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-04,45-04,2,US House,"TOKUDA, Jill N.",DEM,D,723,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-04,45-04,2,US House,Undervotes,UNDER,NA,58,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,45-04,45-04,2,US House,Overvotes,OVER,NA,6,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-01,46-01,2,US House,"AWA, Brenton",REP,R,215,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-01,46-01,2,US House,"TOKUDA, Jill N.",DEM,D,391,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-01,46-01,2,US House,Undervotes,UNDER,NA,22,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-01,46-01,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-02,46-02,2,US House,"AWA, Brenton",REP,R,133,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-02,46-02,2,US House,"TOKUDA, Jill N.",DEM,D,262,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-02,46-02,2,US House,Undervotes,UNDER,NA,15,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-02,46-02,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-03,46-03,1,US House,"BERNING, Nathan M.",NPA,N,6,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-03,46-03,1,US House,"CASE, Ed",DEM,D,205,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-03,46-03,1,US House,"CONLEY, Jordan S.",GRN,G,12,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-03,46-03,1,US House,"LAM, Adriel C.",REP,R,88,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-03,46-03,1,US House,Undervotes,UNDER,NA,13,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-03,46-03,1,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-04,46-04,1,US House,"BERNING, Nathan M.",NPA,N,9,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-04,46-04,1,US House,"CASE, Ed",DEM,D,249,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-04,46-04,1,US House,"CONLEY, Jordan S.",GRN,G,27,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-04,46-04,1,US House,"LAM, Adriel C.",REP,R,158,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-04,46-04,1,US House,Undervotes,UNDER,NA,17,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-04,46-04,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-05,46-05,1,US House,"BERNING, Nathan M.",NPA,N,5,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-05,46-05,1,US House,"CASE, Ed",DEM,D,273,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-05,46-05,1,US House,"CONLEY, Jordan S.",GRN,G,11,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-05,46-05,1,US House,"LAM, Adriel C.",REP,R,161,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-05,46-05,1,US House,Undervotes,UNDER,NA,15,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-05,46-05,1,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-06,46-06,2,US House,"AWA, Brenton",REP,R,1702,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-06,46-06,2,US House,"TOKUDA, Jill N.",DEM,D,2439,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-06,46-06,2,US House,Undervotes,UNDER,NA,201,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-06,46-06,2,US House,Overvotes,OVER,NA,9,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-07,46-07,2,US House,"AWA, Brenton",REP,R,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-07,46-07,2,US House,"TOKUDA, Jill N.",DEM,D,0,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-07,46-07,2,US House,Undervotes,UNDER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,46-07,46-07,2,US House,Overvotes,OVER,NA,0,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-01,47-01,2,US House,"AWA, Brenton",REP,R,538,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-01,47-01,2,US House,"TOKUDA, Jill N.",DEM,D,803,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-01,47-01,2,US House,Undervotes,UNDER,NA,58,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-01,47-01,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-02,47-02,2,US House,"AWA, Brenton",REP,R,661,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-02,47-02,2,US House,"TOKUDA, Jill N.",DEM,D,882,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-02,47-02,2,US House,Undervotes,UNDER,NA,65,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-02,47-02,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-03,47-03,2,US House,"AWA, Brenton",REP,R,541,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-03,47-03,2,US House,"TOKUDA, Jill N.",DEM,D,494,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-03,47-03,2,US House,Undervotes,UNDER,NA,27,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-03,47-03,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-04,47-04,2,US House,"AWA, Brenton",REP,R,1147,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-04,47-04,2,US House,"TOKUDA, Jill N.",DEM,D,718,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-04,47-04,2,US House,Undervotes,UNDER,NA,54,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,47-04,47-04,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-01,48-01,2,US House,"AWA, Brenton",REP,R,316,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-01,48-01,2,US House,"TOKUDA, Jill N.",DEM,D,377,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-01,48-01,2,US House,Undervotes,UNDER,NA,21,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-01,48-01,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-02,48-02,2,US House,"AWA, Brenton",REP,R,754,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-02,48-02,2,US House,"TOKUDA, Jill N.",DEM,D,867,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-02,48-02,2,US House,Undervotes,UNDER,NA,52,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-02,48-02,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-03,48-03,2,US House,"AWA, Brenton",REP,R,777,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-03,48-03,2,US House,"TOKUDA, Jill N.",DEM,D,1331,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-03,48-03,2,US House,Undervotes,UNDER,NA,57,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-03,48-03,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-04,48-04,2,US House,"AWA, Brenton",REP,R,717,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-04,48-04,2,US House,"TOKUDA, Jill N.",DEM,D,1401,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-04,48-04,2,US House,Undervotes,UNDER,NA,64,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-04,48-04,2,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-05,48-05,2,US House,"AWA, Brenton",REP,R,899,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-05,48-05,2,US House,"TOKUDA, Jill N.",DEM,D,1772,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-05,48-05,2,US House,Undervotes,UNDER,NA,73,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,48-05,48-05,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-01,49-01,2,US House,"AWA, Brenton",REP,R,200,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-01,49-01,2,US House,"TOKUDA, Jill N.",DEM,D,425,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-01,49-01,2,US House,Undervotes,UNDER,NA,24,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-01,49-01,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-02,49-02,2,US House,"AWA, Brenton",REP,R,479,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-02,49-02,2,US House,"TOKUDA, Jill N.",DEM,D,727,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-02,49-02,2,US House,Undervotes,UNDER,NA,41,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-02,49-02,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-03,49-03,2,US House,"AWA, Brenton",REP,R,583,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-03,49-03,2,US House,"TOKUDA, Jill N.",DEM,D,1077,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-03,49-03,2,US House,Undervotes,UNDER,NA,58,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-03,49-03,2,US House,Overvotes,OVER,NA,8,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-04,49-04,2,US House,"AWA, Brenton",REP,R,631,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-04,49-04,2,US House,"TOKUDA, Jill N.",DEM,D,1112,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-04,49-04,2,US House,Undervotes,UNDER,NA,67,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-04,49-04,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-05,49-05,2,US House,"AWA, Brenton",REP,R,672,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-05,49-05,2,US House,"TOKUDA, Jill N.",DEM,D,1508,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-05,49-05,2,US House,Undervotes,UNDER,NA,92,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-05,49-05,2,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-06,49-06,2,US House,"AWA, Brenton",REP,R,233,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-06,49-06,2,US House,"TOKUDA, Jill N.",DEM,D,677,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-06,49-06,2,US House,Undervotes,UNDER,NA,50,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,49-06,49-06,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-01,50-01,2,US House,"AWA, Brenton",REP,R,726,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-01,50-01,2,US House,"TOKUDA, Jill N.",DEM,D,1633,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-01,50-01,2,US House,Undervotes,UNDER,NA,124,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-01,50-01,2,US House,Overvotes,OVER,NA,2,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-02,50-02,2,US House,"AWA, Brenton",REP,R,741,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-02,50-02,2,US House,"TOKUDA, Jill N.",DEM,D,1579,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-02,50-02,2,US House,Undervotes,UNDER,NA,113,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-02,50-02,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-03,50-03,2,US House,"AWA, Brenton",REP,R,1298,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-03,50-03,2,US House,"TOKUDA, Jill N.",DEM,D,2776,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-03,50-03,2,US House,Undervotes,UNDER,NA,166,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-03,50-03,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-04,50-04,2,US House,"AWA, Brenton",REP,R,361,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-04,50-04,2,US House,"TOKUDA, Jill N.",DEM,D,785,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-04,50-04,2,US House,Undervotes,UNDER,NA,42,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-04,50-04,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-05,50-05,2,US House,"AWA, Brenton",REP,R,162,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-05,50-05,2,US House,"TOKUDA, Jill N.",DEM,D,480,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-05,50-05,2,US House,Undervotes,UNDER,NA,35,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,50-05,50-05,2,US House,Overvotes,OVER,NA,1,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-01,51-01,2,US House,"AWA, Brenton",REP,R,492,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-01,51-01,2,US House,"TOKUDA, Jill N.",DEM,D,1148,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-01,51-01,2,US House,Undervotes,UNDER,NA,62,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-01,51-01,2,US House,Overvotes,OVER,NA,5,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-02,51-02,2,US House,"AWA, Brenton",REP,R,808,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-02,51-02,2,US House,"TOKUDA, Jill N.",DEM,D,1722,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-02,51-02,2,US House,Undervotes,UNDER,NA,93,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-02,51-02,2,US House,Overvotes,OVER,NA,6,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-03,51-03,2,US House,"AWA, Brenton",REP,R,619,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-03,51-03,2,US House,"TOKUDA, Jill N.",DEM,D,1351,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-03,51-03,2,US House,Undervotes,UNDER,NA,74,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-03,51-03,2,US House,Overvotes,OVER,NA,4,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-04,51-04,2,US House,"AWA, Brenton",REP,R,454,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-04,51-04,2,US House,"TOKUDA, Jill N.",DEM,D,637,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-04,51-04,2,US House,Undervotes,UNDER,NA,33,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-04,51-04,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-05,51-05,2,US House,"AWA, Brenton",REP,R,591,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-05,51-05,2,US House,"TOKUDA, Jill N.",DEM,D,818,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-05,51-05,2,US House,Undervotes,UNDER,NA,51,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z
+HI,15,Honolulu,15003,51-05,51-05,2,US House,Overvotes,OVER,NA,3,https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf,2026-11-26T21:43:45Z

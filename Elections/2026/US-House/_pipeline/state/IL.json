@@ -1,0 +1,196 @@
+{
+  "last_probe": "2026-12-22T22:40:16Z",
+  "last_result": {
+    "probe_id": "isbe-vote-totals-list",
+    "found": false,
+    "blocked": false,
+    "official": null,
+    "fingerprint": null,
+    "version": null,
+    "timestamp": null,
+    "detail": "200 but /11/0?3/2026/ not on page",
+    "url": "https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx"
+  },
+  "probes": [
+    {
+      "at": "2026-11-26T21:41:53Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-04T04:40:16Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-05T04:40:16Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-06T04:40:12Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-07T04:56:15Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-08T04:42:50Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-09T04:43:28Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-10T04:40:20Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-11T04:45:07Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-12T04:51:32Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-13T04:40:16Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-14T05:13:32Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-15T10:40:14Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-16T10:40:11Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-17T16:40:16Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-18T16:40:12Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-19T19:09:05Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-20T22:54:02Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-21T22:40:17Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    },
+    {
+      "at": "2026-12-22T22:40:16Z",
+      "probe_id": "isbe-vote-totals-list",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /11/0?3/2026/ not on page"
+    }
+  ]
+}

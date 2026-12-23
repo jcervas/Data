@@ -1,0 +1,23 @@
+{
+  "state": "KY",
+  "current": "unofficial",
+  "want": "certified",
+  "check_after": "2026-11-23",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "certified-county-csvs",
+      "argv": ["python3", "-I", "_pipeline/probes/KY.py"],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "KY_fetch.py", "--layer", "1"],
+    ["python3", "-I", "KY_build.py", "--certified"]
+  ],
+  "status_args": {
+    "validation": "precinct rows equal the State Board's certified STATEWIDE summary (KY_2026g_summary.csv) for every CD x candidate"
+  },
+  "notes": "Certification: the State Board of Elections certifies on the third Monday after the election, KRS 118.425(5) -> 2026-11-23 (the 2024 analog files landed on certification day). The certified per-county precinct CSVs ARE posting on elect.ky.gov (SharePoint list '2026ElectionReports', General/<COUNTY>/<County>_2026g_summary.csv; enumerate via REST, never guess paths): 117 of 120 plus STATEWIDE on 2026-11-26, missing Breathitt, Jefferson, Rowan; the 50-state survey's 'not yet' was wrong. The probe reports found only at 120/120. THE RUN IS GATED TWICE ON PURPOSE: KY_fetch.py --layer 1 exits 2 until all 120 are posted, and KY_build.py --certified is a placeholder that exits 1, because adopting the certified files needs a user decision: they merge split precincts ('B102 - COL' + 'B102 - S1' -> 'B102') and carry no undervotes/overvotes, which the current election-night CSV has (14,888 votes). On the 117 posted counties all 378 county x candidate totals equal the current CSV exactly. vrsws.sos.ky.gov (ENR, Akamai Bot Manager, 403) must not be worked around and is not touched by the probe."
+}

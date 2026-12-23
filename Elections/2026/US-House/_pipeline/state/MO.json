@@ -1,0 +1,156 @@
+{
+  "last_probe": "2026-12-23T04:57:27Z",
+  "last_result": {
+    "probe_id": "tally-mo-pilot-election-info",
+    "found": true,
+    "blocked": false,
+    "official": true,
+    "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+    "version": "c33a559f-6e4c-4003-9bd4-8ce03abe6739 lastUpdated 2026-12-04T20:12:57.8043275Z",
+    "timestamp": "2026-12-04T20:12:57Z",
+    "detail": "'2026 Missouri General Election' isOfficial=True",
+    "url": "https://enr-results-api.totalresults.com/Election/GetElectionInfo?cid=mo&electionID=c33a559f-6e4c-4003-9bd4-8ce03abe6739"
+  },
+  "probes": [
+    {
+      "at": "2026-12-08T04:43:13Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-09T04:43:35Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-10T04:41:10Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-11T04:52:33Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-12T04:51:43Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-13T04:40:24Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-14T05:13:48Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-15T10:40:28Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-16T10:40:24Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "probe exit 1: uest.py\", line 1391, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n  File \"/Users/cervas/anaconda3/lib/python3.10/urllib/request.py\", line 1351, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n"
+    },
+    {
+      "at": "2026-12-17T16:40:36Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-18T16:40:32Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-19T20:10:14Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "probe exit 1: uest.py\", line 1391, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n  File \"/Users/cervas/anaconda3/lib/python3.10/urllib/request.py\", line 1351, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n"
+    },
+    {
+      "at": "2026-12-20T23:10:48Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-22T04:40:28Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-23T04:57:27Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    }
+  ],
+  "last_failure": "2026-12-08T04:43:53Z",
+  "failed_fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+  "attention_sent": [
+    "fail:c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True"
+  ]
+}

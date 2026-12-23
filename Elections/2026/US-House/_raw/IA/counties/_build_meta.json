@@ -1,0 +1,596 @@
+{
+ "Adair": {
+  "eid": 127078,
+  "ver": "384979",
+  "ts": "11/3/2026 9:59:31 PM CST",
+  "precincts": 5
+ },
+ "Adams": {
+  "eid": 127079,
+  "ver": "384888",
+  "ts": "11/3/2026 9:44:51 PM CST",
+  "precincts": 5
+ },
+ "Allamakee": {
+  "eid": 127080,
+  "ver": "385099",
+  "ts": "11/3/2026 10:29:17 PM CST",
+  "precincts": 10
+ },
+ "Appanoose": {
+  "eid": 127081,
+  "ver": "384445",
+  "ts": "11/3/2026 8:54:17 PM CST",
+  "precincts": 11
+ },
+ "Audubon": {
+  "eid": 127082,
+  "ver": "385878",
+  "ts": "11/6/2026 10:06:11 AM CST",
+  "precincts": 2
+ },
+ "Benton": {
+  "eid": 127083,
+  "ver": "384845",
+  "ts": "11/3/2026 9:39:25 PM CST",
+  "precincts": 18
+ },
+ "Black Hawk": {
+  "eid": 127084,
+  "ver": "384733",
+  "ts": "11/3/2026 9:37:33 PM CST",
+  "precincts": 59
+ },
+ "Boone": {
+  "eid": 127085,
+  "ver": "384695",
+  "ts": "11/3/2026 9:20:18 PM CST",
+  "precincts": 15
+ },
+ "Bremer": {
+  "eid": 127086,
+  "ver": "384749",
+  "ts": "11/3/2026 10:18:20 PM CST",
+  "precincts": 14
+ },
+ "Buchanan": {
+  "eid": 127087,
+  "ver": "384582",
+  "ts": "11/3/2026 9:06:30 PM CST",
+  "precincts": 14
+ },
+ "Buena Vista": {
+  "eid": 127088,
+  "ver": "385096",
+  "ts": "11/3/2026 10:27:19 PM CST",
+  "precincts": 8
+ },
+ "Butler": {
+  "eid": 127089,
+  "ver": "385926",
+  "ts": "11/6/2026 11:28:47 AM CST",
+  "precincts": 8
+ },
+ "Calhoun": {
+  "eid": 127090,
+  "ver": "384542",
+  "ts": "11/3/2026 9:01:13 PM CST",
+  "precincts": 6
+ },
+ "Carroll": {
+  "eid": 127091,
+  "ver": "384774",
+  "ts": "11/3/2026 9:34:52 PM CST",
+  "precincts": 13
+ },
+ "Cass": {
+  "eid": 127092,
+  "ver": "385614",
+  "ts": "11/4/2026 10:59:53 AM CST",
+  "precincts": 12
+ },
+ "Cedar": {
+  "eid": 127093,
+  "ver": "385005",
+  "ts": "11/3/2026 10:05:15 PM CST",
+  "precincts": 12
+ },
+ "Cerro Gordo": {
+  "eid": 127094,
+  "ver": "384584",
+  "ts": "11/3/2026 9:06:55 PM CST",
+  "precincts": 23
+ },
+ "Cherokee": {
+  "eid": 127095,
+  "ver": "385850",
+  "ts": "11/6/2026 8:34:16 AM CST",
+  "precincts": 7
+ },
+ "Chickasaw": {
+  "eid": 127096,
+  "ver": "384740",
+  "ts": "11/3/2026 9:25:21 PM CST",
+  "precincts": 9
+ },
+ "Clarke": {
+  "eid": 127097,
+  "ver": "384699",
+  "ts": "11/3/2026 9:35:51 PM CST",
+  "precincts": 7
+ },
+ "Clay": {
+  "eid": 127098,
+  "ver": "385995",
+  "ts": "11/6/2026 2:52:36 PM CST",
+  "precincts": 12
+ },
+ "Clayton": {
+  "eid": 127099,
+  "ver": "384747",
+  "ts": "11/3/2026 9:25:59 PM CST",
+  "precincts": 12
+ },
+ "Clinton": {
+  "eid": 127100,
+  "ver": "385265",
+  "ts": "11/3/2026 11:28:23 PM CST",
+  "precincts": 24
+ },
+ "Crawford": {
+  "eid": 127101,
+  "ver": "384540",
+  "ts": "11/3/2026 9:02:58 PM CST",
+  "precincts": 8
+ },
+ "Dallas": {
+  "eid": 127102,
+  "ver": "385563",
+  "ts": "11/4/2026 3:21:36 AM CST",
+  "precincts": 46
+ },
+ "Davis": {
+  "eid": 127103,
+  "ver": "384630",
+  "ts": "11/3/2026 9:15:57 PM CST",
+  "precincts": 8
+ },
+ "Decatur": {
+  "eid": 127104,
+  "ver": "385974",
+  "ts": "11/6/2026 2:01:39 PM CST",
+  "precincts": 4
+ },
+ "Delaware": {
+  "eid": 127105,
+  "ver": "384672",
+  "ts": "11/3/2026 9:17:49 PM CST",
+  "precincts": 12
+ },
+ "Des Moines": {
+  "eid": 127106,
+  "ver": "384638",
+  "ts": "11/3/2026 9:14:12 PM CST",
+  "precincts": 17
+ },
+ "Dickinson": {
+  "eid": 127107,
+  "ver": "384769",
+  "ts": "11/3/2026 9:30:14 PM CST",
+  "precincts": 12
+ },
+ "Dubuque": {
+  "eid": 127108,
+  "ver": "384606",
+  "ts": "11/3/2026 9:17:08 PM CST",
+  "precincts": 34
+ },
+ "Emmet": {
+  "eid": 127109,
+  "ver": "384946",
+  "ts": "11/3/2026 9:57:02 PM CST",
+  "precincts": 11
+ },
+ "Fayette": {
+  "eid": 127110,
+  "ver": "385949",
+  "ts": "11/6/2026 12:53:51 PM CST",
+  "precincts": 20
+ },
+ "Floyd": {
+  "eid": 127111,
+  "ver": "384860",
+  "ts": "11/3/2026 9:42:42 PM CST",
+  "precincts": 8
+ },
+ "Franklin": {
+  "eid": 127112,
+  "ver": "384902",
+  "ts": "11/3/2026 9:46:45 PM CST",
+  "precincts": 12
+ },
+ "Fremont": {
+  "eid": 127113,
+  "ver": "386019",
+  "ts": "11/6/2026 4:24:13 PM CST",
+  "precincts": 5
+ },
+ "Greene": {
+  "eid": 127114,
+  "ver": "384666",
+  "ts": "11/3/2026 9:28:08 PM CST",
+  "precincts": 6
+ },
+ "Grundy": {
+  "eid": 127115,
+  "ver": "384931",
+  "ts": "11/3/2026 9:52:01 PM CST",
+  "precincts": 7
+ },
+ "Guthrie": {
+  "eid": 127116,
+  "ver": "384881",
+  "ts": "11/3/2026 9:44:01 PM CST",
+  "precincts": 6
+ },
+ "Hamilton": {
+  "eid": 127117,
+  "ver": "384813",
+  "ts": "11/3/2026 9:33:58 PM CST",
+  "precincts": 7
+ },
+ "Hancock": {
+  "eid": 127118,
+  "ver": "384708",
+  "ts": "11/3/2026 9:34:21 PM CST",
+  "precincts": 10
+ },
+ "Hardin": {
+  "eid": 127119,
+  "ver": "385109",
+  "ts": "11/3/2026 10:29:35 PM CST",
+  "precincts": 8
+ },
+ "Harrison": {
+  "eid": 127120,
+  "ver": "384909",
+  "ts": "11/3/2026 9:47:29 PM CST",
+  "precincts": 11
+ },
+ "Henry": {
+  "eid": 127121,
+  "ver": "385228",
+  "ts": "11/3/2026 11:11:00 PM CST",
+  "precincts": 9
+ },
+ "Howard": {
+  "eid": 127122,
+  "ver": "385753",
+  "ts": "11/5/2026 1:42:22 PM CST",
+  "precincts": 9
+ },
+ "Humboldt": {
+  "eid": 127123,
+  "ver": "384455",
+  "ts": "11/3/2026 8:54:27 PM CST",
+  "precincts": 6
+ },
+ "Ida": {
+  "eid": 127124,
+  "ver": "384752",
+  "ts": "11/3/2026 9:26:29 PM CST",
+  "precincts": 7
+ },
+ "Iowa": {
+  "eid": 127125,
+  "ver": "385304",
+  "ts": "11/3/2026 11:47:40 PM CST",
+  "precincts": 11
+ },
+ "Jackson": {
+  "eid": 127126,
+  "ver": "384815",
+  "ts": "11/3/2026 9:35:50 PM CST",
+  "precincts": 13
+ },
+ "Jasper": {
+  "eid": 127127,
+  "ver": "385736",
+  "ts": "11/5/2026 11:21:46 AM CST",
+  "precincts": 23
+ },
+ "Jefferson": {
+  "eid": 127128,
+  "ver": "385114",
+  "ts": "11/3/2026 10:38:04 PM CST",
+  "precincts": 12
+ },
+ "Johnson": {
+  "eid": 127129,
+  "ver": "384984",
+  "ts": "11/3/2026 10:00:24 PM CST",
+  "precincts": 65
+ },
+ "Jones": {
+  "eid": 127130,
+  "ver": "385842",
+  "ts": "11/6/2026 8:20:20 AM CST",
+  "precincts": 14
+ },
+ "Keokuk": {
+  "eid": 127131,
+  "ver": "384546",
+  "ts": "11/3/2026 9:01:45 PM CST",
+  "precincts": 11
+ },
+ "Kossuth": {
+  "eid": 127132,
+  "ver": "384744",
+  "ts": "11/3/2026 9:34:17 PM CST",
+  "precincts": 20
+ },
+ "Lee": {
+  "eid": 127133,
+  "ver": "385618",
+  "ts": "11/4/2026 11:24:45 AM CST",
+  "precincts": 22
+ },
+ "Linn": {
+  "eid": 127134,
+  "ver": "385054",
+  "ts": "11/3/2026 10:16:49 PM CST",
+  "precincts": 94
+ },
+ "Louisa": {
+  "eid": 127135,
+  "ver": "384614",
+  "ts": "11/3/2026 9:11:08 PM CST",
+  "precincts": 5
+ },
+ "Lucas": {
+  "eid": 127136,
+  "ver": "385211",
+  "ts": "11/3/2026 11:04:00 PM CST",
+  "precincts": 7
+ },
+ "Lyon": {
+  "eid": 127137,
+  "ver": "384579",
+  "ts": "11/3/2026 9:06:14 PM CST",
+  "precincts": 10
+ },
+ "Madison": {
+  "eid": 127138,
+  "ver": "385629",
+  "ts": "11/4/2026 12:57:36 PM CST",
+  "precincts": 10
+ },
+ "Mahaska": {
+  "eid": 127139,
+  "ver": "385610",
+  "ts": "11/4/2026 10:33:40 AM CST",
+  "precincts": 9
+ },
+ "Marion": {
+  "eid": 127140,
+  "ver": "384795",
+  "ts": "11/3/2026 9:43:55 PM CST",
+  "precincts": 19
+ },
+ "Marshall": {
+  "eid": 127141,
+  "ver": "384847",
+  "ts": "11/3/2026 9:39:51 PM CST",
+  "precincts": 15
+ },
+ "Mills": {
+  "eid": 127142,
+  "ver": "384937",
+  "ts": "11/3/2026 9:54:21 PM CST",
+  "precincts": 11
+ },
+ "Mitchell": {
+  "eid": 127143,
+  "ver": "385024",
+  "ts": "11/3/2026 10:15:19 PM CST",
+  "precincts": 12
+ },
+ "Monona": {
+  "eid": 127144,
+  "ver": "384973",
+  "ts": "11/3/2026 10:05:39 PM CST",
+  "precincts": 10
+ },
+ "Monroe": {
+  "eid": 127145,
+  "ver": "385935",
+  "ts": "11/6/2026 12:00:42 PM CST",
+  "precincts": 7
+ },
+ "Montgomery": {
+  "eid": 127146,
+  "ver": "384893",
+  "ts": "11/3/2026 9:45:34 PM CST",
+  "precincts": 7
+ },
+ "Muscatine": {
+  "eid": 127147,
+  "ver": "385180",
+  "ts": "11/3/2026 10:58:49 PM CST",
+  "precincts": 25
+ },
+ "O'Brien": {
+  "eid": 127148,
+  "ver": "385776",
+  "ts": "11/5/2026 3:53:46 PM CST",
+  "precincts": 9
+ },
+ "Osceola": {
+  "eid": 127149,
+  "ver": "384741",
+  "ts": "11/3/2026 9:25:24 PM CST",
+  "precincts": 8
+ },
+ "Page": {
+  "eid": 127150,
+  "ver": "384800",
+  "ts": "11/3/2026 9:32:49 PM CST",
+  "precincts": 9
+ },
+ "Palo Alto": {
+  "eid": 127151,
+  "ver": "385771",
+  "ts": "11/5/2026 3:39:19 PM CST",
+  "precincts": 8
+ },
+ "Plymouth": {
+  "eid": 127152,
+  "ver": "384871",
+  "ts": "11/3/2026 9:42:52 PM CST",
+  "precincts": 11
+ },
+ "Pocahontas": {
+  "eid": 127153,
+  "ver": "384745",
+  "ts": "11/3/2026 9:29:04 PM CST",
+  "precincts": 7
+ },
+ "Polk": {
+  "eid": 127154,
+  "ver": "385135",
+  "ts": "11/3/2026 10:35:59 PM CST",
+  "precincts": 176
+ },
+ "Pottawattamie": {
+  "eid": 127155,
+  "ver": "385964",
+  "ts": "11/6/2026 1:44:23 PM CST",
+  "precincts": 40
+ },
+ "Poweshiek": {
+  "eid": 127156,
+  "ver": "384882",
+  "ts": "11/3/2026 9:44:02 PM CST",
+  "precincts": 10
+ },
+ "Ringgold": {
+  "eid": 127157,
+  "ver": "384573",
+  "ts": "11/3/2026 9:11:38 PM CST",
+  "precincts": 7
+ },
+ "Sac": {
+  "eid": 127158,
+  "ver": "384819",
+  "ts": "11/3/2026 9:36:31 PM CST",
+  "precincts": 9
+ },
+ "Scott": {
+  "eid": 127159,
+  "ver": "384855",
+  "ts": "11/3/2026 9:45:05 PM CST",
+  "precincts": 66
+ },
+ "Shelby": {
+  "eid": 127160,
+  "ver": "384784",
+  "ts": "11/3/2026 9:38:18 PM CST",
+  "precincts": 11
+ },
+ "Sioux": {
+  "eid": 127161,
+  "ver": "384557",
+  "ts": "11/3/2026 9:07:31 PM CST",
+  "precincts": 17
+ },
+ "Story": {
+  "eid": 127162,
+  "ver": "385598",
+  "ts": "11/4/2026 9:52:19 AM CST",
+  "precincts": 45
+ },
+ "Tama": {
+  "eid": 127163,
+  "ver": "384857",
+  "ts": "11/3/2026 9:41:33 PM CST",
+  "precincts": 12
+ },
+ "Taylor": {
+  "eid": 127164,
+  "ver": "385132",
+  "ts": "11/3/2026 10:34:41 PM CST",
+  "precincts": 5
+ },
+ "Union": {
+  "eid": 127165,
+  "ver": "385913",
+  "ts": "11/6/2026 11:02:49 AM CST",
+  "precincts": 9
+ },
+ "Van Buren": {
+  "eid": 127166,
+  "ver": "384611",
+  "ts": "11/3/2026 9:10:49 PM CST",
+  "precincts": 4
+ },
+ "Wapello": {
+  "eid": 127167,
+  "ver": "385119",
+  "ts": "11/3/2026 10:31:39 PM CST",
+  "precincts": 22
+ },
+ "Warren": {
+  "eid": 127168,
+  "ver": "385009",
+  "ts": "11/3/2026 10:07:43 PM CST",
+  "precincts": 37
+ },
+ "Washington": {
+  "eid": 127169,
+  "ver": "384876",
+  "ts": "11/3/2026 9:46:10 PM CST",
+  "precincts": 10
+ },
+ "Wayne": {
+  "eid": 127170,
+  "ver": "384563",
+  "ts": "11/3/2026 9:11:31 PM CST",
+  "precincts": 4
+ },
+ "Webster": {
+  "eid": 127171,
+  "ver": "385065",
+  "ts": "11/3/2026 10:17:46 PM CST",
+  "precincts": 19
+ },
+ "Winnebago": {
+  "eid": 127172,
+  "ver": "384831",
+  "ts": "11/3/2026 9:38:07 PM CST",
+  "precincts": 10
+ },
+ "Winneshiek": {
+  "eid": 127173,
+  "ver": "384807",
+  "ts": "11/3/2026 9:44:18 PM CST",
+  "precincts": 12
+ },
+ "Woodbury": {
+  "eid": 127174,
+  "ver": "384977",
+  "ts": "11/3/2026 9:59:03 PM CST",
+  "precincts": 44
+ },
+ "Worth": {
+  "eid": 127175,
+  "ver": "385089",
+  "ts": "11/3/2026 10:25:25 PM CST",
+  "precincts": 7
+ },
+ "Wright": {
+  "eid": 127176,
+  "ver": "385653",
+  "ts": "11/4/2026 3:18:21 PM CST",
+  "precincts": 10
+ }
+}

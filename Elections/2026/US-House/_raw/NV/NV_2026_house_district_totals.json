@@ -1,0 +1,235 @@
+{
+ "source": "Nevada Secretary of State, silverstateelection.nv.gov public results v2 feed",
+ "manifest_url": "https://silverstateelection.nv.gov/data/v2/elections/2a6d1aef-f8eb-424f-9130-ac9bdc2cced5/manifest.json",
+ "release_sequence": 51,
+ "generated_at_utc": "2026-11-07T02:52:53.9874539Z",
+ "election": {
+  "id": "2a6d1aef-f8eb-424f-9130-ac9bdc2cced5",
+  "name": "2026 General Election",
+  "type": "General",
+  "electionDate": "2026-11-03",
+  "resultsStatus": "Unofficial",
+  "announcement": null
+ },
+ "level": "county (no precinct level published)",
+ "districts": [
+  {
+   "district": 1,
+   "contest_name": "Representative In Congress, District 1",
+   "contest_id": "2ca9e9b8-3e08-4f84-b862-803fa6a363d7",
+   "expected_counties": 1,
+   "received_counties": 1,
+   "scope_county_codes": [
+    "03"
+   ],
+   "scope_county_names": [
+    "Clark"
+   ],
+   "total_votes": 237918,
+   "candidates": [
+    {
+     "candidate": "Buck, Carrie Ann",
+     "party_abbrev": "REP",
+     "party_raw": "Republican",
+     "votes": 89698
+    },
+    {
+     "candidate": "Khan, Afzal \"Bobby\"",
+     "party_abbrev": "NPP",
+     "party_raw": "No Political Party",
+     "votes": 3261
+    },
+    {
+     "candidate": "St John, Steven \"Chap\"",
+     "party_abbrev": "NPP",
+     "party_raw": "No Political Party",
+     "votes": 4112
+    },
+    {
+     "candidate": "Titus, Dina",
+     "party_abbrev": "DEM",
+     "party_raw": "Democratic",
+     "votes": 140847
+    }
+   ],
+   "counties_reported": [
+    "Clark"
+   ],
+   "counties_missing": []
+  },
+  {
+   "district": 2,
+   "contest_name": "Representative In Congress, District 2",
+   "contest_id": "38861d44-e510-4697-92ee-f2ecf3c53e0f",
+   "expected_counties": 13,
+   "received_counties": 12,
+   "scope_county_codes": [
+    "01",
+    "02",
+    "04",
+    "05",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "14",
+    "15",
+    "16",
+    "17"
+   ],
+   "scope_county_names": [
+    "Carson City",
+    "Churchill",
+    "Douglas",
+    "Elko",
+    "Eureka",
+    "Humboldt",
+    "Lander",
+    "Lincoln",
+    "Lyon",
+    "Pershing",
+    "Storey",
+    "Washoe",
+    "White Pine"
+   ],
+   "total_votes": 320782,
+   "candidates": [
+    {
+     "candidate": "Benitez-Thompson, Teresa F.",
+     "party_abbrev": "DEM",
+     "party_raw": "Democratic",
+     "votes": 161066
+    },
+    {
+     "candidate": "Chapman, Lynn",
+     "party_abbrev": "IAP",
+     "party_raw": "Independent American",
+     "votes": 17546
+    },
+    {
+     "candidate": "Flippo, David",
+     "party_abbrev": "REP",
+     "party_raw": "Republican",
+     "votes": 142170
+    }
+   ],
+   "counties_reported": [
+    "Carson City",
+    "Churchill",
+    "Douglas",
+    "Elko",
+    "Eureka",
+    "Humboldt",
+    "Lander",
+    "Lincoln",
+    "Lyon",
+    "Pershing",
+    "Storey",
+    "Washoe",
+    "White Pine"
+   ],
+   "counties_missing": []
+  },
+  {
+   "district": 3,
+   "contest_name": "Representative In Congress, District 3",
+   "contest_id": "50187283-ad0f-4b6d-ad08-9d1ba5c6b926",
+   "expected_counties": 1,
+   "received_counties": 1,
+   "scope_county_codes": [
+    "03"
+   ],
+   "scope_county_names": [
+    "Clark"
+   ],
+   "total_votes": 270842,
+   "candidates": [
+    {
+     "candidate": "Kamerath, Jon",
+     "party_abbrev": "IAP",
+     "party_raw": "Independent American",
+     "votes": 6344
+    },
+    {
+     "candidate": "Lee, Susie",
+     "party_abbrev": "DEM",
+     "party_raw": "Democratic",
+     "votes": 161340
+    },
+    {
+     "candidate": "O'Donnell, Marty",
+     "party_abbrev": "REP",
+     "party_raw": "Republican",
+     "votes": 103158
+    }
+   ],
+   "counties_reported": [
+    "Clark"
+   ],
+   "counties_missing": []
+  },
+  {
+   "district": 4,
+   "contest_name": "Representative In Congress, District 4",
+   "contest_id": "edd5e34b-da25-4c98-9de7-e047a033d92f",
+   "expected_counties": 7,
+   "received_counties": 7,
+   "scope_county_codes": [
+    "02",
+    "03",
+    "06",
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "scope_county_names": [
+    "Churchill",
+    "Clark",
+    "Esmeralda",
+    "Lincoln",
+    "Lyon",
+    "Mineral",
+    "Nye"
+   ],
+   "total_votes": 251402,
+   "candidates": [
+    {
+     "candidate": "Best, Russell",
+     "party_abbrev": "IAP",
+     "party_raw": "Independent American",
+     "votes": 2515
+    },
+    {
+     "candidate": "Horsford, Steven A.",
+     "party_abbrev": "DEM",
+     "party_raw": "Democratic",
+     "votes": 151904
+    },
+    {
+     "candidate": "Johnson, William",
+     "party_abbrev": "NPP",
+     "party_raw": "No Political Party",
+     "votes": 2267
+    },
+    {
+     "candidate": "Whipple, Cody K.",
+     "party_abbrev": "REP",
+     "party_raw": "Republican",
+     "votes": 94716
+    }
+   ],
+   "counties_reported": [
+    "Churchill",
+    "Clark",
+    "Esmeralda",
+    "Lincoln",
+    "Lyon",
+    "Mineral",
+    "Nye"
+   ],
+   "counties_missing": []
+  }
+ ]
+}

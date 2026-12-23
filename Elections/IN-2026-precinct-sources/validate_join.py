@@ -44,18 +44,44 @@ INLINE = re.compile(r"^\s*(\d{1,4})\s*-\s*([A-Za-z0-9][^\n]{0,60})\s*$", re.M)
 SUMMARY_ONLY = re.compile(r"Election\s+Summary\s+Report", re.I)
 # Counties mark a precinct with no registered voters '(NV)'; the EMS omits it.
 NO_VOTERS = re.compile(r"\(\s*NV\s*\)", re.I)
+# A reporting unit that is not a place. Monroe reports 'Bloom Federal 20' --
+# zero registered voters and 241 real ballots -- the federal-races-only ballot
+# that overseas and military voters get, which belongs to no polygon. These
+# carry votes that genuinely cannot be placed, so they must be named rather
+# than dropped quietly or, worse, folded into the similarly named
+# 'Bloomington 20'. Same species as North Carolina's county-level EARLY VOTING
+# and ABSENTEE BY MAIL rows.
+PSEUDO = re.compile(r"\bfederal\b|\babsentee\b|\bearly\s*vot|\bprovisional\b"
+                    r"|\bcountywide\b|\bvote\s*cent|\btransfer\b|\bUOCAVA\b",
+                    re.I)
 PRECINCT_REPORT = re.compile(r"Precinct\s+Summary\s+Report|Precinct\s+Results\s+Report", re.I)
+
+
+# Hancock's geography says 'G-03 NORTHEAST' and its report says 'G-03 NE'.
+# Expanding to the long form rather than shortening to the abbreviation keeps
+# the two sides together without inventing a fuzzy match, and it is safe to do
+# blindly: across all 5,121 Indiana precincts, 58 names carry an abbreviation
+# and 249 the spelled-out word, and expanding every one of them produces no
+# duplicate within any county. Checked, not assumed.
+COMPASS = {"N": "NORTH", "S": "SOUTH", "E": "EAST", "W": "WEST",
+           "NE": "NORTHEAST", "NW": "NORTHWEST", "SE": "SOUTHEAST",
+           "SW": "SOUTHWEST", "C": "CENTRAL"}
 
 
 def norm(s):
     """Uppercase, strip punctuation and accents, pad standalone 1-2 digit
-    numbers to two digits. 'Keener 1' and 'KEENER 01' are one precinct."""
+    numbers to two digits, spell out compass abbreviations. 'Keener 1' and
+    'KEENER 01' are one precinct; so are 'G-03 NE' and 'G-03 NORTHEAST'."""
     s = unicodedata.normalize("NFKD", s)
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = s.upper().replace(".", " ").replace("#", " ").replace("_", " ")
     s = re.sub(r"[^A-Z0-9 ]+", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
-    return re.sub(r"\b(\d{1,2})\b", lambda m: m.group(1).zfill(2), s)
+    s = re.sub(r"\b(\d{1,2})\b", lambda m: m.group(1).zfill(2), s)
+    toks = s.split()
+    if len(toks) > 1:                 # never rewrite a name that is just 'C'
+        toks = [COMPASS.get(t, t) for t in toks]
+    return " ".join(toks)
 
 
 def text_of(path):
@@ -153,17 +179,49 @@ def main():
     # one precinct at a time, skipped whenever two geography rows could absorb
     # the same report row, and reported on its own line instead of folded into
     # the exact count.
-    fallback, unmatched = [], []
+    # The other shape is a precinct SPLIT, where the county reports BELOW the
+    # geography's resolution. Switzerland divides three precincts along a town
+    # line and reports each half: 'JEFFERSON 1 - VEVAY' and
+    # 'JEFFERSON 1 - OUTSIDE' are both the state's JEFFERSON 01, as are
+    # 'POSEY 1 - PATRIOT' and 'POSEY 1 - OUTSIDE'. Fifteen reporting units over
+    # twelve precincts. Here the join is deliberately many-to-one and the
+    # halves must be SUMMED -- a matcher that assumes a bijection pairs one
+    # half and silently discards the other, losing real votes instead of
+    # failing loudly.
+    #
+    # So group first and decide after. Resolving each row on its own would let
+    # the affix rule claim JEFFERSON 01 for the '- OUTSIDE' half and strand the
+    # '- VEVAY' half, which is exactly the loss this is meant to prevent.
+    groups = {}
     for pid, name in pending:
         n = norm(name)
-        cands = [r for r in xw if r["p26_stfid"] not in matched
-                 and (n.endswith(" " + norm(r["p26"]))
-                      or n.startswith(norm(r["p26"]) + " "))]
-        if len(cands) == 1:
-            matched[cands[0]["p26_stfid"]] = (pid, name)
-            fallback.append((pid, name, cands[0]["p26"]))
+        for r in xw:
+            if r["p26_stfid"] in matched:
+                continue
+            g = norm(r["p26"])
+            if n.endswith(" " + g) or n.startswith(g + " "):
+                groups.setdefault(r["p26_stfid"], []).append((pid, name))
+
+    claimed, fallback, splits = set(), [], {}
+    for stfid, parts in groups.items():
+        # Ambiguous if any of these rows could also land on another geography
+        # row; leave those to be reported unmatched rather than guessed.
+        if any(sum(1 for o, ps in groups.items() if (pid, name) in ps) > 1
+               for pid, name in parts):
+            continue
+        if len(parts) == 1:
+            fallback.append((parts[0][0], parts[0][1],
+                             next(r["p26"] for r in xw
+                                  if r["p26_stfid"] == stfid)))
         else:
-            unmatched.append((pid, name))
+            splits[stfid] = parts
+        matched[stfid] = parts[0]
+        claimed.update(parts)
+    unmatched = [p for p in pending if p not in claimed]
+    # Separate the reporting units that are not places from the ones we simply
+    # failed to find. Both are unmatched; only the second is a defect.
+    pseudo = [(pid, n) for pid, n in unmatched if PSEUDO.search(n)]
+    unmatched = [(pid, n) for pid, n in unmatched if not PSEUDO.search(n)]
     leftover = [r for r in xw if r["p26_stfid"] not in matched]
     # A precinct the county marks (NV) has no registered voters, and the EMS
     # leaves it out of the report entirely rather than printing a page of
@@ -186,6 +244,12 @@ def main():
         print(f"    UNMATCHED in report: {pid} {name!r} -> {norm(name)!r}")
     for r in leftover:
         print(f"    UNMATCHED in geography: {r['p26county']} {r['p26']!r}")
+    for pid, name in pseudo:
+        print(f"    NOT A PLACE, votes cannot be placed: {pid} {name!r}")
+    for stfid, parts in sorted(splits.items()):
+        geo = next(r["p26"] for r in xw if r["p26_stfid"] == stfid)
+        print(f"    SPLIT, must be summed: {geo!r} <- "
+              + " + ".join(repr(n) for _, n in parts))
     for r in novoters:
         print(f"    no registered voters, EMS omits it: {r['p26county']} "
               f"{r['p26']!r}")

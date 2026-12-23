@@ -1,0 +1,23 @@
+{
+  "state": "OH",
+  "current": "none",
+  "want": "certified",
+  "check_after": "2026-12-02",
+  "interval_hours": 168,
+  "access": "blocked",
+  "probes": [
+    {
+      "id": "oh-official-precinct-xlsx",
+      "url": "https://www.ohiosos.gov/globalassets/elections/2026/gen/official/statewide-races-precint-level.xlsx",
+      "method": "HEAD",
+      "expect": {
+        "status": 200
+      },
+      "first_bytes": "PK",
+      "means": "certified"
+    }
+  ],
+  "run": [],
+  "notes": "Ohio posts one statewide precinct workbook after the Secretary of State certifies (December). The path is the 2024 pattern with 2026 swapped in, including the state's own misspelling 'precint'. liveresults.ohiosos.gov is blocked for scripted clients; www.ohiosos.gov is probed. No OH fetch/build yet. On 2026-11-26 www.ohiosos.gov answered this probe with a Cloudflare 403 (server: cloudflare), so the state is recorded as blocked: one HEAD a week, never worked around.",
+  "status_args": {}
+}

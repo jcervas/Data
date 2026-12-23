@@ -1,0 +1,1397 @@
+<?xml version='1.0'?>
+<NewDataSet>
+  <Table>
+    <RaceID>300038695</RaceID>
+    <RaceName>"US Senator"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Federal"</AreaNum>
+    <OfficeSeqNo>110010001</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>5</calcCandidateVotes>
+    <calcCandidatePercentage>0.00061027706578786766</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1318</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038695</RaceID>
+    <RaceName>"US Senator"</RaceName>
+    <NominatingParty>"Republican"</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Federal"</AreaNum>
+    <OfficeSeqNo>110010001</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060094</CandidateID>
+    <calcCandidate>"David Brock Smith"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>5755</calcCandidateVotes>
+    <calcCandidatePercentage>0.70242890272183567</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1318</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038695</RaceID>
+    <RaceName>"US Senator"</RaceName>
+    <NominatingParty>"Democrat, Working Families"</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Federal"</AreaNum>
+    <OfficeSeqNo>110010001</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060093</CandidateID>
+    <calcCandidate>"Jeff Merkley"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>2196</calcCandidateVotes>
+    <calcCandidatePercentage>0.26803368729403149</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1318</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038695</RaceID>
+    <RaceName>"US Senator"</RaceName>
+    <NominatingParty>"Libertarian"</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Federal"</AreaNum>
+    <OfficeSeqNo>110010001</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060584</CandidateID>
+    <calcCandidate>"Gary Lyndon Dye"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>118</calcCandidateVotes>
+    <calcCandidatePercentage>0.014402538752593678</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1318</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038695</RaceID>
+    <RaceName>"US Senator"</RaceName>
+    <NominatingParty>"Progressive, Pacific Green"</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Federal"</AreaNum>
+    <OfficeSeqNo>110010001</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060095</CandidateID>
+    <calcCandidate>"Chris Henry"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>119</calcCandidateVotes>
+    <calcCandidatePercentage>0.014524594165751251</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1318</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038697</RaceID>
+    <RaceName>"US Representative, 2nd District"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"US Representative 2nd District"</AreaNum>
+    <OfficeSeqNo>111020003</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>13</calcCandidateVotes>
+    <calcCandidatePercentage>0.001603354711396152</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/370</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038697</RaceID>
+    <RaceName>"US Representative, 2nd District"</RaceName>
+    <NominatingParty>"Democrat, Independent"</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"US Representative 2nd District"</AreaNum>
+    <OfficeSeqNo>111020003</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060172</CandidateID>
+    <calcCandidate>"Chris Beck"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>2140</calcCandidateVotes>
+    <calcCandidatePercentage>0.26393685249136656</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/370</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038697</RaceID>
+    <RaceName>"US Representative, 2nd District"</RaceName>
+    <NominatingParty>"Republican"</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"US Representative 2nd District"</AreaNum>
+    <OfficeSeqNo>111020003</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060173</CandidateID>
+    <calcCandidate>"Cliff Bentz"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>5955</calcCandidateVotes>
+    <calcCandidatePercentage>0.73445979279723728</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/370</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038702</RaceID>
+    <RaceName>"Governor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Statewide Partisan"</AreaNum>
+    <OfficeSeqNo>115010008</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>5</calcCandidateVotes>
+    <calcCandidatePercentage>0.00060694343287205632</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1318</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038702</RaceID>
+    <RaceName>"Governor"</RaceName>
+    <NominatingParty>"Pacific Green"</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Statewide Partisan"</AreaNum>
+    <OfficeSeqNo>115010008</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060194</CandidateID>
+    <calcCandidate>"Brett Smith"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>233</calcCandidateVotes>
+    <calcCandidatePercentage>0.028283563971837823</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1318</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038702</RaceID>
+    <RaceName>"Governor"</RaceName>
+    <NominatingParty>"Democrat, Working Families"</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Statewide Partisan"</AreaNum>
+    <OfficeSeqNo>115010008</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>100084063</CandidateID>
+    <calcCandidate>"Tina Kotek"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>1740</calcCandidateVotes>
+    <calcCandidatePercentage>0.2112163146394756</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1318</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038702</RaceID>
+    <RaceName>"Governor"</RaceName>
+    <NominatingParty>"Republican, Libertarian"</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Statewide Partisan"</AreaNum>
+    <OfficeSeqNo>115010008</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060193</CandidateID>
+    <calcCandidate>"Christine Drazan"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>6260</calcCandidateVotes>
+    <calcCandidatePercentage>0.75989317795581457</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1318</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038777</RaceID>
+    <RaceName>"State Representative, 60th District"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"HD 60"</AreaNum>
+    <OfficeSeqNo>117600083</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>15</calcCandidateVotes>
+    <calcCandidatePercentage>0.0018578152093138469</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/69</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038777</RaceID>
+    <RaceName>"State Representative, 60th District"</RaceName>
+    <NominatingParty>"Democrat"</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"HD 60"</AreaNum>
+    <OfficeSeqNo>117600083</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060370</CandidateID>
+    <calcCandidate>"Beth Spell"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>1806</calcCandidateVotes>
+    <calcCandidatePercentage>0.22368095120138717</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/69</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300038777</RaceID>
+    <RaceName>"State Representative, 60th District"</RaceName>
+    <NominatingParty>"Republican"</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"HD 60"</AreaNum>
+    <OfficeSeqNo>117600083</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060369</CandidateID>
+    <calcCandidate>"Mark Owens"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>6253</calcCandidateVotes>
+    <calcCandidatePercentage>0.774461233589299</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/69</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039077</RaceID>
+    <RaceName>"Baker County Clerk"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Baker County"</AreaNum>
+    <OfficeSeqNo>130010001</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>53</calcCandidateVotes>
+    <calcCandidatePercentage>0.00830590816486444</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/17</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039077</RaceID>
+    <RaceName>"Baker County Clerk"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Baker County"</AreaNum>
+    <OfficeSeqNo>130010001</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300034777</CandidateID>
+    <calcCandidate>"Stefanie L Kirby"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>6328</calcCandidateVotes>
+    <calcCandidatePercentage>0.99169409183513557</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/17</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039078</RaceID>
+    <RaceName>"Baker County Commissioner Position 3"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Baker County"</AreaNum>
+    <OfficeSeqNo>130010002</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>19</calcCandidateVotes>
+    <calcCandidatePercentage>0.0024424733256202596</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/17</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039078</RaceID>
+    <RaceName>"Baker County Commissioner Position 3"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Baker County"</AreaNum>
+    <OfficeSeqNo>130010002</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060818</CandidateID>
+    <calcCandidate>"Kody Justus"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>3803</calcCandidateVotes>
+    <calcCandidatePercentage>0.48888031880704463</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/17</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039078</RaceID>
+    <RaceName>"Baker County Commissioner Position 3"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Baker County"</AreaNum>
+    <OfficeSeqNo>130010002</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060817</CandidateID>
+    <calcCandidate>"Whitney Rilee"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>3957</calcCandidateVotes>
+    <calcCandidatePercentage>0.50867720786733517</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/17</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039079</RaceID>
+    <RaceName>"City of Baker City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Baker City"</AreaNum>
+    <OfficeSeqNo>135010037</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>199</calcCandidateVotes>
+    <calcCandidatePercentage>0.020574855252274607</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/5</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039079</RaceID>
+    <RaceName>"City of Baker City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Baker City"</AreaNum>
+    <OfficeSeqNo>135010037</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060825</CandidateID>
+    <calcCandidate>"Randy Schiewe"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>2121</calcCandidateVotes>
+    <calcCandidatePercentage>0.21929280397022333</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/5</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039079</RaceID>
+    <RaceName>"City of Baker City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Baker City"</AreaNum>
+    <OfficeSeqNo>135010037</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060823</CandidateID>
+    <calcCandidate>"Jared P Bain"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>2309</calcCandidateVotes>
+    <calcCandidatePercentage>0.23873035566583953</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/5</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039079</RaceID>
+    <RaceName>"City of Baker City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Baker City"</AreaNum>
+    <OfficeSeqNo>135010037</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060824</CandidateID>
+    <calcCandidate>"Gratton Miller"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>1612</calcCandidateVotes>
+    <calcCandidatePercentage>0.16666666666666666</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/5</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039079</RaceID>
+    <RaceName>"City of Baker City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Baker City"</AreaNum>
+    <OfficeSeqNo>135010037</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060822</CandidateID>
+    <calcCandidate>"Samantha Haldane"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>1822</calcCandidateVotes>
+    <calcCandidatePercentage>0.18837882547559967</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/5</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039079</RaceID>
+    <RaceName>"City of Baker City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Baker City"</AreaNum>
+    <OfficeSeqNo>135010037</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060820</CandidateID>
+    <calcCandidate>"Sarah Langron Heiner"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>1609</calcCandidateVotes>
+    <calcCandidatePercentage>0.1663564929693962</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/5</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039082</RaceID>
+    <RaceName>"City of Haines City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Haines"</AreaNum>
+    <OfficeSeqNo>135010228</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>8</calcCandidateVotes>
+    <calcCandidatePercentage>0.02056555269922879</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039082</RaceID>
+    <RaceName>"City of Haines City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Haines"</AreaNum>
+    <OfficeSeqNo>135010228</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060840</CandidateID>
+    <calcCandidate>"Noel Scott"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>129</calcCandidateVotes>
+    <calcCandidatePercentage>0.33161953727506427</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039082</RaceID>
+    <RaceName>"City of Haines City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Haines"</AreaNum>
+    <OfficeSeqNo>135010228</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060843</CandidateID>
+    <calcCandidate>"Angie Shurtleff"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>135</calcCandidateVotes>
+    <calcCandidatePercentage>0.34704370179948585</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039082</RaceID>
+    <RaceName>"City of Haines City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Haines"</AreaNum>
+    <OfficeSeqNo>135010228</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060838</CandidateID>
+    <calcCandidate>"Jeannette Corbin"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>117</calcCandidateVotes>
+    <calcCandidatePercentage>0.30077120822622105</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039083</RaceID>
+    <RaceName>"City of Haines Mayor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Haines"</AreaNum>
+    <OfficeSeqNo>135010229</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>1</calcCandidateVotes>
+    <calcCandidatePercentage>0.0057142857142857143</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039083</RaceID>
+    <RaceName>"City of Haines Mayor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Haines"</AreaNum>
+    <OfficeSeqNo>135010229</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060845</CandidateID>
+    <calcCandidate>"Kenny Bain"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>118</calcCandidateVotes>
+    <calcCandidatePercentage>0.67428571428571427</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039083</RaceID>
+    <RaceName>"City of Haines Mayor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Haines"</AreaNum>
+    <OfficeSeqNo>135010229</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060846</CandidateID>
+    <calcCandidate>"Kay Rood"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>56</calcCandidateVotes>
+    <calcCandidatePercentage>0.32</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039084</RaceID>
+    <RaceName>"City of Halfway City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Halfway"</AreaNum>
+    <OfficeSeqNo>135010230</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>69</calcCandidateVotes>
+    <calcCandidatePercentage>0.34328358208955223</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039084</RaceID>
+    <RaceName>"City of Halfway City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Halfway"</AreaNum>
+    <OfficeSeqNo>135010230</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061455</CandidateID>
+    <calcCandidate>"Kertis Lorence"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>132</calcCandidateVotes>
+    <calcCandidatePercentage>0.65671641791044777</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039378</RaceID>
+    <RaceName>"City of Halfway City Council (2 Year Unexpired Term) (Vote For 2)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Halfway"</AreaNum>
+    <OfficeSeqNo>135010231</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>2</VoteFor>
+    <calcCandidateVotes>31</calcCandidateVotes>
+    <calcCandidatePercentage>0.12916666666666668</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039378</RaceID>
+    <RaceName>"City of Halfway City Council (2 Year Unexpired Term) (Vote For 2)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Halfway"</AreaNum>
+    <OfficeSeqNo>135010231</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061646</CandidateID>
+    <calcCandidate>"Gene Zachary"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>2</VoteFor>
+    <calcCandidateVotes>75</calcCandidateVotes>
+    <calcCandidatePercentage>0.3125</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039378</RaceID>
+    <RaceName>"City of Halfway City Council (2 Year Unexpired Term) (Vote For 2)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Halfway"</AreaNum>
+    <OfficeSeqNo>135010231</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061647</CandidateID>
+    <calcCandidate>"Nora Aspy"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>2</VoteFor>
+    <calcCandidateVotes>134</calcCandidateVotes>
+    <calcCandidatePercentage>0.55833333333333335</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039085</RaceID>
+    <RaceName>"City of Halfway Mayor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Halfway"</AreaNum>
+    <OfficeSeqNo>135010232</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>3</calcCandidateVotes>
+    <calcCandidatePercentage>0.022222222222222223</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039085</RaceID>
+    <RaceName>"City of Halfway Mayor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Halfway"</AreaNum>
+    <OfficeSeqNo>135010232</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061454</CandidateID>
+    <calcCandidate>"Jackelyn Jackson"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>132</calcCandidateVotes>
+    <calcCandidatePercentage>0.97777777777777775</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039086</RaceID>
+    <RaceName>"City of Huntington City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Huntington"</AreaNum>
+    <OfficeSeqNo>135010258</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>47</calcCandidateVotes>
+    <calcCandidatePercentage>0.098739495798319324</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039086</RaceID>
+    <RaceName>"City of Huntington City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Huntington"</AreaNum>
+    <OfficeSeqNo>135010258</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061257</CandidateID>
+    <calcCandidate>"Robyn McKay"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>150</calcCandidateVotes>
+    <calcCandidatePercentage>0.31512605042016806</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039086</RaceID>
+    <RaceName>"City of Huntington City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Huntington"</AreaNum>
+    <OfficeSeqNo>135010258</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061255</CandidateID>
+    <calcCandidate>"Lillian Mathews"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>128</calcCandidateVotes>
+    <calcCandidatePercentage>0.26890756302521007</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039086</RaceID>
+    <RaceName>"City of Huntington City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Huntington"</AreaNum>
+    <OfficeSeqNo>135010258</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061256</CandidateID>
+    <calcCandidate>"Harmonie Hicks"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>151</calcCandidateVotes>
+    <calcCandidatePercentage>0.3172268907563025</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039087</RaceID>
+    <RaceName>"City of Huntington Mayor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Huntington"</AreaNum>
+    <OfficeSeqNo>135010259</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>8</calcCandidateVotes>
+    <calcCandidatePercentage>0.046242774566473986</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039087</RaceID>
+    <RaceName>"City of Huntington Mayor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Huntington"</AreaNum>
+    <OfficeSeqNo>135010259</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300047427</CandidateID>
+    <calcCandidate>"Charles Guerri"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>165</calcCandidateVotes>
+    <calcCandidatePercentage>0.953757225433526</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039088</RaceID>
+    <RaceName>"City of Richland City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Richland"</AreaNum>
+    <OfficeSeqNo>135010454</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>7</calcCandidateVotes>
+    <calcCandidatePercentage>0.035897435897435895</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039088</RaceID>
+    <RaceName>"City of Richland City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Richland"</AreaNum>
+    <OfficeSeqNo>135010454</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>100085817</CandidateID>
+    <calcCandidate>"Debra Buchanan"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>63</calcCandidateVotes>
+    <calcCandidatePercentage>0.32307692307692309</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039088</RaceID>
+    <RaceName>"City of Richland City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Richland"</AreaNum>
+    <OfficeSeqNo>135010454</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060850</CandidateID>
+    <calcCandidate>"Jef Geurts"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>67</calcCandidateVotes>
+    <calcCandidatePercentage>0.34358974358974359</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039088</RaceID>
+    <RaceName>"City of Richland City Council (Vote For 3)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Richland"</AreaNum>
+    <OfficeSeqNo>135010454</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060851</CandidateID>
+    <calcCandidate>"Dianna Carnell"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>3</VoteFor>
+    <calcCandidateVotes>58</calcCandidateVotes>
+    <calcCandidatePercentage>0.29743589743589743</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039089</RaceID>
+    <RaceName>"City of Richland Mayor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Richland"</AreaNum>
+    <OfficeSeqNo>135010455</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>28</calcCandidateVotes>
+    <calcCandidatePercentage>1</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039089</RaceID>
+    <RaceName>"City of Richland Mayor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Richland"</AreaNum>
+    <OfficeSeqNo>135010455</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060848</CandidateID>
+    <calcCandidate>"No Candidate Filed"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>0</calcCandidateVotes>
+    <calcCandidatePercentage>0</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039090</RaceID>
+    <RaceName>"City of Sumpter Council, Position 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Sumpter"</AreaNum>
+    <OfficeSeqNo>135010529</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>47</calcCandidateVotes>
+    <calcCandidatePercentage>1</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039090</RaceID>
+    <RaceName>"City of Sumpter Council, Position 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Sumpter"</AreaNum>
+    <OfficeSeqNo>135010529</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061391</CandidateID>
+    <calcCandidate>"No Candidate Filed"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>0</calcCandidateVotes>
+    <calcCandidatePercentage>0</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039091</RaceID>
+    <RaceName>"City of Sumpter Council, Position 4"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Sumpter"</AreaNum>
+    <OfficeSeqNo>135010530</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>38</calcCandidateVotes>
+    <calcCandidatePercentage>1</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039091</RaceID>
+    <RaceName>"City of Sumpter Council, Position 4"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Sumpter"</AreaNum>
+    <OfficeSeqNo>135010530</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061392</CandidateID>
+    <calcCandidate>"No Candidate Filed"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>0</calcCandidateVotes>
+    <calcCandidatePercentage>0</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039092</RaceID>
+    <RaceName>"City of Sumpter Mayor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Sumpter"</AreaNum>
+    <OfficeSeqNo>135010531</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>38</calcCandidateVotes>
+    <calcCandidatePercentage>0.32758620689655171</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039092</RaceID>
+    <RaceName>"City of Sumpter Mayor"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Sumpter"</AreaNum>
+    <OfficeSeqNo>135010531</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061395</CandidateID>
+    <calcCandidate>"Linda Wise"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>78</calcCandidateVotes>
+    <calcCandidatePercentage>0.67241379310344829</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039093</RaceID>
+    <RaceName>"City of Unity City Council (Vote For 4)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Unity"</AreaNum>
+    <OfficeSeqNo>135010577</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>4</VoteFor>
+    <calcCandidateVotes>15</calcCandidateVotes>
+    <calcCandidatePercentage>0.21126760563380281</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039093</RaceID>
+    <RaceName>"City of Unity City Council (Vote For 4)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Unity"</AreaNum>
+    <OfficeSeqNo>135010577</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060827</CandidateID>
+    <calcCandidate>"Robert Bradford"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>4</VoteFor>
+    <calcCandidateVotes>22</calcCandidateVotes>
+    <calcCandidatePercentage>0.30985915492957744</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039093</RaceID>
+    <RaceName>"City of Unity City Council (Vote For 4)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Unity"</AreaNum>
+    <OfficeSeqNo>135010577</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060829</CandidateID>
+    <calcCandidate>"Erin F Cantrell"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>4</VoteFor>
+    <calcCandidateVotes>20</calcCandidateVotes>
+    <calcCandidatePercentage>0.28169014084507044</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039093</RaceID>
+    <RaceName>"City of Unity City Council (Vote For 4)"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"City of Unity"</AreaNum>
+    <OfficeSeqNo>135010577</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300060834</CandidateID>
+    <calcCandidate>"Kinzi Rasmussen"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>4</VoteFor>
+    <calcCandidateVotes>14</calcCandidateVotes>
+    <calcCandidatePercentage>0.19718309859154928</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/1</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039095</RaceID>
+    <RaceName>"Baker Valley Soil and Water Zone 1"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Baker Valley Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010001</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>38</calcCandidateVotes>
+    <calcCandidatePercentage>0.0076938651548896534</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/11</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039095</RaceID>
+    <RaceName>"Baker Valley Soil and Water Zone 1"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Baker Valley Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010001</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300035135</CandidateID>
+    <calcCandidate>"Myron Miles"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>4901</calcCandidateVotes>
+    <calcCandidatePercentage>0.99230613484511032</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/11</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039096</RaceID>
+    <RaceName>"Baker Valley Soil and Water Zone 3"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Baker Valley Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010002</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>27</calcCandidateVotes>
+    <calcCandidatePercentage>0.0055566989092405844</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/11</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039096</RaceID>
+    <RaceName>"Baker Valley Soil and Water Zone 3"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Baker Valley Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010002</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300046695</CandidateID>
+    <calcCandidate>"Mike T Williams"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>4832</calcCandidateVotes>
+    <calcCandidatePercentage>0.9944433010907594</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/11</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039094</RaceID>
+    <RaceName>"Baker Valley Soil and Water At Large 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Baker Valley Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010003</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>30</calcCandidateVotes>
+    <calcCandidatePercentage>0.0058094500387296669</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/11</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039094</RaceID>
+    <RaceName>"Baker Valley Soil and Water At Large 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Baker Valley Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010003</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061092</CandidateID>
+    <calcCandidate>"Tim A Kerns"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>5134</calcCandidateVotes>
+    <calcCandidatePercentage>0.99419054996127032</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/11</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039100</RaceID>
+    <RaceName>"Burnt River Soil and Water Zone 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Burnt River Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010004</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>11</calcCandidateVotes>
+    <calcCandidatePercentage>0.03151862464183381</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/4</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039100</RaceID>
+    <RaceName>"Burnt River Soil and Water Zone 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Burnt River Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010004</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300046698</CandidateID>
+    <calcCandidate>"Diana Fillmore"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>338</calcCandidateVotes>
+    <calcCandidatePercentage>0.96848137535816614</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/4</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039101</RaceID>
+    <RaceName>"Burnt River Soil and Water Zone 3"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Burnt River Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010005</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>5</calcCandidateVotes>
+    <calcCandidatePercentage>0.014409221902017291</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/4</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039101</RaceID>
+    <RaceName>"Burnt River Soil and Water Zone 3"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Burnt River Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010005</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300046699</CandidateID>
+    <calcCandidate>"Bryan Hardy"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>342</calcCandidateVotes>
+    <calcCandidatePercentage>0.98559077809798268</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/4</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039098</RaceID>
+    <RaceName>"Burnt River Soil and Water At Large 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Burnt River Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010006</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>72</calcCandidateVotes>
+    <calcCandidatePercentage>1</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/4</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039098</RaceID>
+    <RaceName>"Burnt River Soil and Water At Large 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Burnt River Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010006</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061093</CandidateID>
+    <calcCandidate>"No Candidate Filed"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>0</calcCandidateVotes>
+    <calcCandidatePercentage>0</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/4</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039103</RaceID>
+    <RaceName>"Eagle Valley Soil and Water Zone 1"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Eagle Valley Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010007</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>126</calcCandidateVotes>
+    <calcCandidatePercentage>1</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/3</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039103</RaceID>
+    <RaceName>"Eagle Valley Soil and Water Zone 1"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Eagle Valley Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010007</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061094</CandidateID>
+    <calcCandidate>"No Candidate Filed"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>0</calcCandidateVotes>
+    <calcCandidatePercentage>0</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/3</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039102</RaceID>
+    <RaceName>"Eagle Valley Soil and Water At Large 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Eagle Valley Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010008</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>15</calcCandidateVotes>
+    <calcCandidatePercentage>0.020632737276478678</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/3</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039102</RaceID>
+    <RaceName>"Eagle Valley Soil and Water At Large 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Eagle Valley Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010008</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300061095</CandidateID>
+    <calcCandidate>"Michael Marlow"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>712</calcCandidateVotes>
+    <calcCandidatePercentage>0.97936726272352137</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/3</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039106</RaceID>
+    <RaceName>"Keating Soil and Water Zone 1"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Keating Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010009</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>6</calcCandidateVotes>
+    <calcCandidatePercentage>0.04878048780487805</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/2</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039106</RaceID>
+    <RaceName>"Keating Soil and Water Zone 1"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Keating Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010009</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300035149</CandidateID>
+    <calcCandidate>"John Wirth"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>117</calcCandidateVotes>
+    <calcCandidatePercentage>0.95121951219512191</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/2</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039105</RaceID>
+    <RaceName>"Keating Soil and Water At Large 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Keating Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010010</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>9901</CandidateID>
+    <calcCandidate>"Write-in"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>1</calcCandidateVotes>
+    <calcCandidatePercentage>0.0073529411764705881</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/2</calcStatePrecinctsReporting>
+  </Table>
+  <Table>
+    <RaceID>300039105</RaceID>
+    <RaceName>"Keating Soil and Water At Large 2"</RaceName>
+    <NominatingParty>""</NominatingParty>
+    <PartyCode>""</PartyCode>
+    <AreaType>""</AreaType>
+    <AreaNum>"Keating Soil and Water Conservation District"</AreaNum>
+    <OfficeSeqNo>175010010</OfficeSeqNo>
+    <Column1 />
+    <CandidateID>300046705</CandidateID>
+    <calcCandidate>"Skyler Martin"</calcCandidate>
+    <CurrentDateTime>2026-11-07T14:02:21.783+00:00</CurrentDateTime>
+    <VoteFor>1</VoteFor>
+    <calcCandidateVotes>135</calcCandidateVotes>
+    <calcCandidatePercentage>0.99264705882352944</calcCandidatePercentage>
+    <calcStatePrecinctsReporting>0/2</calcStatePrecinctsReporting>
+  </Table>
+</NewDataSet>

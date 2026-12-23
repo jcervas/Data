@@ -1,0 +1,40 @@
+{
+  "state": "IA",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-12-01",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "clarity-state-banner",
+      "argv": [
+        "python3",
+        "-I",
+        "_pipeline/probes/clarity_probe.py",
+        "https://electionresults.iowa.gov",
+        "IA/127077"
+      ],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "IA_fetch.py"
+    ],
+    [
+      "python3",
+      "-I",
+      "IA_build.py",
+      "_raw/IA",
+      "."
+    ]
+  ],
+  "status_args": {
+    "validation": "precinct rows sum exactly to the state's published district totals in all 4 CDs and to the state json/ALL.json in every county x district x candidate cell (counties ahead of the state version excepted and listed); bymode sums to main"
+  },
+  "notes": "Current CSV: county-canvassed numbers, state ver 387428 (11/24/2026 10:42 AM CST), exact in all 4 CDs. The state site banner already reads 'Official Results' but 34 of 99 county sub-sites still read 'Unofficial Results', so the collection records it unofficial until the state canvass. Dates: county canvass the first Tuesday after the election, Nov 10, 2026 (Iowa Code 50.24(1)); state board of canvassers no later than 27 days after the election, Nov 30, 2026 (Iowa Code 50.38) -- check_after is the day after. The probe (2 requests: state current_ver.txt + electionsettings.json banner) reports official from the state banner, which is only a certification signal after Nov 30, hence check_after. Iowa Code 50.24(3) puts per-precinct undervotes/overvotes in the certified county canvass report, but the Clarity detail.xml does not carry them yet; IA_build.py emits UNDER/OVER rows automatically if Undervotes/Overvotes VoteTypes appear. sos.iowa.gov is behind a Cloudflare managed challenge (not probed). A full run is ~300 serial requests (~9 min) through _pipeline/probes/clarity_common.py; county EIDs come from participatingcounties, cross-checked against stateEID + alphabetical rank.",
+  "last_rebuilt": "2026-12-01T04:49:57Z"
+}

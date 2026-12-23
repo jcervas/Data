@@ -1,0 +1,86 @@
+{
+  "last_probe": "2026-11-30T22:40:15Z",
+  "last_result": {
+    "probe_id": "results-pct-republished",
+    "found": true,
+    "blocked": false,
+    "official": true,
+    "fingerprint": "etag:\"ff16b0684e1d427a5f9d1137ee8d2067\"",
+    "version": "\"ff16b0684e1d427a5f9d1137ee8d2067\"",
+    "timestamp": "2026-11-30T14:03:04Z",
+    "detail": "HTTP 200 application/x-zip-compressed",
+    "url": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip"
+  },
+  "probes": [
+    {
+      "at": "2026-11-26T22:40:16Z",
+      "probe_id": "results-pct-republished",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "etag:\"59b520b95939e38eb33a0a5c985d3b6a\"",
+      "detail": "HTTP 200 application/x-zip-compressed"
+    },
+    {
+      "at": "2026-11-26T22:41:32Z",
+      "probe_id": "results-pct-republished",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "etag:\"59b520b95939e38eb33a0a5c985d3b6a\"",
+      "detail": "HTTP 200 application/x-zip-compressed"
+    },
+    {
+      "at": "2026-11-26T22:41:41Z",
+      "probe_id": "results-pct-republished",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "etag:\"59b520b95939e38eb33a0a5c985d3b6a\"",
+      "detail": "HTTP 200 application/x-zip-compressed"
+    },
+    {
+      "at": "2026-11-27T22:42:48Z",
+      "probe_id": "results-pct-republished",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "etag:\"59b520b95939e38eb33a0a5c985d3b6a\"",
+      "detail": "HTTP 200 application/x-zip-compressed"
+    },
+    {
+      "at": "2026-11-28T22:47:03Z",
+      "probe_id": "results-pct-republished",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "etag:\"59b520b95939e38eb33a0a5c985d3b6a\"",
+      "detail": "HTTP 200 application/x-zip-compressed"
+    },
+    {
+      "at": "2026-11-29T22:40:14Z",
+      "probe_id": "results-pct-republished",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "etag:\"59b520b95939e38eb33a0a5c985d3b6a\"",
+      "detail": "HTTP 200 application/x-zip-compressed"
+    },
+    {
+      "at": "2026-11-30T22:40:15Z",
+      "probe_id": "results-pct-republished",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "etag:\"ff16b0684e1d427a5f9d1137ee8d2067\"",
+      "detail": "HTTP 200 application/x-zip-compressed"
+    }
+  ],
+  "last_failure": "2026-11-26T22:40:34Z",
+  "attention_sent": [
+    "fail:etag:\"59b520b95939e38eb33a0a5c985d3b6a\""
+  ],
+  "built_fingerprint": "etag:\"ff16b0684e1d427a5f9d1137ee8d2067\"",
+  "built_at": "2026-11-30T22:40:27Z",
+  "built_level": "certified"
+}

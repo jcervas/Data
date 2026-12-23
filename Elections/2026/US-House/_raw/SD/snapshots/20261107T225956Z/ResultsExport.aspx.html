@@ -1,0 +1,456 @@
+
+
+<!DOCTYPE html>
+
+<html>
+<head><title>
+	South Dakota Secretary of State
+</title><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /><meta content="text/html; charset=windows-1252" http-equiv="Content-Type" /><meta name="viewport" content="width=device-width, initial-scale=1.0 minimum-scale=0.25, maximum-scale=10.0, user-scalable=yes" /><link href="https://sdresws.azurewebsites.us/Styles/styles.bundle.css" rel="stylesheet" />
+    <script src="https://sdresws.azurewebsites.us/Scripts/script.bundle.js"></script>
+
+    
+    <script>
+        var ServiceRoot = 'https://sdresws.azurewebsites.us/';
+        var Maps = {};
+        var Bound = {};
+        var mapBuilt = [];
+         
+        window.onload = function () {
+            var WatchList = getCookie("SDTracked");
+            //var temp = document.cookie;
+            if (WatchList) {
+                var checked = WatchList.split("_");
+                for (var i = 0; i < checked.length; i++) {
+                    var checkbox = document.getElementById("chk-" + checked[i]);
+                    if (checkbox !== null)
+                        checkbox.checked = true;
+                };
+            }
+            ClearSearch();
+            ClearSearchSide();
+        };
+
+        $(document).click(function (event) {
+            if (!$(event.target).closest('#menudiv').length && !$(event.target).closest('#menuToggle').length) {
+                if ($('#menudiv').css("visibility") == 'visible') {
+                    $('#menudiv').css('visibility', 'hidden');
+                }
+            }
+        });
+
+        $(document).click(function (event) {
+            if (!$(event.target).closest('.search-icon-wrapper').length) {
+                if (document.getElementById('header-search-box').style.visibility == 'visible') {
+                    document.getElementById('header-search-box').style.visibility = 'hidden';
+                }
+                $('.search-icon-wrapper').removeClass('search-icon-wrapper-hover');
+                $('.search-icon').removeClass('search-icon-hover');
+            }
+        });
+
+        $(document).click(function (event) {
+            if (!$(event.target).closest('.mtc-icon-position').length) {
+                if (document.getElementById('header-share-box').style.visibility == 'visible') {
+                    document.getElementById('header-share-box').style.visibility = 'hidden';
+                }
+                $('.mtc-icon-position').removeClass('mtc-icon-position-hover');
+                $('.share-icon').removeClass('share-icon-hover');
+            }
+        });
+    </script>
+    <script>
+        //try using on mouse out to auto close the header menu?
+        (function ($) {
+            $(document).ready(function () {
+                $('#menuToggle').click(function (e) {
+                    //$('#menudiv').visibilityToggle();
+                    if($('#menudiv').css("visibility") == 'hidden') {
+                        $('#menudiv').css('visibility', 'visible');
+                    }
+                    e.preventDefault();
+                });
+                $('#menuclose').click(function (e) {
+                    $('#menudiv').visibilityToggle();
+                    if($('#menudiv').css("visibility") == 'visible') {
+                        $('#menudiv').css('visibility', 'hidden');
+                    }
+                    e.preventDefault();
+                });
+            });
+        }(jQuery));
+        //@ sourceURL=pen.js
+        jQuery.fn.visibilityToggle = function() {
+            return this.css('visibility', function(i, visibility) {
+                return (visibility == 'visible') ? 'hidden' : 'visible';
+            });
+        };
+    </script>
+    <script type="text/javascript">
+        //$(document).ready(function () {
+        //    document.ontouchmove = function (e) {
+        //        e.preventDefault();
+        //    }
+        //});
+        $('body').on({
+            'touchmove': function(e) {
+                stick();
+            }
+        });
+        $('txtQuickSearch').on({
+            'focus': function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                window.scrollTo(0, 0); //the second 0 marks the Y scroll pos. Setting this to i.e. 100 will push the screen up by 100px. 
+            }
+        });
+        $('txtQuickSearchSide').on({
+            'focus': function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                window.scrollTo(0, 0); //the second 0 marks the Y scroll pos. Setting this to i.e. 100 will push the screen up by 100px. 
+            }
+        });
+    </script>
+    
+
+    <!-- GOOGLE ANALYTICS-->
+    <!-- Google tag (gtag.js) -->
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5V7RHFF22H"></script>
+
+    <script>
+
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-5V7RHFF22H');
+
+    </script>
+
+    
+</head>
+<body onclick="">
+    <form method="post" action="./ResultsExport.aspx" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="73C1085B" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="mYz/6jKYLLO5/AESWipxc/sSCLaJqct7/LrIG0dw5bi3ImkiO7SnlgfmPZpNLnSltksd86RpcACkkGI/0yW2jqfog7auQjWXP5TMx3bxXELW94a3h+go84SPLbnbMboLCVZODaUlO3pnRyn8mRPmAos+qv/WWL6nU+0JDLZuBJRWqWAA3i3Azh+C/+sBJzBHvA20ect2qzcgkJnbiz4p0yMpI8F8d85Zf7s8h/lZUese5iEIXxdTAuh2UepTJTFW4rMFtG3ycgkpazMH93FCTKAMNByRnb/bubY0quuetjOcuddUtm1ZpGMkkX0KjAo6XTBL8aU45KH24jpaoPzhHhLQ8hdxko071zAb+7N93fwZV56rZgiNQPno8DWtVT2J//x/msioYZ/UpK+hT52pPWZsohAaA+TXvYF+UFjRHhbCXumx6jG8jN2okOHKMNwZbX0u+Pdqcl5ssY15RrR5SbSph93oPzQ51nLKqiQFwM/QZjLQk49UZe/BYk9EsXP8hof/+A6ibEdWgeANmE5lHvZsjn96v9wiiBHXLtqObwETtaq3Zprkr8QnBpMwyiDhcK7Rd4uJr3CtN11lc0MYdo2AUohM5W+h1c4V74ZEyluvuILTD0jpNtqCRLVP/rh8UdS9e6ed5XiYSwe4ulQD2A3OnIbMrRzX6CCVeJ+P6z2NdyhLo74ADhXKHTI9+wehhR06GEvBmlDou6J4lI5QA6lxUI+FRPXTRBDjKkIhJT9UdhYWGvrrqEG0Cl9soOGVblxJk3bXdUn40A8bN6kAddFUyLSj1U5Vq6FUT6wGi19AGh/2PvJpA690vwmstAmDxrJU5E9fUPOAVfYnTDDqdlkPJgNZTByx89JLR1bvHFlXdF64dp+eDLUgucgwJoOtob57Ai03vP/kYkbGzJJrZblxmUHr8vZ8lTemFkDFVg86cQwwylyDcka0GL+uyoBysO079Q2iJauxheDX1OxHgPs9XS5Ywh3OwKUcL9QDKVinW+bBXA0/MHddAeRWrfGbGOI6gheBFCOMhSka/v0jy+Ns6DFIShS4XkWbuumzXuPFtWr/7E6Umt9CwARvqpOqvk2SY8lD/1KL84sJhXmu32twgtaiMI3omqu4p2+R055hQ+rY+0sOHbmEhxAHs8Gvyc+Yb0uBq2oq9DohgUwgCgjbcpDaXIKunyIS8uL5p1woigxDEPkU8M0Q0OOF25ww6IXNacrBvuirakIkYBI6UdJvsabbbtLObun2pkB1ZHuJCgdmBwdYhGcdysMCexlHmU7FYdg+x88bc3siVxn6eMPkGW5DSEHSgJ9rq/BUxdty0RsCIIFJsj/J9SUEyt5yvsWKeZcvE9C0Z74sLfzYCnCJClHbpTUhwUSSd/sU3P1vP1PmZfWa+IGTMYILNyfcIQxrmK+ei1iJFLbUUqe8WaKNwaGoKzDnd/E9A7jbix/xH4BjHl6ZDbaO3a9mek/n90r2Yka5EVAkY2XIeiCFsgl4oZK6Hsnr0RXc4pG6uT8gas/lY7WC8ZvQwcQYEu07635OMCABOw7HWIKnQlgcR7HOyB0NTGD6OJL+ogafFdysPmD2fs1voY4tw9iZUmSHxtZfdiRM/TlgWvFHsB8ia3TWzBKorL1Fr8889tXXFvEcDRpq+IpqZr/Mi+LJgQDCt0rEIT1JieIbnfQpHiP15X6cDmrq9//qVgKZYV/7fxEGLZh2A2JnrKZ0jKED7PTSEwMgKJPIET4/rT80DOOvBZfMPHJ2x7AiHTbSmMi//qs=" />
+</div>
+        <input type="hidden" name="ctl00$hidElectionType" id="hidElectionType" value="General" />
+        <input type="hidden" name="ctl00$hidElectionDate" id="hidElectionDate" value="11/3/2026" />
+        <input type="hidden" name="ctl00$hidPrecinctsReported" id="hidPrecinctsReported" value="671" />
+        <input type="hidden" name="ctl00$hidPrecinctsPartial" id="hidPrecinctsPartial" value="0" />
+        <input type="hidden" name="ctl00$hidPrecinctsNotReported" id="hidPrecinctsNotReported" value="0" />
+        <input type="hidden" name="ctl00$hidVoterTurnout" id="hidVoterTurnout" value="310298" />
+        <input type="hidden" name="ctl00$hidVoterTotal" id="hidVoterTotal" value="318265" />
+        <div id="fader"><h1>Preparing Export...</h1></div>
+        <div class="outside-wrapper">
+            <div id="sticky-anchor"></div>
+            <div id="sticky" class="top-bluebar">
+                <!--Menu button here-->
+                <a href="#" id="menuToggle" title="show menu"><span><em>Menu</em></span></a>
+                <div>
+                    
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class=" search-icon-wrapper" onclick="MagClick()">
+                    <div class="search-icon" title="Search"></div>
+                    <div id="header-search-box" class=" search-container">
+                        <div class="search-box-wrapper">
+                            <!--Search box here -->
+                            <input name="ctl00$txtQuickSearch" type="text" id="txtQuickSearch" class="textboxSmallTransparent" title="Search for Contest or Candidate" placeholder="Search..." />
+                            
+                            <input type="submit" name="ctl00$btnSearch" value="Search" id="btnSearch" class="search-button" />
+                        </div>
+                    </div>
+                </div>
+                <div class=" mtc-icon-position" onclick="ShareClick()">
+                    <div class="share-icon " title="Share"></div>
+                    <div id="header-share-box" class=" share-container">
+                        <div class="share-header">SHARE ON</div>
+                        <div class="share-icon-wrapper">
+                            <div class="share-buttons">
+                                <!-- Facebook --><a href="http://www.facebook.com/sharer.php?u=http://electionresults.sd.gov/ResultsExport.aspx" onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=600,width=600');return false;"><img title="Share on Facebook" alt="Facebook" src="/Images/facebook.png" /></a><!-- Twitter --><a href="https://twitter.com/share?url=http://electionresults.sd.gov/ResultsExport.aspx&text=South Dakota  Contests&hashtags=sdpol" onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=600,width=600');return false;"><img title="Share on Twitter" src="/Images/twitter.png" alt="Twitter"/></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="top-header-box2">
+                    
+    <h2>
+        <a id="NavLinks_lnkTracked" href="MyTrackedContests.aspx">My Tracked Contests</a>
+    </h2>
+    <h2>
+        <a id="NavLinks_lnkHome" href="Default.aspx">Home</a>
+    </h2>
+
+                </div>
+            </div>
+            <!--End Top Blue Bar-->
+            <div class="top-header">
+                <div id="pnlHeader" class="section group">
+	
+                    <div class="col desktop" style="padding: 3px 0 0 8px;">
+                        <img src="/Images/SD_State_Seal.png" style="width: 78px; height: 78px;" title="South Dakota State Seal" alt="South Dakota State Seal" />
+                    </div>
+                    <div class="col mobile" style="padding: 6px 0 0 8px;">
+                        <img src="/Images/SD_State_Seal.png" style="width: 59px; height: 59px;" title="South Dakota State Seal" alt="South Dakota State Seal" />
+                    </div>
+                    <div class="col top-header-box1">
+                        <h2>
+                            <a id="lnkSOSName" href="Default.aspx" target="_blank"></a>
+                        </h2>
+                        <h1>
+                            <a id="lnkStateSOS" href="Default.aspx" target="_blank">South Dakota Secretary of State</a>
+                        </h1>
+                    </div>
+                    <!--End top-header-box1-->
+                    <!--End top-header-box2-->
+                
+</div>
+                <!--End Section Group-->
+            </div>
+            <!--End Top Header-->
+            <div class="header-box-wrapper">
+                <div class="section group">
+                    <a id="lnkDateHeader" class="col header-box1 header-box1-alt" href="Default.aspx?"><h1>Unofficial Results</h1><h2>General Election November 3, 2026</h2>
+                        <div class="last-updated"><span>Results last updated:</span><span>11/6/2026 8:00 PM CT</span></div>
+                    </a>
+                    <script>
+                      // TEMP 11/3/2026: hide pre-election timestamp until election-night loads start (7:00 PM CT)
+                      (function () {
+                        var el = document.querySelector('.last-updated');
+                        if (!el) return;
+                        var m = el.textContent.match(/(\d{1,2})\/(\d{1,2})\/(\d{4})\s+(\d{1,2}):(\d{2})\s*(AM|PM)/i);
+                        if (!m) { el.style.display = 'none'; return; }
+                        var h = (parseInt(m[4], 10) % 12) + (m[6].toUpperCase() === 'PM' ? 12 : 0);
+                        var ts = new Date(+m[3], +m[1] - 1, +m[2], h, +m[5]);
+                        if (ts < new Date(2026, 10, 3, 19, 0)) el.style.display = 'none';
+                      })();
+                    </script>
+                    <!--End Header Box 1-->
+                    <div class="col header-box2">
+                        <div class="header-box-content-top">
+                            <h1>
+                                <a id="lnkVoterTurnout" class="button" href="VoterTurnoutDetails.aspx?map=TURN">Statewide Voter Turnout</a>
+                            </h1>
+                        </div>
+                        <!--End header-box2-content-top-->
+                        <div class="header-box-content-bottom">
+                            
+                            <div class="animate-position desktop">
+                                <div style="height: 150px"><canvas id="voter-turnout-canvas"></canvas><div class="dough-percent"><span class="int">49</span><span class="dec">.37%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                            <div class="animate-position mobile" style="margin-top: -6px;">
+                                <div><canvas id="voter-turnout-mobile-canvas"></canvas><div class="dough-percent"><span class="int">49</span><span class="dec">.37%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                        </div>
+                        <!--End header-box-content-bottom-->
+                        <div class="header-box-content-reg">
+                            <h2><span class="header-ballot-text">Ballots Cast</span><span class="header-ballot-number">310,298</span><br /><span class="header-voter-text">Registered Voters</span><span class="header-voter-number">628,563</span></h2>
+                        </div>
+                    </div>
+                    <!--End Header Box 2-->
+                    <div class="col header-box3">
+                        <div class="header-box-content-top">
+                            <h1>
+                                <a id="lnkPrecinctsReporting" class="button" href="VoterTurnoutDetails.aspx?map=PREC">Precincts Fully Reported</a>
+                            </h1>
+                        </div>
+                        <!--End header-box2-content-top-->
+                        <div class="header-box-content-bottom">
+                            
+                            <div class="animate-position desktop">
+                                <div style="height: 150px"><canvas id="precinct-reported-canvas"></canvas><div class="dough-percent"><span class="int">100</span><span class="dec">%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                            <div class="animate-position mobile">
+                                <div><canvas id="precinct-reported-mobile-canvas"></canvas><div class="dough-percent"><span class="int">100</span><span class="dec">%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                        </div>
+                        <!--End header-box-content-bottom-->
+                        <div class="header-box-content-reg header-box-content-prec">
+                            <h2><div class='colordisc-yellow'></div><span class="header-partial-text">Partially</span><span class="header-partial-number">0</span><br/><div class='colordisc-orange'></div><span class="header-total-text">Fully</span><span class="header-total-number">671</span> </br><div></div><span class="header-partial-text">Total</span><span class="header-totalprecincts-text">671</span></h2>
+                        </div>
+                    </div>
+                    <div id="chartjs-tooltip"></div>
+                    <!--End Header Box 3-->
+                </div>
+                <!--End Section Group-->
+                
+            </div>
+            <!--End Header Box Wrapper-->
+            
+            
+            
+            <!--Main Content-->
+            
+    <div id="pnlResultsHeader" class="wrapper-results-header">
+	
+        <div class="legislative-header-wrapper">
+            <span>Statewide and County Exports</span>
+        </div>
+    
+</div>
+    <div class="wrapper-inside" style="padding-bottom: 20px;">
+        <div class="export-links-centered">
+            <div class="statewide-export-listitem">
+                <a onclick="DownloadFile();" id="MainContent_Statewide" href="javascript:__doPostBack(&#39;ctl00$MainContent$Statewide&#39;,&#39;&#39;)">Statewide Export</a>
+            </div>
+            <div class="statewide-export-listitem">
+                <a onclick="DownloadFile();" id="MainContent_Legislative" href="javascript:__doPostBack(&#39;ctl00$MainContent$Legislative&#39;,&#39;&#39;)">Legislative Export</a>
+            </div>
+        </div>
+        <div id="MainContent_pnlCountyList" class="county-export-list">
+	<ul class="county-list"><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl04&#39;,&#39;&#39;)">Aurora</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl06&#39;,&#39;&#39;)">Beadle</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl08&#39;,&#39;&#39;)">Bennett</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl10&#39;,&#39;&#39;)">Bon Homme</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl12&#39;,&#39;&#39;)">Brookings</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl14&#39;,&#39;&#39;)">Brown</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl16&#39;,&#39;&#39;)">Brule</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl18&#39;,&#39;&#39;)">Buffalo</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl20&#39;,&#39;&#39;)">Butte</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl22&#39;,&#39;&#39;)">Campbell</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl24&#39;,&#39;&#39;)">Charles Mix</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl26&#39;,&#39;&#39;)">Clark</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl28&#39;,&#39;&#39;)">Clay</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl30&#39;,&#39;&#39;)">Codington</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl32&#39;,&#39;&#39;)">Corson</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl34&#39;,&#39;&#39;)">Custer</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl36&#39;,&#39;&#39;)">Davison</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl38&#39;,&#39;&#39;)">Day</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl40&#39;,&#39;&#39;)">Deuel</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl42&#39;,&#39;&#39;)">Dewey</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl44&#39;,&#39;&#39;)">Douglas</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl46&#39;,&#39;&#39;)">Edmunds</a></div></ul><ul class="county-list"><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl48&#39;,&#39;&#39;)">Fall River</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl50&#39;,&#39;&#39;)">Faulk</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl52&#39;,&#39;&#39;)">Grant</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl54&#39;,&#39;&#39;)">Gregory</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl56&#39;,&#39;&#39;)">Haakon</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl58&#39;,&#39;&#39;)">Hamlin</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl60&#39;,&#39;&#39;)">Hand</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl62&#39;,&#39;&#39;)">Hanson</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl64&#39;,&#39;&#39;)">Harding</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl66&#39;,&#39;&#39;)">Hughes</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl68&#39;,&#39;&#39;)">Hutchinson</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl70&#39;,&#39;&#39;)">Hyde</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl72&#39;,&#39;&#39;)">Jackson</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl74&#39;,&#39;&#39;)">Jerauld</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl76&#39;,&#39;&#39;)">Jones</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl78&#39;,&#39;&#39;)">Kingsbury</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl80&#39;,&#39;&#39;)">Lake</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl82&#39;,&#39;&#39;)">Lawrence</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl84&#39;,&#39;&#39;)">Lincoln</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl86&#39;,&#39;&#39;)">Lyman</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl88&#39;,&#39;&#39;)">Marshall</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl90&#39;,&#39;&#39;)">McCook</a></div></ul><ul class="county-list"><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl92&#39;,&#39;&#39;)">McPherson</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl94&#39;,&#39;&#39;)">Meade</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl96&#39;,&#39;&#39;)">Mellette</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl98&#39;,&#39;&#39;)">Miner</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl100&#39;,&#39;&#39;)">Minnehaha</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl102&#39;,&#39;&#39;)">Moody</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl104&#39;,&#39;&#39;)">Oglala Lakota</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl106&#39;,&#39;&#39;)">Pennington</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl108&#39;,&#39;&#39;)">Perkins</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl110&#39;,&#39;&#39;)">Potter</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl112&#39;,&#39;&#39;)">Roberts</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl114&#39;,&#39;&#39;)">Sanborn</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl116&#39;,&#39;&#39;)">Spink</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl118&#39;,&#39;&#39;)">Stanley</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl120&#39;,&#39;&#39;)">Sully</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl122&#39;,&#39;&#39;)">Todd</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl124&#39;,&#39;&#39;)">Tripp</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl126&#39;,&#39;&#39;)">Turner</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl128&#39;,&#39;&#39;)">Union</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl130&#39;,&#39;&#39;)">Walworth</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl132&#39;,&#39;&#39;)">Yankton</a></div><div class="county-export-listitem"><a onclick="DownloadFile();" href="javascript:__doPostBack(&#39;ctl00$MainContent$ctl134&#39;,&#39;&#39;)">Ziebach</a></div></ul>
+</div>
+        
+    </div>
+
+            <div class="bottom-graybar"></div>
+            
+        </div>
+        
+        <!--End Bottom Bluebar-->
+        
+        <!--End Outside Wrapper-->
+        
+        <div id="menudiv" style="visibility: hidden;" class="side-menu">
+            <a href="#" id="menuclose" title="close menu"><span>close</span></a>
+            <div class="nav-header-links">
+                <span><a id="lnkSideMenuHome" class="nav-home-link" href="Default.aspx">Home</a></span>
+                <span>|</span>
+                <span><a id="lnkSideMenuTracked" class="nav-tracked-link" href="MyTrackedContests.aspx">My Tracked Contests</a></span>
+            </div>
+            <!--put the search box here with full functionality-->
+            <div class="quick-search-side">
+                <input name="ctl00$txtQuickSearchSide" type="text" id="txtQuickSearchSide" class="textboxSmallGray" title="Search for Contest or Candidate" placeholder="Search" />
+                <button class="close-icon-side" type="reset" onclick="ClearSearchSide()"></button>
+            </div>
+            <h1>Election Results</h1>
+            <a href="/resultsSW.aspx?type=SWR&map=CTY">Statewide Races</a><a href="/resultsSW.aspx?type=BQ&map=CTY">Statewide Ballot Questions</a><a href="/resultsSW.aspx?type=LEG&map=DIST">Legislative Races</a><a href="/resultsList.aspx?type=cty&map=CTY">County<br/>Races and Ballot Questions</a><a href="/resultsList.aspx?type=mun&map=CTY">Local Races and Ballot Questions</a><a href="/VoterTurnoutDetails.aspx?map=TURN">Voter Turnout Details</a><a href="/ResultsList.aspx?type=CTYALL">Results by County</a><a href="/ResultsExport.aspx?">Exports</a><a href="/ResultsSW.aspx?type=RECOUNT">Possible Recounts</a><a href="/ProvisionalBallots.aspx">Provisional Ballots</a>
+            
+            
+            <h1>Election Resources</h1>
+            <a id="lnkSideElectionTerm" href="ElectionTerminology.aspx">FAQs</a>
+            <a id="lnkSideMedia" href="ResultsMedia.aspx">Media</a>
+            
+        </div>
+    </form>
+    <script>
+        (function ($) {
+            $(document).ready(function () {
+                $('#menuToggle').click(function (e) {
+                    var $parent = $(this).parent('nav');
+                    $parent.toggleClass('open');
+                    var navState = $parent.hasClass('open') ? 'hide' : 'show';
+                    $(this).attr('title', navState + ' navigation');
+                    setTimeout(function () {
+                        console.log('timeout set');
+                        $('#menuToggle > span').toggleClass('navClosed').toggleClass('navOpen');
+                    }, 200);
+                    e.preventDefault();
+                });
+            });
+        }(jQuery));
+        //@ sourceURL=pen.js
+    </script>
+    <!--Quick search auto complete code-->
+    <script>
+        function ClearSearch() {
+            document.getElementById("txtQuickSearch").value = "";
+        }
+        function ClearSearchSide() {
+            document.getElementById("txtQuickSearchSide").value = "";
+        }
+        $(document).ready(function () {
+            var results;
+            var electionType = document.getElementById("hidElectionType").value;
+            var eid = getUrlVars()["eid"];
+            var mode = getUrlVars()["mode"];
+
+            if (eid !== undefined && !isNaN(eid) && eid != "") {
+                results = getValues(ServiceRoot + "ResultsAjax.svc/GetCandidates?ElectionType=" + electionType + "&ElectionID=" + eid);
+                eid = "&eid=" + eid;
+                mode = "";
+            } else {
+                results = getValues(ServiceRoot + "ResultsAjax.svc/GetCandidates?ElectionType=" + electionType + "&ElectionID=0");
+                eid = "";
+                if (mode !== undefined && mode !== "") {
+                    mode = "&mode=" + mode;
+                } else {
+                    mode = "";
+                }
+            }
+
+            var objListTest = results["d"];
+
+            $("#txtQuickSearch").autocomplete({
+                appendTo: '#header-search-box',
+                source: objListTest,
+                focus: function (event, ui) {
+                    $("#txtQuickSearch").val(ui.item.desc + ' - ' + ui.item.name);
+                    return false;
+                },
+                select: function (event, ui) {
+                    $("#txtQuickSearch").val(ui.item.desc + ' - ' + ui.item.name);
+                    window.location.assign("SearchResults.aspx?ID=" + ui.item.ID + eid + mode);
+                    return false;
+                }
+            })
+            .data("ui-autocomplete")._renderItem = function (ul, item) {
+                return $("<li>")
+                    .append("<a href='SearchResults.aspx?ID=" + item.ID + eid + mode + "'><span class='" + item.Party + "'>" + item.name + "</span><br><span class='search-description'>" + item.desc + "</span></a>")
+                    .appendTo(ul);
+            };
+            $("#txtQuickSearchSide").autocomplete({
+                source: objListTest,
+                focus: function (event, ui) {
+                    $("#txtQuickSearchSide").val(ui.item.desc + ' - ' + ui.item.name);
+                    return false;
+                },
+                select: function (event, ui) {
+                    $("#txtQuickSearchSide").val(ui.item.desc + ' - ' + ui.item.name);
+                    window.location.assign("SearchResults.aspx?ID=" + ui.itemID + eid + mode);
+                    return false;
+                }
+            })
+            .data("ui-autocomplete")._renderItem = function (ul, item) {
+                return $("<li>")
+                .append("<a href='SearchResults.aspx?ID=" + item.ID + eid + mode + "'><span class='" + item.Party + "'>" + item.name + "</span><br><span class='search-description'>" + item.desc + "</span></a>")
+                .appendTo(ul);
+            };
+        });
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,218 @@
+{
+  "last_probe": "2026-12-23T04:42:19Z",
+  "last_result": {
+    "probe_id": "cd2-final-workbook-linked",
+    "found": false,
+    "blocked": true,
+    "official": null,
+    "fingerprint": null,
+    "version": null,
+    "timestamp": null,
+    "detail": "blocked: HTTP 403",
+    "url": "https://www.maine.gov/sos/elections-voting/election-results-data"
+  },
+  "probes": [
+    {
+      "at": "2026-12-01T04:49:57Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-02T04:56:17Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-03T10:40:17Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-04T10:40:08Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-05T10:40:09Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-06T10:40:09Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-07T16:40:09Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-08T16:40:09Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-09T16:40:04Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-10T16:40:09Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-11T16:40:09Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-12T16:40:09Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-13T16:45:54Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-14T16:40:09Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-15T16:43:44Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-16T16:40:57Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-17T16:40:31Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-18T16:40:26Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-19T20:10:10Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-20T23:09:26Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-22T04:40:22Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-23T04:42:19Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    }
+  ],
+  "blocked_since": "2026-12-01T04:49:57Z",
+  "attention_sent": [
+    "blocked:2026-12-01"
+  ]
+}

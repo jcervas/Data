@@ -1,0 +1,250 @@
+{
+  "last_probe": "2026-12-23T04:41:18Z",
+  "last_result": {
+    "probe_id": "enr-settings-certified",
+    "found": false,
+    "blocked": false,
+    "official": null,
+    "fingerprint": null,
+    "version": null,
+    "timestamp": null,
+    "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page",
+    "url": "https://enr.indianavoters.in.gov/site/data/settings.json"
+  },
+  "probes": [
+    {
+      "at": "2026-11-26T22:40:06Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-11-27T22:42:38Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-11-28T22:45:14Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-11-29T22:40:04Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-11-30T22:40:05Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-01T22:43:58Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-02T23:08:53Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-04T04:40:18Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-05T04:40:18Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-06T04:40:15Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-07T04:56:17Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-08T04:42:52Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-09T04:43:30Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-10T04:40:26Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-11T04:52:24Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-12T04:51:34Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-13T04:40:18Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-14T05:13:32Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-15T10:40:16Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-16T10:40:15Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-17T16:40:18Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-18T16:40:14Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-19T19:09:08Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-20T23:09:05Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-22T04:40:09Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-23T04:41:18Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    }
+  ]
+}

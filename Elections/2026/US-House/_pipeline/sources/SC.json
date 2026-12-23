@@ -1,0 +1,23 @@
+{
+  "state": "SC",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-10",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "clarity-statewide-banner",
+      "argv": ["python3", "-I", "_pipeline/probes/clarity_probe.py", "https://results.enr.clarityelections.com", "SC/127300"],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "SC_fetch.py"],
+    ["python3", "-I", "SC_build.py"]
+  ],
+  "status_args": {
+    "validation": "precinct rows sum to the SEC's statewide district totals exactly for all 7 CDs, 25/25 district x candidate and 192/192 district x county x candidate cells; ALL.json agrees with detail.xml; bymode sums to main"
+  },
+  "notes": "Certified and collected: the statewide Clarity banner reads 'Official Results' (statewide snapshot 11/10/2026 5:20 PM EST, ver 386661), the date the State Board of Canvassers met to certify federal offices (SC Code 7-17-220, 7-17-280; county boards certified by Nov 6 under 7-17-10). Nothing more is expected, so want is null; the run steps are kept so a re-pull is one command. TRAP for any re-run: SC stages recounts and runoffs as SEPARATE, HIGHER election ids on the same date (2024: general 122436, recounts 122917, runoffs 122966); SC_fetch.py selects by link text on scvotes.gov and verifies ElectionName/ElectionDate, never 'the highest id'. The probe hard-codes EID 127300 (the 2026 Statewide General Election). A full run is ~190 serial Clarity requests through _pipeline/probes/clarity_common.py."
+}

@@ -1,0 +1,122 @@
+precinct,house_district,pooled_kind,county_fips,county,fips_is_placeholder,borough_unambiguous,n_boroughs_in_district,plurality_reg_voter_share,boroughs_in_district,votes_round1
+District 1 - Absentee,1,Absentee,02130,Ketchikan Gateway,TRUE,FALSE,3,0.7829,02130=11950;02275=1933;02198=1380,2124
+District 1 - Early Voting,1,Early Voting,02130,Ketchikan Gateway,TRUE,FALSE,3,0.7829,02130=11950;02275=1933;02198=1380,37
+District 1 - Question,1,Question,02130,Ketchikan Gateway,TRUE,FALSE,3,0.7829,02130=11950;02275=1933;02198=1380,278
+District 2 - Absentee,2,Absentee,02220,Sitka,TRUE,FALSE,5,0.4656,02220=7462;02198=3852;02195=2958;02105=1265;02282=489,3696
+District 2 - Early Voting,2,Early Voting,02220,Sitka,TRUE,FALSE,5,0.4656,02220=7462;02198=3852;02195=2958;02105=1265;02282=489,89
+District 2 - Question,2,Question,02220,Sitka,TRUE,FALSE,5,0.4656,02220=7462;02198=3852;02195=2958;02105=1265;02282=489,105
+District 3 - Absentee,3,Absentee,02110,Juneau,TRUE,FALSE,4,0.7508,02110=12674;02100=2406;02230=1160;02105=640,1975
+District 3 - Early Voting,3,Early Voting,02110,Juneau,TRUE,FALSE,4,0.7508,02110=12674;02100=2406;02230=1160;02105=640,3166
+District 3 - Question,3,Question,02110,Juneau,TRUE,FALSE,4,0.7508,02110=12674;02100=2406;02230=1160;02105=640,204
+District 4 - Absentee,4,Absentee,02110,Juneau,TRUE,TRUE,1,1.0,02110=15116,1147
+District 4 - Early Voting,4,Early Voting,02110,Juneau,TRUE,TRUE,1,1.0,02110=15116,3911
+District 4 - Question,4,Question,02110,Juneau,TRUE,TRUE,1,1.0,02110=15116,297
+District 5 - Absentee,5,Absentee,02150,Kodiak Island,TRUE,FALSE,3,0.7168,02150=9958;02063=2058;02122=1877,2291
+District 5 - Early Voting,5,Early Voting,02150,Kodiak Island,TRUE,FALSE,3,0.7168,02150=9958;02063=2058;02122=1877,80
+District 5 - Question,5,Question,02150,Kodiak Island,TRUE,FALSE,3,0.7168,02150=9958;02063=2058;02122=1877,202
+District 6 - Absentee,6,Absentee,02122,Kenai Peninsula,TRUE,TRUE,1,1.0,02122=18567,1615
+District 6 - Early Voting,6,Early Voting,02122,Kenai Peninsula,TRUE,TRUE,1,1.0,02122=18567,3291
+District 6 - Question,6,Question,02122,Kenai Peninsula,TRUE,TRUE,1,1.0,02122=18567,185
+District 7 - Absentee,7,Absentee,02122,Kenai Peninsula,TRUE,TRUE,1,1.0,02122=17091,1062
+District 7 - Early Voting,7,Early Voting,02122,Kenai Peninsula,TRUE,TRUE,1,1.0,02122=17091,2400
+District 7 - Question,7,Question,02122,Kenai Peninsula,TRUE,TRUE,1,1.0,02122=17091,216
+District 8 - Absentee,8,Absentee,02122,Kenai Peninsula,TRUE,TRUE,1,1.0,02122=17816,1572
+District 8 - Early Voting,8,Early Voting,02122,Kenai Peninsula,TRUE,TRUE,1,1.0,02122=17816,1917
+District 8 - Question,8,Question,02122,Kenai Peninsula,TRUE,TRUE,1,1.0,02122=17816,134
+District 9 - Absentee,9,Absentee,02020,Anchorage,TRUE,FALSE,2,0.9854,02020=16159;02063=239,2487
+District 9 - Early Voting,9,Early Voting,02020,Anchorage,TRUE,FALSE,2,0.9854,02020=16159;02063=239,2446
+District 9 - Question,9,Question,02020,Anchorage,TRUE,FALSE,2,0.9854,02020=16159;02063=239,144
+District 10 - Absentee,10,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15180,1404
+District 10 - Early Voting,10,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15180,1696
+District 10 - Question,10,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15180,145
+District 11 - Absentee,11,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15314,1900
+District 11 - Early Voting,11,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15314,1942
+District 11 - Question,11,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15314,144
+District 12 - Absentee,12,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15180,1634
+District 12 - Early Voting,12,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15180,1773
+District 12 - Question,12,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15180,129
+District 13 - Absentee,13,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15359,1178
+District 13 - Early Voting,13,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15359,1660
+District 13 - Question,13,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15359,131
+District 14 - Absentee,14,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14511,1321
+District 14 - Early Voting,14,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14511,2059
+District 14 - Question,14,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14511,232
+District 15 - Absentee,15,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15508,1581
+District 15 - Early Voting,15,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15508,1895
+District 15 - Question,15,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15508,182
+District 16 - Absentee,16,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15762,1595
+District 16 - Early Voting,16,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15762,2172
+District 16 - Question,16,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15762,125
+District 17 - Absentee,17,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14853,1615
+District 17 - Early Voting,17,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14853,2441
+District 17 - Question,17,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14853,222
+District 18 - Absentee,18,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=11565,700
+District 18 - Early Voting,18,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=11565,507
+District 18 - Question,18,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=11565,100
+District 19 - Absentee,19,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=13186,756
+District 19 - Early Voting,19,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=13186,1014
+District 19 - Question,19,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=13186,165
+District 20 - Absentee,20,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14085,1345
+District 20 - Early Voting,20,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14085,1509
+District 20 - Question,20,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14085,176
+District 21 - Absentee,21,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15867,1812
+District 21 - Early Voting,21,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15867,1690
+District 21 - Question,21,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15867,194
+District 22 - Absentee,22,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14282,786
+District 22 - Early Voting,22,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14282,982
+District 22 - Question,22,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=14282,125
+District 23 - Absentee,23,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=16676,1816
+District 23 - Early Voting,23,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=16676,3202
+District 23 - Question,23,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=16676,132
+District 24 - Absentee,24,Absentee,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15926,1464
+District 24 - Early Voting,24,Early Voting,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15926,2706
+District 24 - Question,24,Question,02020,Anchorage,TRUE,TRUE,1,1.0,02020=15926,186
+District 25 - Absentee,25,Absentee,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=17458,1056
+District 25 - Early Voting,25,Early Voting,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=17458,3187
+District 25 - Question,25,Question,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=17458,267
+District 26 - Absentee,26,Absentee,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=17051,886
+District 26 - Early Voting,26,Early Voting,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=17051,2621
+District 26 - Question,26,Question,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=17051,159
+District 27 - Absentee,27,Absentee,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=17402,879
+District 27 - Early Voting,27,Early Voting,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=17402,2905
+District 27 - Question,27,Question,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=17402,117
+District 28 - Absentee,28,Absentee,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=16381,853
+District 28 - Early Voting,28,Early Voting,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=16381,2522
+District 28 - Question,28,Question,02170,Matanuska-Susitna,TRUE,TRUE,1,1.0,02170=16381,207
+District 29 - Absentee,29,Absentee,02170,Matanuska-Susitna,TRUE,FALSE,2,0.8188,02170=14256;02063=3154,1392
+District 29 - Early Voting,29,Early Voting,02170,Matanuska-Susitna,TRUE,FALSE,2,0.8188,02170=14256;02063=3154,2472
+District 29 - Question,29,Question,02170,Matanuska-Susitna,TRUE,FALSE,2,0.8188,02170=14256;02063=3154,177
+District 30 - Absentee,30,Absentee,02170,Matanuska-Susitna,TRUE,FALSE,2,0.8986,02170=16189;02068=1826,2459
+District 30 - Early Voting,30,Early Voting,02170,Matanuska-Susitna,TRUE,FALSE,2,0.8986,02170=16189;02068=1826,1260
+District 30 - Question,30,Question,02170,Matanuska-Susitna,TRUE,FALSE,2,0.8986,02170=16189;02068=1826,198
+District 31 - Absentee,31,Absentee,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=14153,704
+District 31 - Early Voting,31,Early Voting,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=14153,1793
+District 31 - Question,31,Question,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=14153,169
+District 32 - Absentee,32,Absentee,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=11710,475
+District 32 - Early Voting,32,Early Voting,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=11710,858
+District 32 - Question,32,Question,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=11710,139
+District 33 - Absentee,33,Absentee,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=16626,756
+District 33 - Early Voting,33,Early Voting,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=16626,1211
+District 33 - Question,33,Question,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=16626,152
+District 34 - Absentee,34,Absentee,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=15950,979
+District 34 - Early Voting,34,Early Voting,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=15950,2215
+District 34 - Question,34,Question,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=15950,140
+District 35 - Absentee,35,Absentee,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=15640,904
+District 35 - Early Voting,35,Early Voting,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=15640,2492
+District 35 - Question,35,Question,02090,Fairbanks North Star,TRUE,TRUE,1,1.0,02090=15640,176
+District 36 - Absentee,36,Absentee,02240,Southeast Fairbanks,TRUE,FALSE,4,0.3917,02240=6333;02290=3804;02090=3324;02066=2709,1722
+District 36 - Early Voting,36,Early Voting,02240,Southeast Fairbanks,TRUE,FALSE,4,0.3917,02240=6333;02290=3804;02090=3324;02066=2709,757
+District 36 - Question,36,Question,02240,Southeast Fairbanks,TRUE,FALSE,4,0.3917,02240=6333;02290=3804;02090=3324;02066=2709,240
+District 37 - Absentee,37,Absentee,02070,Dillingham,TRUE,FALSE,7,0.3266,02070=3233;02016=2197;02013=1176;02164=1103;02050=989;02060=822;02122=379,1080
+District 37 - Early Voting,37,Early Voting,02070,Dillingham,TRUE,FALSE,7,0.3266,02070=3233;02016=2197;02013=1176;02164=1103;02050=989;02060=822;02122=379,127
+District 37 - Question,37,Question,02070,Dillingham,TRUE,FALSE,7,0.3266,02070=3233;02016=2197;02013=1176;02164=1103;02050=989;02060=822;02122=379,102
+District 38 - Absentee,38,Absentee,02050,Bethel,TRUE,FALSE,2,0.9491,02050=10248;02158=550,651
+District 38 - Early Voting,38,Early Voting,02050,Bethel,TRUE,FALSE,2,0.9491,02050=10248;02158=550,98
+District 38 - Question,38,Question,02050,Bethel,TRUE,FALSE,2,0.9491,02050=10248;02158=550,153
+District 39 - Absentee,39,Absentee,02180,Nome,TRUE,FALSE,2,0.6074,02180=6428;02158=4155,303
+District 39 - Early Voting,39,Early Voting,02180,Nome,TRUE,FALSE,2,0.6074,02180=6428;02158=4155,510
+District 39 - Question,39,Question,02180,Nome,TRUE,FALSE,2,0.6074,02180=6428;02158=4155,139
+District 40 - Absentee,40,Absentee,02185,North Slope,TRUE,FALSE,2,0.5279,02185=4783;02188=4278,365
+District 40 - Early Voting,40,Early Voting,02185,North Slope,TRUE,FALSE,2,0.5279,02185=4783;02188=4278,50
+District 40 - Question,40,Question,02185,North Slope,TRUE,FALSE,2,0.5279,02185=4783;02188=4278,145
+HD99 Fed Overseas Absentee,99,Fed Overseas Absentee,02020,Anchorage,TRUE,FALSE,0,,,265

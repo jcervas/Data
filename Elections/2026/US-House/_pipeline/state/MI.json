@@ -1,0 +1,56 @@
+{
+  "last_probe": "2026-12-18T04:44:28Z",
+  "last_result": {
+    "probe_id": "mvic-precinct-zip",
+    "found": false,
+    "blocked": true,
+    "official": null,
+    "fingerprint": null,
+    "version": null,
+    "timestamp": null,
+    "detail": "blocked: HTTP 403",
+    "url": "https://mvic.sos.state.mi.us/VoteHistory/GetPrecinctResultsFile?electionId=707"
+  },
+  "probes": [
+    {
+      "at": "2026-11-27T04:40:11Z",
+      "probe_id": "mvic-precinct-zip",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-04T04:40:28Z",
+      "probe_id": "mvic-precinct-zip",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-11T04:52:25Z",
+      "probe_id": "mvic-precinct-zip",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-18T04:44:28Z",
+      "probe_id": "mvic-precinct-zip",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    }
+  ],
+  "blocked_since": "2026-11-27T04:40:11Z",
+  "attention_sent": [
+    "blocked:2026-11-27"
+  ]
+}

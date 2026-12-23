@@ -1,0 +1,22 @@
+TX_fetch 20261107T230000Z  targets=33  raw=/Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/TX
+  Texas SoS publishes no precinct results, ever: this is inherently a county harvest and there is no statewide fallback.
+  SoS ElectionConstants years: 2019-2024  (no 2026)
+  seeded baseline hashes for 28 Clarity counties + Harris (label 20261107T125700Z-poller); nothing downloaded, nothing copied
+  --discover: probing eids 127241-127639 for 4 county/counties with no eid (['Clay', 'Comal', 'Guadalupe', 'Montague'])
+    Clay: no eid responds in 127241-127639 (399 probes, 0 refused, rest 404)
+    Comal eid 127284: HTTP 405 (throttled, not absent); pass 1/3
+    Comal eid 127284: HTTP 405 (throttled, not absent); pass 2/3
+    Comal eid 127284: HTTP 405 (throttled, not absent); pass 3/3
+    Comal eid 127285: HTTP 405 (throttled, not absent); pass 1/3
+    Comal: no eid responds in 127241-127639 (399 probes, 1 refused, rest 404)
+    Guadalupe: no eid responds in 127241-127639 (399 probes, 0 refused, rest 404)
+    Montague: eid 127481, current ver 384427 (after 241 probes, 0 refused)
+  wrote 1 eid(s) to discovered_eids.json
+  Clay (48077, clarity)
+    -> EID_UNKNOWN: no election id; run --discover
+  Comal (48091, clarity)
+    -> EID_UNKNOWN: no election id; run --discover
+  Guadalupe (48187, clarity)
+    -> EID_UNKNOWN: no election id; run --discover
+  Montague (48337, clarity)
+    -> WOULD_CHANGE: differs from the recorded bytes -- re-run without --check-only to take it

@@ -1,0 +1,2 @@
+run_utc,publicElectionId,statewide_asOf,statewide_isOfficialResults,all_counties_official,tabulated,est_early_left,est_provisional_left,est_ready,est_outstanding,n_counties_resolved,n_county_district_pairs
+20261107T230153Z,110326GeneralElection,2026-11-07T20:41:38.8851048Z,False,False,2574590.0,26424.0,12481.0,7297.0,46202.0,15,30

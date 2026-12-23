@@ -1,0 +1,24 @@
+{
+  "state": "PA",
+  "current": "none",
+  "want": "certified",
+  "check_after": "2026-11-27",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "pa-dos-election-data",
+      "url": "https://www.pa.gov/agencies/dos/resources/voting-and-elections-resources/voting-and-election-statistics/election-data.html",
+      "method": "GET",
+      "expect": {
+        "status": 200,
+        "content_type": "html"
+      },
+      "contains": "electionreturns_2026_general|2026 General Election Returns Precinct",
+      "means": "certified"
+    }
+  ],
+  "run": [],
+  "notes": "The PA Department of State's only precinct product is 'Election Returns Precinct Data' (headerless comma-delimited .txt plus ReadMe), posted months after certification. The page already lists '2026 General Voter Registration Precinct Data' (posted 11/10) and the primary's '2026 General Primary Election Returns Precinct Data'; the regex matches only the general's returns link (Pennsylvania calls its primary the 'General Primary'). Meanwhile ../../PA-2026-precinct-sources builds precinct results from 63 of 67 county sites (US House included); a PA_build.py reading that file would be a separate decision.",
+  "status_args": {}
+}

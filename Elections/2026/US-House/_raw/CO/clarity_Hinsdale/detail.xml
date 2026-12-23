@@ -1,0 +1,1244 @@
+<?xml version="1.0"?>
+<!--Election result snapshot imported from Tabulation System
+-->
+<ElectionResult>
+    <Timestamp>11/3/2026 8:14:34 PM MST</Timestamp>
+    <ElectionName>2026 General</ElectionName>
+    <ElectionDate>11/3/2026</ElectionDate>
+    <Region>Hinsdale</Region>
+    <VoterTurnout totalVoters="679" ballotsCast="513" voterTurnout="75.55">
+        <Precincts>
+            <Precinct name="3055827001 - 3" totalVoters="29" ballotsCast="16" voterTurnout="55.17" percentReporting="4" />
+            <Precinct name="3055827001 - 2" totalVoters="348" ballotsCast="263" voterTurnout="75.57" percentReporting="4" />
+            <Precinct name="3055827001 - 1" totalVoters="296" ballotsCast="234" voterTurnout="79.05" percentReporting="4" />
+            <Precinct name="STATE" totalVoters="0" ballotsCast="0" voterTurnout="0.00" percentReporting="2" />
+            <Precinct name="PO-USJHS" totalVoters="0" ballotsCast="0" voterTurnout="0.00" percentReporting="2" />
+        </Precincts>
+    </VoterTurnout>
+    <Contest key="1" text="United States Senator" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="13">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="7" />
+            <Precinct name="3055827001 - 1" votes="6" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="1" text="Mark Baisley" party="REP" totalVotes="252">
+            <VoteType name="Election Day Total Votes" votes="252">
+                <Precinct name="3055827001 - 3" votes="9" />
+                <Precinct name="3055827001 - 2" votes="111" />
+                <Precinct name="3055827001 - 1" votes="132" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="2" text="John Hickenlooper" party="DEM" totalVotes="228">
+            <VoteType name="Election Day Total Votes" votes="228">
+                <Precinct name="3055827001 - 3" votes="6" />
+                <Precinct name="3055827001 - 2" votes="131" />
+                <Precinct name="3055827001 - 1" votes="91" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="3" text="Bob Chew" party="FWD" totalVotes="5">
+            <VoteType name="Election Day Total Votes" votes="5">
+                <Precinct name="3055827001 - 3" votes="0" />
+                <Precinct name="3055827001 - 2" votes="4" />
+                <Precinct name="3055827001 - 1" votes="1" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="4" text="Christopher Baum" party="APV" totalVotes="2">
+            <VoteType name="Election Day Total Votes" votes="2">
+                <Precinct name="3055827001 - 3" votes="0" />
+                <Precinct name="3055827001 - 2" votes="2" />
+                <Precinct name="3055827001 - 1" votes="0" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="5" text="Blake Huber" party="LBR" totalVotes="13">
+            <VoteType name="Election Day Total Votes" votes="13">
+                <Precinct name="3055827001 - 3" votes="1" />
+                <Precinct name="3055827001 - 2" votes="8" />
+                <Precinct name="3055827001 - 1" votes="4" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="6" text="Adam Withrow" party="UNI" totalVotes="0">
+            <VoteType name="Election Day Total Votes" votes="0">
+                <Precinct name="3055827001 - 3" votes="0" />
+                <Precinct name="3055827001 - 2" votes="0" />
+                <Precinct name="3055827001 - 1" votes="0" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="2" text="Representative to the 120th United States Congress - District 3" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+        <VoteType name="Undervotes" votes="17">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="9" />
+            <Precinct name="3055827001 - 1" votes="8" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+        </VoteType>
+        <Choice key="7" text="Dwayne L. Romero" party="DEM" totalVotes="207">
+            <VoteType name="Election Day Total Votes" votes="207">
+                <Precinct name="3055827001 - 3" votes="3" />
+                <Precinct name="3055827001 - 2" votes="126" />
+                <Precinct name="3055827001 - 1" votes="78" />
+            </VoteType>
+        </Choice>
+        <Choice key="8" text="Jeff Hurd" party="REP" totalVotes="267">
+            <VoteType name="Election Day Total Votes" votes="267">
+                <Precinct name="3055827001 - 3" votes="12" />
+                <Precinct name="3055827001 - 2" votes="114" />
+                <Precinct name="3055827001 - 1" votes="141" />
+            </VoteType>
+        </Choice>
+        <Choice key="9" text="Cory Robertson" party="LBR" totalVotes="11">
+            <VoteType name="Election Day Total Votes" votes="11">
+                <Precinct name="3055827001 - 3" votes="1" />
+                <Precinct name="3055827001 - 2" votes="7" />
+                <Precinct name="3055827001 - 1" votes="3" />
+            </VoteType>
+        </Choice>
+        <Choice key="10" text="Clifton Brown" party="UAF" totalVotes="11">
+            <VoteType name="Election Day Total Votes" votes="11">
+                <Precinct name="3055827001 - 3" votes="0" />
+                <Precinct name="3055827001 - 2" votes="7" />
+                <Precinct name="3055827001 - 1" votes="4" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="3" text="Governor / Lieutenant Governor" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="24">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="11" />
+            <Precinct name="3055827001 - 1" votes="13" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="11" text="Victor Marx / George Washington Markert" party="REP" totalVotes="233">
+            <VoteType name="Election Day Total Votes" votes="233">
+                <Precinct name="3055827001 - 3" votes="8" />
+                <Precinct name="3055827001 - 2" votes="106" />
+                <Precinct name="3055827001 - 1" votes="119" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="12" text="Phil Weiser / Lesley Dahlkemper" party="DEM" totalVotes="225">
+            <VoteType name="Election Day Total Votes" votes="225">
+                <Precinct name="3055827001 - 3" votes="5" />
+                <Precinct name="3055827001 - 2" votes="130" />
+                <Precinct name="3055827001 - 1" votes="90" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="13" text="Stephen T. Hamilton / James K Treibert" party="ACN" totalVotes="4">
+            <VoteType name="Election Day Total Votes" votes="4">
+                <Precinct name="3055827001 - 3" votes="1" />
+                <Precinct name="3055827001 - 2" votes="1" />
+                <Precinct name="3055827001 - 1" votes="2" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="14" text="Eric Mulder / Wayne Harlos" party="LBR" totalVotes="14">
+            <VoteType name="Election Day Total Votes" votes="14">
+                <Precinct name="3055827001 - 3" votes="1" />
+                <Precinct name="3055827001 - 2" votes="10" />
+                <Precinct name="3055827001 - 1" votes="3" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="15" text="Jeff Peckman / T.J. Cole" party="UNI" totalVotes="2">
+            <VoteType name="Election Day Total Votes" votes="2">
+                <Precinct name="3055827001 - 3" votes="0" />
+                <Precinct name="3055827001 - 2" votes="0" />
+                <Precinct name="3055827001 - 1" votes="2" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="16" text="Erik Underwood / Frank Atwood" party="APV" totalVotes="0">
+            <VoteType name="Election Day Total Votes" votes="0">
+                <Precinct name="3055827001 - 3" votes="0" />
+                <Precinct name="3055827001 - 2" votes="0" />
+                <Precinct name="3055827001 - 1" votes="0" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="17" text="Greg Lopez / Taralyn Romero" party="UAF" totalVotes="11">
+            <VoteType name="Election Day Total Votes" votes="11">
+                <Precinct name="3055827001 - 3" votes="1" />
+                <Precinct name="3055827001 - 2" votes="5" />
+                <Precinct name="3055827001 - 1" votes="5" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="4" text="Secretary of State" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="23">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="13" />
+            <Precinct name="3055827001 - 1" votes="10" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="18" text="Amanda Gonzalez" party="DEM" totalVotes="219">
+            <VoteType name="Election Day Total Votes" votes="219">
+                <Precinct name="3055827001 - 3" votes="5" />
+                <Precinct name="3055827001 - 2" votes="128" />
+                <Precinct name="3055827001 - 1" votes="86" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="19" text="James Wiley" party="REP" totalVotes="252">
+            <VoteType name="Election Day Total Votes" votes="252">
+                <Precinct name="3055827001 - 3" votes="11" />
+                <Precinct name="3055827001 - 2" votes="110" />
+                <Precinct name="3055827001 - 1" votes="131" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="20" text="Sean Vadney" party="LBR" totalVotes="9">
+            <VoteType name="Election Day Total Votes" votes="9">
+                <Precinct name="3055827001 - 3" votes="0" />
+                <Precinct name="3055827001 - 2" votes="6" />
+                <Precinct name="3055827001 - 1" votes="3" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="21" text="Amanda Campbell" party="ACN" totalVotes="9">
+            <VoteType name="Election Day Total Votes" votes="9">
+                <Precinct name="3055827001 - 3" votes="0" />
+                <Precinct name="3055827001 - 2" votes="5" />
+                <Precinct name="3055827001 - 1" votes="4" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="22" text="Celeste Landry" party="FWD" totalVotes="1">
+            <VoteType name="Election Day Total Votes" votes="1">
+                <Precinct name="3055827001 - 3" votes="0" />
+                <Precinct name="3055827001 - 2" votes="1" />
+                <Precinct name="3055827001 - 1" votes="0" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="5" text="State Treasurer" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="29">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="14" />
+            <Precinct name="3055827001 - 1" votes="15" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="1">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="1" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="23" text="Jeff Bridges" party="DEM" totalVotes="215">
+            <VoteType name="Election Day Total Votes" votes="215">
+                <Precinct name="3055827001 - 3" votes="5" />
+                <Precinct name="3055827001 - 2" votes="128" />
+                <Precinct name="3055827001 - 1" votes="82" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="24" text="Kevin Grantham" party="REP" totalVotes="253">
+            <VoteType name="Election Day Total Votes" votes="253">
+                <Precinct name="3055827001 - 3" votes="11" />
+                <Precinct name="3055827001 - 2" votes="110" />
+                <Precinct name="3055827001 - 1" votes="132" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="25" text="Jodie Barr" party="LBR" totalVotes="14">
+            <VoteType name="Election Day Total Votes" votes="14">
+                <Precinct name="3055827001 - 3" votes="0" />
+                <Precinct name="3055827001 - 2" votes="10" />
+                <Precinct name="3055827001 - 1" votes="4" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="26" text="Marilee Langner Sturgis" party="APV" totalVotes="1">
+            <VoteType name="Election Day Total Votes" votes="1">
+                <Precinct name="3055827001 - 3" votes="0" />
+                <Precinct name="3055827001 - 2" votes="1" />
+                <Precinct name="3055827001 - 1" votes="0" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="6" text="Attorney General" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="33">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="18" />
+            <Precinct name="3055827001 - 1" votes="15" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="27" text="Michael J. Allen" party="REP" totalVotes="265">
+            <VoteType name="Election Day Total Votes" votes="265">
+                <Precinct name="3055827001 - 3" votes="13" />
+                <Precinct name="3055827001 - 2" votes="118" />
+                <Precinct name="3055827001 - 1" votes="134" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="28" text="Jena Griswold" party="DEM" totalVotes="215">
+            <VoteType name="Election Day Total Votes" votes="215">
+                <Precinct name="3055827001 - 3" votes="3" />
+                <Precinct name="3055827001 - 2" votes="127" />
+                <Precinct name="3055827001 - 1" votes="85" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="7" text="State Board of Education Member - Congressional District 3" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+        <VoteType name="Undervotes" votes="53">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="30" />
+            <Precinct name="3055827001 - 1" votes="23" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+        </VoteType>
+        <Choice key="29" text="Sherri M Wright" party="REP" totalVotes="268">
+            <VoteType name="Election Day Total Votes" votes="268">
+                <Precinct name="3055827001 - 3" votes="13" />
+                <Precinct name="3055827001 - 2" votes="119" />
+                <Precinct name="3055827001 - 1" votes="136" />
+            </VoteType>
+        </Choice>
+        <Choice key="30" text="Barb Clementi" party="DEM" totalVotes="192">
+            <VoteType name="Election Day Total Votes" votes="192">
+                <Precinct name="3055827001 - 3" votes="3" />
+                <Precinct name="3055827001 - 2" votes="114" />
+                <Precinct name="3055827001 - 1" votes="75" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="8" text="State Representative - District 58" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+        <VoteType name="Undervotes" votes="245">
+            <Precinct name="3055827001 - 3" votes="3" />
+            <Precinct name="3055827001 - 2" votes="131" />
+            <Precinct name="3055827001 - 1" votes="111" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+        </VoteType>
+        <Choice key="31" text="Larry Don Suckla" party="REP" totalVotes="268">
+            <VoteType name="Election Day Total Votes" votes="268">
+                <Precinct name="3055827001 - 3" votes="13" />
+                <Precinct name="3055827001 - 2" votes="132" />
+                <Precinct name="3055827001 - 1" votes="123" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="9" text="Hinsdale County Commissioner - District 2" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+        <VoteType name="Undervotes" votes="215">
+            <Precinct name="3055827001 - 3" votes="2" />
+            <Precinct name="3055827001 - 2" votes="119" />
+            <Precinct name="3055827001 - 1" votes="94" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+        </VoteType>
+        <Choice key="32" text="Kristine Borchers" party="REP" totalVotes="298">
+            <VoteType name="Election Day Total Votes" votes="298">
+                <Precinct name="3055827001 - 3" votes="14" />
+                <Precinct name="3055827001 - 2" votes="144" />
+                <Precinct name="3055827001 - 1" votes="140" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="10" text="Hinsdale County Clerk and Recorder" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+        <VoteType name="Undervotes" votes="133">
+            <Precinct name="3055827001 - 3" votes="3" />
+            <Precinct name="3055827001 - 2" votes="74" />
+            <Precinct name="3055827001 - 1" votes="56" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+        </VoteType>
+        <Choice key="33" text="Joan Roberts" party="REP" totalVotes="380">
+            <VoteType name="Election Day Total Votes" votes="380">
+                <Precinct name="3055827001 - 3" votes="13" />
+                <Precinct name="3055827001 - 2" votes="189" />
+                <Precinct name="3055827001 - 1" votes="178" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="11" text="Hinsdale County Treasurer" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+        <VoteType name="Undervotes" votes="161">
+            <Precinct name="3055827001 - 3" votes="4" />
+            <Precinct name="3055827001 - 2" votes="88" />
+            <Precinct name="3055827001 - 1" votes="69" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+        </VoteType>
+        <Choice key="34" text="Lori Hanko" party="REP" totalVotes="352">
+            <VoteType name="Election Day Total Votes" votes="352">
+                <Precinct name="3055827001 - 3" votes="12" />
+                <Precinct name="3055827001 - 2" votes="175" />
+                <Precinct name="3055827001 - 1" votes="165" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="12" text="Hinsdale County Assessor" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+        <VoteType name="Undervotes" votes="165">
+            <Precinct name="3055827001 - 3" votes="5" />
+            <Precinct name="3055827001 - 2" votes="88" />
+            <Precinct name="3055827001 - 1" votes="72" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+        </VoteType>
+        <Choice key="35" text="Allison Waddington" party="REP" totalVotes="348">
+            <VoteType name="Election Day Total Votes" votes="348">
+                <Precinct name="3055827001 - 3" votes="11" />
+                <Precinct name="3055827001 - 2" votes="175" />
+                <Precinct name="3055827001 - 1" votes="162" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="13" text="Hinsdale County Sheriff" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+        <VoteType name="Undervotes" votes="237">
+            <Precinct name="3055827001 - 3" votes="2" />
+            <Precinct name="3055827001 - 2" votes="123" />
+            <Precinct name="3055827001 - 1" votes="112" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+        </VoteType>
+        <Choice key="36" text="Jordan Kaminski" party="REP" totalVotes="276">
+            <VoteType name="Election Day Total Votes" votes="276">
+                <Precinct name="3055827001 - 3" votes="14" />
+                <Precinct name="3055827001 - 2" votes="140" />
+                <Precinct name="3055827001 - 1" votes="122" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="39" text="Colorado Supreme Court Justice - Hood" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="208">
+            <Precinct name="3055827001 - 3" votes="5" />
+            <Precinct name="3055827001 - 2" votes="105" />
+            <Precinct name="3055827001 - 1" votes="98" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="86" text="Yes" party="Y" totalVotes="182">
+            <VoteType name="Election Day Total Votes" votes="182">
+                <Precinct name="3055827001 - 3" votes="4" />
+                <Precinct name="3055827001 - 2" votes="91" />
+                <Precinct name="3055827001 - 1" votes="87" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="87" text="No" party="N" totalVotes="123">
+            <VoteType name="Election Day Total Votes" votes="123">
+                <Precinct name="3055827001 - 3" votes="7" />
+                <Precinct name="3055827001 - 2" votes="67" />
+                <Precinct name="3055827001 - 1" votes="49" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="16" text="Colorado Court of Appeals Judge - Freyre" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="212">
+            <Precinct name="3055827001 - 3" votes="5" />
+            <Precinct name="3055827001 - 2" votes="109" />
+            <Precinct name="3055827001 - 1" votes="98" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="40" text="Yes" party="Y" totalVotes="192">
+            <VoteType name="Election Day Total Votes" votes="192">
+                <Precinct name="3055827001 - 3" votes="4" />
+                <Precinct name="3055827001 - 2" votes="98" />
+                <Precinct name="3055827001 - 1" votes="90" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="41" text="No" party="N" totalVotes="109">
+            <VoteType name="Election Day Total Votes" votes="109">
+                <Precinct name="3055827001 - 3" votes="7" />
+                <Precinct name="3055827001 - 2" votes="56" />
+                <Precinct name="3055827001 - 1" votes="46" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="17" text="Colorado Court of Appeals Judge - Harris" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="210">
+            <Precinct name="3055827001 - 3" votes="5" />
+            <Precinct name="3055827001 - 2" votes="107" />
+            <Precinct name="3055827001 - 1" votes="98" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="42" text="Yes" party="Y" totalVotes="190">
+            <VoteType name="Election Day Total Votes" votes="190">
+                <Precinct name="3055827001 - 3" votes="3" />
+                <Precinct name="3055827001 - 2" votes="97" />
+                <Precinct name="3055827001 - 1" votes="90" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="43" text="No" party="N" totalVotes="113">
+            <VoteType name="Election Day Total Votes" votes="113">
+                <Precinct name="3055827001 - 3" votes="8" />
+                <Precinct name="3055827001 - 2" votes="59" />
+                <Precinct name="3055827001 - 1" votes="46" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="18" text="Colorado Court of Appeals Judge - Lum" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="210">
+            <Precinct name="3055827001 - 3" votes="5" />
+            <Precinct name="3055827001 - 2" votes="107" />
+            <Precinct name="3055827001 - 1" votes="98" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="44" text="Yes" party="Y" totalVotes="192">
+            <VoteType name="Election Day Total Votes" votes="192">
+                <Precinct name="3055827001 - 3" votes="4" />
+                <Precinct name="3055827001 - 2" votes="96" />
+                <Precinct name="3055827001 - 1" votes="92" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="45" text="No" party="N" totalVotes="111">
+            <VoteType name="Election Day Total Votes" votes="111">
+                <Precinct name="3055827001 - 3" votes="7" />
+                <Precinct name="3055827001 - 2" votes="60" />
+                <Precinct name="3055827001 - 1" votes="44" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="19" text="Colorado Court of Appeals Judge - Moultrie" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="205">
+            <Precinct name="3055827001 - 3" votes="5" />
+            <Precinct name="3055827001 - 2" votes="105" />
+            <Precinct name="3055827001 - 1" votes="95" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="46" text="Yes" party="Y" totalVotes="193">
+            <VoteType name="Election Day Total Votes" votes="193">
+                <Precinct name="3055827001 - 3" votes="4" />
+                <Precinct name="3055827001 - 2" votes="99" />
+                <Precinct name="3055827001 - 1" votes="90" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="47" text="No" party="N" totalVotes="115">
+            <VoteType name="Election Day Total Votes" votes="115">
+                <Precinct name="3055827001 - 3" votes="7" />
+                <Precinct name="3055827001 - 2" votes="59" />
+                <Precinct name="3055827001 - 1" votes="49" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="20" text="Colorado Court of Appeals Judge - Schock" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="208">
+            <Precinct name="3055827001 - 3" votes="5" />
+            <Precinct name="3055827001 - 2" votes="106" />
+            <Precinct name="3055827001 - 1" votes="97" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="48" text="Yes" party="Y" totalVotes="190">
+            <VoteType name="Election Day Total Votes" votes="190">
+                <Precinct name="3055827001 - 3" votes="4" />
+                <Precinct name="3055827001 - 2" votes="97" />
+                <Precinct name="3055827001 - 1" votes="89" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="49" text="No" party="N" totalVotes="115">
+            <VoteType name="Election Day Total Votes" votes="115">
+                <Precinct name="3055827001 - 3" votes="7" />
+                <Precinct name="3055827001 - 2" votes="60" />
+                <Precinct name="3055827001 - 1" votes="48" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="21" text="Colorado Court of Appeals Judge - Sullivan" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="211">
+            <Precinct name="3055827001 - 3" votes="5" />
+            <Precinct name="3055827001 - 2" votes="109" />
+            <Precinct name="3055827001 - 1" votes="97" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="50" text="Yes" party="Y" totalVotes="184">
+            <VoteType name="Election Day Total Votes" votes="184">
+                <Precinct name="3055827001 - 3" votes="4" />
+                <Precinct name="3055827001 - 2" votes="91" />
+                <Precinct name="3055827001 - 1" votes="89" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="51" text="No" party="N" totalVotes="118">
+            <VoteType name="Election Day Total Votes" votes="118">
+                <Precinct name="3055827001 - 3" votes="7" />
+                <Precinct name="3055827001 - 2" votes="63" />
+                <Precinct name="3055827001 - 1" votes="48" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="22" text="District Court Judge - 7th Judicial District - Jackson" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+        <VoteType name="Undervotes" votes="204">
+            <Precinct name="3055827001 - 3" votes="5" />
+            <Precinct name="3055827001 - 2" votes="104" />
+            <Precinct name="3055827001 - 1" votes="95" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+        </VoteType>
+        <Choice key="52" text="Yes" party="Y" totalVotes="197">
+            <VoteType name="Election Day Total Votes" votes="197">
+                <Precinct name="3055827001 - 3" votes="4" />
+                <Precinct name="3055827001 - 2" votes="96" />
+                <Precinct name="3055827001 - 1" votes="97" />
+            </VoteType>
+        </Choice>
+        <Choice key="53" text="No" party="N" totalVotes="112">
+            <VoteType name="Election Day Total Votes" votes="112">
+                <Precinct name="3055827001 - 3" votes="7" />
+                <Precinct name="3055827001 - 2" votes="63" />
+                <Precinct name="3055827001 - 1" votes="42" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="23" text="District Court Judge - 7th Judicial District - Starritt" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+        <VoteType name="Undervotes" votes="201">
+            <Precinct name="3055827001 - 3" votes="5" />
+            <Precinct name="3055827001 - 2" votes="100" />
+            <Precinct name="3055827001 - 1" votes="96" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+        </VoteType>
+        <Choice key="54" text="Yes" party="Y" totalVotes="205">
+            <VoteType name="Election Day Total Votes" votes="205">
+                <Precinct name="3055827001 - 3" votes="5" />
+                <Precinct name="3055827001 - 2" votes="103" />
+                <Precinct name="3055827001 - 1" votes="97" />
+            </VoteType>
+        </Choice>
+        <Choice key="55" text="No" party="N" totalVotes="107">
+            <VoteType name="Election Day Total Votes" votes="107">
+                <Precinct name="3055827001 - 3" votes="6" />
+                <Precinct name="3055827001 - 2" votes="60" />
+                <Precinct name="3055827001 - 1" votes="41" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="24" text="County Court Judge - Hinsdale - McDonald" voteFor="1" isQuestion="false" precinctsReporting="3" precinctsReported="3">
+        <VoteType name="Undervotes" votes="106">
+            <Precinct name="3055827001 - 3" votes="4" />
+            <Precinct name="3055827001 - 2" votes="46" />
+            <Precinct name="3055827001 - 1" votes="56" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+        </VoteType>
+        <Choice key="56" text="Yes" party="Y" totalVotes="358">
+            <VoteType name="Election Day Total Votes" votes="358">
+                <Precinct name="3055827001 - 3" votes="10" />
+                <Precinct name="3055827001 - 2" votes="194" />
+                <Precinct name="3055827001 - 1" votes="154" />
+            </VoteType>
+        </Choice>
+        <Choice key="57" text="No" party="N" totalVotes="49">
+            <VoteType name="Election Day Total Votes" votes="49">
+                <Precinct name="3055827001 - 3" votes="2" />
+                <Precinct name="3055827001 - 2" votes="23" />
+                <Precinct name="3055827001 - 1" votes="24" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="25" text="Amendment 81 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="24">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="15" />
+            <Precinct name="3055827001 - 1" votes="9" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="58" text="Yes/For" party="Y" totalVotes="278">
+            <VoteType name="Election Day Total Votes" votes="278">
+                <Precinct name="3055827001 - 3" votes="10" />
+                <Precinct name="3055827001 - 2" votes="130" />
+                <Precinct name="3055827001 - 1" votes="138" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="59" text="No/Against" party="N" totalVotes="211">
+            <VoteType name="Election Day Total Votes" votes="211">
+                <Precinct name="3055827001 - 3" votes="6" />
+                <Precinct name="3055827001 - 2" votes="118" />
+                <Precinct name="3055827001 - 1" votes="87" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="26" text="Amendment 82 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="27">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="21" />
+            <Precinct name="3055827001 - 1" votes="6" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="60" text="Yes/For" party="Y" totalVotes="304">
+            <VoteType name="Election Day Total Votes" votes="304">
+                <Precinct name="3055827001 - 3" votes="10" />
+                <Precinct name="3055827001 - 2" votes="138" />
+                <Precinct name="3055827001 - 1" votes="156" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="61" text="No/Against" party="N" totalVotes="182">
+            <VoteType name="Election Day Total Votes" votes="182">
+                <Precinct name="3055827001 - 3" votes="6" />
+                <Precinct name="3055827001 - 2" votes="104" />
+                <Precinct name="3055827001 - 1" votes="72" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="27" text="Amendment 83 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="21">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="17" />
+            <Precinct name="3055827001 - 1" votes="4" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="62" text="Yes/For" party="Y" totalVotes="303">
+            <VoteType name="Election Day Total Votes" votes="303">
+                <Precinct name="3055827001 - 3" votes="12" />
+                <Precinct name="3055827001 - 2" votes="135" />
+                <Precinct name="3055827001 - 1" votes="156" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="63" text="No/Against" party="N" totalVotes="189">
+            <VoteType name="Election Day Total Votes" votes="189">
+                <Precinct name="3055827001 - 3" votes="4" />
+                <Precinct name="3055827001 - 2" votes="111" />
+                <Precinct name="3055827001 - 1" votes="74" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="28" text="Amendment 84 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="17">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="13" />
+            <Precinct name="3055827001 - 1" votes="4" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="64" text="Yes/For" party="Y" totalVotes="239">
+            <VoteType name="Election Day Total Votes" votes="239">
+                <Precinct name="3055827001 - 3" votes="9" />
+                <Precinct name="3055827001 - 2" votes="107" />
+                <Precinct name="3055827001 - 1" votes="123" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="65" text="No/Against" party="N" totalVotes="257">
+            <VoteType name="Election Day Total Votes" votes="257">
+                <Precinct name="3055827001 - 3" votes="7" />
+                <Precinct name="3055827001 - 2" votes="143" />
+                <Precinct name="3055827001 - 1" votes="107" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="29" text="Amendment 85 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="33">
+            <Precinct name="3055827001 - 3" votes="1" />
+            <Precinct name="3055827001 - 2" votes="21" />
+            <Precinct name="3055827001 - 1" votes="11" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="66" text="Yes/For" party="Y" totalVotes="281">
+            <VoteType name="Election Day Total Votes" votes="281">
+                <Precinct name="3055827001 - 3" votes="9" />
+                <Precinct name="3055827001 - 2" votes="136" />
+                <Precinct name="3055827001 - 1" votes="136" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="67" text="No/Against" party="N" totalVotes="199">
+            <VoteType name="Election Day Total Votes" votes="199">
+                <Precinct name="3055827001 - 3" votes="6" />
+                <Precinct name="3055827001 - 2" votes="106" />
+                <Precinct name="3055827001 - 1" votes="87" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="30" text="Amendment 86 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="42">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="27" />
+            <Precinct name="3055827001 - 1" votes="15" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="68" text="Yes/For" party="Y" totalVotes="251">
+            <VoteType name="Election Day Total Votes" votes="251">
+                <Precinct name="3055827001 - 3" votes="6" />
+                <Precinct name="3055827001 - 2" votes="119" />
+                <Precinct name="3055827001 - 1" votes="126" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="69" text="No/Against" party="N" totalVotes="220">
+            <VoteType name="Election Day Total Votes" votes="220">
+                <Precinct name="3055827001 - 3" votes="10" />
+                <Precinct name="3055827001 - 2" votes="117" />
+                <Precinct name="3055827001 - 1" votes="93" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="31" text="Amendment 87 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="21">
+            <Precinct name="3055827001 - 3" votes="1" />
+            <Precinct name="3055827001 - 2" votes="15" />
+            <Precinct name="3055827001 - 1" votes="5" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="1">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="1" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="70" text="Yes/For" party="Y" totalVotes="197">
+            <VoteType name="Election Day Total Votes" votes="197">
+                <Precinct name="3055827001 - 3" votes="1" />
+                <Precinct name="3055827001 - 2" votes="106" />
+                <Precinct name="3055827001 - 1" votes="90" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="71" text="No/Against" party="N" totalVotes="294">
+            <VoteType name="Election Day Total Votes" votes="294">
+                <Precinct name="3055827001 - 3" votes="14" />
+                <Precinct name="3055827001 - 2" votes="141" />
+                <Precinct name="3055827001 - 1" votes="139" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="32" text="Proposition NN (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="30">
+            <Precinct name="3055827001 - 3" votes="1" />
+            <Precinct name="3055827001 - 2" votes="19" />
+            <Precinct name="3055827001 - 1" votes="10" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="72" text="Yes/For" party="Y" totalVotes="226">
+            <VoteType name="Election Day Total Votes" votes="226">
+                <Precinct name="3055827001 - 3" votes="8" />
+                <Precinct name="3055827001 - 2" votes="120" />
+                <Precinct name="3055827001 - 1" votes="98" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="73" text="No/Against" party="N" totalVotes="257">
+            <VoteType name="Election Day Total Votes" votes="257">
+                <Precinct name="3055827001 - 3" votes="7" />
+                <Precinct name="3055827001 - 2" votes="124" />
+                <Precinct name="3055827001 - 1" votes="126" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="33" text="Proposition 132 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="30">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="21" />
+            <Precinct name="3055827001 - 1" votes="9" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="74" text="Yes/For" party="Y" totalVotes="307">
+            <VoteType name="Election Day Total Votes" votes="307">
+                <Precinct name="3055827001 - 3" votes="10" />
+                <Precinct name="3055827001 - 2" votes="144" />
+                <Precinct name="3055827001 - 1" votes="153" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="75" text="No/Against" party="N" totalVotes="176">
+            <VoteType name="Election Day Total Votes" votes="176">
+                <Precinct name="3055827001 - 3" votes="6" />
+                <Precinct name="3055827001 - 2" votes="98" />
+                <Precinct name="3055827001 - 1" votes="72" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="34" text="Proposition 133 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="33">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="23" />
+            <Precinct name="3055827001 - 1" votes="10" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="76" text="Yes/For" party="Y" totalVotes="355">
+            <VoteType name="Election Day Total Votes" votes="355">
+                <Precinct name="3055827001 - 3" votes="12" />
+                <Precinct name="3055827001 - 2" votes="168" />
+                <Precinct name="3055827001 - 1" votes="175" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="77" text="No/Against" party="N" totalVotes="125">
+            <VoteType name="Election Day Total Votes" votes="125">
+                <Precinct name="3055827001 - 3" votes="4" />
+                <Precinct name="3055827001 - 2" votes="72" />
+                <Precinct name="3055827001 - 1" votes="49" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="35" text="Proposition 134 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="32">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="18" />
+            <Precinct name="3055827001 - 1" votes="14" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="78" text="Yes/For" party="Y" totalVotes="324">
+            <VoteType name="Election Day Total Votes" votes="324">
+                <Precinct name="3055827001 - 3" votes="10" />
+                <Precinct name="3055827001 - 2" votes="157" />
+                <Precinct name="3055827001 - 1" votes="157" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="79" text="No/Against" party="N" totalVotes="157">
+            <VoteType name="Election Day Total Votes" votes="157">
+                <Precinct name="3055827001 - 3" votes="6" />
+                <Precinct name="3055827001 - 2" votes="88" />
+                <Precinct name="3055827001 - 1" votes="63" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="36" text="Proposition 135 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="29">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="19" />
+            <Precinct name="3055827001 - 1" votes="10" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="80" text="Yes/For" party="Y" totalVotes="328">
+            <VoteType name="Election Day Total Votes" votes="328">
+                <Precinct name="3055827001 - 3" votes="10" />
+                <Precinct name="3055827001 - 2" votes="155" />
+                <Precinct name="3055827001 - 1" votes="163" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="81" text="No/Against" party="N" totalVotes="156">
+            <VoteType name="Election Day Total Votes" votes="156">
+                <Precinct name="3055827001 - 3" votes="6" />
+                <Precinct name="3055827001 - 2" votes="89" />
+                <Precinct name="3055827001 - 1" votes="61" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="37" text="Proposition 136 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="43">
+            <Precinct name="3055827001 - 3" votes="3" />
+            <Precinct name="3055827001 - 2" votes="23" />
+            <Precinct name="3055827001 - 1" votes="17" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="82" text="Yes/For" party="Y" totalVotes="277">
+            <VoteType name="Election Day Total Votes" votes="277">
+                <Precinct name="3055827001 - 3" votes="6" />
+                <Precinct name="3055827001 - 2" votes="128" />
+                <Precinct name="3055827001 - 1" votes="143" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="83" text="No/Against" party="N" totalVotes="193">
+            <VoteType name="Election Day Total Votes" votes="193">
+                <Precinct name="3055827001 - 3" votes="7" />
+                <Precinct name="3055827001 - 2" votes="112" />
+                <Precinct name="3055827001 - 1" votes="74" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="38" text="Proposition 137 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="4" precinctsReported="3">
+        <VoteType name="Undervotes" votes="34">
+            <Precinct name="3055827001 - 3" votes="1" />
+            <Precinct name="3055827001 - 2" votes="22" />
+            <Precinct name="3055827001 - 1" votes="11" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="3055827001 - 2" votes="0" />
+            <Precinct name="3055827001 - 1" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="84" text="Yes/For" party="Y" totalVotes="230">
+            <VoteType name="Election Day Total Votes" votes="230">
+                <Precinct name="3055827001 - 3" votes="5" />
+                <Precinct name="3055827001 - 2" votes="117" />
+                <Precinct name="3055827001 - 1" votes="108" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="85" text="No/Against" party="N" totalVotes="249">
+            <VoteType name="Election Day Total Votes" votes="249">
+                <Precinct name="3055827001 - 3" votes="10" />
+                <Precinct name="3055827001 - 2" votes="124" />
+                <Precinct name="3055827001 - 1" votes="115" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="40" text="Town of Lake City Ballot Question 2A" voteFor="1" isQuestion="false" precinctsReporting="1" precinctsReported="1">
+        <VoteType name="Undervotes" votes="22">
+            <Precinct name="3055827001 - 2" votes="22" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 2" votes="0" />
+        </VoteType>
+        <Choice key="88" text="Yes/For" party="Y" totalVotes="216">
+            <VoteType name="Election Day Total Votes" votes="216">
+                <Precinct name="3055827001 - 2" votes="216" />
+            </VoteType>
+        </Choice>
+        <Choice key="89" text="No/Against" party="N" totalVotes="25">
+            <VoteType name="Election Day Total Votes" votes="25">
+                <Precinct name="3055827001 - 2" votes="25" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="41" text="Town of Lake City Ballot Question 2B" voteFor="1" isQuestion="false" precinctsReporting="1" precinctsReported="1">
+        <VoteType name="Undervotes" votes="19">
+            <Precinct name="3055827001 - 2" votes="19" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 2" votes="0" />
+        </VoteType>
+        <Choice key="90" text="Yes/For" party="Y" totalVotes="116">
+            <VoteType name="Election Day Total Votes" votes="116">
+                <Precinct name="3055827001 - 2" votes="116" />
+            </VoteType>
+        </Choice>
+        <Choice key="91" text="No/Against" party="N" totalVotes="128">
+            <VoteType name="Election Day Total Votes" votes="128">
+                <Precinct name="3055827001 - 2" votes="128" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="42" text="Archuleta County School District 50JT Ballot Issue 5A" voteFor="1" isQuestion="false" precinctsReporting="1" precinctsReported="1">
+        <VoteType name="Undervotes" votes="1">
+            <Precinct name="3055827001 - 3" votes="1" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+        </VoteType>
+        <Choice key="92" text="Yes/For" party="Y" totalVotes="9">
+            <VoteType name="Election Day Total Votes" votes="9">
+                <Precinct name="3055827001 - 3" votes="9" />
+            </VoteType>
+        </Choice>
+        <Choice key="93" text="No/Against" party="N" totalVotes="6">
+            <VoteType name="Election Day Total Votes" votes="6">
+                <Precinct name="3055827001 - 3" votes="6" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="43" text="Upper San Juan Health Service District Ballot Issue 7B" voteFor="1" isQuestion="false" precinctsReporting="2" precinctsReported="1">
+        <VoteType name="Undervotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="PO-USJHS" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="3055827001 - 3" votes="0" />
+            <Precinct name="PO-USJHS" votes="0" />
+        </VoteType>
+        <Choice key="94" text="Yes/For" party="Y" totalVotes="12">
+            <VoteType name="Election Day Total Votes" votes="12">
+                <Precinct name="3055827001 - 3" votes="12" />
+                <Precinct name="PO-USJHS" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="95" text="No/Against" party="N" totalVotes="4">
+            <VoteType name="Election Day Total Votes" votes="4">
+                <Precinct name="3055827001 - 3" votes="4" />
+                <Precinct name="PO-USJHS" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+</ElectionResult>

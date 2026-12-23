@@ -1,0 +1,16 @@
+# Probe log — Illinois SBE 2026 General Election US House precinct downloads
+# retrieved_utc=2026-11-07T22:06:07Z
+
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/69/69-250-1ST%20CONGRESS-2026GE.csv http=404 ct=text/html size=1245 last_modified=
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/69/69-250-1ST%20CONGRESS-2026GP.csv http=200 ct=application/octet-stream size=455009 last_modified=Wed, 22 Apr 2026 20:34:23 GMT
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/70/70-250-1ST%20CONGRESS-2026GE.csv http=404 ct=text/html size=1245 last_modified=
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/70/70-250-1ST%20CONGRESS-2026GP.csv http=404 ct=text/html size=1245 last_modified=
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/71/71-250-1ST%20CONGRESS-2026GE.csv http=404 ct=text/html size=1245 last_modified=
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/71/71-250-1ST%20CONGRESS-2026GP.csv http=404 ct=text/html size=1245 last_modified=
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/72/72-250-1ST%20CONGRESS-2026GE.csv http=404 ct=text/html size=1245 last_modified=
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/72/72-250-1ST%20CONGRESS-2026GP.csv http=404 ct=text/html size=1245 last_modified=
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/73/73-250-1ST%20CONGRESS-2026GE.csv http=404 ct=text/html size=1245 last_modified=
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/73/73-250-1ST%20CONGRESS-2026GP.csv http=404 ct=text/html size=1245 last_modified=
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/74/74-250-1ST%20CONGRESS-2026GE.csv http=404 ct=text/html size=1245 last_modified=
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/74/74-250-1ST%20CONGRESS-2026GP.csv http=404 ct=text/html size=1245 last_modified=
+https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/ByOffice/66/66-250-1ST%20CONGRESS-2024GE.csv http=200 ct=application/octet-stream size=251858 last_modified=Wed, 04 Dec 2024 17:16:39 GMT

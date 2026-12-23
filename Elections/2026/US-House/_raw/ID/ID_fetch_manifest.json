@@ -1,0 +1,117 @@
+{
+  "state": "ID",
+  "fetched": "2026-11-26T21:44:06Z",
+  "host": "https://results.voteidaho.gov",
+  "requested_public_election_id": "nov2026",
+  "requests": [
+    {
+      "url": "https://results.voteidaho.gov/cdn/results/id/export-nov2026.json",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "bytes": 8233749
+    },
+    {
+      "url": "https://results.voteidaho.gov/cdn/results/Id/export-nov2026.json",
+      "status": 404,
+      "content_type": "application/xml",
+      "note": "title-case decoy; expected 404"
+    }
+  ],
+  "artifacts": [
+    {
+      "canonical": "jurisdiction-id.json",
+      "snapshot": "snapshots/nov2026/jurisdiction-id.20261126T214410Z.json",
+      "sha256": "1b71a12d50dc2a2fbdecd038fa30ec8671a78a8f25123382b5e418a0eaa26185",
+      "bytes": 32250,
+      "changed_since_last_run": false,
+      "prior_sha256": "1b71a12d50dc2a2fbdecd038fa30ec8671a78a8f25123382b5e418a0eaa26185"
+    },
+    {
+      "canonical": "api_elections_id_nov2026_data.json",
+      "snapshot": "snapshots/nov2026/api_elections_id_nov2026_data.20261126T214412Z.json",
+      "sha256": "8f80542bc9923b828391160805c6a7481561d124a41bcfa93177173e05b102e3",
+      "bytes": 523208,
+      "changed_since_last_run": false,
+      "prior_sha256": "8f80542bc9923b828391160805c6a7481561d124a41bcfa93177173e05b102e3"
+    },
+    {
+      "canonical": "export-nov2026.json",
+      "snapshot": "snapshots/nov2026/export-nov2026.20261126T214416Z.json",
+      "sha256": "e8e285431c23ca1db1986a2db02b74341f4c697151f0f957907f5511ac83b54f",
+      "bytes": 8233749,
+      "changed_since_last_run": false,
+      "prior_sha256": "e8e285431c23ca1db1986a2db02b74341f4c697151f0f957907f5511ac83b54f"
+    }
+  ],
+  "jurisdiction_short_name": "id",
+  "decoy_jurisdiction_is_null_stub": true,
+  "media_export_path": null,
+  "public_election_id": "nov2026",
+  "election_date": "2026-11-03",
+  "sibling_ids_same_date": [
+    "nov2026"
+  ],
+  "isOfficialResults": true,
+  "asOf": "2026-11-23T18:57:24.3263285Z",
+  "publishVersionId": "7803924d-7719-4ea1-9ec4-f88a522e0ffc",
+  "precinct_excel": {
+    "report_name": "Summary and Precinct Results Excel",
+    "blob_name": "Results_0d1fcfb9-0434-4333-8fea-345ea95892cc.xlsx",
+    "url": "https://results.voteidaho.gov/cdn/results/8c9d6490-6c2e-460e-8e42-0d1c8609ce42/Results_0d1fcfb9-0434-4333-8fea-345ea95892cc.xlsx",
+    "saved": "official/20261126T214413Z.Results_0d1fcfb9-0434-4333-8fea-345ea95892cc.xlsx",
+    "sha256": "8c4f8eea3f860bf06625cc45520bf0ef31815ca1f96f7965ad0ef0694956b4df",
+    "bytes": 4816546,
+    "isOfficialResults": true,
+    "asOf": "2026-11-23T18:57:24.3263285Z",
+    "publishVersionId": "7803924d-7719-4ea1-9ec4-f88a522e0ffc"
+  },
+  "export_url": "https://results.voteidaho.gov/cdn/results/id/export-nov2026.json",
+  "export_created_at": "2026-11-23T20:01:02.9064095Z",
+  "verification": {
+    "includePrecinctResults": null,
+    "n_localResults": 44,
+    "n_precinct_units": 986,
+    "n_districts": 2,
+    "precinct_scope_votes": 712019,
+    "empty_precinct_arrays": 0
+  },
+  "locality": {
+    "n_counties": 44,
+    "n_contests": 45,
+    "dir": "locality"
+  },
+  "official_probes": [
+    {
+      "label": "raw_races_general.xlsx",
+      "url": "https://archive.sos.idaho.gov/elections/data/results/2026/raw_races_general.xlsx",
+      "status": 404,
+      "content_type": "text/html",
+      "bytes": 2017,
+      "usable": false
+    },
+    {
+      "label": "raw_stats_general.xlsx",
+      "url": "https://archive.sos.idaho.gov/elections/data/results/2026/raw_stats_general.xlsx",
+      "status": 404,
+      "content_type": "text/html",
+      "bytes": 2017,
+      "usable": false
+    },
+    {
+      "label": "2026_general_canvass.pdf",
+      "url": "https://archive.sos.idaho.gov/elections/data/results/2026/2026_general_canvass.pdf",
+      "status": 404,
+      "content_type": "text/html",
+      "bytes": 2017,
+      "usable": false
+    },
+    {
+      "label": "archive_dashboard",
+      "url": "https://archive.voteidaho.gov/results/2026/general/",
+      "status": 404,
+      "content_type": "text/html",
+      "bytes": 8638,
+      "usable": false
+    }
+  ]
+}

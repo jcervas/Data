@@ -1,0 +1,648 @@
+{
+ "pulls": [
+  {
+   "retrieved": "2026-11-07T23:00:03Z",
+   "index": "https://www.sos.nh.gov/2026-general-election-results",
+   "n_xlsx_linked_on_index": 76,
+   "files": [
+    {
+     "name": "2026-ge-congressional-district-1.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-congressional-district-1.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 15223,
+     "md5": "5d3bd4c8c8673dcf0cf424f6173e7275",
+     "ok": true,
+     "sheets": [
+      "con 1 rep"
+     ],
+     "sheet_rows": 113,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-congressional-district-1.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-congressional-district-2.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-congressional-district-2.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 20042,
+     "md5": "79514705bb66577fc0643afe151f1fb6",
+     "ok": true,
+     "sheets": [
+      "con 2 rep"
+     ],
+     "sheet_rows": 215,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-congressional-district-2.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-ballots-cast.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-ballots-cast.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 36585,
+     "md5": "04882e14d2f44fb83d90b2b8da8c9776",
+     "ok": true,
+     "sheets": [
+      "ballotssum-bel-carr",
+      "ballots-ches",
+      "ballots-coos",
+      "ballots-graf",
+      "ballots-hill",
+      "ballots-merr",
+      "ballots-rock",
+      "ballotsstra-sull"
+     ],
+     "sheet_rows": 59,
+     "n_sheets": 8,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-ballots-cast.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-governor-belknap.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-belknap.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11166,
+     "md5": "a900f389c62f87bb548d05c5363dc40b",
+     "ok": true,
+     "sheets": [
+      "belknap gov"
+     ],
+     "sheet_rows": 21,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-governor-belknap.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-governor-carroll.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-carroll.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11307,
+     "md5": "c81ac569492387b906b006013477e2e5",
+     "ok": true,
+     "sheets": [
+      "carroll gov"
+     ],
+     "sheet_rows": 24,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-governor-carroll.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-governor-cheshire.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-cheshire.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11668,
+     "md5": "3a2728c1c8ddfabd6ed0951298dbdfe1",
+     "ok": true,
+     "sheets": [
+      "cheshire gov"
+     ],
+     "sheet_rows": 32,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-governor-cheshire.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-governor-coos.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-coos.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12358,
+     "md5": "4abdd999b5023488d8d902272642cefe",
+     "ok": true,
+     "sheets": [
+      "coos gov"
+     ],
+     "sheet_rows": 48,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-governor-coos.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-governor-grafton.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-grafton.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12275,
+     "md5": "f4e7bfd9ef86b24bb7daeb2b071004e3",
+     "ok": true,
+     "sheets": [
+      "grafton gov"
+     ],
+     "sheet_rows": 47,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-governor-grafton.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-governor-hillsborough.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-hillsborough.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12692,
+     "md5": "095b25c83ff6a3c2d9bed7a076320546",
+     "ok": true,
+     "sheets": [
+      "hillsborough gov"
+     ],
+     "sheet_rows": 55,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-governor-hillsborough.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-governor-merrimack.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-merrimack.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12129,
+     "md5": "c1f014114acc5fb989e51e2d1cb26314",
+     "ok": true,
+     "sheets": [
+      "merrimack gov"
+     ],
+     "sheet_rows": 43,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-governor-merrimack.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-governor-rockingham.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-rockingham.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12303,
+     "md5": "957e35f06012fef8f5d61bcb15558324",
+     "ok": true,
+     "sheets": [
+      "rockingham gov"
+     ],
+     "sheet_rows": 46,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-governor-rockingham.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-governor-strafford.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-strafford.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11706,
+     "md5": "67f07f7af74339490e4de8c3452db00a",
+     "ok": true,
+     "sheets": [
+      "strafford gov"
+     ],
+     "sheet_rows": 32,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-governor-strafford.20261107T230003Z.xlsx"
+    },
+    {
+     "name": "2026-ge-governor-sullivan.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-sullivan.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11268,
+     "md5": "1e9003ab2bc360f009b1e27999e3eeb3",
+     "ok": true,
+     "sheets": [
+      "sullivan gov"
+     ],
+     "sheet_rows": 22,
+     "n_sheets": 1,
+     "change": "new",
+     "snapshot": "snapshots/2026-ge-governor-sullivan.20261107T230003Z.xlsx"
+    }
+   ],
+   "failures": []
+  },
+  {
+   "retrieved": "2026-11-26T21:59:10Z",
+   "index": "https://www.sos.nh.gov/2026-general-election-results",
+   "n_xlsx_linked_on_index": 77,
+   "files": [
+    {
+     "name": "2026-ge-congressional-district-1.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-congressional-district-1.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 15223,
+     "md5": "5d3bd4c8c8673dcf0cf424f6173e7275",
+     "ok": true,
+     "sheets": [
+      "con 1 rep"
+     ],
+     "sheet_rows": 113,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-congressional-district-2.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-congressional-district-2.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 20042,
+     "md5": "79514705bb66577fc0643afe151f1fb6",
+     "ok": true,
+     "sheets": [
+      "con 2 rep"
+     ],
+     "sheet_rows": 215,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-ballots-cast.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-ballots-cast.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 36570,
+     "md5": "ca01ba61a25df3f77c5126d14b81148c",
+     "ok": true,
+     "sheets": [
+      "ballotssum-bel-carr",
+      "ballots-ches",
+      "ballots-coos",
+      "ballots-graf",
+      "ballots-hill",
+      "ballots-merr",
+      "ballots-rock",
+      "ballotsstra-sull"
+     ],
+     "sheet_rows": 59,
+     "n_sheets": 8,
+     "change": "CHANGED (was 04882e14d2f44fb83d90b2b8da8c9776)",
+     "snapshot": "snapshots/2026-ge-ballots-cast.20261126T215910Z.xlsx"
+    },
+    {
+     "name": "2026-ge-governor-belknap.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-belknap.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11166,
+     "md5": "a900f389c62f87bb548d05c5363dc40b",
+     "ok": true,
+     "sheets": [
+      "belknap gov"
+     ],
+     "sheet_rows": 21,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-carroll.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-carroll.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11307,
+     "md5": "c81ac569492387b906b006013477e2e5",
+     "ok": true,
+     "sheets": [
+      "carroll gov"
+     ],
+     "sheet_rows": 24,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-cheshire.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-cheshire.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11668,
+     "md5": "3a2728c1c8ddfabd6ed0951298dbdfe1",
+     "ok": true,
+     "sheets": [
+      "cheshire gov"
+     ],
+     "sheet_rows": 32,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-coos.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-coos.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12358,
+     "md5": "4abdd999b5023488d8d902272642cefe",
+     "ok": true,
+     "sheets": [
+      "coos gov"
+     ],
+     "sheet_rows": 48,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-grafton.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-grafton.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12275,
+     "md5": "f4e7bfd9ef86b24bb7daeb2b071004e3",
+     "ok": true,
+     "sheets": [
+      "grafton gov"
+     ],
+     "sheet_rows": 47,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-hillsborough.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-hillsborough.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12692,
+     "md5": "095b25c83ff6a3c2d9bed7a076320546",
+     "ok": true,
+     "sheets": [
+      "hillsborough gov"
+     ],
+     "sheet_rows": 55,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-merrimack.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-merrimack.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12129,
+     "md5": "c1f014114acc5fb989e51e2d1cb26314",
+     "ok": true,
+     "sheets": [
+      "merrimack gov"
+     ],
+     "sheet_rows": 43,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-rockingham.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-rockingham.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12303,
+     "md5": "957e35f06012fef8f5d61bcb15558324",
+     "ok": true,
+     "sheets": [
+      "rockingham gov"
+     ],
+     "sheet_rows": 46,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-strafford.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-strafford.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11706,
+     "md5": "67f07f7af74339490e4de8c3452db00a",
+     "ok": true,
+     "sheets": [
+      "strafford gov"
+     ],
+     "sheet_rows": 32,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-sullivan.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-sullivan.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11268,
+     "md5": "1e9003ab2bc360f009b1e27999e3eeb3",
+     "ok": true,
+     "sheets": [
+      "sullivan gov"
+     ],
+     "sheet_rows": 22,
+     "n_sheets": 1,
+     "change": "unchanged"
+    }
+   ],
+   "failures": []
+  },
+  {
+   "retrieved": "2026-12-01T04:50:07Z",
+   "index": "https://www.sos.nh.gov/2026-general-election-results",
+   "n_xlsx_linked_on_index": 77,
+   "files": [
+    {
+     "name": "2026-ge-congressional-district-1.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-congressional-district-1.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 15223,
+     "md5": "5d3bd4c8c8673dcf0cf424f6173e7275",
+     "ok": true,
+     "sheets": [
+      "con 1 rep"
+     ],
+     "sheet_rows": 113,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-congressional-district-2.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-congressional-district-2.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 20042,
+     "md5": "79514705bb66577fc0643afe151f1fb6",
+     "ok": true,
+     "sheets": [
+      "con 2 rep"
+     ],
+     "sheet_rows": 215,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-ballots-cast.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-ballots-cast.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 36570,
+     "md5": "ca01ba61a25df3f77c5126d14b81148c",
+     "ok": true,
+     "sheets": [
+      "ballotssum-bel-carr",
+      "ballots-ches",
+      "ballots-coos",
+      "ballots-graf",
+      "ballots-hill",
+      "ballots-merr",
+      "ballots-rock",
+      "ballotsstra-sull"
+     ],
+     "sheet_rows": 59,
+     "n_sheets": 8,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-belknap.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-belknap.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11166,
+     "md5": "a900f389c62f87bb548d05c5363dc40b",
+     "ok": true,
+     "sheets": [
+      "belknap gov"
+     ],
+     "sheet_rows": 21,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-carroll.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-carroll.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11307,
+     "md5": "c81ac569492387b906b006013477e2e5",
+     "ok": true,
+     "sheets": [
+      "carroll gov"
+     ],
+     "sheet_rows": 24,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-cheshire.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-cheshire.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11668,
+     "md5": "3a2728c1c8ddfabd6ed0951298dbdfe1",
+     "ok": true,
+     "sheets": [
+      "cheshire gov"
+     ],
+     "sheet_rows": 32,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-coos.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-coos.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12358,
+     "md5": "4abdd999b5023488d8d902272642cefe",
+     "ok": true,
+     "sheets": [
+      "coos gov"
+     ],
+     "sheet_rows": 48,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-grafton.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-grafton.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12275,
+     "md5": "f4e7bfd9ef86b24bb7daeb2b071004e3",
+     "ok": true,
+     "sheets": [
+      "grafton gov"
+     ],
+     "sheet_rows": 47,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-hillsborough.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-hillsborough.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12692,
+     "md5": "095b25c83ff6a3c2d9bed7a076320546",
+     "ok": true,
+     "sheets": [
+      "hillsborough gov"
+     ],
+     "sheet_rows": 55,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-merrimack.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-merrimack.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12129,
+     "md5": "c1f014114acc5fb989e51e2d1cb26314",
+     "ok": true,
+     "sheets": [
+      "merrimack gov"
+     ],
+     "sheet_rows": 43,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-rockingham.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-rockingham.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 12303,
+     "md5": "957e35f06012fef8f5d61bcb15558324",
+     "ok": true,
+     "sheets": [
+      "rockingham gov"
+     ],
+     "sheet_rows": 46,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-strafford.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-strafford.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11706,
+     "md5": "67f07f7af74339490e4de8c3452db00a",
+     "ok": true,
+     "sheets": [
+      "strafford gov"
+     ],
+     "sheet_rows": 32,
+     "n_sheets": 1,
+     "change": "unchanged"
+    },
+    {
+     "name": "2026-ge-governor-sullivan.xlsx",
+     "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-governor-sullivan.xlsx",
+     "status": 200,
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "bytes": 11268,
+     "md5": "1e9003ab2bc360f009b1e27999e3eeb3",
+     "ok": true,
+     "sheets": [
+      "sullivan gov"
+     ],
+     "sheet_rows": 22,
+     "n_sheets": 1,
+     "change": "unchanged"
+    }
+   ],
+   "failures": []
+  }
+ ]
+}

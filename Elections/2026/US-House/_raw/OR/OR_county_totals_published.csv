@@ -1,0 +1,158 @@
+district,county,county_id_sos,candidate_id,candidate,party_raw,votes
+1,Clatsop,36,300060170,Barbara J Kahl,Republican,8225
+1,Clatsop,36,300024797,Suzanne Bonamici,"Democrat, Working Families",11981
+1,Clatsop,36,9901,Write-in,,12
+1,Columbia,35,300060170,Barbara J Kahl,Republican,14372
+1,Columbia,35,300024797,Suzanne Bonamici,"Democrat, Working Families",12284
+1,Columbia,35,9901,Write-in,,41
+1,Multnomah,26,300060170,Barbara J Kahl,Republican,8411
+1,Multnomah,26,300024797,Suzanne Bonamici,"Democrat, Working Families",77237
+1,Multnomah,26,9901,Write-in,,135
+1,Tillamook,29,300060170,Barbara J Kahl,Republican,7047
+1,Tillamook,29,300024797,Suzanne Bonamici,"Democrat, Working Families",7486
+1,Tillamook,29,9901,Write-in,,20
+1,Washington,28,300060170,Barbara J Kahl,Republican,55446
+1,Washington,28,300024797,Suzanne Bonamici,"Democrat, Working Families",125007
+1,Washington,28,9901,Write-in,,321
+2,Baker,20,300060172,Chris Beck,"Democrat, Independent",2167
+2,Baker,20,300060173,Cliff Bentz,Republican,5992
+2,Baker,20,9901,Write-in,,13
+2,Clackamas,23,300060172,Chris Beck,"Democrat, Independent",0
+2,Clackamas,23,300060173,Cliff Bentz,Republican,0
+2,Clackamas,23,9901,Write-in,,0
+2,Crook,12,300060172,Chris Beck,"Democrat, Independent",3552
+2,Crook,12,300060173,Cliff Bentz,Republican,10569
+2,Crook,12,9901,Write-in,,15
+2,Deschutes,10,300060172,Chris Beck,"Democrat, Independent",5709
+2,Deschutes,10,300060173,Cliff Bentz,Republican,8587
+2,Deschutes,10,9901,Write-in,,9
+2,Douglas,07,300060172,Chris Beck,"Democrat, Independent",2962
+2,Douglas,07,300060173,Cliff Bentz,Republican,7641
+2,Douglas,07,9901,Write-in,,22
+2,Gilliam,30,300060172,Chris Beck,"Democrat, Independent",281
+2,Gilliam,30,300060173,Cliff Bentz,Republican,698
+2,Gilliam,30,9901,Write-in,,1
+2,Grant,16,300060172,Chris Beck,"Democrat, Independent",731
+2,Grant,16,300060173,Cliff Bentz,Republican,2965
+2,Grant,16,9901,Write-in,,14
+2,Harney,08,300060172,Chris Beck,"Democrat, Independent",769
+2,Harney,08,300060173,Cliff Bentz,Republican,2895
+2,Harney,08,9901,Write-in,,14
+2,Jackson,03,300060172,Chris Beck,"Democrat, Independent",51340
+2,Jackson,03,300060173,Cliff Bentz,Republican,51400
+2,Jackson,03,9901,Write-in,,92
+2,Jefferson,15,300060172,Chris Beck,"Democrat, Independent",3712
+2,Jefferson,15,300060173,Cliff Bentz,Republican,6374
+2,Jefferson,15,9901,Write-in,,12
+2,Josephine,01,300060172,Chris Beck,"Democrat, Independent",15136
+2,Josephine,01,300060173,Cliff Bentz,Republican,25360
+2,Josephine,01,9901,Write-in,,42
+2,Klamath,05,300060172,Chris Beck,"Democrat, Independent",8639
+2,Klamath,05,300060173,Cliff Bentz,Republican,20407
+2,Klamath,05,9901,Write-in,,34
+2,Lake,06,300060172,Chris Beck,"Democrat, Independent",604
+2,Lake,06,300060173,Cliff Bentz,Republican,2961
+2,Lake,06,9901,Write-in,,7
+2,Malheur,11,300060172,Chris Beck,"Democrat, Independent",2675
+2,Malheur,11,300060173,Cliff Bentz,Republican,6328
+2,Malheur,11,9901,Write-in,,14
+2,Marion,21,300060172,Chris Beck,"Democrat, Independent",0
+2,Marion,21,300060173,Cliff Bentz,Republican,0
+2,Marion,21,9901,Write-in,,0
+2,Morrow,32,300060172,Chris Beck,"Democrat, Independent",1126
+2,Morrow,32,300060173,Cliff Bentz,Republican,2832
+2,Morrow,32,9901,Write-in,,6
+2,Sherman,27,300060172,Chris Beck,"Democrat, Independent",218
+2,Sherman,27,300060173,Cliff Bentz,Republican,808
+2,Sherman,27,9901,Write-in,,3
+2,Umatilla,34,300060172,Chris Beck,"Democrat, Independent",8738
+2,Umatilla,34,300060173,Cliff Bentz,Republican,17084
+2,Umatilla,34,9901,Write-in,,40
+2,Union,31,300060172,Chris Beck,"Democrat, Independent",3810
+2,Union,31,300060173,Cliff Bentz,Republican,8508
+2,Union,31,9901,Write-in,,18
+2,Wallowa,33,300060172,Chris Beck,"Democrat, Independent",1507
+2,Wallowa,33,300060173,Cliff Bentz,Republican,3030
+2,Wallowa,33,9901,Write-in,,6
+2,Wasco,24,300060172,Chris Beck,"Democrat, Independent",5774
+2,Wasco,24,300060173,Cliff Bentz,Republican,5755
+2,Wasco,24,9901,Write-in,,23
+2,Wheeler,18,300060172,Chris Beck,"Democrat, Independent",199
+2,Wheeler,18,300060173,Cliff Bentz,Republican,578
+2,Wheeler,18,9901,Write-in,,1
+3,Clackamas,23,300060178,Maxine E Dexter,Democrat,19212
+3,Clackamas,23,300060177,Loran Ayles,Republican,22060
+3,Clackamas,23,9901,Write-in,,40
+3,Hood River,25,300060178,Maxine E Dexter,Democrat,8167
+3,Hood River,25,300060177,Loran Ayles,Republican,3192
+3,Hood River,25,9901,Write-in,,41
+3,Multnomah,26,300060178,Maxine E Dexter,Democrat,211724
+3,Multnomah,26,300060177,Loran Ayles,Republican,43703
+3,Multnomah,26,9901,Write-in,,560
+4,Benton,13,300060179,Monique DeSpain,"Republican, Libertarian",13593
+4,Benton,13,300060180,Val Hoyle,"Democrat, Working Families",29382
+4,Benton,13,300060181,Justin Filip,"Pacific Green, Progressive",1824
+4,Benton,13,9901,Write-in,,34
+4,Coos,04,300060179,Monique DeSpain,"Republican, Libertarian",17400
+4,Coos,04,300060180,Val Hoyle,"Democrat, Working Families",11387
+4,Coos,04,300060181,Justin Filip,"Pacific Green, Progressive",895
+4,Coos,04,9901,Write-in,,37
+4,Curry,02,300060179,Monique DeSpain,"Republican, Libertarian",6499
+4,Curry,02,300060180,Val Hoyle,"Democrat, Working Families",4991
+4,Curry,02,300060181,Justin Filip,"Pacific Green, Progressive",302
+4,Curry,02,9901,Write-in,,15
+4,Douglas,07,300060179,Monique DeSpain,"Republican, Libertarian",28852
+4,Douglas,07,300060180,Val Hoyle,"Democrat, Working Families",12822
+4,Douglas,07,300060181,Justin Filip,"Pacific Green, Progressive",1296
+4,Douglas,07,9901,Write-in,,64
+4,Lane,09,300060179,Monique DeSpain,"Republican, Libertarian",70647
+4,Lane,09,300060180,Val Hoyle,"Democrat, Working Families",110242
+4,Lane,09,300060181,Justin Filip,"Pacific Green, Progressive",6891
+4,Lane,09,9901,Write-in,,170
+4,Lincoln,17,300060179,Monique DeSpain,"Republican, Libertarian",9784
+4,Lincoln,17,300060180,Val Hoyle,"Democrat, Working Families",15272
+4,Lincoln,17,300060181,Justin Filip,"Pacific Green, Progressive",860
+4,Lincoln,17,9901,Write-in,,19
+4,Linn,14,300060179,Monique DeSpain,"Republican, Libertarian",293
+4,Linn,14,300060180,Val Hoyle,"Democrat, Working Families",393
+4,Linn,14,300060181,Justin Filip,"Pacific Green, Progressive",18
+4,Linn,14,9901,Write-in,,0
+5,Clackamas,23,300046872,Janelle S Bynum,Democrat,85573
+5,Clackamas,23,300060183,Andrea Townsend,Pacific Green,3344
+5,Clackamas,23,300060182,Patti Adair,"Republican, Libertarian",63124
+5,Clackamas,23,9901,Write-in,,102
+5,Deschutes,10,300046872,Janelle S Bynum,Democrat,57408
+5,Deschutes,10,300060183,Andrea Townsend,Pacific Green,1743
+5,Deschutes,10,300060182,Patti Adair,"Republican, Libertarian",40249
+5,Deschutes,10,9901,Write-in,,63
+5,Jefferson,15,300046872,Janelle S Bynum,Democrat,4
+5,Jefferson,15,300060183,Andrea Townsend,Pacific Green,1
+5,Jefferson,15,300060182,Patti Adair,"Republican, Libertarian",6
+5,Jefferson,15,9901,Write-in,,0
+5,Linn,14,300046872,Janelle S Bynum,Democrat,22966
+5,Linn,14,300060183,Andrea Townsend,Pacific Green,1564
+5,Linn,14,300060182,Patti Adair,"Republican, Libertarian",36726
+5,Linn,14,9901,Write-in,,61
+5,Marion,21,300046872,Janelle S Bynum,Democrat,9445
+5,Marion,21,300060183,Andrea Townsend,Pacific Green,616
+5,Marion,21,300060182,Patti Adair,"Republican, Libertarian",15941
+5,Marion,21,9901,Write-in,,39
+5,Multnomah,26,300046872,Janelle S Bynum,Democrat,21657
+5,Multnomah,26,300060183,Andrea Townsend,Pacific Green,906
+5,Multnomah,26,300060182,Patti Adair,"Republican, Libertarian",3907
+5,Multnomah,26,9901,Write-in,,18
+6,Clackamas,23,100084021,Andrea Salinas,"Democrat, Independent",12459
+6,Clackamas,23,300060184,David Russ,Republican,7327
+6,Clackamas,23,9901,Write-in,,15
+6,Marion,21,100084021,Andrea Salinas,"Democrat, Independent",63999
+6,Marion,21,300060184,David Russ,Republican,48857
+6,Marion,21,9901,Write-in,,138
+6,Polk,19,100084021,Andrea Salinas,"Democrat, Independent",20932
+6,Polk,19,300060184,David Russ,Republican,20958
+6,Polk,19,9901,Write-in,,58
+6,Washington,28,100084021,Andrea Salinas,"Democrat, Independent",58040
+6,Washington,28,300060184,David Russ,Republican,25567
+6,Washington,28,9901,Write-in,,95
+6,Yamhill,22,100084021,Andrea Salinas,"Democrat, Independent",24946
+6,Yamhill,22,300060184,David Russ,Republican,25175
+6,Yamhill,22,9901,Write-in,,55

@@ -1,0 +1,27 @@
+{
+  "state": "NJ",
+  "current": "partial",
+  "want": "posted",
+  "check_after": "2026-12-04",
+  "interval_hours": 48,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "state-election-night-county-directory",
+      "url": "https://nj.gov/state/elections/election-night-results.shtml",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "html"},
+      "contains": "clarityelections\\.com/NJ/",
+      "means": "posted"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "NJ_fetch.py"],
+    ["python3", "-I", "NJ_build.py", "--report"]
+  ],
+  "status_args": {
+    "status": "partial",
+    "validation": "every county x CD House contest in the covered counties reconciles exactly, per candidate, to that county's own json/en/summary.json totals; NJ publishes no statewide precinct or district control"
+  },
+  "notes": "NJ's Division of Elections publishes nothing below MUNICIPALITY, so there is no statewide precinct product to wait for; the precinct layer is the county Clarity sites (14 of 21 in the CSV: Atlantic, Burlington, Cape May, Cumberland, Essex, Gloucester, Hudson, Mercer, Monmouth, Morris, Ocean, Passaic, Somerset, Union). Out: Middlesex (5 of 649 units' House values are 'protected' under N.J.S.A. 19:63-22c since the canvass; NJ_build.py excludes any county with a protected value rather than break reconciliation), Bergen, Camden (PDF only), Hunterdon (municipality only), Salem (LiveVoterTurnout HTML), Sussex, Warren (403). Status stays partial unless all 21 are covered. want 'posted' = another county posting a structured precinct file. Dates from the Division's 2026 general election chronology (_raw/NJ/chron_2026_general.pdf): County Boards of Canvassers met Nov 18, 2026 (N.J.S.A. 19:19-1, -4, -6); recount applications due Nov 21 (19:28-1); Board of State Canvassers certifies on or before Dec 3, 2026 (N.J.S.A. 19:21-1), hence check_after Dec 4. The probe fingerprints the state's own county directory page (any edit triggers a rebuild of ~75 serial Clarity requests). NJ_fetch.py also probes the Division's templated 2026 municipality-level PDFs each run (still 404 on Nov 26); they are a district-total control, not a precinct source."
+}

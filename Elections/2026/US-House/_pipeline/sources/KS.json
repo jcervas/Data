@@ -1,0 +1,24 @@
+{
+  "state": "KS",
+  "current": "none",
+  "want": "certified",
+  "check_after": "2026-12-02",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "ks-results-page",
+      "url": "https://sos.ks.gov/elections/election-results.html",
+      "method": "GET",
+      "expect": {
+        "status": 200,
+        "content_type": "html"
+      },
+      "contains": "2026[-_ ]General[-_ ]Election[^\\\"<]{0,80}(House|Congress)[^\\\"<]{0,80}Precinct",
+      "means": "certified"
+    }
+  ],
+  "run": [],
+  "notes": "Kansas posts statewide precinct XLSX files per office on sos.ks.gov after the State Board of Canvassers meets (early December). ent.sos.ks.gov (election-night) is behind a Cloudflare challenge and is not probed. No KS fetch/build yet.",
+  "status_args": {}
+}

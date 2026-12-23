@@ -1,0 +1,101 @@
+{
+  "state": "MS",
+  "probed_utc": "2026-11-07T22:20:00Z",
+  "election": "2026-11-03 general",
+  "summary": "No Mississippi 2026 general election results published at ANY geography by the Secretary of State as of 2026-11-07. MS SoS publishes certified results only; it does not run an election-night reporting site. After certification the SoS does publish precinct-level results statewide, as 82 scanned per-county Official Recapitulation Sheet PDFs.",
+
+  "clarity_scytl_probe": {
+    "method": "serial curl, browser UA, follow redirects, 0.7s between probes; HTTP status recorded individually, no concurrency",
+    "conclusion": "Mississippi has NO presence on Clarity/Scytl. The MS directory does not exist (404), in contrast to states that are served (TX and GA state roots return 403 = exists-but-listing-denied; OH/Hamilton returns 200).",
+    "results": [
+      {"url": "https://results.enr.clarityelections.com/MS/", "status": 404, "bytes": 2616},
+      {"url": "https://results.enr.clarityelections.com/MS/select-county.html", "status": 404, "bytes": 2616},
+      {"url": "https://results.enr.clarityelections.com/MS//current_ver.txt", "status": 404, "bytes": 2616},
+      {"url": "https://results.enr.clarityelections.com/MS/Hinds/", "status": 404, "bytes": 2616},
+      {"url": "https://results.enr.clarityelections.com/MS/Harrison/", "status": 404, "bytes": 2616},
+      {"url": "https://results.enr.clarityelections.com/MS/DeSoto/", "status": 404, "bytes": 2616},
+      {"url": "https://results.enr.clarityelections.com/MS/Madison/", "status": 404, "bytes": 2616},
+      {"url": "https://results.enr.clarityelections.com/MS/Rankin/", "status": 404, "bytes": 2616},
+      {"url": "https://results.enr.clarityelections.com/MS/Lee/", "status": 404, "bytes": 2616},
+      {"url": "https://results.enr.clarityelections.com/MS/Jackson/", "status": 404, "bytes": 2616},
+      {"url": "https://results.enr.clarityelections.com/MS/Hinds/127000/current_ver.txt", "status": 404, "bytes": 2616},
+      {"url": "https://results.enr.clarityelections.com/Mississippi/", "status": 404, "bytes": 2616},
+      {"url": "https://web.clarityelections.com/MS/", "status": 0, "note": "DNS/connection failure, host does not resolve"},
+      {"url": "https://electionresults.clarityelections.com/MS/", "status": 0, "note": "DNS/connection failure, host does not resolve"},
+      {"url": "https://results.enr.clarityelections.com/TX/", "status": 403, "note": "CONTROL: state is served by Clarity"},
+      {"url": "https://results.enr.clarityelections.com/GA/", "status": 403, "note": "CONTROL: state is served by Clarity"},
+      {"url": "https://results.enr.clarityelections.com/OH/Hamilton/", "status": 200, "note": "CONTROL: county is served by Clarity"}
+    ]
+  },
+
+  "sos_2026_general_probes": [
+    {"url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_general.aspx", "status": 404, "method": "real browser (Cloudflare blocks scripted clients on this path)"},
+    {"url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_county.aspx", "status": 404, "method": "real browser"},
+    {"url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_certified.aspx", "status": 404, "method": "real browser"},
+    {"url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_general_election.aspx", "status": 404, "method": "real browser"},
+    {"url": "https://www.sos.ms.gov/elections/electionresults/2026ElectionRecapSheets.csv", "status": 404},
+    {"url": "https://www.sos.ms.gov/elections/electionresults/2026%20Official%20Statewide%20Results.pdf", "status": 404},
+    {"url": "https://www.sos.ms.gov/elections/electionresults/2026General/County%20Results/Adams.pdf", "status": 404},
+    {"url": "https://www.sos.ms.gov/elections/electionresults/2026General/County%20Results/Hinds.pdf", "status": 404},
+    {"url": "https://www.sos.ms.gov/elections-voting/election-results/2026/2026-general-election-results", "status": 404},
+    {"url": "https://www.sos.ms.gov/elections-voting/election-results/2026/november-3-2026-general-election-results", "status": 404},
+    {"url": "https://www.sos.ms.gov/elections-voting/election-results", "status": 200, "note": "the SoS results index: 151 entries, 2003 through 2026; the only 2026 entries are the March 10 primaries. No November 3 2026 entry."},
+    {"url": "https://electionresults.sos.ms.gov/", "status": 0, "note": "host does not resolve"},
+    {"url": "https://results.sos.ms.gov/", "status": 0, "note": "host does not resolve"},
+    {"url": "https://ms.electionresults.us/", "status": 0, "note": "host does not resolve"}
+  ],
+
+  "confirmed_2024_precinct_source": {
+    "landing": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2024_county.aspx",
+    "landing_text": "The official County Recapitulation Report contains results by precinct. Only reporting precincts are listed below.",
+    "file_pattern": "https://www.sos.ms.gov/elections/electionresults/2024General/County%20Results/<County>.pdf",
+    "verified_200": ["Adams.pdf (1297953 B)", "Hinds.pdf (2229264 B)", "Harrison.pdf (1175378 B)", "Bolivar.pdf (557843 B)"],
+    "content_verified": "Rendered page 2 of Adams.pdf: a 90-degree-rotated scan of the SEMS (Statewide Election Management System) 'Official Recapitulation / FEDERAL GENERAL ELECTION' sheet. Rows are offices and candidates with party (United States-President, United States-Senate, 'US House Of Rep 02-2nd Congressional District'), columns are named precincts ('Dist. 1, Bellemont Precinct', 'Dist. 2, Beau Pre Precinct', ...). Precinct x candidate vote counts confirmed present.",
+    "text_layer": "NONE of substance. pdftotext -layout on Adams.pdf returns a single line, the Elections Division received-stamp 'By Elections Division at 2:30 pm, Nov 14, 2024'. Pages are DCTDecode raster images. PHASE TWO WILL REQUIRE OCR of rotated scanned tables.",
+    "page_counts": "Adams 2024 = 5 pages; file sizes 0.5-2.2 MB suggest roughly 3-12 pages per county",
+    "index_quirk": "The 2024 index lists 84 links for 82 counties: 'Coahoma Updated' and 'Pike Updated' appear in addition to 'Coahoma' and 'Pike'. Take the Updated file for those two.",
+    "sos_county_spellings": "82 names, bijective with Census 2020 MS counties after one alias: SoS prints 'Jeff Davis' for Census 'Jefferson Davis'. Crosswalk written to MS_county_fips_crosswalk.csv (82/82, no fuzzy matching)."
+  },
+
+  "statewide_county_level_product_2024": {
+    "csv": "https://www.sos.ms.gov/elections/electionresults/2024ElectionRecapSheets.csv",
+    "pdf": "https://www.sos.ms.gov/elections/electionresults/2024%20Official%20Statewide%20Results.pdf",
+    "csv_shape": "1357 rows, columns County,Office,Candidate,Party,County Total,State Total. County x office x candidate. County Totals sum exactly to State Total for every US House candidate. No precinct dimension, no write-ins, no undervote/overvote.",
+    "predicted_2026_urls": [
+      "https://www.sos.ms.gov/elections/electionresults/2026ElectionRecapSheets.csv",
+      "https://www.sos.ms.gov/elections/electionresults/2026%20Official%20Statewide%20Results.pdf",
+      "https://www.sos.ms.gov/elections/electionresults/2026General/County%20Results/<County>.pdf"
+    ],
+    "warning": "Pattern-derived, not observed. The 2022 midterm page had the statewide recap links commented out of the HTML and offered only the County Recapitulation Report, so a 2026 statewide CSV is not guaranteed. The 2022 county PDFs are not at 2022General/County Results/ either (404), so the folder name varies by cycle and must be read off the live elections_results_2026_county.aspx page when it appears."
+  },
+
+  "published_district_totals_2026": {
+    "state_published": false,
+    "note": "The Mississippi SoS publishes no unofficial results and had published nothing for the 2026 general as of 2026-11-07. There is therefore no state-published 2026 district total to reconcile against yet. MS_2024_ushouse_district_totals_reference.csv in this directory holds the 2024 equivalent, as the format and reconciliation template for when the 2026 file appears."
+  },
+
+  "internet_archive": {
+    "status": "UP and usable today, though rate-limiting kicked in on repeated id_ replay fetches (one 504 on a heavy filter query, and several 'suspected abusive bot traffic' blocks).",
+    "cdx_finding": "Enumerated every crawled path under sos.ms.gov/elections/electionresults_aspx/ from 2003 to 2026. Every election produces at most elections_results_<YEAR>_general.aspx (landing), _county.aspx (County Recapitulation Report index) and _certified.aspx (statewide certified). There has NEVER been a _precinct page, a precinct download, or a statewide precinct file. Precinct data has only ever existed as the per-county recapitulation PDFs reached from the _county page. The most recent 2026 captures are the March 10 primaries (20260419); no capture of any November 2026 general path exists."
+  },
+
+  "county_site_spot_check": {
+    "purpose": "pattern inventory only, no harvesting",
+    "results": [
+      {"url": "https://www.desotocountyms.gov/160/Election-Commission", "status": 200, "note": "CivicPlus, redirects to /160/Program-Goals"},
+      {"url": "https://www.hindscountyms.com/elections", "status": 503},
+      {"url": "https://www.co.harrison.ms.us/", "status": 403, "note": "Cloudflare"},
+      {"url": "https://www.lamarcounty.com/", "status": 403, "note": "Cloudflare"},
+      {"url": "https://www.rankincounty.org/elections", "status": 404, "note": "site serves ES&S 'Election Summary Report ... UNOFFICIAL RESULTS' as /egov/documents/<epoch>_<id>.HTM, unlinked-by-path document ids"},
+      {"url": "https://www.co.madison.ms.us/", "status": 0, "note": "no response"},
+      {"url": "https://www.jacksoncounty.ms.gov/", "status": 0, "note": "no response"},
+      {"url": "https://www.sos.ms.gov/MSCountyElectionInfo/", "status": 403, "note": "SoS county-election-information app, Cloudflare-blocked to scripted clients; loads in a real browser"}
+    ],
+    "conclusion": "No common vendor, no Clarity, no statewide county ENR platform. Mixed CivicPlus / bespoke county sites, several unreachable or WAF-blocked. County sites are a worse phase-two target than the SoS's own 82 recapitulation PDFs."
+  },
+
+  "access_notes": {
+    "cloudflare": "www.sos.ms.gov applies a Cloudflare WAF rule to /elections/electionresults_aspx/* and /MSCountyElectionInfo/* that returns 403 to curl and to WebFetch regardless of headers (full Chrome UA + sec-fetch-* + referer + accept-language + a warmed __cf_bm cookie all still 403). It is a TLS/JA3 fingerprint block, not a header problem. A real browser loads these paths fine.",
+    "open_to_curl": "The static file directory /elections/electionresults/* is NOT blocked. CSVs and PDFs download with a plain browser UA. Phase two can fetch the 82 PDFs with curl once the index page (read in a browser) gives the folder name."
+  }
+}

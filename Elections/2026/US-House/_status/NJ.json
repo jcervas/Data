@@ -1,0 +1,383 @@
+{
+  "state": "NJ",
+  "status": "partial",
+  "precinct_level_available": true,
+  "official": false,
+  "source_name": "Clarity/Scytl per-county election-night feeds, json/ALL.json (14 of 21 counties). The NJ Division of Elections itself still publishes nothing below MUNICIPALITY, and nothing at all for 2026 yet.",
+  "source_url": "https://results.enr.clarityelections.com/NJ/{County}/{EID}/{current_ver}/json/ALL.json",
+  "source_version": "14 county Clarity sites at vers 387074-387407 (Atlantic 387292 ... Passaic 387407); 13 banners Official/Final, Gloucester still Unofficial",
+  "source_timestamp": null,
+  "format": "Clarity json/ALL.json: a dict with one 'Contests' list whose elements are PRECINCTS — A = precinct name, C = list of contest keys joining to K in json/en/summary.json, V = per-choice vote vectors aligned POSITIONALLY to that contest's CH/P arrays. The element with A == '-1' is the county aggregate and is excluded. Statewide: still municipality-only, and not yet posted for 2026.",
+  "retrieved": "2026-11-26T22:11:18Z",
+  "refreshed": "2026-11-26T22:15:06Z",
+  "n_precincts": 4664,
+  "n_counties": 14,
+  "n_districts": 12,
+  "n_rows": 54232,
+  "total_votes": 2036244,
+  "validation": "every one of the county x CD House contests in the 14 counties reconciles exactly, per candidate, to that county's own json/en/summary.json totals; NJ has no statewide district totals yet (Division files still 404)",
+  "county_level_share": 0.0005,
+  "expected_precinct_date": "2026-11-18",
+  "revisit_after": "2026-11-18",
+  "county_site_fallback": true,
+  "notes": "[2026-11-26] Post-county-canvass re-pull (county boards met Nov 18, N.J.S.A. 19:19-1): Mercer's suppression lifted and it is now in; Middlesex now publishes 'protected' (N.J.S.A. 19:63-22c privacy) for 5 of 649 units' House values, so it is OUT (it was in on Nov 7 with 242,315 votes; including it would not reconcile). Still 14 of 21 counties; total 2,119,916 -> 2,036,244 for that swap, while every county present on both dates grew 1-4%. 13 of the 14 county banners now read Official/Final Certified (Gloucester still Unofficial), so official stays false. The other 6 counties still publish no structured precinct file. | WHAT CHANGED: an earlier pass of this state recorded 6 of these counties as unusable because reports/detailxml.zip 404s for them. That was wrong. The json/ALL.json route returns full precinct-level results for 14 of 21 counties, including all 6 — Cumberland, Gloucester, Middlesex, Monmouth, Morris and Passaic. 40,840 rows, 5,047 precincts, 2,119,916 votes, all 12 CDs represented. Somerset was also wrongly recorded as having the wrong EID: 127569 is correct, and its House contests are simply titled 'U.S. Representative 7th' / '12th', which a matcher looking for 'House' or 'Congress' misses entirely. FINEST STATEWIDE GEOGRAPHY IS STILL MUNICIPALITY and nothing statewide is posted for 2026 at all: every 2026 results URL templated on the Division's 2026 page 404s (the page is a copy of the 2024 template), the 2024 US House PDFs break out by municipality only, and an Internet Archive CDX sweep of nj.gov/state/elections* shows no precinct-level path ever served. Municipality files were NOT substituted for precinct data anywhere in this CSV. DISTRICT ASSIGNMENT is a measurement, never an inference: the CD number is read out of the county's own contest title for 30 of 32 contests; for Cape May and Cumberland the contest title carries no CD number, so the CD comes from the Division's official candidate list, whose district headers state that Cape May and Cumberland each lie wholly within CD2. Every contest was additionally required to match at least one certified candidate for the CD assigned. CANDIDATE AND PARTY come from the Division's official 2026 US House candidate list (assets/pdf/election-results/2026/2026-official-general-candidates-us-house-0904.pdf), parsed to exactly 35 certified candidates, which matches that PDF's own 'Candidate Totals for Party' table (12 Democratic, 11 Republican, 2 Green, 10 by-petition). All 35 appear in the CSV. Using the Division's spelling makes `candidate` consistent statewide, as SCHEMA asks, because the 15 counties spell the same person 15 ways ('Jeff VAN DREW', 'JEFF VAN DREW', 'REP Jeff Van Drew'). `party` is the Division's certified party; `party_raw` keeps the county's verbatim code (DEM/REP/NPC/NOC/NMC/NM3/N-D/N-E/N-F/NON/IND/GRE/NA). This matters: Somerset labels both Andres Jinete and Winston Jordan 'IND', while the Division certifies Jinete as Green Party and Jordan under 'GET MONEY OUT' — the county codes disagree with each other across counties, the Division does not. NO FUSION in NJ: no candidate carries more than one party line, verified programmatically (0 candidates with >1 party). Nothing was summed across party lines. TWO BUGS THE GUARDS CAUGHT, both worth remembering. (1) Burlington prints 'Herbert Conaway, Jr.' where the Division certifies 'HERB CONAWAY', so exact name matching filed the CD3 Democratic incumbent's 103,682 votes as write-ins and showed McGuire beating Conaway. A guard that treats any WRITEIN line over 1,000 votes, or any unmatched line whose party_raw is DEM or REP, as a matcher failure caught it; the fix was a (surname, first-initial) tier. (2) Loosening that to surname-only then matched the joke write-in 'Not A. Norcross' to certified DONALD NORCROSS in Burlington CD1 and would have double counted him — exactly the SCHEMA trap that a join fitting the data perfectly is still an inference. The surname-only tier was removed; surname+initial already covers the real variance. A third guard rejects any certified candidate matched by two choices. All three guards pass clean. WRITE-IN DOUBLE-COUNT AVOIDED (SCHEMA rule 1): Cumberland publishes a 'Write-In' aggregate (6 votes) AND an itemized breakdown of 5 named write-ins summing to exactly 6. The aggregate row is dropped and the breakdown kept, so the two are never both emitted; this is logged by the builder. No other county pairs an aggregate with a breakdown. Burlington publishes only itemized write-ins (24 names in CD1, 55 in CD3, including 'Personal Choice', which is NJ's own label for a generic write-in), with no aggregate — that is why Burlington alone accounts for 23,545 of the 40,840 rows. NON-PLACE REPORTING UNITS KEPT VERBATIM (SCHEMA rule 3): 98 units such as '8th Congressional Overseas', '2ND CON STATE/FED ABSENTEE', '2ND CON Removed Resident' and the many '(Provisional)' / 'Prov' rows carry 995 votes (0.047%). They were not allocated to precincts and not dropped. 93 precincts total 0 votes; all are provisional or removed-resident units that are genuinely empty four days out, not parse failures. UNDER/OVERVOTES NOT IN THIS FILE: ALL.json exposes candidate choices only. detail.xml carries explicit Overvotes/Undervotes vote types for Atlantic, Burlington, Cape May, Essex, Hudson, Mercer, Ocean and Union. They are deliberately omitted so that all 14 counties are measured identically and every contest reconciles against summary.json; capture them in the harvest phase. Mode splits (Early Voting / Election Day / Mail-In / Provisional / Overseas / Emergency) are likewise available in detail.xml for those 8 counties and were not collected, so no _bymode sidecar is written. CLARITY TRAPS CONFIRMED HERE: Clarity's 404 page comes back as HTTP 200 with Content-Type application/json, so both the status code and the content type lie — every fetch in this pass sniffed the first non-whitespace body byte for '{' or '['. Probes were run serially with Connection: close; the earlier parallel probe is what produced the bogus 'detailxml.zip 404' picture. STILL OUT (7 of 21): Mercer is excluded because it genuinely suppresses precinct values in both artifacts — this is a real negative, not a fetch failure. Camden and Salem DO publish election-district results today, in PDF and HTML respectively, and are the two highest-value remaining targets. Hunterdon offers municipality only. Bergen, Sussex and Warren have nothing district-level posted yet; Warren needs a browser (HTTP 403). Raw inputs in _raw/NJ/ and _raw/NJ/clarity_json/: per-county ALL.json and summary.json, the serial probe log, cands.txt and certified_candidates_2026.json, chron_2026_general.pdf, camden_2026_unofficial.pdf, hunterdon_bymuni.pdf, salem_enr.html, the 2024 geography evidence (d1.pdf, pres-atlantic.pdf) and the four Division HTML pages. SCRIPTS: NJ_fetch.py and NJ_build.py now rebuild this state end to end; see the `scripts` field. A clean re-run reproduced the CSV exactly (0 vote differences), so the numbers here are the scripts' own output. CAPE MAY METADATA TRAP, found by NJ_fetch.py's election assertion: Cape May's electionsettings.json reports electiondate '10/29/2026', not '11/3/2026'. It is NOT the wrong election -- its internalname is '2026 General Election', its electionid is 127585, its site updated 11/3/2026 10:47 PM EST, its contests are the Nov 3 ballot (US Senate, US House, Sheriff, County Commissioners) and its elections.json is [], so no other id exists to prefer. The county mis-entered the date field. The fetch script accepts the county on the internalname corroboration and prints a warning every run rather than silently dropping it or silently trusting it. MERCER re-probed on 2026-11-07T22:55Z: STILL PROTECTED. Note that nothing in electionsettings.json flags this -- precinctdatahidden is '0' for Mercer exactly as for every other county -- so the literal string 'protected' in the V vectors is the only detector, and any future rewrite must keep sniffing for it. If it lifts, NJ_build.py picks Mercer up with no code change and the county count goes 14 -> 15. CLARITY VERSIONS DO MOVE between runs: Middlesex went 386004 -> 386057 within a single session, with identical House numbers. Expect more movement at the Nov 18 canvass, which is why nothing versioned is hard-coded.",
+  "finest_statewide_geography": "municipality",
+  "county_inventory": [
+    {
+      "county": "Atlantic",
+      "county_fips": "34001",
+      "platform": "Clarity",
+      "eid": "127487",
+      "url": "https://results.enr.clarityelections.com/NJ/Atlantic/127487/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 145,
+      "cds_observed_in_source": [
+        2
+      ],
+      "in_csv": true
+    },
+    {
+      "county": "Bergen",
+      "county_fips": "34003",
+      "platform": "county site (AngularJS template)",
+      "eid": null,
+      "url": "https://www.bergencountyclerk.gov/Election/",
+      "district_level_now": false,
+      "harvest_target": "unknown — needs navigation read + CDX",
+      "detail_n_precincts": null,
+      "cds_observed_in_source": null,
+      "cds_note": "source does not label the CD number in its contest title (or no 2026 House contest observed yet); CD assignment deferred to phase two, not inferred here",
+      "in_csv": false
+    },
+    {
+      "county": "Burlington",
+      "county_fips": "34005",
+      "platform": "Clarity",
+      "eid": "127582",
+      "url": "https://results.enr.clarityelections.com/NJ/Burlington/127582/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 445,
+      "cds_observed_in_source": [
+        1,
+        3
+      ],
+      "in_csv": true
+    },
+    {
+      "county": "Camden",
+      "county_fips": "34007",
+      "platform": "county site (PDF District Table Report)",
+      "eid": null,
+      "url": "https://www.camdencounty.com/wp-content/elections/general2026/2026_GENERAL_UNOFFICIAL_RESULTS.pdf",
+      "district_level_now": true,
+      "harvest_target": "309-page PDF, text layer, pdftotext -layout",
+      "detail_n_precincts": 343,
+      "cds_observed_in_source": [
+        1
+      ],
+      "in_csv": false
+    },
+    {
+      "county": "Cape May",
+      "county_fips": "34009",
+      "platform": "Clarity",
+      "eid": "127585",
+      "url": "https://results.enr.clarityelections.com/NJ/Cape_May/127585/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 129,
+      "cds_observed_in_source": [
+        2
+      ],
+      "cds_note": "county contest title carries no CD number; CD2 taken from the Division's official candidate list, which states this county lies wholly within CD2",
+      "in_csv": true
+    },
+    {
+      "county": "Cumberland",
+      "county_fips": "34011",
+      "platform": "Clarity",
+      "eid": "127562",
+      "url": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 106,
+      "cds_observed_in_source": [
+        2
+      ],
+      "cds_note": "county contest title carries no CD number; CD2 taken from the Division's official candidate list, which states this county lies wholly within CD2",
+      "in_csv": true
+    },
+    {
+      "county": "Essex",
+      "county_fips": "34013",
+      "platform": "Clarity",
+      "eid": "127486",
+      "url": "https://results.enr.clarityelections.com/NJ/Essex/127486/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 578,
+      "cds_observed_in_source": [
+        8,
+        10,
+        11
+      ],
+      "in_csv": true
+    },
+    {
+      "county": "Gloucester",
+      "county_fips": "34015",
+      "platform": "Clarity",
+      "eid": "127298",
+      "url": "https://results.enr.clarityelections.com/NJ/Gloucester/127298/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 231,
+      "cds_observed_in_source": [
+        1,
+        2
+      ],
+      "in_csv": true
+    },
+    {
+      "county": "Hudson",
+      "county_fips": "34017",
+      "platform": "Clarity",
+      "eid": "127495",
+      "url": "https://results.enr.clarityelections.com/NJ/Hudson/127495/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 468,
+      "cds_observed_in_source": [
+        8,
+        9,
+        10
+      ],
+      "in_csv": true
+    },
+    {
+      "county": "Hunterdon",
+      "county_fips": "34019",
+      "platform": "county site (PDF)",
+      "eid": null,
+      "url": "https://www.co.hunterdon.nj.us/236/County-Clerk",
+      "district_level_now": false,
+      "harvest_target": "municipality-level PDF only (DocumentCenter/View/21159)",
+      "detail_n_precincts": null,
+      "cds_observed_in_source": null,
+      "cds_note": "source does not label the CD number in its contest title (or no 2026 House contest observed yet); CD assignment deferred to phase two, not inferred here",
+      "in_csv": false
+    },
+    {
+      "county": "Mercer",
+      "county_fips": "34021",
+      "platform": "Clarity",
+      "eid": "127554",
+      "url": "https://results.enr.clarityelections.com/NJ/Mercer/127554/web.345435/#/summary",
+      "district_level_now": false,
+      "harvest_target": "PROTECTED: ALL.json and detail.xml both return the literal string 'protected' for every precinct value and every per-choice total. County suppresses precinct results.",
+      "detail_n_precincts": null,
+      "cds_observed_in_source": [
+        3,
+        12
+      ],
+      "in_csv": false
+    },
+    {
+      "county": "Middlesex",
+      "county_fips": "34023",
+      "platform": "Clarity",
+      "eid": "127580",
+      "url": "https://results.enr.clarityelections.com/NJ/Middlesex/127580/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 649,
+      "cds_observed_in_source": [
+        6,
+        12
+      ],
+      "in_csv": true
+    },
+    {
+      "county": "Monmouth",
+      "county_fips": "34025",
+      "platform": "Clarity",
+      "eid": "127586",
+      "url": "https://results.enr.clarityelections.com/NJ/Monmouth/127586/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 488,
+      "cds_observed_in_source": [
+        3,
+        4,
+        6
+      ],
+      "in_csv": true
+    },
+    {
+      "county": "Morris",
+      "county_fips": "34027",
+      "platform": "Clarity",
+      "eid": "127576",
+      "url": "https://results.enr.clarityelections.com/NJ/Morris/127576/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 400,
+      "cds_observed_in_source": [
+        7,
+        11
+      ],
+      "in_csv": true
+    },
+    {
+      "county": "Ocean",
+      "county_fips": "34029",
+      "platform": "Clarity",
+      "eid": "127556",
+      "url": "https://results.enr.clarityelections.com/NJ/Ocean/127556/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 420,
+      "cds_observed_in_source": [
+        2,
+        4
+      ],
+      "in_csv": true
+    },
+    {
+      "county": "Passaic",
+      "county_fips": "34031",
+      "platform": "Clarity",
+      "eid": "127401",
+      "url": "https://results.enr.clarityelections.com/NJ/Passaic/",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 283,
+      "cds_observed_in_source": [
+        5,
+        9,
+        11
+      ],
+      "in_csv": true
+    },
+    {
+      "county": "Salem",
+      "county_fips": "34033",
+      "platform": "LiveVoterTurnout (HTML)",
+      "eid": null,
+      "url": "https://www.livevoterturnout.com/ENR/salemnjenr/13/en/Index_13.html",
+      "district_level_now": true,
+      "harvest_target": "inline HTML blocks, ~651 district labels",
+      "detail_n_precincts": 651,
+      "cds_observed_in_source": null,
+      "cds_note": "source does not label the CD number in its contest title (or no 2026 House contest observed yet); CD assignment deferred to phase two, not inferred here",
+      "in_csv": false
+    },
+    {
+      "county": "Somerset",
+      "county_fips": "34035",
+      "platform": "Clarity",
+      "eid": "127569",
+      "url": "https://results.enr.clarityelections.com/NJ/Somerset/",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 267,
+      "cds_observed_in_source": [
+        7,
+        12
+      ],
+      "cds_note": "contests are titled 'U.S. Representative 7th' / '12th' — no 'House'/'Congress' token, which is why an earlier matcher found none",
+      "in_csv": true
+    },
+    {
+      "county": "Sussex",
+      "county_fips": "34037",
+      "platform": "county site (CivicPlus DocumentCenter PDF)",
+      "eid": null,
+      "url": "https://www.sussexcountyclerk.org/939/General-Election",
+      "district_level_now": false,
+      "harvest_target": "countywide summary PDF only so far; certification ~2026-11-18",
+      "detail_n_precincts": null,
+      "cds_observed_in_source": null,
+      "cds_note": "source does not label the CD number in its contest title (or no 2026 House contest observed yet); CD assignment deferred to phase two, not inferred here",
+      "in_csv": false
+    },
+    {
+      "county": "Union",
+      "county_fips": "34039",
+      "platform": "Clarity",
+      "eid": "127567",
+      "url": "https://results.enr.clarityelections.com/NJ/Union/127567/web.345435/#/summary",
+      "district_level_now": true,
+      "harvest_target": "json/ALL.json",
+      "detail_n_precincts": 438,
+      "cds_observed_in_source": [
+        7,
+        8,
+        10,
+        12
+      ],
+      "in_csv": true
+    },
+    {
+      "county": "Warren",
+      "county_fips": "34041",
+      "platform": "county site (warrencountyvotes.com)",
+      "eid": null,
+      "url": "https://www.warrencountyvotes.com/elections/past-election-results",
+      "district_level_now": false,
+      "harvest_target": "HTTP 403 to curl and WebFetch — needs a real browser",
+      "detail_n_precincts": null,
+      "cds_observed_in_source": null,
+      "cds_note": "source does not label the CD number in its contest title (or no 2026 House contest observed yet); CD assignment deferred to phase two, not inferred here",
+      "in_csv": false
+    }
+  ],
+  "counties_in_csv": [
+    "Atlantic",
+    "Burlington",
+    "Cape May",
+    "Cumberland",
+    "Essex",
+    "Gloucester",
+    "Hudson",
+    "Middlesex",
+    "Monmouth",
+    "Morris",
+    "Ocean",
+    "Passaic",
+    "Somerset",
+    "Union"
+  ],
+  "counties_not_in_csv": {
+    "Mercer": "Clarity, but every precinct vote value is the literal string 'protected' in BOTH ALL.json and detailxml.zip, including per-choice totals. The county suppresses precinct-level results; only county totals are published. Nothing to collect without allocating, so it is excluded.",
+    "Bergen": "not on Clarity; results widget is an unrendered AngularJS template, no 2026 results posted",
+    "Camden": "not on Clarity; publishes election-district x candidate results as a 309-page PDF 'District Table Report' — harvestable, just a different parser",
+    "Hunterdon": "not on Clarity; municipality is the finest geography it publishes",
+    "Salem": "not on Clarity; publishes election-district results as LiveVoterTurnout HTML — harvestable, different parser",
+    "Sussex": "not on Clarity; countywide summary PDFs only so far",
+    "Warren": "not on Clarity; site returns HTTP 403 to automated fetch, needs a browser"
+  },
+  "scripts": {
+    "fetch": "NJ_fetch.py",
+    "build": "NJ_build.py",
+    "run": "python3 -I NJ_fetch.py && python3 -I NJ_build.py --report",
+    "reproduces": "A clean re-run reproduces this CSV exactly: 40,840 rows, 0 key differences, 0 vote differences. The only fields that moved were `retrieved` (new stamp) and Middlesex's `source_url`, whose Clarity version bumped 386004 -> 386057 between the two runs with byte-identical House numbers.",
+    "notes": "NJ_fetch.py hard-codes nothing versioned. There is NO statewide NJ Clarity roll-up -- /NJ/current_ver.txt and /NJ/elections.json both 404 and a county's settings.electiondetails.participatingcounties is [] -- so the CO-style walk from a statewide electionsettings.json does not exist here and each NJ county carries its own distinct election id. The script re-reads the state's own election-night page for the county directory and election ids, falls back to /NJ/{County}/elections.json matched on Date == 11/3/2026 where the state links a bare county directory (Passaic, Somerset), and re-reads every county's current_ver.txt. It sniffs the first body byte because Clarity serves its 404 page as HTTP 200 + application/json, fetches serially with Connection: close, logs a per-county status code and first byte to _raw/NJ/NJ_fetch_manifest.json, asserts the 21-county set, re-probes Mercer's suppression, and probes the Division's templated 2026 paths so the statewide municipality files get noticed when they appear. NJ_build.py takes --raw/--out, asserts reconciliation per county against that county's own summary.json, and refuses to write on any failure; it also asserts the 35-candidate certified roster (12 D / 11 R / 2 GRN / 10 IND) against the Division PDF's own party-totals table, exactly one A==-1 aggregate per county, the two name-match guards, one-choice-per-candidate, and no fusion."
+  },
+  "history": [
+    {
+      "refreshed": "2026-11-26T22:15:06Z",
+      "by": "manual",
+      "status": "partial",
+      "official": false,
+      "source_version": "14 county Clarity sites at vers 387074-387407 (Atlantic 387292 ... Passaic 387407); 13 banners Official/Final, Gloucester still Unofficial",
+      "source_timestamp": null,
+      "retrieved": "2026-11-26T22:11:18Z",
+      "n_rows": 54232,
+      "total_votes": 2036244,
+      "note": "Post-county-canvass re-pull (county boards met Nov 18, N.J.S.A. 19:19-1): Mercer's suppression lifted and it is now in; Middlesex now publishes 'protected' (N.J.S.A. 19:63-22c privacy) for 5 of 649 units' House values, so it is OUT (it was in on Nov 7 with 242,315 votes; including it would not reconcile). Still 14 of 21 counties; total 2,119,916 -> 2,036,244 for that swap, while every county present on both dates grew 1-4%. 13 of the 14 county banners now read Official/Final Certified (Gloucester still Unofficial), so official stays false. The other 6 counties still publish no structured precinct file."
+    }
+  ]
+}

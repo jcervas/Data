@@ -1,0 +1,110 @@
+{
+  "last_probe": "2026-12-22T10:40:04Z",
+  "last_result": {
+    "probe_id": "state-election-night-county-directory",
+    "found": false,
+    "blocked": true,
+    "official": null,
+    "fingerprint": null,
+    "version": null,
+    "timestamp": null,
+    "detail": "blocked: HTTP 200",
+    "url": "https://nj.gov/state/elections/election-night-results.shtml"
+  },
+  "probes": [
+    {
+      "at": "2026-12-04T04:40:35Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-06T04:40:24Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-08T04:43:58Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-10T04:41:11Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-12T04:51:44Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-14T05:13:48Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-16T10:40:27Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-18T11:03:16Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-20T10:49:14Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-22T10:40:04Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    }
+  ],
+  "blocked_since": "2026-12-04T04:40:35Z",
+  "attention_sent": [
+    "blocked:2026-12-04"
+  ]
+}

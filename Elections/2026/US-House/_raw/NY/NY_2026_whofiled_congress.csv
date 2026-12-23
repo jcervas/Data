@@ -1,0 +1,51 @@
+district,party,first_name,middle_name,last_name,suffix,candidate_status,date_filed,postmark_date,ballot_type,election_year,election_type,election_date,received_by
+16,Democratic,George,S.,Latimer,,Valid,03/31/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+16,Republican,Joseph,J.,Cinquemani,,Valid,04/06/2026,04/03/2026,Designating Petition,2026,General,11/03/2026,SBOE
+17,Democratic,Cait,,Conley,,Valid,03/31/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+17,Republican,Mike,,Lawler,,Valid,04/02/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+17,Conservative,Mike,,Lawler,,Valid,04/02/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+17,Working Families,Caitlin,,Conley,,Valid,04/06/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+18,Democratic,Pat,,Ryan,,Valid,03/30/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+18,Republican,Jackie,Mary,Auringer,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+18,Conservative,Jackie,Mary,Auringer,,Valid,04/06/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+18,Working Families,Pat,,Ryan,,Valid,03/30/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+19,Democratic,Josh,,Riley,,Valid,03/31/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+19,Republican,Peter,K.,Oberacker,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+19,Conservative,Peter,K.,Oberacker,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+19,Working Families,Josh,,Riley,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+2,Democratic,Patrick,,Halpin,,Valid,04/02/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+2,Republican,Andrew,R.,Garbarino,,Valid,03/31/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+2,Conservative,Andrew,R.,Garbarino,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+2,Working Families,Patrick,,Halpin,,Valid,04/02/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+20,Democratic,Paul,D.,Tonko,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+20,Republican,Ralph,F.,Ambrosio,,Valid,04/02/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+20,Conservative,Ralph,F.,Ambrosio,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+20,Working Families,Paul,D.,Tonko,,Valid,04/06/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+21,Taxpayer Rights,Anthony,,Constantino,,Valid,05/26/2026,,Independent Nominating Petition,2026,General,11/03/2026,SBOE
+21,Lower Costs Now,Blake,,Gendebien,,Invalid,05/26/2026,,Independent Nominating Petition,2026,General,11/03/2026,SBOE
+21,Democratic,Blake,,Gendebien,,Valid,03/30/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+21,Republican,Anthony,,Constantino,,Valid,04/06/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+22,The People's Party,Will,,Staton,,Invalid,05/26/2026,,Independent Nominating Petition,2026,General,11/03/2026,SBOE
+22,Democratic,John,W.,Mannion,,Valid,03/31/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+22,Republican,Kailee,,Buller,,Valid,04/02/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+22,Conservative,Kailee,,Buller,,Valid,04/02/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+22,Working Families,John,W.,Mannion,,Valid,03/31/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+23,Democratic,Aaron,,Gies,,Valid,03/30/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+23,Republican,Nicholas,A.,Langworthy,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+23,Conservative,Nicholas,A.,Langworthy,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+23,Working Families,Aaron,,Gies,,Valid,04/06/2026,04/03/2026,Designating Petition,2026,General,11/03/2026,SBOE
+24,Upstate,Todd,,Sloan,,Invalid,05/22/2026,,Independent Nominating Petition,2026,General,11/03/2026,SBOE
+24,Democratic,Alissa,J.,Ellman,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+24,Republican,Claudia,,Tenney,,Valid,04/02/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+24,Conservative,Claudia,,Tenney,,Valid,04/02/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+24,Working Families,Alissa,J.,Ellman,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+25,Democratic,Joseph,D.,Morelle,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+25,Republican,Virginia,E.,McIntyre,,Valid,03/31/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+25,Conservative,Virginia,E.,McIntyre,,Valid,04/06/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+25,Working Families,Joseph,D.,Morelle,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+26,Democratic,Timothy,M.,Kennedy,,Valid,03/30/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+26,Republican,Dennis,E.,Hannon,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+26,Conservative,Dennis,E.,Hannon,,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+3,Democratic,Thomas,R.,Suozzi,,Valid,03/31/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+3,Republican,Michael,J.,LiPetri,Jr,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE
+3,Conservative,Michael,J.,LiPetri,Jr,Valid,04/03/2026,,Designating Petition,2026,General,11/03/2026,SBOE

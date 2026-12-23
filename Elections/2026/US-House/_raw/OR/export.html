@@ -1,0 +1,531 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head><title>
+	Oregon Secretary of State
+</title><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /><meta content="text/html; charset=windows-1252" http-equiv="Content-Type" /><meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=10.0" /><link href='https://orresultswebservices.azureedge.us//Styles/styles.css' rel='stylesheet' /><link href='https://orresultswebservices.azureedge.us//Styles/stylesmobile.css' rel='stylesheet' /><link href='https://orresultswebservices.azureedge.us//Styles/sidemenu.css' rel='stylesheet' /><script src='https://orresultswebservices.azureedge.us//Scripts/jquery/jquery-3.6.1.min.js'></script><script src='https://orresultswebservices.azureedge.us//Scripts/utils.js'></script> <!--styles are called in .vb file-->
+    <!-- below is the hardcoded version -->
+    <!--<link href="&lt;%= ConfigurationManager.AppSettings(&quot;ServiceRoot&quot;) &amp; &quot;/Styles/styles.css&quot; %>" rel="stylesheet" /><link href="https://orresultswebservices.azureedge.us/Styles/stylesmobile.css" rel="stylesheet" /><link href="https://orresultswebservices.azureedge.us/Styles/sidemenu.css" rel="stylesheet" />
+    <script src="https://orresultswebservices.azureedge.us/Scripts/jquery/jquery-3.6.1.min.js"></script>
+    <script src="https://orresultswebservices.azureedge.us/Scripts/utils.js"></script>-->
+    <!-- Application Insights -->
+    <script type="text/javascript">
+      var appInsights=window.appInsights||function(config){
+        function i(config){t[config]=function(){var i=arguments;t.queue.push(function(){t[config].apply(t,i)})}}var t={config:config},u=document,e=window,o="script",s="AuthenticatedUserContext",h="start",c="stop",l="Track",a=l+"Event",v=l+"Page",y=u.createElement(o),r,f;y.src=config.url||"https://az416426.vo.msecnd.net/scripts/a/ai.0.js";u.getElementsByTagName(o)[0].parentNode.appendChild(y);try{t.cookie=u.cookie}catch(p){}for(t.queue=[],t.version="1.0",r=["Event","Exception","Metric","PageView","Trace","Dependency"];r.length;)i("track"+r.pop());return i("set"+s),i("clear"+s),i(h+a),i(c+a),i(h+v),i(c+v),i("flush"),config.disableExceptionTracking||(r="onerror",i("_"+r),f=e[r],e[r]=function(config,i,u,e,o){var s=f&&f(config,i,u,e,o);return s!==!0&&t["_"+r](config,i,u,e,o),s}),t
+        }({ instrumentationKey:"42e366ff-6ff4-4763-a817-12d140390b5b" });
+       
+        window.appInsights=appInsights;
+        appInsights.trackPageView();
+    </script>
+
+    <!-- Google Analytics -->
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-64L2GRDVP4"></script> 
+    <script>  
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+            dataLayer.push(arguments);
+        } gtag('js', new Date());
+        gtag('config', 'G-64L2GRDVP4');
+
+    </script>
+
+    <script>
+        var ServiceRoot = 'https://orresultswebservices.azureedge.us/';
+        var Maps = {};
+        var Bound = {};
+        var mapBuilt = [];
+
+        window.onload = function () {
+            var WatchList = getCookie("ORTracked");
+            if (WatchList == undefined)
+                WatchList = "";
+            
+            var checked = WatchList.split("_");
+            for (var i = 0; i < checked.length; i++) {
+                var checkbox = document.getElementById("chk-" + checked[i]);
+                if (checkbox !== null)
+                    checkbox.checked = true;
+            };
+        };
+    </script>
+    
+<link id="countyBackground" rel="stylesheet" type="text/css" /><link id="allcountystyles" rel="stylesheet" type="text/css" /></head>
+<body>
+    <form method="post" action="./ResultsExport.aspx" id="ctl01">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+
+<script src="/ScriptResource.axd?d=NJmAwtEo3Ipnlaxl6CMhvu_ocjnhIO900jhff369YA3IIhCZFC04XpDYLEoacjg9OU0hhEQQvbxfHCiGabRZ31gswTSog5u9r-Yx704hd9LG-CrA1hcjszgVUSGdOVQMTFav5AzDsEpj2imPK1fHHoOMhKICVT0rxHYTOqd3kuc1&amp;t=ffffffffa1bf0f7b" type="text/javascript"></script>
+<script src="https://orresultswebservices.azureedge.us//Scripts/jquery/jquery-3.6.1.min.js" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="73C1085B" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="SKB7C+hB89Hy95Q/zzKImD5Yxo9AkK9SKZH61IUx3A28Fmth/3ySQwJVWBbHVK9xOlak6M9H6gPqXFI8oMQBwnSh/u6K7JE/3OODY32j6nVKUdWBU3jhcGmPaKP9gZxBJfXdhlX7a4wZkaxmOuTHCtsmYS7u8jH5YIhY2bwc0djTjWTexHu9/Onyhw0eAtwbDiQa3y4gkzuhO4efutNzu18k+dzeXypUaxNgVTdpWBoOSPVD316cRfsxzrWlr6MbsDwhToWyhNXl6U7DH1299q/u9WxjpD3MX6/wcWD+W1aGvncUXaXGTPn5V/dq3Idx2NQ5TX+wdk0y0ddLij2DAXJewpDGHNdWi/iKye2PRDyRY4J3AlCVCy5dDA+psdfebOWfFSxL5tI6nAmcDZ3nfqd6I2RkgwsO2iHxfqs/y+4Ra7CUNPMJBzS36XDkRRej0c5QyxLKbjjmteRzqlN3qtTzkGisOr+Vr12D2yv84+wkEgOtLuEHMGyPqCkNZos3mILWShWfnWmLC3d3KZ8amXIRV0gEaLx/UgJHu5aDvyIag+z5Hk6juJU0Sf693F1dx0f1VOOOt0ApUb28jmyNwE4y30QfmRmRUsglujn/71/Gww5Q6EAJzgqrkKcr5N7tEDFSMzBeSMiE9HVQ7Vw3LzeYY5WEsPiHt+8ceNjGj9xtSLdv493lXv/bir3R5NP+GQFCrYVTXywZ7cjhJyJjFaNArhk90brBsmnoeN/NIWCNOm36I8eu+uSPkcw5FMrengoNG3FwmBQy3Xmdwg3DI115uBL9yCWirfBsBRiRcSHwk5k7qc4ES+J8y3YErUxYoDeteB4iCvnKIHqsbkIt4wezT7HCkYApF832AWtFmf7OsvaiM6EYVCk9leqRiSsziwbev47gzkAZEWnjOziSLiQx6bozMtN7YHXYbz+ayyo0ydKVhN8JiA9uPUtVa9jNACN52CmwEbhIk+AChCwKFGLto/z8fK8n/L5Y4WRmo2adK6/HQJvlc7yK2BmqYW6jP9VZmDnwSWHIosSeFrsd2RP3yGN6vy+LI1QPc8n/xT4WVmNJtjj1ItDMDE9Oin5aJLIuo3GhC8imfzbToYy29gvanVxX613lkeWpDZEjnAQluZr6LYoPDv+xxHn6s+xhzuwtsH5db4M29vRNFevHXr+7J3/hDETvLjrZBcXoGYxQ3q4N7rHNRA4iGBqknudX" />
+        <input type="hidden" name="ctl00$hidElectionType" id="hidElectionType" value="General" />
+        <input type="hidden" name="ctl00$hidElectionDate" id="hidElectionDate" value="11/3/2026" />
+        <input type="hidden" name="ctl00$hidPrecinctsReported" id="hidPrecinctsReported" value="0" />
+        <input type="hidden" name="ctl00$hidPrecinctsNotReported" id="hidPrecinctsNotReported" value="1318" />
+        <input type="hidden" name="ctl00$hidVoterTurnout" id="hidVoterTurnout" value="1891605" />
+        <input type="hidden" name="ctl00$hidVoterTotal" id="hidVoterTotal" value="1217479" />
+        <div id="fader">
+            <h1>Preparing Export...</h1>
+        </div>
+        <div></div>
+        <div class="outside-wrapper">
+            <div class="top-colorbar">
+                
+            </div>
+            <!--End Top Blue Bar-->
+            <div class="top-header">
+                <div id="pnlHeader" class="section group">
+	
+                    <div id="pnlSeal" class="top-sos-seal">
+		
+                        
+                        <a id="lnkSOSimg" href="https://sos.oregon.gov/Pages/index.aspx" target="_blank"><img id="imgSOS" class="img-sos" src="https://orresultswebservices.azureedge.us//Images/Small_OregonSOSSecondaryLogo-Color.png" alt="Secretary of State portrait" /></a>
+                    
+	</div>					
+                    <div id="pnlHeaderBox1" class="col top-header-box1">
+		
+                        <h2><a id="lnkSOSName" href="https://sos.oregon.gov/Pages/index.aspx" target="_blank"></a></h2>
+                        <h1><a id="lnkStateSOS" href="https://sos.oregon.gov/Pages/index.aspx" target="_blank">Secretary of State, <span style='font-size: 70%;'>Oregon</span></a></h1>
+                    
+	</div>
+                    <!--End top-header-box1-->
+                    <div id="pnlHeaderBox2" class="col top-header-box2">
+		
+                        
+                        
+                        <h2>
+                            <a id="lnkTracked" href="MyTrackedContests.aspx">My Tracked Contests</a>
+                        </h2>
+                        <h3>
+                            
+    <a id="NavLinks_lnkHome" href="Default.aspx">Home</a>
+
+                        </h3>
+                    
+	</div>
+                    <!--End top-header-box2-->
+                
+</div>
+                <!--End Section Group-->
+            </div>
+            <!--End Top Header-->
+            <div class="header-box-wrapper">
+                <div class="section group">
+                    <div class="col header-box1">
+                        <h3>Unofficial</h3>
+                        <h2>General Election<br/>November 3, 2026</h2>
+                        
+                    </div>
+                    <!--End Header Box 1-->
+                    <div class="col header-box2">
+                        <div class="header-box-content-top">
+                            <h1><a id="lnkVoterTurnout" class="button" href="VoterTurnoutDetails.aspx?map=TURN">Statewide Voter Turnout<span>(details)</span></a></h1>
+                        </div>
+                        <!--End header-box2-content-top-->
+                        <div class="header-box-content-bottom">
+                            
+                            <div class="animate-position desktop">
+                                <div style="height: 100px;"><canvas id="voter-turnout"></canvas><div class="dough-percent"><span class="int">60</span><span class="dec">.84%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                            <div class="animate-position mobile">
+                                <div><canvas id="voter-turnout-mobile"></canvas><div class="dough-percent"><span class="int">60</span><span class="dec">.84%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                        </div>
+                        <!--End header-box-content-bottom-->
+                        <div class="header-box-content-reg"><h1 style="width:100%;font-size:95%"><span class="vt-text">Ballots Counted</span><span class="vt-number">1,891,605</span><br /><span class="vt-text">Active Registered Voters</span><span class="vt-number">3,109,084</span></h1></div>
+                        <div class="next-count">Results last updated: 11/7/2026 | 2:00 PM PT</div>
+                    </div>
+                    <!--End Header Box 2-->
+                    
+                    <div id="chartjs-tooltip"></div>
+                    <!--End Header Box 3-->
+                </div>
+                <!--End Section Group-->
+                
+            </div>
+            <!--End Header Box Wrapper-->
+            <!--Main Content-->
+            
+    <link rel="stylesheet" href='https://orresultswebservices.azureedge.us//Styles/jquery-ui.css' />
+    <script src='https://orresultswebservices.azureedge.us//Scripts/jquery/jquery-ui.js'></script>
+    <input type="hidden" name="ctl00$MainContent$hidCountyID" id="hidCountyID" />
+    <div class="wrapper-outside">
+        
+        <div class="wrapper-inside" style="padding-bottom: 20px;">
+            <div class="display-results-box-wrapper">
+                <h1 style="text-align: center; padding-bottom: 8px;">Statewide and County Exports</h1>
+            </div>
+            <div class="export-message">Fields are required unless otherwise noted.</div>
+            <div id="MainContent_pnlFormats" class="export-format">
+	
+                
+                <span id="MainContent_rblTypes" class="export-type-select"><input id="MainContent_rblTypes_0" type="radio" name="ctl00$MainContent$rblTypes" value="1" /><label for="MainContent_rblTypes_0">CSV</label><br /><input id="MainContent_rblTypes_1" type="radio" name="ctl00$MainContent$rblTypes" value="2" /><label for="MainContent_rblTypes_1">Excel</label><br /><input id="MainContent_rblTypes_2" type="radio" name="ctl00$MainContent$rblTypes" value="3" /><label for="MainContent_rblTypes_2">RSS</label><br /><input id="MainContent_rblTypes_3" type="radio" name="ctl00$MainContent$rblTypes" value="4" /><label for="MainContent_rblTypes_3">XML</label></span>
+            
+</div>
+            <div id="MainContent_pnlCategories" class="export-selection">
+	
+                
+                <div class="export-links-centered">
+                    <div class="statewide-exoport-listitem">
+                        <a onclick="DownloadFile();" id="MainContent_Statewide" href="javascript:__doPostBack(&#39;ctl00$MainContent$Statewide&#39;,&#39;&#39;)">Statewide Export</a>
+                    </div>
+                    <div class="statewide-exoport-listitem">
+                        <a onclick="DownloadFile();" id="MainContent_Legislative" href="javascript:__doPostBack(&#39;ctl00$MainContent$Legislative&#39;,&#39;&#39;)">Legislative Export</a>
+                    </div>
+                    <div class="statewide-exoport-listitem">
+                        <a onclick="DownloadFile();" id="MainContent_Governor" href="javascript:__doPostBack(&#39;ctl00$MainContent$Governor&#39;,&#39;&#39;)">Governor Export</a>
+                    </div>
+                    <div class="statewide-exoport-listitem">
+                        <a onclick="DownloadFile();" id="MainContent_Judicial" href="javascript:__doPostBack(&#39;ctl00$MainContent$Judicial&#39;,&#39;&#39;)">Statewide Nonpartisan Export</a>
+                    </div>
+                </div>
+                <div class="county-export-list">
+                    <div class="county-list">
+                        
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_0" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl00$LinkButton1&#39;,&#39;&#39;)">Baker</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_1" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl01$LinkButton1&#39;,&#39;&#39;)">Benton</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_2" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl02$LinkButton1&#39;,&#39;&#39;)">Clackamas</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_3" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl03$LinkButton1&#39;,&#39;&#39;)">Clatsop</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_4" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl04$LinkButton1&#39;,&#39;&#39;)">Columbia</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_5" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl05$LinkButton1&#39;,&#39;&#39;)">Coos</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_6" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl06$LinkButton1&#39;,&#39;&#39;)">Crook</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_7" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl07$LinkButton1&#39;,&#39;&#39;)">Curry</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_8" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl08$LinkButton1&#39;,&#39;&#39;)">Deschutes</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_9" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl09$LinkButton1&#39;,&#39;&#39;)">Douglas</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_10" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl10$LinkButton1&#39;,&#39;&#39;)">Gilliam</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_11" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl11$LinkButton1&#39;,&#39;&#39;)">Grant</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_12" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl12$LinkButton1&#39;,&#39;&#39;)">Harney</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_13" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl13$LinkButton1&#39;,&#39;&#39;)">Hood River</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_14" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl14$LinkButton1&#39;,&#39;&#39;)">Jackson</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_15" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl15$LinkButton1&#39;,&#39;&#39;)">Jefferson</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_16" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl16$LinkButton1&#39;,&#39;&#39;)">Josephine</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_17" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl17$LinkButton1&#39;,&#39;&#39;)">Klamath</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_18" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl18$LinkButton1&#39;,&#39;&#39;)">Lake</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_19" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl19$LinkButton1&#39;,&#39;&#39;)">Lane</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_20" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl20$LinkButton1&#39;,&#39;&#39;)">Lincoln</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_21" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl21$LinkButton1&#39;,&#39;&#39;)">Linn</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_22" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl22$LinkButton1&#39;,&#39;&#39;)">Malheur</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_23" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl23$LinkButton1&#39;,&#39;&#39;)">Marion</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_24" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl24$LinkButton1&#39;,&#39;&#39;)">Morrow</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_25" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl25$LinkButton1&#39;,&#39;&#39;)">Multnomah</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_26" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl26$LinkButton1&#39;,&#39;&#39;)">Polk</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_27" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl27$LinkButton1&#39;,&#39;&#39;)">Sherman</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_28" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl28$LinkButton1&#39;,&#39;&#39;)">Tillamook</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_29" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl29$LinkButton1&#39;,&#39;&#39;)">Umatilla</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_30" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl30$LinkButton1&#39;,&#39;&#39;)">Union</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_31" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl31$LinkButton1&#39;,&#39;&#39;)">Wallowa</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_32" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl32$LinkButton1&#39;,&#39;&#39;)">Wasco</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_33" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl33$LinkButton1&#39;,&#39;&#39;)">Washington</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_34" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl34$LinkButton1&#39;,&#39;&#39;)">Wheeler</a>
+                                </div>
+                            
+                                <div class="county-export-listitem">
+                                    <a onclick="DownloadFile();" id="MainContent_rptCountyExport_LinkButton1_35" href="javascript:__doPostBack(&#39;ctl00$MainContent$rptCountyExport$ctl35$LinkButton1&#39;,&#39;&#39;)">Yamhill</a>
+                                </div>
+                            
+                    </div>
+                </div>
+            
+</div>
+        </div>
+        <div class="wrapper-inside">
+            <div class="wrapper-border">
+            </div>
+        </div>
+    </div>
+
+            
+            <input type="button" class="button" value="Election Resources" onclick="Show_Div(Div_1)" />
+            <div id="Div_1" style="display: none;" class="slidingDiv">
+                <ul style="margin: 15px 0 15px 16%; padding: 0;">
+                    <li>
+                        <a id="lnkCountyList" href="ResultsList.aspx">Results By County</a>
+                    </li>
+                    <li>
+                        <a id="lnkERVoterTurnout" href="VoterTurnoutDetails.aspx">Voter Turnout</a>
+                    </li>
+                    
+                    <li>
+                        <a id="lnkResultsExport" href="ResultsExport.aspx">Statewide and County Exports</a>
+                    </li>
+                    <li>
+                        <a id="lnkFAQResources" href="ElectionTerminology.aspx">Election Terminology</a>
+                    </li>
+                </ul>
+                <div class="disclaimer">
+                    Write-in results are not reported on this site. Unofficial write-in results for statewide or state district offices may be obtained from <a href="mailto:Elections.SOS@sos.oregon.gov" style="font-weight: bold;">Elections.SOS@sos.oregon.gov</a> after election day as counties finalize write-in totals. Unofficial write-in results for county and precinct offices may be obtained from the county election office.
+                </div>
+                <div class="disclaimer">
+                    Election Night Results Reporting is a free service provided by the Office of Oregon Secretary of State, in cooperation with the Oregon Association of County Clerks.
+                </div>
+                <div class="contact-info desktop">
+                    <span class="left" style="font-weight: bold;">Elections Division</span><span class="right">Public Service Building Suite 126, 255 Capitol St. NE, Salem OR, 97310</span>
+                    <br />
+                    <span class="left">503-986-1518</span><span>FAX 503-373-7414</span><span>TTY 800-735-2900</span><span class="right" style="font-weight: bold"><a href="mailto:Elections.SOS@sos.oregon.gov" target="_top">Elections.SOS@sos.oregon.gov</a></span>
+                </div>
+                <div class="contact-info mobile">
+                    <span class="left">Elections Division</span>
+                    <br />
+                    <span class="right">Public Service Building Suite 501,</span>
+                    <br />
+                    <span>255 Capitol St. NE, Salem OR, 97310</span>
+                    <br />
+                    <span class="left">503-986-1518 | FAX 503-373-7414</span>
+                    <br />
+                    <span>TTY 800-735-2900</span>
+                    <br />
+                    <span class="right"><a href="mailto:Elections.SOS@sos.oregon.gov" target="_top">Elections.SOS@sos.oregon.gov</a></span>
+                </div>
+            </div>
+            <div class="bottom-colorbar"></div>
+        </div>
+        <!--End Bottom Bluebar-->
+        <div class="outside-wrapper footer"></div>
+        <!--End Outside Wrapper-->
+        <nav class="navMenu">
+            <a href="" id="menuToggle" title="show menu"><span class="navClosed"><em>Menu</em></span></a><h1>Election Results</h1><a href="/Default.aspx">Home</a><a href="/resultsSW.aspx?type=FED&map=CTY" title="FEDERAL">Federal</a><a href="/resultsSW.aspx?type=SWPAR&map=CTY" title="STATE">State</a><a href="/resultsSW.aspx?type=SENATE&map=CTY" title="STATE SENATOR">State Senator</a><a href="/resultsSW.aspx?type=HOUSE&map=CTY" title="STATE REPRESENTATIVE">State Representative</a><a href="/resultsSW.aspx?type=SWNON&map=CTY" title="NONPARTISAN">Nonpartisan</a><a href="/resultsSW.aspx?type=LMEA&map=CTY" title="LOCAL MEASURE">Local Measure</a><a href="/resultsSW.aspx?type=MCR&map=CTY" title="SHARED COUNTY, CITY AND DISTRICT RACES AND MEASURES">Shared County, City And District Races And Measures</a><a href="/ResultsList.aspx">County Results</a><a href="/ElectionTerminology.aspx">FAQ</a>
+        </nav>
+        
+    </form>
+    <div id="dhtmltooltip"></div>
+    <link href='https://orresultswebservices.azureedge.us//Styles/Roboto.css' rel="stylesheet" />
+    <link href='https://orresultswebservices.azureedge.us//Images/favicon.ico' rel="shortcut icon" type="image/vnd.microsoft.icon" />
+    <script src='https://orresultswebservices.azureedge.us//Scripts/Chart.min.js'></script>
+    
+    <script>
+        (function ($) {
+            $(document).ready(function () {
+                $('#menuToggle').click(function (e) {
+                    var $parent = $(this).parent('nav');
+                    $parent.toggleClass('open');
+                    var navState = $parent.hasClass('open') ? 'hide' : 'show';
+                    $(this).attr('title', navState + ' navigation');
+                    setTimeout(function () {
+                        //console.log('timeout set');
+                        $('#menuToggle > span').toggleClass('navClosed').toggleClass('navOpen');
+                    }, 200);
+                    var $twitter = $('#twitterToggle').parent('nav');
+                    if ($twitter.hasClass('open')) {
+                        $twitter.toggleClass('open');
+                        $('#twitterToggle > span').toggleClass('navClosed').toggleClass('navOpen');
+                    }
+                    e.preventDefault();
+                });
+                $('#twitterToggle').click(function (e) {
+                    var $parent = $(this).parent('nav');
+                    $parent.toggleClass('open');
+                    var navState = $parent.hasClass('open') ? 'hide' : 'show';
+                    $(this).attr('title', navState + ' navigation');
+                    $('#twitterToggle > span').toggleClass('navClosed').toggleClass('navOpen');
+                    setTimeout(function () {
+                        //console.log('timeout set');
+                    }, 200);
+                    var $menu = $('#menuToggle').parent('nav');
+                    if ($menu.hasClass('open')) {
+                        $menu.toggleClass('open');
+                        $('#menuToggle > span').toggleClass('navClosed').toggleClass('navOpen');
+                    }
+                    e.preventDefault();
+                });
+            });
+        }(jQuery));
+        //@ sourceURL=pen.js
+    </script>
+    <script src='https://orresultswebservices.azureedge.us//Scripts/HeaderChart.js'></script>
+    
+    
+    <script>
+        function isNumberKey(evt) {
+            var charCode = (evt.which) ? evt.which : evt.keyCode;
+            if (charCode > 31 && (charCode < 48 || charCode > 57))
+                return false;
+            return true;
+        }
+        function numberMobile(e) {
+            e.target.value = e.target.value.replace(/[^\d]/g, '');
+            return false;
+        }
+        $(document).ready(function () {
+            $("input").attr("autocomplete", "off");
+        });
+    </script>
+    <!--Quick search auto complete code-->
+    
+
+
+</body>
+<script type="text/javascript">
+
+    var offsetxpoint = -60 //Customize x offset of tooltip
+    var offsetypoint = 20 //Customize y offset of tooltip
+    var ie = document.all
+    var ns6 = document.getElementById && !document.all
+    var enabletip = false
+    if (ie || ns6)
+        var tipobj = document.all ? document.all["dhtmltooltip"] : document.getElementById ? document.getElementById("dhtmltooltip") : ""
+
+    function ietruebody() {
+        return (document.compatMode && document.compatMode != "BackCompat") ? document.documentElement : document.body
+    }
+
+    function ddrivetip(thetext, thecolor, thewidth) {
+        if (ns6 || ie) {
+            if (typeof thewidth != "undefined") tipobj.style.width = thewidth + "px"
+            if (typeof thecolor != "undefined" && thecolor != "") tipobj.style.backgroundColor = thecolor
+            tipobj.innerHTML = thetext
+            enabletip = true
+            return false
+        }
+    }
+
+    function positiontip(e) {
+        if (enabletip) {
+            var curX = (ns6) ? e.pageX : event.clientX + ietruebody().scrollLeft;
+            var curY = (ns6) ? e.pageY : event.clientY + ietruebody().scrollTop;
+            //Find out how close the mouse is to the corner of the window
+            var rightedge = ie && !window.opera ? ietruebody().clientWidth - event.clientX - offsetxpoint : window.innerWidth - e.clientX - offsetxpoint - 20
+            var bottomedge = ie && !window.opera ? ietruebody().clientHeight - event.clientY - offsetypoint : window.innerHeight - e.clientY - offsetypoint - 20
+
+            var leftedge = (offsetxpoint < 0) ? offsetxpoint * (-1) : -1000
+
+            //if the horizontal distance isn't enough to accomodate the width of the context menu
+            if (rightedge < tipobj.offsetWidth)
+            //move the horizontal position of the menu to the left by it's width
+                tipobj.style.left = ie ? ietruebody().scrollLeft + event.clientX - tipobj.offsetWidth + "px" : window.pageXOffset + e.clientX - tipobj.offsetWidth + "px"
+            else if (curX < leftedge)
+                tipobj.style.left = "5px"
+            else
+            //position the horizontal position of the menu where the mouse is positioned
+                tipobj.style.left = curX + offsetxpoint + "px"
+
+            //same concept with the vertical position
+            if (bottomedge < tipobj.offsetHeight)
+                tipobj.style.top = ie ? ietruebody().scrollTop + event.clientY - tipobj.offsetHeight - offsetypoint + "px" : window.pageYOffset + e.clientY - tipobj.offsetHeight - offsetypoint + "px"
+            else
+                tipobj.style.top = curY + offsetypoint + "px"
+            tipobj.style.visibility = "visible"
+        }
+    }
+
+    function hideddrivetip() {
+        if (ns6 || ie) {
+            enabletip = false
+            tipobj.style.visibility = "hidden"
+            tipobj.style.left = "-1000px"
+            tipobj.style.backgroundColor = ''
+            tipobj.style.width = ''
+        }
+    }
+
+    document.onmousemove = positiontip
+ 
+</script>
+</html>

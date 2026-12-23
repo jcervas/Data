@@ -1,0 +1,140 @@
+2026-11-26T21:41:49Z  run start: 7 state(s), python 3.10.9, pid 65042 probe-only forced
+2026-11-26T21:41:49Z  CA: probe swdb-g26-state-index: found=False blocked=False official=None HTTP 404 HTTP 404
+2026-11-26T21:41:49Z  CA: => nothing new
+2026-11-26T21:41:53Z  IL: probe isbe-vote-totals-list: found=False blocked=False official=None 200 but /11/0?3/2026/ not on page
+2026-11-26T21:41:53Z  IL: => nothing new
+2026-11-26T21:41:55Z  KS: probe ks-results-page: found=False blocked=False official=None 200 but /2026[-_ ]General[-_ ]Election[^\"<]{0,80}(House|Congress)[^\"<]{0,80}Precinct/ not on page
+2026-11-26T21:41:55Z  KS: => nothing new
+2026-11-26T21:41:58Z  MD: probe md-2026-election-data: found=False blocked=False official=None 200 but /GG26|General\s+Election[^<]{0,80}Precinct/ not on page
+2026-11-26T21:41:58Z  MD: => nothing new
+2026-11-26T21:42:01Z  OH: probe oh-official-precinct-xlsx: found=False blocked=True official=None blocked: HTTP 403
+2026-11-26T21:42:01Z  OH: ATTENTION: probe oh-official-precinct-xlsx was refused (blocked: HTTP 403); recorded as blocked, not worked around
+2026-11-26T21:42:01Z  OH: => blocked
+2026-11-26T21:42:04Z  PA: probe pa-dos-election-data: found=False blocked=True official=None blocked: HTTP 200
+2026-11-26T21:42:04Z  PA: ATTENTION: probe pa-dos-election-data was refused (blocked: HTTP 200); recorded as blocked, not worked around
+2026-11-26T21:42:05Z  PA: => blocked
+2026-11-26T21:42:07Z  TN: probe tn-all-by-precinct-xlsx: found=False blocked=False official=None HTTP 403 (this host's way of saying not posted)
+2026-11-26T21:42:07Z  TN: => nothing new
+2026-11-26T21:42:07Z  run end: CA nothing new, IL nothing new, KS nothing new, MD nothing new, OH blocked, PA blocked, TN nothing new
+2026-11-26T21:42:46Z  run start: 1 state(s), python 3.10.9, pid 65650 probe-only forced
+2026-11-26T21:42:46Z  PA: probe pa-dos-election-data: found=False blocked=False official=None 200 but /electionreturns_2026_general|2026 General Election Returns Precinct/ not on page
+2026-11-26T21:42:46Z  PA: => nothing new
+2026-11-26T21:42:46Z  run end: PA nothing new
+2026-11-26T22:40:06Z  run start: 50 state(s), python 3.10.9, pid 83353
+2026-11-26T22:40:06Z  AK: skip (nothing more expected)
+2026-11-26T22:40:06Z  AL: skip (not before 2026-12-08)
+2026-11-26T22:40:06Z  AR: skip (nothing more expected)
+2026-11-26T22:40:06Z  AZ: skip (nothing more expected)
+2026-11-26T22:40:06Z  CA: skip (not before 2026-12-15)
+2026-11-26T22:40:06Z  CO: skip (not before 2026-11-30)
+2026-11-26T22:40:06Z  CT: skip (not before 2026-11-27)
+2026-11-26T22:40:06Z  DE: skip (nothing more expected)
+2026-11-26T22:40:06Z  FL: skip (disabled: dos.fl.gov refused the web-fetch tool but answered a plain curl on 11/26; treated as a borderline block until the user clears automated checks)
+2026-11-26T22:40:06Z  GA: skip (nothing more expected)
+2026-11-26T22:40:06Z  HI: skip (nothing more expected)
+2026-11-26T22:40:06Z  IA: skip (not before 2026-12-01)
+2026-11-26T22:40:06Z  ID: skip (nothing more expected)
+2026-11-26T22:40:06Z  IL: skip (not before 2026-12-04)
+2026-11-26T22:40:06Z  IN: probe enr-settings-certified: found=False blocked=False official=None 200 but /"Certified"\s*:\s*"T"/ not on page
+2026-11-26T22:40:06Z  IN: => nothing new
+2026-11-26T22:40:06Z  KS: skip (not before 2026-12-02)
+2026-11-26T22:40:11Z  KY: probe certified-county-csvs: found=False blocked=False official=False 117 of 120 posted; missing BREATHITT, JEFFERSON, ROWAN
+2026-11-26T22:40:11Z  KY: => nothing new
+2026-11-26T22:40:11Z  LA: skip (nothing more expected)
+2026-11-26T22:40:11Z  MA: skip (nothing more expected)
+2026-11-26T22:40:11Z  MD: skip (not before 2026-12-03)
+2026-11-26T22:40:11Z  ME: skip (not before 2026-12-01)
+2026-11-26T22:40:11Z  MI: skip (not before 2026-11-27)
+2026-11-26T22:40:11Z  MN: skip (nothing more expected)
+2026-11-26T22:40:11Z  MO: skip (not before 2026-12-08)
+2026-11-26T22:40:11Z  MS: skip (not before 2026-11-27)
+2026-11-26T22:40:11Z  MT: skip (not before 2026-11-30)
+2026-11-26T22:40:12Z  NC: probe precinct-sort-statewide: found=False blocked=False official=None HTTP 404 HTTP 404
+2026-11-26T22:40:16Z  NC: probe results-pct-republished: found=True blocked=False official=True HTTP 200 application/x-zip-compressed
+2026-11-26T22:40:16Z  NC: certified source found (fingerprint etag:"59b520b95939e38eb33a0a5c985d3b6a"); rebuilding
+2026-11-26T22:40:16Z  NC: run step 1/2: python3 -I NC_fetch.py 2026-11-03
+2026-11-26T22:40:27Z  NC: step 1 exit 0 in 11s
+      stdout: a week after that cycle's state canvass. Re-run this script after 2026-11-24.
+            Until it exists, 27.80% of NC's US House vote stays pooled at county level and must NOT be allocated.
+      
+      OK -- 5 files verified in /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_20261126T224017Z
+      ENR published US House total: 4,209,521
+      precinct-sort file present:   False
+      
+      Diff this pull against the previous one with:
+        diff -r /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_<earlier> /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_20261126T224017Z
+      
+      Rebuild the CSV from this snapshot with:
+        python3 -I /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/NC_build.py \
+            /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_20261126T224017Z/results_pct_20261103.txt \
+            /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_20261126T224017Z/national_county2020.txt \
+            /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_20261126T224017Z/enr_results_0.txt \
+            <outdir>
+2026-11-26T22:40:27Z  NC: run step 2/2: python3 -I NC_build.py --latest
+2026-11-26T22:40:34Z  NC: step 2 exit 1 in 7s
+      stdout: : 0) modeRows=17817
+      counties=100 precincts=2842 districts=14 total=4209524
+      
+      [3] 'Real Precinct' = N pooling share: 0.2790 (1,174,273 of 4,209,524 votes) in 34 counties
+          2,626 real precincts, 216 county-level units kept verbatim (precinct_id=NA, never allocated)
+          a precinct-NAME regex would report 0.0687 instead -- 4.1x too low. Use the column, not the name.
+      
+      [2] join key county_fips x precinct x district is unique: True
+          26 real precincts appear under >1 district -- keying on precinct ALONE would silently drop rows
+            37025 '12-13' -> CDs ['6', '8']
+            37037 '75' -> CDs ['4', '9']
+            37051 'CC14' -> CDs ['7', '9']
+      
+      [1] reconciliation vs published district totals (enr_results_0.txt), write-ins included (535 write-in votes)
+          CD  precinct_sum  published  diff
+           1       314,130    314,114     16   <-- MISMATCH
+           2       328,256    328,256      0
+           3       239,614    239,614      0
+           4       359,571    359,571      0
+           5       286,788    286,786      2   <-- MISMATCH
+           6       274,810    274,810      0
+           7       322,266    322,265      1   <-- MISMATCH
+           8       293,251    293,268    -17   <-- MISMATCH
+           9       272,652    272,656     -4   <-- MISMATCH
+          10       295,381    295,373      8   <-- MISMATCH
+          11       343,505    343,507     -2   <-- MISMATCH
+          12       271,792    271,792      0
+          13       318,235    318,236     -1   <-- MISMATCH
+          14       289,273    289,273      0
+          statewide     4,209,524  4,209,521      3
+      stderr: REFUSING TO WRITE -- 1 invariant(s) failed:
+        ! district sums do not match the published totals in enr_results_0.txt: CD1 mine=314,130 published=314,114 diff=+16; CD5 mine=286,788 published=286,786 diff=+2; CD7 mine=322,266 published=322,265 diff=+1; CD8 mine=293,251 published=293,268 diff=-17; CD9 mine=272,652 published=272,656 diff=-4; CD10 mine=295,381 published=295,373 diff=+8; CD11 mine=343,505 published=343,507 diff=-2; CD13 mine=318,235 published=318,236 diff=-1
+      
+      Nothing was written. Do NOT adjust numbers to fit: either the snapshot is mid-publish (re-run NC_fetch.py), or the source changed shape and the parse needs revisiting.
+2026-11-26T22:40:34Z  NC: step 2 FAILED; previous CSV kept, current unchanged
+2026-11-26T22:40:34Z  NC: ATTENTION: certified source found but the rebuild failed; see logs/run-2026-11-26.log
+2026-11-26T22:40:38Z  NC: => rebuild FAILED
+2026-11-26T22:40:38Z  ND: skip (nothing more expected)
+2026-11-26T22:40:38Z  NE: skip (not before 2026-11-30)
+2026-11-26T22:40:38Z  NH: skip (not before 2026-12-01)
+2026-11-26T22:40:38Z  NJ: skip (not before 2026-12-04)
+2026-11-26T22:40:38Z  NM: skip (nothing more expected)
+2026-11-26T22:40:38Z  NV: skip (not before 2026-11-27)
+2026-11-26T22:40:38Z  NY: skip (nothing more expected)
+2026-11-26T22:40:38Z  OH: skip (not before 2026-12-02)
+2026-11-26T22:40:38Z  OK: skip (nothing more expected)
+2026-11-26T22:40:38Z  OR: skip (not before 2026-11-30)
+2026-11-26T22:40:38Z  PA: skip (not before 2026-11-27)
+2026-11-26T22:40:38Z  RI: skip (nothing more expected)
+2026-11-26T22:40:38Z  SC: skip (nothing more expected)
+2026-11-26T22:40:38Z  SD: skip (not before 2026-11-27)
+2026-11-26T22:40:38Z  TN: skip (not before 2026-11-27)
+2026-11-26T22:40:38Z  TX: skip (not before 2026-12-03)
+2026-11-26T22:40:38Z  UT: skip (not before 2026-11-27)
+2026-11-26T22:40:38Z  VA: skip (not before 2026-12-07)
+2026-11-26T22:40:38Z  VT: skip (nothing more expected)
+2026-11-26T22:40:38Z  WA: skip (not before 2026-12-03)
+2026-11-26T22:40:38Z  WI: skip (not before 2026-12-01)
+2026-11-26T22:40:38Z  WV: skip (not before 2026-12-04)
+2026-11-26T22:40:38Z  WY: skip (nothing more expected)
+2026-11-26T22:40:38Z  run end: IN nothing new, KY nothing new, NC rebuild FAILED
+2026-11-26T22:41:29Z  run start: 1 state(s), python 3.10.9, pid 83625 probe-only forced
+2026-11-26T22:41:29Z  NC: probe precinct-sort-statewide: found=False blocked=False official=None HTTP 404 HTTP 404
+2026-11-26T22:41:32Z  NC: probe results-pct-republished: found=True blocked=False official=True HTTP 200 application/x-zip-compressed
+2026-11-26T22:41:32Z  NC: => would rebuild (certified; probe-only run)
+2026-11-26T22:41:32Z  run end: NC would rebuild (certified; probe-only run)

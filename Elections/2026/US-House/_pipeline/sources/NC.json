@@ -1,0 +1,48 @@
+{
+  "state": "NC",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-24",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "precinct-sort-statewide",
+      "url": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_precinct_sort/STATEWIDE_PRECINCT_SORT.txt",
+      "method": "HEAD",
+      "expect": {
+        "status": 200
+      },
+      "means": "certified"
+    },
+    {
+      "id": "results-pct-republished",
+      "url": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip",
+      "method": "HEAD",
+      "expect": {
+        "status": 200,
+        "content_type": "zip"
+      },
+      "means": "certified"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "NC_fetch.py",
+      "2026-11-03"
+    ],
+    [
+      "python3",
+      "-I",
+      "NC_build.py",
+      "--latest"
+    ]
+  ],
+  "status_args": {
+    "validation": "precinct rows summed by district equal the NCSBE ENR results_0.txt district totals exactly for all 14 CDs, write-ins included, asserted in NC_build.py"
+  },
+  "notes": "Statutory dates (N.C.G.S. 163-182.5(b),(c)): county canvass 2026-11-13, State Board canvass 2026-11-24. As of 2026-11-26 the ENR shows the state-canvass import ('November 24, 2026 10:14 am', 4,209,521 US House votes) but results_pct_20261103.zip is still the 2026-11-14 00:05 GMT county-canvass version (4,209,524), off by 1-17 votes in 8 of 14 CDs, so NC_build.py refuses to write and the CSV is still the 11/6 import. The results-pct probe fires when NCSBE republishes the zip (fingerprint change); the run then reconciles or fails loudly. The precinct-sort probe fires when STATEWIDE_PRECINCT_SORT.txt appears (2024 analog dated 2024-12-03): NC_fetch.py downloads it (~400 MB) into the pull snapshot, but NC_BUILD.PY DOES NOT PARSE IT YET; that parser (which would drop county_level_share from 0.278 toward 0) must be written before this state can reach the better source. A probe hit on the sort file alone therefore rebuilds from results_pct only. Neither file labels itself certified; both probes are marked 'certified' because any republish after the 2026-11-24 State Board canvass carries the canvassed count. Check that claim against the NCSBE canvass page before relying on official=true.",
+  "last_rebuilt": "2026-11-30T22:40:27Z"
+}

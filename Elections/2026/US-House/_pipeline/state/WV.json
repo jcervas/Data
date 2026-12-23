@@ -1,0 +1,28 @@
+{
+  "last_probe": "2026-12-04T04:40:49Z",
+  "last_result": {
+    "probe_id": "clarity-statewide-banner",
+    "found": true,
+    "blocked": false,
+    "official": false,
+    "fingerprint": "387101|Unofficial Results",
+    "version": "387101",
+    "timestamp": "2026-11-17T15:30:41Z",
+    "detail": "'2026 General' 11/3/2026 banner='Unofficial Results' updated 11/17/2026 10:30:41 AM EST",
+    "url": "https://results.enr.clarityelections.com/WV/127496/387101/json/en/electionsettings.json"
+  },
+  "probes": [
+    {
+      "at": "2026-12-04T04:40:49Z",
+      "probe_id": "clarity-statewide-banner",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "387101|Unofficial Results",
+      "detail": "'2026 General' 11/3/2026 banner='Unofficial Results' updated 11/17/2026 10:30:41 AM EST"
+    }
+  ],
+  "built_fingerprint": "387101|Unofficial Results",
+  "built_at": "2026-12-04T04:46:11Z",
+  "built_level": "certified"
+}

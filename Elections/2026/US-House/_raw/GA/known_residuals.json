@@ -1,0 +1,32 @@
+{
+  "_what_this_is": "Declared, source-side shortfalls between the Georgia SoS published district totals and the sum of that same export's own precinctResults. GA_build.py reads this file and FAILS if a district develops an undeclared gap, or if a declared gap GROWS. A declared gap that shrinks or disappears is reported as resolved and does not fail -- that is the signal to watch for after the Nov 20 canvass. Nothing in this file is ever used to adjust, allocate or backfill a vote.",
+  "_as_of": "2026-11-07T21:50:53Z election-night pull, publishVersionId 7f50427f-6363-4b8f-b16c-3d223f8b10bb, isOfficialResults false",
+  "_diagnosis": "Both shortfalls are inside Fulton County and are visible in the export without reference to any outside number: Fulton's own ballotOption.voteCount exceeds the sum of its own precinctResults by 2 (CD5) and 1 (CD6). No precinct is missing -- Fulton reports 155 of 155 participating precincts in CD5 and 167 of 167 in CD6, and the precinct id sets are IDENTICAL between the two candidates in each contest, so the gap is not a dropped reporting unit. The Republican candidate in each of those same two contests reconciles exactly. Independently confirmed against the SoS's separately generated Total Votes Excel: 360 of 362 county x district x candidate cells agree to the vote, and the only two that differ are exactly these. 3 unplaceable votes out of 4,168,616 = 0.00007% of the statewide US House vote.",
+  "_why_not_emitted_as_rows": "SCHEMA.md rule 3 says county-level-only votes must be emitted under the source's OWN label for them. Georgia publishes no such label -- there is no county-level bucket, no virtual precinct (isVirtual is false on all 5,240 rows) and no residual line item. These 3 votes are an arithmetic shortfall inside Fulton's own data, not a labeled pool. Inventing a precinct for 3 votes would contaminate the precinct universe, so they are documented here and in _status/GA.json instead of being written.",
+  "allowed_shortfalls": [
+    {
+      "district": 5,
+      "candidate": "Williams, Nikema",
+      "county": "Fulton",
+      "published_statewide": 274618,
+      "precinct_sum": 274616,
+      "shortfall": 2,
+      "county_voteCount": 132712,
+      "county_precinct_sum": 132710,
+      "county_precincts_participating": 155,
+      "county_precincts_present": 155
+    },
+    {
+      "district": 6,
+      "candidate": "McBath, Lucy",
+      "county": "Fulton",
+      "published_statewide": 263803,
+      "precinct_sum": 263802,
+      "shortfall": 1,
+      "county_voteCount": 130639,
+      "county_precinct_sum": 130638,
+      "county_precincts_participating": 167,
+      "county_precincts_present": 167
+    }
+  ]
+}

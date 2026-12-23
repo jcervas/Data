@@ -1,0 +1,27 @@
+{
+  "state": "MA",
+  "current": "certified",
+  "want": null,
+  "check_after": "2027-01-15",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "electionstats-search-2026-house",
+      "url": "https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:5/stage:General",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "html"},
+      "contains": "election-id-\\d+",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "MA_fetch.py"],
+    ["python3", "-I", "MA_build.py"]
+  ],
+  "status_args": {
+    "validation": "precinct rows sum to each ElectionStats contest TOTALS row exactly (9/9 CDs, every column) and to the search-page contest summaries",
+    "source_url": "https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:5/stage:General"
+  },
+  "notes": "Certified now: ElectionStats loads only certified returns (Elections Division: 'We publish election results here after they're certified'). Local clerks certify within 15 days (MGL c.54 s.112, 2026-11-18); the Governor and Council then certify the state results (MGL c.54 ss.115-116). Nothing more is expected, so want is null. A recount or correction would be republished in ElectionStats under the same contest ids; re-running MA_fetch.py + MA_build.py re-derives the ids from the search page. Note the search page also matches a fingerprint change from unrelated site edits; the run is cheap (10 requests)."
+}

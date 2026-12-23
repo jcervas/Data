@@ -1,0 +1,28 @@
+{
+  "last_probe": "2026-12-08T04:41:03Z",
+  "last_result": {
+    "probe_id": "precinct-zip-republished",
+    "found": true,
+    "blocked": false,
+    "official": true,
+    "fingerprint": "etag:\"6afb8957-fbfba\"",
+    "version": "\"6afb8957-fbfba\"",
+    "timestamp": "2026-11-16T22:53:11Z",
+    "detail": "HTTP 200 application/zip",
+    "url": "https://www.sos.alabama.gov/sites/default/files/election-data/2026-11/2026GeneralElectionPrecinctResults.zip"
+  },
+  "probes": [
+    {
+      "at": "2026-12-08T04:41:03Z",
+      "probe_id": "precinct-zip-republished",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "etag:\"6afb8957-fbfba\"",
+      "detail": "HTTP 200 application/zip"
+    }
+  ],
+  "built_fingerprint": "etag:\"6afb8957-fbfba\"",
+  "built_at": "2026-12-08T04:42:11Z",
+  "built_level": "certified"
+}

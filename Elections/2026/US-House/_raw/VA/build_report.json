@@ -1,0 +1,189 @@
+{
+ "pub": {
+  "1": 409483,
+  "2": 337779,
+  "3": 248152,
+  "4": 310004,
+  "5": 362012,
+  "6": 317222,
+  "7": 321979,
+  "8": 317171,
+  "9": 294543,
+  "10": 331965,
+  "11": 339447
+ },
+ "bycd": {
+  "2": 337802,
+  "5": 362097,
+  "7": 321979,
+  "8": 317171,
+  "6": 317250,
+  "9": 294543,
+  "4": 310004,
+  "3": 248154,
+  "1": 409483,
+  "11": 339447,
+  "10": 331965
+ },
+ "prec_votes": 3273291,
+ "pooled_votes": 316604,
+ "resid_votes": 20318,
+ "n_rows": 10715,
+ "n_precincts": 2529,
+ "n_localities": 133,
+ "negatives": [
+  [
+   "ACCOMACK COUNTY",
+   2,
+   "Elaine G. Luria",
+   "POST-ELECTION",
+   0,
+   13,
+   -13
+  ],
+  [
+   "ACCOMACK COUNTY",
+   2,
+   "J. Matt Baker",
+   "MAILED ABSENTEE",
+   8,
+   10,
+   -2
+  ],
+  [
+   "ACCOMACK COUNTY",
+   2,
+   "J. Matt Baker",
+   "POST-ELECTION",
+   0,
+   1,
+   -1
+  ],
+  [
+   "ACCOMACK COUNTY",
+   2,
+   "Jen A. Kiggans",
+   "POST-ELECTION",
+   0,
+   7,
+   -7
+  ],
+  [
+   "CAMPBELL COUNTY",
+   5,
+   "John J. McGuire III",
+   "MAILED ABSENTEE",
+   522,
+   527,
+   -5
+  ],
+  [
+   "CAMPBELL COUNTY",
+   5,
+   "Tom S. P. Perriello",
+   "EARLY VOTING",
+   2401,
+   2410,
+   -9
+  ],
+  [
+   "GOOCHLAND COUNTY",
+   5,
+   "Cooke C. Harvey",
+   "POST-ELECTION",
+   0,
+   2,
+   -2
+  ],
+  [
+   "GOOCHLAND COUNTY",
+   5,
+   "John J. McGuire III",
+   "POST-ELECTION",
+   0,
+   25,
+   -25
+  ],
+  [
+   "GOOCHLAND COUNTY",
+   5,
+   "Tom S. P. Perriello",
+   "POST-ELECTION",
+   0,
+   32,
+   -32
+  ],
+  [
+   "HALIFAX COUNTY",
+   5,
+   "John J. McGuire III",
+   "POST-ELECTION",
+   0,
+   1,
+   -1
+  ],
+  [
+   "HALIFAX COUNTY",
+   5,
+   "Tom S. P. Perriello",
+   "EARLY VOTING",
+   2700,
+   2701,
+   -1
+  ],
+  [
+   "HALIFAX COUNTY",
+   5,
+   "Tom S. P. Perriello",
+   "POST-ELECTION",
+   0,
+   10,
+   -10
+  ],
+  [
+   "NEWPORT NEWS CITY",
+   3,
+   "Write-In",
+   "POST-ELECTION",
+   2,
+   4,
+   -2
+  ],
+  [
+   "ROCKBRIDGE COUNTY",
+   6,
+   "Write-In",
+   "MAILED ABSENTEE",
+   2,
+   4,
+   -2
+  ],
+  [
+   "SHENANDOAH COUNTY",
+   6,
+   "Write-In",
+   "MAILED ABSENTEE",
+   2,
+   3,
+   -1
+  ],
+  [
+   "STAUNTON CITY",
+   6,
+   "Ben L. Cline",
+   "POST-ELECTION",
+   0,
+   4,
+   -4
+  ],
+  [
+   "STAUNTON CITY",
+   6,
+   "Beth A. Macy",
+   "POST-ELECTION",
+   0,
+   21,
+   -21
+  ]
+ ]
+}

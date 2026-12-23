@@ -1,0 +1,535 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+
+    <head><title>
+	Election Vote Totals by Precinct
+</title><meta name="viewport" content="width=device-width,initial-scale=1" /><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="Page-Enter" content="blendTrans(Duration=0)" /><meta http-equiv="Page-Exit" content="blendTrans(Duration=0)" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="-1" /><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes" />
+
+        
+        
+        
+        
+        <!-- COMMENT OUT TO DISABLE MOBILE -->
+        
+
+        <!-- ### F A V I C O N   S T U F F -->
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" /><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" /><link rel="manifest" href="/site.webmanifest" /><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5" /><meta name="msapplication-TileColor" content="#2d89ef" /><meta name="theme-color" content="#ffffff" />
+
+        <!-- ### J Q U E R Y -->
+        <script type="text/javascript" language="javascript" src="/Scripts/jquery/jquery-4.0.0.min.js"></script>
+        <link rel="stylesheet" type="text/css" href="https://www.elections.il.gov/CSS/Fonts.css?refresh=25" /><link rel="stylesheet" type="text/css" href="https://www.elections.il.gov/CSS/Colors.css?refresh=25" /><link rel="stylesheet" type="text/css" href="https://www.elections.il.gov/CSS/Default.css?refresh=25" /><link rel="stylesheet" type="text/css" media="print" href="https://www.elections.il.gov/CSS/print.css?refresh=25" /><link rel="stylesheet" type="text/css" media="print" href="https://www.elections.il.gov/CSS/tabstyleprint.css?refresh=25" /><link href="/WebResource.axd?d=DSgCKnaJlQjfnXvLWZApACsCJhm7T1QWgKYQmpdExZHjmP90Tr3M1RVqewPNe0hrJzXSzLmLTxn92EhS1-kMuxS7zyJwsxtJDcAeCKO7N_YF1C3bfelLEidT00d-_cj8eltX8Q2&amp;t=639264668334041906" type="text/css" rel="stylesheet" /><link href="/WebResource.axd?d=hcXDZhXiidgsQUtEo5iT37pH9m_g-kughUrOrTn58FB3NzMq5IgzzKPygoomQm6PePxM1X8zQnGKM86YfTdxFfimRkU_i6RqFxW2sIPL3G38HrjuDxqhQAN3KNn4qPKivdmCrwR-HHTp6967hoJlg4UYUZE1&amp;t=639264668334041906" type="text/css" rel="stylesheet" /></head>
+
+    <body>
+
+        <form method="post" action="./ElectionVoteTotalsPrecinct.aspx?ID=Z2J%2fvYpKX8w%3d" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="MenuTabContainer_ClientState" id="MenuTabContainer_ClientState" value="{&quot;ActiveTabIndex&quot;:0,&quot;TabEnabledState&quot;:[true,true,true,true,true,true,true],&quot;TabWasLoadedOnceState&quot;:[false,false,false,false,false,false,false]}" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZN7L_AMWiq8d8SQxUG-4xCNZgiRYKSRt45lVeVNyI8s9-byhhA2&amp;t=639247526933555378" type="text/javascript"></script>
+
+
+<script src="../Scripts/WebForms/MsAjax/MicrosoftAjax.js" type="text/javascript"></script>
+<script src="../Scripts/WebForms/MsAjax/MicrosoftAjaxWebForms.js" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=eE6V8nDbUVn0gtG6hKNX_DEDu3sk1hVN0exGZHX2nVEydPcEuxFjXrHwKhjtEgnrIypDlb33-UZMBFq4KI-Sbeu2JWMkr-BuV3ei55Sr0aCbIF2F0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=mcAASOSteirJeuV-3by3UQkZnH4mZiaMR16QqHc5gRV4ooU-Viy_91svB6zq11GaiEzQy6xTnP8Tw4-KzTLSxBO8uO01&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=jwf4VSQi7LeShc44FJ-gAXEQKkDDHs6FlEwGamixx7nNN-nMGkyQQkGBE8DFdccC0sBAoQDM9I2H0rc4A8JcT241SR3sK0DiVikp6zRXmv6NtAU40&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=HEFpVKbnoeQjkjHkFKu3MHbrgoCA879G9IBzcbHUgZmixBMzLbIonX4_r3_96X2bOlbqwctnhjrvtkw61A_fSzxfdK4irBS0gga74px6HlW6cGxK0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=ItGmCSWFnDZZrlIg2XvePwDzpxgQqYUsriuLuRs6qFPpLhA7O6Ag-Q3P8Rlm9oFCx_av1cUSzQ20zCWJMBVyAv2tlag1&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=hOeJu0xhC-uW6Gf8ooKdXg0c7B1GgVk5RWnIP1QOERsJjb3KcTEuWrIYTU9X_Rvv-v47a0I0EVKwnBXg1qjYiS1tdnIMzlalMqlxzWgdDxkRjcyj0&amp;t=7d5986a" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="F63BD53B" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="BhWlQEazdZY/Ti2GcJnxqTpJ8qMQeU8hgXcQVWMXuR0K2WUIiNGYqCT9Ns3SZNeXl2pP/dUHjH1syRmVXzf9LrR5w5y3wHwc/d7LVwwPVfNpRheguMQ+eA0fHL8Z8pSo7sy/MW1Rz+VGavp3tyzbTGcXcHgIw2Kp0dEE2qYaNuooXoNQ2FTnGE9qeHJa+EQRUQbZ3EVTjhcwhpLYfKIFyGSIzpdX2AuN1ZKtj/89ew5XvcK8+nvckHz1PCUeoQc7wfmeM6iofrSsMGhxkr+0wr1SAp6VjeMMsTn5yDraM/MTPt4sIzauEewmb+PYngZDn2jBboFsHBMzTT4q7Bp69KIqUTa1TQD5yDtsw9lFxax9emK8KFoC/VcxDYU4Z1kQnOWo7LWH6mDQE0VUYb2Fpip4Fhl7wjXFJTRj7eLMZxorttAsSA98d8Z+71b+O3w4Tpg6/Zwqta94hi2wy6dzJntx7kaZfAvHVWNdbBQEqGRYo+iNV0p5wJULmrMGn/4iKvjIco3nOsh4oZqQ/26xj//ueYCtZdRT+GyI2E9MEqftheGUzMcGPCsLoWkedKN5hJHEh+rEX/LxAOfF0hdbgiE3WUJZFtg761pBaz3KTNB1IvKFSS40L00cAgdXgTVCzXt5vbvFS4stcVQZLYS7f6b2tWEZyNhkZIGp2JGUK3YzjqC5zL5AWZp7LHFDJpV2zowHT3RZKjAU5WVXKPX9bO+3S6jLjFJ7HR56sXhJAeyWDrE6Hid7SqUsSPoEk0SDWc8oKTST2EcngWerBcjm3vheiUBbdznrAot+LNWhvK7YwdaVisAOx+ipVHCuBg3lOihIP8TGDfE573pRUqoEaPgxcyQcv037RA7YfXkwFSHN+BLR/7TxeQ40HyAiMq51cz38fjFsERKz0WUK+G5auQw7agyVnnLr5DBN0HLhx/rFARagljConn/9K18h2szdr97jMwz+HMBpuahU8eqNi/Tbe3/V67R6bbTRdqcgOretr3FfIORfTIbDELX+eYYWyrvFIfD6tiVd4mrjZ0Z0oXclGH/czZ1cnVHkWgeC9HQkDuqg" />
+</div>
+
+            <a href="#content" rel="noopener noreferrer" class="skipnavigation">
+                Skip to Content
+            </a>
+
+            <div id="divDEBUG" style="position: absolute; top: 65px; left: 90px; width: 44%; padding: 0px; margin: 0px; vertical-align: top; z-index: 9999;"></div>
+
+            <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$StylinScriptManager', 'form1', [], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+
+            <div class="body-container">
+
+                <div id="divDebugDimensions" class="script-container" style="visibility: hidden;">
+                    <div>Width: <span id="scrWidth"></span></div>
+                    <div>Height: <span id="scrHeight"></span></div>
+                    <div>
+                        System Name:<br />
+                        <span id="lblSystemName">PSV-SBEWEB1</span>
+                    </div>
+                    <div>
+                        User Agent:<br />
+                        <span id="lblUserAgent"></span>
+                    </div>
+                </div>
+
+                <header>
+
+                    <div class="site-header">
+
+                        <button id="hamburger-menu" class="hamburger-menu hamburger-menu-open" type="button" aria-label="Menu"></button>
+
+                        <div class="site-header-right">
+
+                            <!-- @@@  M E N U   T O P -->
+                            <div class="site-header-right-title">
+
+                                <div class="title-text">
+                                    <a href="/Default.aspx" rel="noopener noreferrer">Illinois State Board of Elections
+                                    </a>
+                                </div>
+
+                                <!-- @@@  M E N U   S E A R C H -->
+                                <div id="pnlSiteSearchContainer" class="site-header-right-search-container">
+	
+
+                                    <span id="lblServerNumber">P1</span>
+
+                                    <div class="header-buttons">
+                                        <a href="/Default.aspx" rel="noopener noreferrer">Home</a>
+                                        <a id="hypPublicationsHeader" rel="noopener noreferrer" href="/Main/Publications.aspx">Publications</a>
+                                        <a id="hypFeedbackHeader" rel="noopener noreferrer" href="/Main/Feedback.aspx">Feedback</a>                
+                                    </div>
+
+                                    
+
+                                
+</div>
+
+                            </div>
+
+                            <!-- @@@  M E N U   M O B I L E -->
+                            
+
+                            <!-- @@@  M E N U   N A V I G A T I O N -->
+                            <nav class="site-header-right-menu site-header-right-menu-close">
+
+                                <!-- 10/19/2022 - JW - This is the new menu. -->
+                                <div class="main-menu-container">
+                                    <span id="lblNewMenu"><a href='/InformationForVoters.aspx?MID=I0cuvBFuZRw%3d' rel='noopener noreferrer'>Information For Voters</a><a href='/CampaignDisclosure.aspx?MID=rfZ%2buidMSDY%3d' rel='noopener noreferrer'>Campaign Disclosure</a><a href='/VotingSystems.aspx?MID=RDsPmNG6UtQ%3d' rel='noopener noreferrer'>Voting Systems</a><a href='/RunningForOffice.aspx?MID=rOlNCTNZd9A%3d' rel='noopener noreferrer'>Running for Office</a><a href='/CandidateFilingAndResults.aspx?MID=kvB0px3%2bckA%3d' rel='noopener noreferrer'>Candidate Filing and Results</a><a href='/BEREP.aspx?MID=5kJmo5Vlmig%3d' rel='noopener noreferrer'>Business Registration</a><a href='/PressRoom.aspx?MID=7gaOXOhipwU%3d' rel='noopener noreferrer'>Press Room</a><a href='/Forms.aspx?MID=F1cqdrOu5Po%3d' rel='noopener noreferrer'>Forms</a><a href='/AboutTheBoard.aspx?MID=cmHrvo7CZrE%3d' rel='noopener noreferrer'>About The Board</a></span>
+                                </div>
+
+                                
+
+                                <!-- ### B E G I N N I N G   O F   O L D   M E N U -->
+                                <div id="MenuTabContainer" class="HoverMenuPanelHeader hide" style="width:100%;visibility:hidden;">
+	<div id="MenuTabContainer_header" class="ajax__tab_header">
+		<span id="MenuTabContainer_MenuTabPanel0_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel0" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel0_MenuTabPanelHeader0">Tab0</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel1_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel1" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel1_MenuTabPanelHeader1">Tab1</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel2_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel2" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel2_MenuTabPanelHeader2">Tab2</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel3_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel3" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel3_MenuTabPanelHeader3">Tab3</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel4_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel4" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel4_MenuTabPanelHeader4">Tab4</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel5_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel5" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel5_MenuTabPanelHeader5">Tab5</div>
+                                        </span></a></span></span></span><span id="MenuTabContainer_MenuTabPanel6_tab" class="ajax__tab"><span class="ajax__tab_outer"><span class="ajax__tab_inner"><a class="ajax__tab_tab" id="__tab_MenuTabContainer_MenuTabPanel6" href="#" style="text-decoration:none;"><span>
+                                            <div id="MenuTabContainer_MenuTabPanel6_MenuTabPanelHeader6">Tab6</div>
+                                        </span></a></span></span></span>
+	</div><div id="MenuTabContainer_body" class="ajax__tab_body" style="display:block;">
+		<div id="MenuTabContainer_MenuTabPanel0" class="ajax__tab_panel">
+
+		</div><div id="MenuTabContainer_MenuTabPanel1" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div><div id="MenuTabContainer_MenuTabPanel2" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div><div id="MenuTabContainer_MenuTabPanel3" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div><div id="MenuTabContainer_MenuTabPanel4" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div><div id="MenuTabContainer_MenuTabPanel5" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div><div id="MenuTabContainer_MenuTabPanel6" class="ajax__tab_panel" style="display:none;visibility:hidden;">
+
+		</div>
+	</div>
+</div>
+                                <!-- ### E N D   O F   O L D   M E N U -->
+
+                            </nav>
+
+                        </div>
+
+                    </div>
+
+                </header>
+
+                
+
+                <!-- ### MAINTENANCE MESSAGE -->
+                
+
+                <!-- ###  C O N T E N T -->
+                <a id="content" tabindex="-1"></a>
+                <main class="content-container">
+                    
+
+    <script type="text/javascript">
+
+        $(document).ready(function () {
+            $("div[class~='divElectionResultsMenuLink']").on('click', function () {
+                if (!$("#divSubmenu").is(":hover")) {
+                    $("#divSubmenu").toggleClass("hide");
+                };
+            });
+        });
+
+    </script>
+
+    <div id="ContentPlaceHolder1_pageTitle" class="sbePageHeader">
+        Election Results
+    </div>
+        
+        <div class="infoContainers width-33">
+            <div class="infoHeaders">
+                <span id="ContentPlaceHolder1_lblElection">2026 GENERAL PRIMARY</span>
+            </div>
+        </div>
+
+        
+    <div class="gridview-links width-75">
+
+        <div class="gridview-links-left">
+            <div class="infoContainers">
+                <div class="infoContent width-100">
+                    <span>Elections: </span>
+            <select name="ctl00$ContentPlaceHolder1$ddlElections" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ContentPlaceHolder1$ddlElections\&#39;,\&#39;\&#39;)&#39;, 0)" id="ContentPlaceHolder1_ddlElections" title="Election Drop Down List">
+	<option selected="selected" value="69">2026 GENERAL PRIMARY</option>
+	<option value="68">2025 CONSOLIDATED ELECTION</option>
+	<option value="66">2024 GENERAL ELECTION</option>
+	<option value="65">2024 GENERAL PRIMARY</option>
+	<option value="64">2023 CONSOLIDATED ELECTION</option>
+	<option value="62">2022 GENERAL ELECTION</option>
+	<option value="61">2022 GENERAL PRIMARY</option>
+	<option value="59">2021 CONSOLIDATED ELECTION</option>
+	<option value="58">2020 GENERAL ELECTION</option>
+	<option value="56">2020 GENERAL PRIMARY</option>
+	<option value="55">2019 CONSOLIDATED ELECTION</option>
+	<option value="54">2018 GENERAL ELECTION</option>
+	<option value="53">2018 GENERAL PRIMARY</option>
+	<option value="51">2016 GENERAL ELECTION</option>
+	<option value="50">2016 GENERAL PRIMARY</option>
+	<option value="49">2015 SPECIAL GENERAL ELECTION</option>
+	<option value="48">2015 SPECIAL PRIMARY</option>
+	<option value="44">2015 CONSOLIDATED ELECTION</option>
+	<option value="43">2014 GENERAL ELECTION</option>
+	<option value="41">2014 GENERAL PRIMARY</option>
+	<option value="40">2013 SPECIAL GENERAL ELECTION</option>
+	<option value="38">2013 SPECIAL PRIMARY</option>
+	<option value="33">2012 GENERAL ELECTION</option>
+	<option value="32">2012 GENERAL PRIMARY</option>
+	<option value="29">2010 GENERAL ELECTION</option>
+	<option value="30">2010 SPECIAL GENERAL ELECTION</option>
+	<option value="28">2010 GENERAL PRIMARY</option>
+	<option value="27">2009 SPECIAL GENERAL ELECTION</option>
+	<option value="26">2009 SPECIAL PRIMARY</option>
+	<option value="22">2008 GENERAL ELECTION</option>
+	<option value="24">2008 SPECIAL GENERAL ELECTION</option>
+	<option value="21">2008 GENERAL PRIMARY</option>
+	<option value="23">2008 SPECIAL PRIMARY</option>
+	<option value="19">2006 GENERAL ELECTION</option>
+	<option value="18">2006 GENERAL PRIMARY</option>
+	<option value="16">2004 GENERAL ELECTION</option>
+	<option value="15">2004 GENERAL PRIMARY</option>
+	<option value="13">2002 GENERAL ELECTION</option>
+	<option value="10">2002 GENERAL PRIMARY</option>
+	<option value="8">2000 GENERAL ELECTION</option>
+	<option value="7">2000 GENERAL PRIMARY</option>
+	<option value="11">1998 GENERAL ELECTION</option>
+	<option value="12">1998 GENERAL PRIMARY</option>
+
+</select>
+        </div>
+</div>
+            </div>
+        <div class="gridview-links-right">
+            <a id="ContentPlaceHolder1_lnkDownloadVoteTotals" class="floating-link" rel="noopener noreferrer" href="DownloadVoteTotals.aspx">
+                Download Vote Totals
+            </a>
+        </div>
+
+    </div>
+
+        <br />
+
+    <!-- Menu -->
+    <div class="divElectionResultsMenu">
+
+        <a id="ContentPlaceHolder1_hypFederalStatewide" class="divElectionResultsMenuLink" rel="noopener noreferrer" href="ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&amp;OfficeType=LpWf6lpbWOfBN3kEuxRi3A%3d%3d">Federal / Statewide</a>
+
+        <a id="ContentPlaceHolder1_hypSenate" class="divElectionResultsMenuLink" rel="noopener noreferrer" href="ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&amp;OfficeType=XmLrbPr2rU0jTLF%2f7%2fJHNA%3d%3d">Senate</a>
+
+        <div id="ContentPlaceHolder1_divHouse" class="divElectionResultsMenuLink">
+            House
+            <img src="/Images/Arrows/AccordianDownWhite.png" />
+
+            <div id="divSubmenu" class="hide">
+
+                <a id="ContentPlaceHolder1_hypDistrictAll" class="divSubmenuLink" rel="noopener noreferrer" href="ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&amp;OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y">District All</a>
+
+                <a id="ContentPlaceHolder1_hypDistrict1_25" class="divSubmenuLink" rel="noopener noreferrer" href="ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&amp;OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR4Fu5cxamu0awn%2bLrIqClxk%3d">District 1 to 25</a>
+
+                <a id="ContentPlaceHolder1_hypDistrict26_50" class="divSubmenuLink" rel="noopener noreferrer" href="ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&amp;OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FRwfnukmFiAy%2bbw26pdUB0bw%3d">District 26 to 50</a>
+
+                <a id="ContentPlaceHolder1_hypDistrict51_75" class="divSubmenuLink" rel="noopener noreferrer" href="ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&amp;OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR2Cfb7mGVsUhY5%2f8M4vtZyk%3d">District 51 to 75</a>
+
+                <a id="ContentPlaceHolder1_hypDistrict76_100" class="divSubmenuLink" rel="noopener noreferrer" href="ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&amp;OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR5xMw75TpkL1Oxne%2fXomoYY%3d">District 76 to 100</a>
+
+                <a id="ContentPlaceHolder1_hypDistrict101_118" class="divSubmenuLink" rel="noopener noreferrer" href="ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&amp;OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR9%2fm6JF8Ruz9kD4ufAF0Mq8%3d">District 101 to 118</a>
+
+            </div>
+
+        </div>
+
+        <a id="ContentPlaceHolder1_hypJudicial" class="divElectionResultsMenuLink" rel="noopener noreferrer" href="ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&amp;OfficeType=OIPn0DmJsHWCRPQwcCA4%2bK%2bzeOSGzX4E">Judicial</a>
+
+        <a id="ContentPlaceHolder1_hypCounty" class="divElectionResultsMenuLink" rel="noopener noreferrer" href="ElectionVoteTotalsCounty.aspx?ID=Z2J%2fvYpKX8w%3d">County</a>
+
+        <a id="ContentPlaceHolder1_hypSpecifyRace" class="divElectionResultsMenuLink" rel="noopener noreferrer" href="VoteTotalSearch.aspx?ID=Z2J%2fvYpKX8w%3d">Specify Race</a>
+
+        <a id="ContentPlaceHolder1_hypPrecinct" class="electionResultsActive" rel="noopener noreferrer" href="ElectionVoteTotalsPrecinct.aspx?ID=Z2J%2fvYpKX8w%3d">Precinct</a>
+
+    </div>
+
+    <div class="margin padding text-Center">
+        <a id="ContentPlaceHolder1_lnkJurisdiction" class="floating-link" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lnkJurisdiction&#39;,&#39;&#39;)">
+            Precinct Downloads by Jurisdiction</a>
+
+        <a id="ContentPlaceHolder1_lnkOffice" class="floating-link" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lnkOffice&#39;,&#39;&#39;)">
+            Precinct Downloads by Office</a>
+    </div>
+
+    <br />
+
+    <div class="infoContainers width-50">
+        <div class="infoContent">
+            Please Note: Counties which have a city board of election commissioners within their boundaries will have separate result files for the county and the city.  
+                In order to have all results from within a split-jurisdiction county you must download both the county file and the city file.
+        </div>
+    </div>
+
+    <hr />
+
+
+    <div class="text-Center">
+        <div id="ContentPlaceHolder1_divJurisdictions" class="inlineBlock">
+            <div id="ContentPlaceHolder1_pnlJurisdictions" class="infoContainers infoContent">
+	
+                <div id="ContentPlaceHolder1_divJurisdictionFiles" class="inlineBlock textLeft" style="column-count: 3; column-gap: 25px; line-height: 25px; margin-left: 100px"><a href="\Downloads\ElectionOperations\ElectionResults\69\69-1-ADAMS-2026GP.csv" target="_blank" rel="noopener noreferrer">ADAMS</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-2-ALEXANDER-2026GP.csv" target="_blank" rel="noopener noreferrer">ALEXANDER</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-3-BOND-2026GP.csv" target="_blank" rel="noopener noreferrer">BOND</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-4-BOONE-2026GP.csv" target="_blank" rel="noopener noreferrer">BOONE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-5-BROWN-2026GP.csv" target="_blank" rel="noopener noreferrer">BROWN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-6-BUREAU-2026GP.csv" target="_blank" rel="noopener noreferrer">BUREAU</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-7-CALHOUN-2026GP.csv" target="_blank" rel="noopener noreferrer">CALHOUN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-8-CARROLL-2026GP.csv" target="_blank" rel="noopener noreferrer">CARROLL</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-9-CASS-2026GP.csv" target="_blank" rel="noopener noreferrer">CASS</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-10-CHAMPAIGN-2026GP.csv" target="_blank" rel="noopener noreferrer">CHAMPAIGN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-11-CHRISTIAN-2026GP.csv" target="_blank" rel="noopener noreferrer">CHRISTIAN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-104-CITY OF BLOOMINGTON-McLEAN-2026GP.csv" target="_blank" rel="noopener noreferrer">CITY OF BLOOMINGTON McLEAN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-105-CITY OF CHICAGO-COOK-2026GP.csv" target="_blank" rel="noopener noreferrer">CITY OF CHICAGO COOK</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-106-CITY OF DANVILLE-VERMILION-2026GP.csv" target="_blank" rel="noopener noreferrer">CITY OF DANVILLE VERMILION</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-107-CITY OF EAST ST. LOUIS-ST. CLAIR-2026GP.csv" target="_blank" rel="noopener noreferrer">CITY OF EAST ST. LOUIS ST. CLAIR</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-108-CITY OF GALESBURG-KNOX-2026GP.csv" target="_blank" rel="noopener noreferrer">CITY OF GALESBURG KNOX</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-110-CITY OF ROCKFORD-WINNEBAGO-2026GP.csv" target="_blank" rel="noopener noreferrer">CITY OF ROCKFORD WINNEBAGO</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-12-CLARK-2026GP.csv" target="_blank" rel="noopener noreferrer">CLARK</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-13-CLAY-2026GP.csv" target="_blank" rel="noopener noreferrer">CLAY</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-14-CLINTON-2026GP.csv" target="_blank" rel="noopener noreferrer">CLINTON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-15-COLES-2026GP.csv" target="_blank" rel="noopener noreferrer">COLES</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-16-COOK-2026GP.csv" target="_blank" rel="noopener noreferrer">COOK</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-17-CRAWFORD-2026GP.csv" target="_blank" rel="noopener noreferrer">CRAWFORD</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-18-CUMBERLAND-2026GP.csv" target="_blank" rel="noopener noreferrer">CUMBERLAND</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-19-DeKALB-2026GP.csv" target="_blank" rel="noopener noreferrer">DeKALB</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-20-DeWITT-2026GP.csv" target="_blank" rel="noopener noreferrer">DeWITT</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-21-DOUGLAS-2026GP.csv" target="_blank" rel="noopener noreferrer">DOUGLAS</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-22-DuPAGE-2026GP.csv" target="_blank" rel="noopener noreferrer">DuPAGE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-23-EDGAR-2026GP.csv" target="_blank" rel="noopener noreferrer">EDGAR</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-24-EDWARDS-2026GP.csv" target="_blank" rel="noopener noreferrer">EDWARDS</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-25-EFFINGHAM-2026GP.csv" target="_blank" rel="noopener noreferrer">EFFINGHAM</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-26-FAYETTE-2026GP.csv" target="_blank" rel="noopener noreferrer">FAYETTE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-27-FORD-2026GP.csv" target="_blank" rel="noopener noreferrer">FORD</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-28-FRANKLIN-2026GP.csv" target="_blank" rel="noopener noreferrer">FRANKLIN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-29-FULTON-2026GP.csv" target="_blank" rel="noopener noreferrer">FULTON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-30-GALLATIN-2026GP.csv" target="_blank" rel="noopener noreferrer">GALLATIN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-31-GREENE-2026GP.csv" target="_blank" rel="noopener noreferrer">GREENE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-32-GRUNDY-2026GP.csv" target="_blank" rel="noopener noreferrer">GRUNDY</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-33-HAMILTON-2026GP.csv" target="_blank" rel="noopener noreferrer">HAMILTON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-34-HANCOCK-2026GP.csv" target="_blank" rel="noopener noreferrer">HANCOCK</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-35-HARDIN-2026GP.csv" target="_blank" rel="noopener noreferrer">HARDIN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-36-HENDERSON-2026GP.csv" target="_blank" rel="noopener noreferrer">HENDERSON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-37-HENRY-2026GP.csv" target="_blank" rel="noopener noreferrer">HENRY</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-38-IROQUOIS-2026GP.csv" target="_blank" rel="noopener noreferrer">IROQUOIS</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-39-JACKSON-2026GP.csv" target="_blank" rel="noopener noreferrer">JACKSON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-40-JASPER-2026GP.csv" target="_blank" rel="noopener noreferrer">JASPER</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-41-JEFFERSON-2026GP.csv" target="_blank" rel="noopener noreferrer">JEFFERSON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-42-JERSEY-2026GP.csv" target="_blank" rel="noopener noreferrer">JERSEY</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-43-JoDAVIESS-2026GP.csv" target="_blank" rel="noopener noreferrer">JoDAVIESS</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-44-JOHNSON-2026GP.csv" target="_blank" rel="noopener noreferrer">JOHNSON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-45-KANE-2026GP.csv" target="_blank" rel="noopener noreferrer">KANE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-46-KANKAKEE-2026GP.csv" target="_blank" rel="noopener noreferrer">KANKAKEE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-47-KENDALL-2026GP.csv" target="_blank" rel="noopener noreferrer">KENDALL</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-48-KNOX-2026GP.csv" target="_blank" rel="noopener noreferrer">KNOX</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-49-LAKE-2026GP.csv" target="_blank" rel="noopener noreferrer">LAKE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-50-LaSALLE-2026GP.csv" target="_blank" rel="noopener noreferrer">LaSALLE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-51-LAWRENCE-2026GP.csv" target="_blank" rel="noopener noreferrer">LAWRENCE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-52-LEE-2026GP.csv" target="_blank" rel="noopener noreferrer">LEE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-53-LIVINGSTON-2026GP.csv" target="_blank" rel="noopener noreferrer">LIVINGSTON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-54-LOGAN-2026GP.csv" target="_blank" rel="noopener noreferrer">LOGAN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-55-MACON-2026GP.csv" target="_blank" rel="noopener noreferrer">MACON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-56-MACOUPIN-2026GP.csv" target="_blank" rel="noopener noreferrer">MACOUPIN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-57-MADISON-2026GP.csv" target="_blank" rel="noopener noreferrer">MADISON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-58-MARION-2026GP.csv" target="_blank" rel="noopener noreferrer">MARION</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-59-MARSHALL-2026GP.csv" target="_blank" rel="noopener noreferrer">MARSHALL</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-60-MASON-2026GP.csv" target="_blank" rel="noopener noreferrer">MASON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-61-MASSAC-2026GP.csv" target="_blank" rel="noopener noreferrer">MASSAC</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-62-McDONOUGH-2026GP.csv" target="_blank" rel="noopener noreferrer">McDONOUGH</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-63-McHENRY-2026GP.csv" target="_blank" rel="noopener noreferrer">McHENRY</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-64-McLEAN-2026GP.csv" target="_blank" rel="noopener noreferrer">McLEAN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-65-MENARD-2026GP.csv" target="_blank" rel="noopener noreferrer">MENARD</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-66-MERCER-2026GP.csv" target="_blank" rel="noopener noreferrer">MERCER</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-67-MONROE-2026GP.csv" target="_blank" rel="noopener noreferrer">MONROE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-68-MONTGOMERY-2026GP.csv" target="_blank" rel="noopener noreferrer">MONTGOMERY</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-69-MORGAN-2026GP.csv" target="_blank" rel="noopener noreferrer">MORGAN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-70-MOULTRIE-2026GP.csv" target="_blank" rel="noopener noreferrer">MOULTRIE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-71-OGLE-2026GP.csv" target="_blank" rel="noopener noreferrer">OGLE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-72-PEORIA-2026GP.csv" target="_blank" rel="noopener noreferrer">PEORIA</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-73-PERRY-2026GP.csv" target="_blank" rel="noopener noreferrer">PERRY</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-74-PIATT-2026GP.csv" target="_blank" rel="noopener noreferrer">PIATT</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-75-PIKE-2026GP.csv" target="_blank" rel="noopener noreferrer">PIKE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-76-POPE-2026GP.csv" target="_blank" rel="noopener noreferrer">POPE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-77-PULASKI-2026GP.csv" target="_blank" rel="noopener noreferrer">PULASKI</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-78-PUTNAM-2026GP.csv" target="_blank" rel="noopener noreferrer">PUTNAM</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-79-RANDOLPH-2026GP.csv" target="_blank" rel="noopener noreferrer">RANDOLPH</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-80-RICHLAND-2026GP.csv" target="_blank" rel="noopener noreferrer">RICHLAND</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-81-ROCK ISLAND-2026GP.csv" target="_blank" rel="noopener noreferrer">ROCK ISLAND</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-82-SALINE-2026GP.csv" target="_blank" rel="noopener noreferrer">SALINE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-83-SANGAMON-2026GP.csv" target="_blank" rel="noopener noreferrer">SANGAMON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-84-SCHUYLER-2026GP.csv" target="_blank" rel="noopener noreferrer">SCHUYLER</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-85-SCOTT-2026GP.csv" target="_blank" rel="noopener noreferrer">SCOTT</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-86-SHELBY-2026GP.csv" target="_blank" rel="noopener noreferrer">SHELBY</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-88-ST. CLAIR-2026GP.csv" target="_blank" rel="noopener noreferrer">ST. CLAIR</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-87-STARK-2026GP.csv" target="_blank" rel="noopener noreferrer">STARK</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-89-STEPHENSON-2026GP.csv" target="_blank" rel="noopener noreferrer">STEPHENSON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-90-TAZEWELL-2026GP.csv" target="_blank" rel="noopener noreferrer">TAZEWELL</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-91-UNION-2026GP.csv" target="_blank" rel="noopener noreferrer">UNION</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-92-VERMILION-2026GP.csv" target="_blank" rel="noopener noreferrer">VERMILION</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-93-WABASH-2026GP.csv" target="_blank" rel="noopener noreferrer">WABASH</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-94-WARREN-2026GP.csv" target="_blank" rel="noopener noreferrer">WARREN</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-95-WASHINGTON-2026GP.csv" target="_blank" rel="noopener noreferrer">WASHINGTON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-96-WAYNE-2026GP.csv" target="_blank" rel="noopener noreferrer">WAYNE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-97-WHITE-2026GP.csv" target="_blank" rel="noopener noreferrer">WHITE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-98-WHITESIDE-2026GP.csv" target="_blank" rel="noopener noreferrer">WHITESIDE</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-99-WILL-2026GP.csv" target="_blank" rel="noopener noreferrer">WILL</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-100-WILLIAMSON-2026GP.csv" target="_blank" rel="noopener noreferrer">WILLIAMSON</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-101-WINNEBAGO-2026GP.csv" target="_blank" rel="noopener noreferrer">WINNEBAGO</a><br/><a href="\Downloads\ElectionOperations\ElectionResults\69\69-102-WOODFORD-2026GP.csv" target="_blank" rel="noopener noreferrer">WOODFORD</a><br/></div>
+            
+</div>
+
+            
+        </div>
+
+        
+    </div>
+
+                </main>
+
+                <!-- ###  F O O T E R -->
+                <footer id="divMasterPageFooter" class="footer">
+
+                    <div class="footer-container">
+
+                        <!-- ### L E F T -->
+                        <div class="footer-column">
+
+                            <div class="footer-address">
+
+                                <div class="footer-content">
+                                    <p>Springfield Office</p>
+
+                                    <div>
+                                        2329 S. MacArthur Blvd.
+                                                <br />
+                                        Springfield, IL 62704
+                                                <br />
+                                        Phone: 217-782-4141
+                                                <br />
+                                        Fax: 217-782-5959
+                                                <br />
+                                        TTY: 800-964-3013
+                                    </div>
+                                </div>
+
+                                <div class="footer-content">
+                                    <p>Chicago Office</p>
+
+                                    <div>
+                                        69 W. Washington Suite LL08
+                                                <br />
+                                        Chicago, IL 60602
+                                                <br />
+                                        Phone: 312-814-6440
+                                                <br />
+                                        Fax: 312-814-6485
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- ### C E N T E R -->
+                        <div class="footer-column">
+
+                            <div class="footer-content">
+
+                                <p>External Links</p>
+
+                                <nav>
+
+                                    <a id="hypIllinoisAmberAlert" rel="noopener noreferrer" href="http://www.amberillinois.org/" target="_blank">Illinois Amber Alert</a>
+                                        <br />
+                                    <a id="hypNationalCenterForMissingAndExploitedChildren" rel="noopener noreferrer" href="http://www.missingkids.org/home" target="_blank">National Center for Missing and Exploited Children</a>
+                                        <br />
+                                    <a id="hypIllinoisElectionStatutes" rel="noopener noreferrer" href="https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ChapterID=3&amp;ActID=170" target="_blank">Illinois Election Statutes</a>
+                                        <br />
+                                    <a id="hypFederalElectionCommission" rel="noopener noreferrer" href="https://www.fec.gov/" target="_blank">Federal Election Commission</a>
+                                        <br />
+                                    <a id="hypStateOfIllinoisHomepage" rel="noopener noreferrer" href="https://www2.illinois.gov/" target="_blank">State of Illinois Homepage</a>
+                                        <br />
+                                    <a id="hypElectionAssistanceCommission" rel="noopener noreferrer" href="https://www.eac.gov/" target="_blank">Election Assistance Commission</a>
+
+                                </nav>
+
+                            </div>
+
+                        </div>
+
+                        <!-- ### R I G H T -->
+                        <div class="footer-column">
+
+                            <div class="footer-content">
+
+                                <nav>                            
+
+                                    <a id="hypContactUsFooter" rel="noopener noreferrer" href="/Main/ContactUs.aspx">Contact Us</a>
+
+                                    <br />
+                                
+                                    <a id="hypEmploymentOpportunitiesFooter" rel="noopener noreferrer" href="/AboutTheBoard/EmploymentOpportunities.aspx">Employment Opportunities</a>
+
+                                    <br />
+
+                                   <a id="hypFeedbackFooter" rel="noopener noreferrer" href="/Main/Feedback.aspx">Feedback</a>
+
+                                    <br />
+                               
+                                    <a id="hypPublicationsFooter" rel="noopener noreferrer" href="/Main/Publications.aspx">Publications</a>
+
+                                    <br />
+
+                                    <a id="hypGlossaryFooter" rel="noopener noreferrer" href="/Main/Glossary.aspx">Glossary</a>
+
+                                    <br />
+
+                                    <a id="hypFAQFooter" rel="noopener noreferrer" href="/Main/FAQ.aspx">Frequently Asked Questions</a>
+
+                                </nav>
+
+                                <nav class="footer-social">
+                                    <a id="hypFacebook" rel="noopener noreferrer" href="https://facebook.com/illinoissbe" target="_blank"><img src="/Images/Redesign/Social Media/social-facebook.png" alt="Facebook" /></a>
+                                        &nbsp;
+                                    <a id="hypTwitter" rel="noopener noreferrer" href="https://twitter.com/illinoissbe" target="_blank"><img src="/Images/Redesign/Social Media/social-twitter.png" alt="Twitter" /></a>
+                                        &nbsp;
+                                    <a id="hypYoutube" rel="noopener noreferrer" href="https://www.youtube.com/channel/UCtUHF1XFzIvPGmMOp0ohOCQ" target="_blank"><img src="/Images/Redesign/Social Media/social-youtube.png" alt="YouTube" /></a>
+                                </nav>
+
+                            </div>
+
+                        </div>
+
+                    </div> <!-- // F O O T E R - C O N T A I N E R -->
+                    
+
+                </footer> <!-- // F O O T E R -->
+                
+
+            </div> <!-- // B O D Y   C O N T A I N E R -->
+
+        
+
+<script type="text/javascript">
+//<![CDATA[
+var SBEIsMobileDevice = false;
+var SBEIsRobot = false;
+var SBEIsDEBUGMobile = false;
+function IsMobileUserAgent() {
+    var mobileWidth = 600;
+    var blnIsMobileUserAgent = SBEIsMobileDevice;
+    if ((!(SBEIsMobileDevice)) && (window.innerWidth != undefined)) {
+        blnIsMobileUserAgent = (window.innerWidth <= mobileWidth);
+    };
+    return blnIsMobileUserAgent;
+};Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel0"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel0"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel1"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel1"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel2"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel2"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel3"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel3"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel4"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel4"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel5"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel5"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabPanel, {"headerTab":$get("__tab_MenuTabContainer_MenuTabPanel6"),"ownerID":"MenuTabContainer","wasLoadedOnce":false}, null, {"owner":"MenuTabContainer"}, $get("MenuTabContainer_MenuTabPanel6"));
+});
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.TabContainer, {"activeTabIndex":0,"clientStateField":$get("MenuTabContainer_ClientState"),"onDemand":false,"tabStripPlacement":0,"useVerticalStripPlacement":false}, null, null, $get("MenuTabContainer"));
+});
+//]]>
+</script>
+</form>
+
+        <script type="text/javascript" src="/Scripts/MasterPage.js" defer></script>
+
+    <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a56f94120c36423a',t:'MTc5NDA4ODQ4Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a56f94120c36423a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</html>

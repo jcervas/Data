@@ -1,0 +1,224 @@
+{
+  "last_probe": "2026-12-23T04:42:17Z",
+  "last_result": {
+    "probe_id": "md-2026-election-data",
+    "found": true,
+    "blocked": false,
+    "official": true,
+    "fingerprint": "sha256:6727c9d622e7a972ce7833325d4ef0eb89b2e32d43250bc0b10f4fc9b8360064",
+    "version": null,
+    "timestamp": null,
+    "detail": "HTTP 200 text/html",
+    "url": "https://elections.maryland.gov/elections/2026/election_data/index.html"
+  },
+  "probes": [
+    {
+      "at": "2026-11-26T21:41:58Z",
+      "probe_id": "md-2026-election-data",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /GG26|General\\s+Election[^<]{0,80}Precinct/ not on page"
+    },
+    {
+      "at": "2026-12-03T04:40:11Z",
+      "probe_id": "md-2026-election-data",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /GG26|General\\s+Election[^<]{0,80}Precinct/ not on page"
+    },
+    {
+      "at": "2026-12-04T04:40:25Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:3208130ab3b6c8b28696ad6b272254ab604e59d196c524dc7abf1e262f3435bf",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-05T04:40:24Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:8d8dcf2fcd679f66d769e954c2f090052c3996d94d08f83ef112d5f9d5523c7d",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-06T04:40:21Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:ac7c132297d6c8051cc475da34230a225eae7e84076a376ddece77c8948bfa83",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-07T05:11:25Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:7ccc9b748117cd1647c6085da3dab20a5e86abacf431564f1238b486d01689c6",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-08T10:40:09Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:88e2a2c79dd370a8b0ad876d09fef6459c2b83db47cd70ebfbebd1b383eb7136",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-09T10:53:33Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:a7a6c9ce028c845f4b59857bd613c6e0820e0476eabc7500c74c35b922b6985a",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-10T10:40:27Z",
+      "probe_id": "md-2026-election-data",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-11T10:42:05Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:cc27b9e77385d88e3721e6d729f7249d0c87adc1c0b3822730e22e3187e33910",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-12T10:55:01Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:22fcb4dbb9463eb1ec4e5110ad428a87f59ce88d6917cb16cfa56e068df66041",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-13T10:40:09Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:37f3ac0bab9027a7cdbd6a139ec41566f3395dc220d71ecc9a96af50657a3fa6",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-14T10:43:54Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:62898ea804c4d4d272631e22732454b0aa6073db6cd4eb61cbae86fd5cc703de",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-15T10:40:23Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:e43d90b9e9806ff4073c1a3dd251c79b8a16d16ed03ee12d347de6e7e349ffeb",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-16T10:40:21Z",
+      "probe_id": "md-2026-election-data",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-17T16:40:27Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:72dae2b5dafad6d480522c75d30326982dd91f02233c2728e9487261a0bda238",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-18T16:40:23Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:29b96599e03c009e952596f6656f0cbfe6e68279c54d3df43f97f24caae0f18b",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-19T20:10:07Z",
+      "probe_id": "md-2026-election-data",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-20T23:09:25Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:a4b50af2559e9165520687f444d640202ade0cf241b8f63405b6d8c8ceef3144",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-22T04:40:19Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:0106219a4eb993a323ad0512e31ef6a9b73d805304f11770aa11e50623fa4ce5",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-23T04:42:17Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:6727c9d622e7a972ce7833325d4ef0eb89b2e32d43250bc0b10f4fc9b8360064",
+      "detail": "HTTP 200 text/html"
+    }
+  ],
+  "attention_sent": [
+    "norun:sha256:3208130ab3b6c8b28696ad6b272254ab604e59d196c524dc7abf1e262f3435bf",
+    "norun:sha256:8d8dcf2fcd679f66d769e954c2f090052c3996d94d08f83ef112d5f9d5523c7d",
+    "norun:sha256:ac7c132297d6c8051cc475da34230a225eae7e84076a376ddece77c8948bfa83",
+    "norun:sha256:7ccc9b748117cd1647c6085da3dab20a5e86abacf431564f1238b486d01689c6",
+    "norun:sha256:88e2a2c79dd370a8b0ad876d09fef6459c2b83db47cd70ebfbebd1b383eb7136",
+    "norun:sha256:a7a6c9ce028c845f4b59857bd613c6e0820e0476eabc7500c74c35b922b6985a",
+    "blocked:2026-12-10",
+    "norun:sha256:cc27b9e77385d88e3721e6d729f7249d0c87adc1c0b3822730e22e3187e33910",
+    "norun:sha256:22fcb4dbb9463eb1ec4e5110ad428a87f59ce88d6917cb16cfa56e068df66041",
+    "norun:sha256:37f3ac0bab9027a7cdbd6a139ec41566f3395dc220d71ecc9a96af50657a3fa6",
+    "norun:sha256:62898ea804c4d4d272631e22732454b0aa6073db6cd4eb61cbae86fd5cc703de",
+    "norun:sha256:e43d90b9e9806ff4073c1a3dd251c79b8a16d16ed03ee12d347de6e7e349ffeb",
+    "norun:sha256:72dae2b5dafad6d480522c75d30326982dd91f02233c2728e9487261a0bda238",
+    "norun:sha256:29b96599e03c009e952596f6656f0cbfe6e68279c54d3df43f97f24caae0f18b",
+    "norun:sha256:a4b50af2559e9165520687f444d640202ade0cf241b8f63405b6d8c8ceef3144",
+    "norun:sha256:0106219a4eb993a323ad0512e31ef6a9b73d805304f11770aa11e50623fa4ce5",
+    "norun:sha256:6727c9d622e7a972ce7833325d4ef0eb89b2e32d43250bc0b10f4fc9b8360064"
+  ]
+}

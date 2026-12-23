@@ -1,0 +1,44 @@
+{
+ "fetched_by": "WA_fetch.py",
+ "retrieved": "2026-11-07T22:57:48Z",
+ "started": "2026-11-07T22:57:30Z",
+ "election_date_requested": "2026-11-03",
+ "public_election_id": "20261103",
+ "same_date_election_ids": [
+  "20261103"
+ ],
+ "jurisdiction_id": "01000000-f977-1a83-1ed4-08ddd69e9e69",
+ "api_data_url": "https://results.votewa.gov/results/public/api/elections/washington/20261103/data",
+ "api_stats_url": "https://results.votewa.gov/results/public/api/elections/washington/20261103/stats",
+ "election_as_of": "2026-11-07T22:43:30.948457Z",
+ "election_publish_date": "2026-11-07T22:43:31.2145756Z",
+ "publish_version_id": "81dcc619-bf3a-4f4d-9df1-28929e705476",
+ "precinct_report_name": "Summary and Precinct Results Excel",
+ "precinct_blob_name": "Results_8fc2881f-7279-4051-aff2-4c2f32f12911.xlsx",
+ "precinct_source_url": "https://results.votewa.gov/cdn/results/01000000-f977-1a83-1ed4-08ddd69e9e69/Results_8fc2881f-7279-4051-aff2-4c2f32f12911.xlsx",
+ "precinct_sha256": "8ed7c0a2798572369bfc9633812634d37f0cc1ddbe5a72b7d465aa93d6f3863a",
+ "precinct_sheet_rows": {
+  "Summary Results": 7072,
+  "Precinct Results": 1048575,
+  "Precinct Results (2)": 222242
+ },
+ "all_results_report_name": "All Results Excel",
+ "all_results_blob_name": "All Results_f6b79d4f-6fac-4a37-b21b-487ba4fb74cb.xlsx",
+ "all_results_source_url": "https://results.votewa.gov/cdn/results/01000000-f977-1a83-1ed4-08ddd69e9e69/All%20Results_f6b79d4f-6fac-4a37-b21b-487ba4fb74cb.xlsx",
+ "all_results_sha256": "4a4e8f0d21d76fb7047a0d26f69a4d4c20d0c63329b004c05b1f10d89f34c708",
+ "estimated_ballots_left_to_count": 350729.0,
+ "stats_counties": 39,
+ "stats_entries_stale_over_36h": 17,
+ "stats_oldest_last_updated": "2026-11-04T04:11:49.886666+00:00",
+ "stats_snapshot": "WA_api_stats_2026-11-07T22_43_30.948457Z.json",
+ "files": {
+  "precinct_xlsx": "WA_2026G_Summary_and_Precinct_Results.xlsx",
+  "all_results_xlsx": "WA_2026G_All_Results.xlsx",
+  "election_data_json": "WA_api_elections_washington_20261103_data.json",
+  "county_totals_csv": "WA_2026_house_county_totals_published.csv",
+  "district_totals_csv": "WA_2026_house_district_totals_published.csv",
+  "census_county_fips": "national_county2020.txt"
+ },
+ "warning": "precinct_source_url is a RECORD OF WHAT THIS RUN RESOLVED, not an input. The blobName GUID rotates on every publish and a superseded blob URL keeps returning HTTP 200 with the OLD bytes, so re-reading this URL serves a silently stale snapshot. Always re-run WA_fetch.py to re-derive it.",
+ "incomplete": "Washington is all vote-by-mail and these totals are INCOMPLETE, not merely unofficial. County canvass certification is 21 days after the general (RCW 29A.60.190); the Secretary of State certifies no later than the thirtieth day (RCW 29A.60.250)."
+}

@@ -1,0 +1,26 @@
+{
+  "state": "SD",
+  "current": "unofficial",
+  "want": "certified",
+  "check_after": "2026-11-27",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "home-page-official-label",
+      "url": "https://electionresults.sd.gov/",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "text/html"},
+      "contains": "(?<![Uu]n)Official Results",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "SD_fetch.py", "_raw/SD"],
+    ["python3", "-I", "SD_build.py", "--latest"]
+  ],
+  "status_args": {
+    "validation": "precinct rows equal each county export's TOTALS row (66/66), all 132 county x candidate cells equal the Statewide Export, and the grand total equals the SoS statewide-races page (asserted by SD_build.py)"
+  },
+  "notes": "Holds the 11/26 re-pull of the 66 per-county Precinct postbacks (305,586 votes, +1 since Nov 7), still headed 'Unofficial Results'. County canvass within six calendar days (SDCL 12-20-36, 11/9); the state board of canvassers examines county returns within seven days after the election (SDCL 12-20-47, 11/10), adjourning up to ten more days for late returns, so the statutory window closed by 11/20 -- check_after is simply tomorrow. The probe matches 'Official Results' but not 'Unofficial Results' (bare host = the 11/3 general; eid=773 is the primary). If the site is never relabeled, the certified canvass is on sdsos.gov (likely a PDF): a human should decide whether to compare it against this CSV rather than parse it. SD_fetch.py makes ~70 requests at 1.1 s spacing (~2.5 min); run it in the background."
+}

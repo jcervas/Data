@@ -1,0 +1,32 @@
+{
+  "state": "CO",
+  "current": "unofficial",
+  "want": "certified",
+  "check_after": "2026-11-30",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "sos-certified-precinct-xlsx",
+      "url": "https://www.coloradosos.gov/pubs/elections/Results/Archives.html",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "html"},
+      "contains": "2026/2026General[^\"]*Precinct[^\"]*Results[^\"]*\\.xlsx",
+      "means": "certified",
+      "curl": true
+    },
+    {
+      "id": "clarity-statewide-banner",
+      "argv": ["python3", "-I", "_pipeline/probes/clarity_probe.py", "https://results.enr.clarityelections.com", "CO/127407"],
+      "means": "posted"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "CO_fetch.py"],
+    ["python3", "-I", "CO_build.py", "_raw/CO", "CO_2026_house_precinct.csv"]
+  ],
+  "status_args": {
+    "validation": "precinct rows (json/ALL.json, 64 counties) sum exactly to the statewide Clarity district totals in all 8 CDs and to each county's own summary.json in every county x district check"
+  },
+  "notes": "Current CSV is the post-county-canvass ENR (statewide snapshot 11/25/2026 4:11 PM MST, ver 387473), banner 'Unofficial Results'. Dates from the SoS 2026 Election Calendar (_raw/CO/2026ElectionCalendar.pdf): county canvass and official abstract due Nov 25, 2026 (C.R.S. 1-10-102(1), 1-10-103(1)); final canvass results uploaded to ENR by COB Nov 27, 2026 (SoS Rule 11.9.7); SoS compiles returns by Nov 27 (C.R.S. 1-10.5-102(1)); recounts through Dec 4-8. check_after is the first business day after the Rule 11.9.7 upload. The certified statewide precinct XLSX historically lands months later (the 2018 file was announced March 29, 2019); when Archives.html links a 2026 General precinct-results XLSX, CO_build.py needs a new parser for it (not written yet). The Clarity probe is two requests (current_ver.txt + electionsettings.json banner); EID 127407 is hard-coded in the probe only, CO_fetch.py re-derives it from coloradosos.gov/pubs/elections/resultsData.html. A full run is ~320 serial Clarity requests (~10 min) through _pipeline/probes/clarity_common.py."
+}

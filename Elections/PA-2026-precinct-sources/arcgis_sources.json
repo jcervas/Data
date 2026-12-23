@@ -1,0 +1,1203 @@
+{
+ "_note": "Counties publishing 11/3/2026 precinct results as an Esri feature layer. The value is the ArcGIS ONLINE ITEM ID of the feature service, not its URL: a hosted service's URL carries a hash that changes when the county republishes the layer, while the item id survives it, so fetch_arcgis.py looks the URL up at run time. To find one: open the county's results dashboard, take its org host, and search that org's public feature services -- {portal}/sharing/rest/search?q=owner:{owner} type:\"Feature Service\" -- because a dashboard's config names only web maps and those are usually not publicly readable.",
+ "_where_layers_hide": "Three publication channels, and a sweep of one says nothing about the other two. This folder has now been wrong about a county's geography three times for the same reason, so the channels are written down here. (1) ArcGIS ONLINE organizations -- searchable, but only if you have the org's ID. Guessing the urlKey fails more often than it works: Sullivan is 'sullcopa', Washington is 'washingtoncopa', and clarion.maps.arcgis.com is a university. A urlKey that exists usually answers portals/self with access 'private' and withholds its id, which looks like a dead end and is not: take any public item of the county's, read its orgId, and search q=orgid:<id>. An ArcGIS Hub site is the cheapest source of that id -- the HTML carries \"orgId\" in plain text even when the site's pages are empty (Clarion). Once inside an org, the layer is often not named for precincts and not owned by a GIS account, so go through the apps: {portal}/sharing/rest/content/items/{appid}/data names a Web Map, and that map's operationalLayers name the services (Butler, Bradford, Clarion). (2) ON-PREMISES ArcGIS Enterprise portals -- invisible to any AGOL search by construction, because they are not in the AGOL namespace at all. The sharing REST API is identical, so the same two reads work against them (bcmaps.bradfordco.org for Bradford, gis.mifflincountypa.gov for Mifflin, gismaps.columbiapa.org for Columbia). Finding the HOST is the hard part and prefix guessing is unreliable: Bradford's is 'bcmaps', Columbia's is 'gismaps'. Read the county's own GIS page for the link instead, and beware wildcard DNS -- clarioncounty.org, columbiapa.org, mifflincounty.org and washingtoncounty.org all resolve every subdomain to a parking IP, so a hostname resolving proves nothing. Also check the FOLDERS: /arcgis/rest/services lists a handful of services and a few folder names, and Mifflin's election layer was inside Hosted while the root listing showed only imagery. (3) PASDA, the state clearinghouse at mapservices.pasda.psu.edu/server/rest/services/pasda/{County}County/MapServer, which republishes county-contributed layers and is neither of the above. It exists for some counties and not others, and it is where Washington's own election-precinct layer turns out to be public even though the county's org refuses it. One practical gotcha: PASDA's TLS chain needs a complete CA bundle -- with Anaconda's cacert.pem curl fails with 'unable to get local issuer certificate' and no HTTP status at all, which reads like the host being down. Pass certifi's bundle.",
+ "sources": {
+  "Adams": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42001%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "5 of 5",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. Adams's own results file covers only 5 of its 57 precincts, so the join is 5 of 5 against what exists rather than a reading on the whole county. The geometry is the whole county."
+  },
+  "Armstrong": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42005%'",
+   "muni_label": "42005",
+   "name_sub": [
+    [
+     "^KISKIMINETAS\\b",
+     "KISKI"
+    ],
+    [
+     "\\bORCH\\.",
+     "ORCHARD "
+    ],
+    [
+     "\\s+DIVISION\\s+SCHENLEY$",
+     ""
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "62 of 62",
+   "note": "Taken once Armstrong had results to join-test against, which is what the note below said was missing. The 2020 layer holds exactly 62 polygons and the county polls exactly 62 precincts, and after three spelling rules every one joins. All three are the county writing a name shorter than the Census does, not a boundary change: the township the Census and the state call Kiskiminetas the county calls Kiski; 'ORCH.HILLS' is Orchard Hills abbreviated to fit; and Gilpin's second district is 'GILPIN DISTRICT 02 DIVISION SCHENLEY' in 2020 against 'Gilpin Township-#2' now, the lone division of a district needing no name of its own. Armstrong is also why muni_namer no longer doubles a type the name already carries -- Parker is a city whose districts are already 'PARKER CITY WARD 01'.",
+   "was": {
+    "why": "No results and no geometry. No ArcGIS Server under any armstrongcounty host, no ArcGIS Online organization, nothing in the PA-bbox feature-service sweep or an ArcGIS Hub search. Searched for boundaries on 2026-11-11; nothing public. The Department of State's 2020 VTD layer can supply polygons for any of these, but with no results here there is nothing to join-test them against, so none has been taken."
+   }
+  },
+  "Bedford": {
+   "service": "https://services2.arcgis.com/tXFMtuwRfEDEFdnG/arcgis/rest/services/Voting_Precinct/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "name"
+   ],
+   "join": "40 of 40",
+   "note": "'Voting_Precinct' in Bedford County Planning's organization -- NOT the 'ElectionGeography_public' layer of the Esri election solution that the not_yet entry below was written about, which really does return zero features. This one has all 40 polygons and names them exactly as the results file does, code and all ('0101 Bedford Borough East Ward'), so all 40 join. The same organization's ElectionResults services are still the 2022 election; only the geometry is current."
+  },
+  "Berks": {
+   "portal": "https://berks.maps.arcgis.com",
+   "owner": "BerksCountyGIS",
+   "item": "ec7f425ea2ba46e79635b3a7d73f25fa",
+   "dashboard": "https://www.arcgis.com/apps/dashboards/cfa31c250b0f43b29519a948682a84dc",
+   "note": "'ElectionResults_dashboard General 2026'; layer 1 is the results table, layer 0 the precinct polygons with turnout. The county website 403s scripted clients, which is why the crawler never found this."
+  },
+  "Blair": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42013%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "89 of 93",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. Four short, and the four are real rather than cosmetic: the 2020 layer divides Tyrone Borough into seven wards and Tyrone Township into two districts, where Blair's 2026 results have two precincts in each. Those nine polygons are left labelled as the Census names them and unjoined. Tunnelhill has a polygon and no precinct."
+  },
+  "Bradford": {
+   "service": "https://bcmaps.bradfordco.org/arcgis/rest/services/Hosted/Bradford_County_Voting_Precincts/FeatureServer",
+   "layer": 4,
+   "geometry_only": true,
+   "name_fields": [
+    "precinctna"
+   ],
+   "vintage": "the county's own layer, modified 2026-10",
+   "join": "no results yet -- 61 polygons against the county's own '61 of 61 Precincts Reporting'",
+   "note": "Found from a county web app rather than from any search: bcmaps.bradfordco.org/portal is an ON-PREMISES ArcGIS Enterprise portal, not an ArcGIS Online organization, so neither the AGOL org sweep nor the PA-bbox feature-service sweep could ever have seen it -- which is why Bradford was recorded as having nothing public. The route in is the same one that found Butler: read the app's config at {portal}/sharing/rest/content/items/{appid}/data, take the Web Map id out of it, read that item's data, and the operationalLayers name their service URLs outright. The app is 'Bradford County Voting' (2f6e5fb7578b415786a2d63ec0b43e99); its map also carries Address_Points and a PollingStations2026 layer. No results for Bradford yet, so the join cannot be measured and this is taken on corroboration instead, of which there is more than usual. It holds 61 polygons, the county's own county-wide report says '61 of 61 Precincts Reporting', and its preccode field runs 01 to 61 in the same alphabetical order as the county's 61 sample-ballot PDFs (Alba Borough first, Wysox Township last). Held against the state's 2020 VTD layer, which also has exactly 61, the two independent sources agree on 51 of 53 keys. ONE THING TO WATCH when results arrive: the two disagreements are word order, not boundaries. The county writes 'BURLINGTON TWP, WEST' and 'TOWANDA TWP, NORTH' where the Census writes WEST BURLINGTON and NORTH TOWANDA. The county's spelling is kept here because its own precinct numbering sorts those two under B and T, so that is how its tabulator names them and that is what the results should carry; if they come back inverted, a name_sub flipping the comma is the fix. Note also that Bradford's loose key collides on eight borough/township pairs (Athens Boro 1st Ward against Athens Twp 1st Ward, and so on), so this county must join on the STRICT key that keeps the municipal type.",
+   "was": {
+    "why": "No results and no geometry. Same: no county ArcGIS endpoint, no organization, nothing in either sweep. Searched for boundaries on 2026-11-11; nothing public. The Department of State's 2020 VTD layer can supply polygons for any of these, but with no results here there is nothing to join-test them against, so none has been taken."
+   }
+  },
+  "Butler": {
+   "service": "https://services9.arcgis.com/5VOhDgerxIw33LoH/arcgis/rest/services/ELECTION_POLLING_LOCATIONS_2025/FeatureServer",
+   "layer": 4,
+   "geometry_only": true,
+   "name_fields": [
+    "PRECINCT"
+   ],
+   "join": "95 of 95",
+   "note": "All 95, on the county's own current map, keyed on PRECINCT in the results' own spelling -- no name repair of any kind. **The 'no county GIS at all' recorded below was wrong**, and worth reading as a lesson about how these layers hide: butlercountypa.gov really does serve no ArcGIS endpoint, butlerco.maps.arcgis.com really is Butler County, Iowa, and an ArcGIS Online search for a Butler County, Pennsylvania precinct layer really does return nothing -- because the layer is not named for precincts and not owned by a GIS account. It is layer 4 of a service called ELECTION_POLLING_LOCATIONS_2025, in an organization (5VOhDgerxIw33LoH) whose public face is crash dashboards, bridge conditions and farmland preservation, reachable only through a Web Experience called 'Butler County Voting Information'. The way in was the app, not the data: pull /sharing/rest/content/items/<app id>/data and read the service URLs out of its config. The layer also carries the county's own bookkeeping -- MCN_CODE, the same numeric precinct code the county's State House and State Senate precinct lists use, and an Old_New field marking 14 precincts NEW, which is precisely why the state's 2020 voting districts could only reach 91% here.",
+   "was": {
+    "state_vtd_join": "67 of 95 (71%)",
+    "why": "Has results, no geometry. No county GIS at all: butlercountypa.gov serves no ArcGIS endpoint, butlerco.maps.arcgis.com is County of Butler, Iowa, and nothing in an ArcGIS Online search or an ArcGIS Hub search names a Butler County, Pennsylvania precinct layer. The state's 2020 VTD slice is the only candidate and it joins 71%: Butler City and Butler Township share the NAME 'BUTLER', Middlesex and Cranberry are cut by congressional district in 2020 and not in the 2026 results, and Adams Township has gained precincts since. Too far off to accept."
+   }
+  },
+  "Cameron": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42023%'",
+   "name_sub": [
+    [
+     "^EMPORIUM DISTRICT (EAST|MIDDLE|WEST)$",
+     "\\1 WARD EMPORIUM BOROUGH"
+    ],
+    [
+     "^SHIPPEN DISTRICT (EAST|WEST)$",
+     "\\1 SHIPPEN TOWNSHIP"
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "10 of 10",
+   "note": "Moved from not_yet on 2026-11-24, when the county's OFFICIAL per-precinct report for 11/3/2026 appeared (pdf_sources.json). The config is the one join-tested on 2026-11-15 against the county's Electionware names, unchanged; the 2026 general uses the same ten names. The state's 2020 VTD slice for Cameron is exactly 10 polygons, one per precinct. Five join as they stand (DRIFTWOOD, GIBSON, GROVE, LUMBER, PORTAGE). The other five are written 'EMPORIUM DISTRICT EAST/MIDDLE/WEST' and 'SHIPPEN DISTRICT EAST/WEST', and the two name_subs above make all 10 join through check_geo_join.match. The geography agrees with the names: the Emporium districts' centroids run east to west as East (-78.227), Middle (-78.230), West (-78.244), and Shippen East (-78.237) lies east of Shippen West (-78.341). No muni_label is needed, since no borough shares a name with its township. Not yet moved to sources because Cameron still has no 2026 results; the config is ready to move the day it does.",
+   "was": {
+    "why": "No results and no geometry. Swept again on 2026-11-14 for a self-hosted portal of the kind that hid Bradford's and Mifflin's layers -- DNS probes for gis/maps/arcgis-style hostnames under every county domain, the county's own GIS pages read for links, the AGOL organization resolved by orgId rather than guessed by urlKey, and PASDA's per-county map service checked. Cameron's organization was found and it has nothing: cameroncounty.maps.arcgis.com, services5/NN66N9nlzcCXJ9he, 15 public items -- parcels, municipal and school-district boundaries, a county boundary, two tax-fairness web maps -- and no voting or election layer among them. The 'Voting Precincts' layer an AGOL search for 'Cameron County voting' returns is Cameron County TEXAS, and its own spatial reference says so: wkid 6586, NAD83(2011) Texas South, over features named Laguna Heights, Isla and Paso Real. The state's 2020 VTD layer can supply polygons, but with no results here there is nothing to join-test them against, so none has been taken.",
+    "join_tested": {
+     "date": "2026-11-15",
+     "result": "10 of 10",
+     "against": "the county's own Electionware precinct names, identical in the Nov 2024 per-precinct returns, the Nov 2025 Precinct Summary and the 2026 primary Precinct Summary: Driftwood Borough; East, Middle and West Ward Emporium Borough; East and West Shippen Township; Gibson, Grove, Lumber and Portage Township",
+     "note": "The state's 2020 VTD slice for Cameron is exactly 10 polygons, one per precinct. Five join as they stand (DRIFTWOOD, GIBSON, GROVE, LUMBER, PORTAGE). The other five are written 'EMPORIUM DISTRICT EAST/MIDDLE/WEST' and 'SHIPPEN DISTRICT EAST/WEST', and the two name_subs above make all 10 join through check_geo_join.match. The geography agrees with the names: the Emporium districts' centroids run east to west as East (-78.227), Middle (-78.230), West (-78.244), and Shippen East (-78.237) lies east of Shippen West (-78.341). No muni_label is needed, since no borough shares a name with its township. Not yet moved to sources because Cameron still has no 2026 results; the config is ready to move the day it does."
+    },
+    "stand_in": "Built 2026-11-16 by build_muni_cells.py, before any 2026 results: geo/Cameron_cells.geojson, 10 cells, municipality first and then down to the state's 2020 voting districts, against the county's own precinct names from its May 19, 2026 primary Precinct Summary (stored in nomap_precincts.json). 5 precincts exact (the whole municipality), 5 provisional (a 2020 district clipped to its municipality, its name matching the county's). No votes, so nothing goes into pa_2026_governor_cells.csv. The cells stand in for boundaries on the coverage map only; the ready_config above is still what moves to sources once 2026 precinct results exist, and then this file is rebuilt or dropped."
+   }
+  },
+  "Carbon": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42025%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ],
+    [
+     "\\bEASTERN\\b",
+     "EAST"
+    ],
+    [
+     "\\bWESTERN\\b",
+     "WEST"
+    ],
+    [
+     "\\bNORTH EAST\\b",
+     "NORTHEAST"
+    ],
+    [
+     "\\bNORTH WEST\\b",
+     "NORTHWEST"
+    ],
+    [
+     "\\bSOUTH WEST\\b",
+     "SOUTHWEST"
+    ],
+    [
+     "FRANKLIN IND\\.",
+     "INDEPENDENT"
+    ],
+    [
+     "PACKER-JAMESTOWN",
+     "PACKERTON JAMESTOWN"
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "49 of 51",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. Seven subs for Carbon's own abbreviations (EASTERN for East, PACKER-JAMESTOWN for Packerton/Jamestown, FRANKLIN IND. for Independent) and then two left over: the layer calls one Lansford district FIRST where the results call it East, and Banks Township was four districts in 2020 and is one precinct now."
+  },
+  "Centre": {
+   "service": "https://services3.arcgis.com/HDjl48g0Y109Q9wX/arcgis/rest/services/ElectionResults_gdb/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "join_",
+    "NAME"
+   ],
+   "join": "87 of 87",
+   "note": "'Voting' on Centre County Government's own hosted service, which carries a 'join_' field spelling the precinct exactly as the results file does -- '40 BURNSIDE TOWNSHIP', number prefix and all -- so all 87 polygons join on the nose. The county also serves the same polygons as layer 22 of gissites4.centrecountypa.gov/.../OpenData/MapServer, but there in 92 pieces and without the number, so this one is preferred. **Layer 1 of this same service is Centre's 2026 results**: 87 precincts x 3 vote methods (InPerson / Mail / Provisional) plus one 'COUNTY TOTALS' row, with named candidate columns. It is worth knowing that it agrees with the Electionware PDF to the vote (34,292 Shapiro), which proves the PDF parse and places Centre's 142-vote shortfall against the state squarely on canvass timing rather than on anything here."
+  },
+  "Chester": {
+   "service": "https://services.arcgis.com/G4S1dGvn7PIgYd6Y/arcgis/rest/services/ElectionPollingPlaces/FeatureServer",
+   "layer": 1,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "res_sub": [
+    [
+     "^\\d+\\s+",
+     ""
+    ],
+    [
+     "\\bCh\\b",
+     "Chatham"
+    ],
+    [
+     "(\\d)-([EWNS])\\b",
+     "\\1\\2"
+    ],
+    [
+     "\\bW-(\\d)",
+     "West \\1"
+    ],
+    [
+     "\\bE-(\\d)",
+     "East \\1"
+    ]
+   ],
+   "join": "230 of 230",
+   "note": "'Voting Precincts', layer 1 of Chester County's own ElectionPollingPlaces service -- which carries, per precinct, the URL of that precinct's own results page on webapps.chesco.org. 230 polygons for 230 precincts, all joining, but Chester needed more res_subs than any other county: its results file prefixes a ballot code, abbreviates London Grove Chatham to 'Ch', and -- the awkward one -- writes the west half of a township as 'W-1', which looks exactly like a ward number. The county's own layer spells it 'NORTH COVENTRY WEST 1', so the sub makes the results say so too rather than teaching the checker to read W-1 as a direction everywhere, which would break Lackawanna's wards.",
+   "name_sub": [
+    [
+     "\\bW-(\\d)",
+     "WEST \\1"
+    ],
+    [
+     "\\bE-(\\d)",
+     "EAST \\1"
+    ],
+    [
+     "\\bM-(\\d)",
+     "MIDDLE \\1"
+    ],
+    [
+     "\\bN-(\\d)",
+     "NORTH \\1"
+    ],
+    [
+     "\\bS-(\\d)",
+     "SOUTH \\1"
+    ]
+   ]
+  },
+  "Clarion": {
+   "service": "https://services1.arcgis.com/vPnMbqTxbhNgGUqs/arcgis/rest/services/Map_WFL1/FeatureServer",
+   "layer": 11,
+   "geometry_only": true,
+   "name_fields": [
+    "MUNICIPALI",
+    "WARD"
+   ],
+   "name_concat": true,
+   "vintage": "the county's own layer",
+   "join": "no results yet -- 41 polygons against the state's 41 for Clarion",
+   "note": "**'clarion.maps.arcgis.com is PennWest University' was true and beside the point.** The county's organization is not at that urlKey; it is ClarionCounty (org vPnMbqTxbhNgGUqs), and the way in was a link on the county's own website to gis-clarioncounty.hub.arcgis.com. An ArcGIS Hub site is worth reading even when its pages are empty, because its HTML carries the owning organization's id in plain text -- grep for '\"orgId\"' -- and that id turns an unsearchable org into a searchable one (q=orgid:<id>). The county also links gis.co.clarion.pa.us/portal, which no longer resolves at all; several AGOL items still point their service URLs at that dead host, so the live layers are the ones served from services1.arcgis.com. The precinct layer is layer 11 of a service called Map_WFL1 -- named for nothing, like Butler's -- found through a web map called 'Election Map' whose operationalLayers name it outright. 41 polygons, keyed on MUNICIPALI plus WARD because DESIGNATIO is not unique (Monroe Township's two wards are both '19.01', the second suffixed '-2', and Piney's lone polygon is ward 2). No results yet, so the join cannot be measured; the corroboration is that the state's 2020 VTD slice for Clarion also holds exactly 41. ONE THING TO WATCH when results arrive: the two layers are not the same 41. The Census slice carries an EMLENTON polygon -- the Clarion County part of a borough that is otherwise in Venango -- and the county layer does not; the county layer carries a second Monroe Township ward that the Census slice does not. Whichever is right, 41 is a coincidence of two offsetting differences rather than agreement, and it should be checked precinct by precinct rather than by count.",
+   "was": {
+    "why": "No results and no geometry. clarion.maps.arcgis.com is PennWest University - Clarion, a campus organization with no election layers. Searched for boundaries on 2026-11-11; nothing public. The Department of State's 2020 VTD layer can supply polygons for any of these, but with no results here there is nothing to join-test them against, so none has been taken."
+   },
+   "election_app": "Read 2026-11-14 and it holds no results. The county's public 'Election Map' is an Experience Builder app, item 673fa8b90249481cb820885064687c3b (gis-clarioncounty.hub.arcgis.com/apps/673fa8b9.../explore; last modified 2025-10-13). Its only data source is the 'Election Map' web map 2b1674c9..., whose six layers are Voting Polls (Map_WFL1/12), Voting Districts (Map_WFL1/11 -- the layer used here), Addresses, School Districts, and Magisterial District and Municipal Boundaries from a service called ALL_VIEWER_LAYERS. ALL_VIEWER_LAYERS is 16 layers of environmental, parcel and emergency-service geography with nothing electoral beyond those two, and the organization's 29 feature services are all parcels, roads, addresses, crash data and request forms. So it is a find-your-polling-place map, and the county still publishes no returns below the county line. ONE THING IT DOES NOT SETTLE: Voting Polls lists 39 polling places against 41 districts and could look like a way to decide whether the county layer's second Monroe Township ward or the Census slice's Emlenton polygon is right. It cannot. A polling place is not a precinct -- Monroe's single polling place (Zion Church) could serve both wards -- and the layer is incomplete, with no entry at all for East Brady Borough. The precinct names in Clarion's results, when they come, are what will settle it."
+  },
+  "Clearfield": {
+   "service": "https://arcgis.clearfieldco.org/ccserver/rest/services/Hosted/Voting_Precincts/MapServer",
+   "layer": 288,
+   "geometry_only": true,
+   "name_fields": [
+    "precinctna",
+    "precinct_n",
+    "pct",
+    "label"
+   ],
+   "webmap": "https://www.arcgis.com/apps/mapviewer/index.html?webmap=f2b8e551f4de4e43b38b6814606176ef",
+   "note": "'2026 Voting Precincts' on the county's own ArcGIS Server. Boundaries and polling places only -- the host serves no results layer, so this is geometry waiting for results. Its certificate is a valid Sectigo OV one served without its intermediate; fetch_arcgis.py completes the chain from the certificate's own AIA issuer URL rather than skipping verification."
+  },
+  "Clinton": {
+   "service": "https://services1.arcgis.com/Ru6ecPOBfY5kiCIx/arcgis/rest/services/VOTING_DISTRICTS/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "VOTING_DIS"
+   ],
+   "name_sub": [
+    [
+     "^PINE CREEK 1$",
+     "PINE CREEK I"
+    ],
+    [
+     "^PINE CREEK 2$",
+     "PINE CREEK II"
+    ]
+   ],
+   "join": "33 of 33",
+   "note": "Clinton County's own hosted 'VOTING DISTRICTS'. 34 polygons for 33 precincts: the extra is East Keating Township, which has voters on paper and no precinct in the results file. The county's GIS numbers the two Pine Creek districts 1 and 2 where its results file writes I and II."
+  },
+  "Cumberland": {
+   "service": "https://services1.arcgis.com/1Cfo0re3un0w6a30/arcgis/rest/services/Voting_Precincts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "Precinct"
+   ],
+   "name_sub": [
+    [
+     "\\s+CONGRESSIONAL\\s+\\d+$",
+     ""
+    ],
+    [
+     "^SHIPPENSBURG BORO ",
+     "SHIPPENSBURG "
+    ],
+    [
+     "^MOUNT HOLLY SPRINGS$",
+     "MT HOLLY SPRINGS"
+    ],
+    [
+     "^LOWER ALLEN ANNEX$",
+     "LOWER ALLEN 1 ANNEX"
+    ]
+   ],
+   "join": "118 of 118",
+   "note": "'Voting Precincts', item 420db26e24cc4b889ab9d4e6d7b6d597, tagged public_authoritative by the county and found by the plain ArcGIS Online search. 119 polygons for 118 precincts: North Newton is split between the 10th and 13th congressional districts and the layer names the portions, which the first name_sub folds back. The other three subs are spelling: the county's GIS writes 'Shippensburg Boro East' and 'Mount Holly Springs' where its results file writes 'Shippensburg East' and 'Mt Holly Springs'."
+  },
+  "Dauphin": {
+   "service": "https://services2.arcgis.com/EEtiX55QzkHKYQKY/arcgis/rest/services/DC_VotingDistricts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "MCD_NAME",
+    "NAME2"
+   ],
+   "name_concat": true,
+   "name_sub": [
+    [
+     "^HARRISBURG\\b",
+     "City"
+    ]
+   ],
+   "join": "158 of 158",
+   "note": "'DC_VotingDistricts' from Dauphin County, PA's own ArcGIS Online organization. 158 polygons for 158 precincts. The only layer here that keeps a precinct's name in two columns -- MCD_NAME is the municipality and NAME2 the ward and precinct ('STEELTON' + 'WD 04'), and neither alone identifies a precinct -- which is what name_concat is for. The county's results file calls Harrisburg 'City--1st Ward, 1st Precinct', so the municipality is renamed to match."
+  },
+  "Elk": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42047%'",
+   "muni_label": "42047",
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "29 of 29",
+   "note": "All 29. The shortfall was never a missing polygon: the layer nests a precinct inside its township where the county's results name it alone -- 'JONES TOWNSHIP DISTRICT WILCOX' for the results' 'WILCOX', 'HIGHLAND TOWNSHIP DISTRICT JAMES CITY' for 'JAMES CITY' -- and writes Ridgway's two the other way round. Six precincts, all present, all spelled differently.",
+   "was": {
+    "state_vtd_join": "23 of 29 (79%)",
+    "why": "Has results, no geometry. countyofelkpa.gov serves no ArcGIS endpoint and the county has no ArcGIS Online organization. An Esri election-solution service for Elk exists (services7.arcgis.com/33Tmvrm3G2UZLFK9) but its precinct layer has 37 polygons named '1', '2', '3' with no municipality, which cannot be joined to anything. The state's 2020 VTD slice joins 79%: it nests the Ridgway, Highland and Jones precincts inside their townships ('JONES DISTRICT WILCOX') where the 2026 results name them alone."
+   },
+   "name_sub": [
+    [
+     "^(?:JONES|HIGHLAND) TOWNSHIP DISTRICT (.+)$",
+     "\\1"
+    ],
+    [
+     "^RIDGWAY TOWNSHIP DISTRICT (NORTH|SOUTH)$",
+     "\\1 RIDGWAY TOWNSHIP"
+    ]
+   ]
+  },
+  "Forest": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42053%'",
+   "muni_label": "42053",
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "9 of 9",
+   "note": "All 9. The two that would not join were Tionesta borough and Tionesta township, which the layer gives one name; the municipality label separates them (116.5 km2 against 3.6). Forest's 9 precincts are its 9 municipalities exactly.",
+   "was": {
+    "state_vtd_join": "7 of 9 (78%)",
+    "why": "Has results (9 precincts, the county's own spreadsheet), no geometry. Forest County has no ArcGIS endpoint, no ArcGIS Online organization and nothing in an ArcGIS Hub search. The state's 2020 VTD slice has all 9 polygons but gives Tionesta Borough and Tionesta Township the same NAME, so two of nine cannot be told apart by name."
+   }
+  },
+  "Franklin": {
+   "service": "https://fcgis.franklincountypa.gov/fcgishosting/rest/services/FranklinGIS/ReferenceLayers/MapServer",
+   "layer": 6,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "name_sub": [
+    [
+     "^(Chambersburg|Waynesboro) (\\d)-(\\d)$",
+     "\\1 WD \\2 DIST \\3"
+    ],
+    [
+     "SULPHER",
+     "SULPHUR"
+    ]
+   ],
+   "join": "73 of 73",
+   "note": "'FC_LocalElectionsBdy', layer 6 of the county's own ReferenceLayers service, which carries registration by party beside the polygons. Nothing on the elections page links it: the route was the 'Precinct Lookup' instant app in the county's ArcGIS Online organization, whose web map names this MapServer. 73 polygons for 73 precincts. Chambersburg and Waynesboro are written '1-1' here and 'WD 1 DIST 1' in the results, and the GIS misspells Fannett's Sulphur Springs."
+  },
+  "Fulton": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42057%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "13 of 13",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. All 13, exactly. Fulton has no county GIS of any kind."
+  },
+  "Greene": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42059%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "42 of 42",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. res_sub repairs a typo on the results side: Greene Township is spelled 'Greenetownship', one word, in the county's own file. **Greene is the one county where the 2020 vintage is not a caveat at all**: its CountySuite site archives every election back to 2010, and its precinct set is identical across the 2020, 2022, 2024 and 2026 generals -- the only real change in sixteen years is Dunkard Township going from four precincts to two between 2018 and 2020, which is the whole of the 44-to-42 drop. A 2020 map is Greene's current map.",
+   "res_sub": [
+    [
+     "^Greenetownship$",
+     "Greene Township"
+    ]
+   ]
+  },
+  "Huntingdon": {
+   "service": "https://services3.arcgis.com/liWtJPxLI3mlx8pH/arcgis/rest/services/VotingBoundaries/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME2_"
+   ],
+   "name_sub": [
+    [
+     "\\s+(Township|Borough)$",
+     ""
+    ],
+    [
+     "\\s*-\\s*",
+     " "
+    ],
+    [
+     "\\bPt\\b",
+     "Point"
+    ]
+   ],
+   "join": "58 of 58",
+   "note": "'Huntingdon County VotingBoundaries', the county organization's only public election layer. 58 polygons for 58 precincts. The layer writes the municipal type ('West Township') and the split-precinct separator ('Hopewell - Puttstown') where the results write neither."
+  },
+  "Indiana": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42063%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ],
+    [
+     "^WHITE DISTRICT 0?4$",
+     "WHITE 4/5"
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "69 of 69",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. All 69. The county has merged White Township's districts 4 and 5 into one precinct since 2020 and writes it 'WHITE #4/5'; the sub names the 2020 polygon accordingly, so the merged precinct gets the district-4 polygon rather than nothing."
+  },
+  "Jefferson": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42065%'",
+   "muni_label": "42065",
+   "name_sub": [
+    [
+     "\\s+DISTRICT\\s+(?:EAST|WEST|NORTH|SOUTH)(?:\\s+DIVISION\\s+\\d+)?$",
+     ""
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "37 of 38",
+   "note": "Taken only once Jefferson had results to join-test against, which is what the note below said was missing. 37 of 38. Two 2020 districts carry a direction the 2026 precinct has dropped -- 'WASHINGTON DISTRICT EAST' and 'YOUNG DISTRICT NORTH DIVISION 01' -- and each is the only polygon for its township, so the suffix comes off. The one that cannot join is **Falls Creek Borough 2**: Falls Creek straddles the Clearfield line, the county polls it as two precincts and the 2020 layer has a single Falls Creek polygon, so there is nothing to join the second to.",
+   "was": {
+    "why": "No results and no geometry. jeffersoncounty.maps.arcgis.com is Jefferson County, COLORADO, whose org publishes a precinct archive back to 1996 -- a false positive worth naming because it looks exactly like what we want. Searched for boundaries on 2026-11-11; nothing public. The Department of State's 2020 VTD layer can supply polygons for any of these, but with no results here there is nothing to join-test them against, so none has been taken."
+   }
+  },
+  "Juniata": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42067%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ],
+    [
+     "^TUSCARORA$",
+     "TUSCARORA TOWNSHIP TUSC"
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "18 of 18",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. Juniata's results name one precinct 'TUSCARORA TWP_TUSC' against the layer's plain 'TUSCARORA'."
+  },
+  "Lackawanna": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42069%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ],
+    [
+     "^SPRING BROOK$",
+     "SPRINGBROOK TOWNSHIP"
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "163 of 163",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. All 163. The results write ward and district as 'Archbald W-01 P-01' and the layer as 'Archbald Ward 01 District 01', which the canonical key reconciles; only Springbrook, one word in the results and two in the layer, needed a sub."
+  },
+  "Lancaster": {
+   "service": "https://services1.arcgis.com/I6XnrlnguPDoEObn/arcgis/rest/services/VotingDistricts/FeatureServer",
+   "layer": 1,
+   "geometry_only": true,
+   "name_fields": [
+    "VR_DISTRICT",
+    "MUNICIPALITY",
+    "DISTRICT_NAME"
+   ],
+   "name_sub": [
+    [
+     "^(\\d{3})\\.(\\d)\\b",
+     "0\\1-\\2"
+    ],
+    [
+     "^(\\d{3})\\b",
+     "0\\1"
+    ],
+    [
+     "^(\\d{2})\\b",
+     "00\\1"
+    ],
+    [
+     "^(\\d)\\b",
+     "000\\1"
+    ]
+   ],
+   "join": "241 of 241",
+   "note": "'Voting Districts', layer 1 of Lancaster County GIS's own service. The layer and the results share no spelling at all -- the layer has MUNICIPALITY 'CITY OF LANCASTER' with DISTRICT_NAME '5 WARD', the results have '0503 City 5-3' -- but they do share a key: VR_DISTRICT is the four-digit voter-registration district code the results file prefixes to every precinct name. key_sub reduces both sides to that code, and the label is the code followed by the county's municipality and district so the GeoJSON is readable rather than a bare number. All 241 join. The two halves of district 708 are stored as the fractions 708.2 and 708.3, which the first sub writes the way the results do, '0708-2' and '0708-3'.",
+   "name_concat": true,
+   "key_sub": [
+    [
+     "\\s.*$",
+     ""
+    ]
+   ]
+  },
+  "Lawrence": {
+   "service": "https://services6.arcgis.com/SPg6lw9jlYmTOiLi/arcgis/rest/services/ElectoralDistricts/FeatureServer",
+   "layer": 1,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "name_sub": [
+    [
+     "^City of ",
+     ""
+    ],
+    [
+     ",\\s*",
+     " "
+    ]
+   ],
+   "join": "74 of 74",
+   "note": "'Voting Precincts', layer 1 of Lawrence County's own ElectoralDistricts service. Found through the county's 'Election Polling Locations' lookup app, which is the only thing that names the service. 77 polygons for 74 precincts -- Shenango 3 and Taylor are each stored more than once. The layer writes 'City of New Castle, 1st Ward, 1st District' for the results' 'New Castle 1-1', and it writes ', 1st District' even on the boroughs that have only one, which is what the last pass of check_geo_join.py is for."
+  },
+  "Lebanon": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42075%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ],
+    [
+     "\\bFRED$",
+     "FREDERICKSBURG"
+    ],
+    [
+     "\\bSCH\\.$",
+     "SCHAEFFERSTOWN"
+    ],
+    [
+     "\\bKLEIN$",
+     "KLEINFELTERSVILLE"
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "60 of 60",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. All 60, but only after res_sub drops the ballot code Lebanon prefixes to every precinct name ('01E LEBANON FIRST WARD EAST') and three name_subs expand the layer's abbreviated village names. Lebanon's own GIS serves these polygons too, through utility.arcgis.com, but that service answers queries with no rows.",
+   "res_sub": [
+    [
+     "^\\S+\\s+",
+     ""
+    ]
+   ]
+  },
+  "Lehigh": {
+   "service": "https://services1.arcgis.com/XWDNR4PQlDQwrRCL/arcgis/rest/services/Precincts2/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "name_sub": [
+    [
+     "\\bEastern\\b",
+     "East"
+    ],
+    [
+     "\\bWestern\\b",
+     "West"
+    ],
+    [
+     "\\bSouthern\\b",
+     "South"
+    ],
+    [
+     "\\bNorthern\\b",
+     "North"
+    ]
+   ],
+   "res_sub": [
+    [
+     "-\\s*\\d+$",
+     ""
+    ]
+   ],
+   "join": "158 of 158",
+   "note": "'Voting Precincts', layer 0 of LehighCountyPA's hosted Precincts2. The county's own server, gis.lehighcounty.org, sits behind Imperva and returns an interstitial to every scripted client -- the same wall Berks's website puts up -- but the county publishes the identical layer to ArcGIS Online, which answers. 158 polygons for 158 precincts. The results file suffixes each precinct with its four-digit code ('Alburtis- 0068'), which res_sub removes before comparing, and the layer writes 'Washington Eastern' for the results' 'Washington East'."
+  },
+  "Lycoming": {
+   "service": "https://services1.arcgis.com/Q7XcgLda0NfPhQdI/arcgis/rest/services/Voting_Precinct_Boundaries_Lycoming/FeatureServer",
+   "layer": 3,
+   "geometry_only": true,
+   "name_fields": [
+    "MFULL",
+    "WARD_1"
+   ],
+   "name_concat": true,
+   "join": "81 polygons, no results here yet",
+   "note": "'Voting_Precinct_Boundaries_Lycoming' in the County of Lycoming's own ArcGIS Online organization (org Q7XcgLda0NfPhQdI), snippet 'Display boundaries of voting precincts throughout Lycoming County', source 'County of Lycoming'. The item's owner is a named person rather than a GIS account, which is a reminder that the OWNER tells you nothing about provenance and the ORG tells you everything: resolve it with /sharing/rest/portals/{orgId}. Label is MFULL plus WARD_1 ('Hughesville Borough Ward 1'), because the municipality alone does not identify a precinct where a borough has wards. Lycoming has no results in this folder yet so the join cannot be measured -- but 81 polygons is exactly the number of 2020 VTDs the Census has for Lycoming, which is as much corroboration as is available before results arrive."
+  },
+  "McKean": {
+   "service": "https://services6.arcgis.com/lxPSavCK7mIcseOC/arcgis/rest/services/ElectionGeography_public_41ffaa20df114fa39bbf290750d4e073/FeatureServer",
+   "layer": 1,
+   "geometry_only": true,
+   "name_fields": [
+    "name"
+   ],
+   "join": "42 of 42",
+   "note": "'Voting Precincts' from McKean County's Esri election-solution service -- the same solution Berks runs, here with the geography half published and the results half not. 42 polygons for 42 precincts, joining once 'BRADFORD CITY WD 01' is read against the results' 'Bradford City 1st Ward'. The county also serves the same layer from gis.mckeancountypa.gov/server, which answers but adds nothing."
+  },
+  "Mercer": {
+   "service": "https://gis.mercercountypa.gov/mercserver/rest/services/ElectionGeography/MapServer",
+   "layer": 1,
+   "geometry_only": true,
+   "name_fields": [
+    "PrecinctName"
+   ],
+   "name_sub": [
+    [
+     "\\s*\\(\\d+\\)$",
+     ""
+    ],
+    [
+     "^MERCER (NORTH|SOUTH)\\b",
+     "MERCER BOROUGH \\1"
+    ],
+    [
+     "^(SHENANGO|WEST SALEM) (EAST|WEST)\\b",
+     "\\1 TOWNSHIP \\2"
+    ],
+    [
+     "^HERMITAGE - WHEATLAND DIST$",
+     "WHEATLAND BOROUGH"
+    ],
+    [
+     "^(MERCER BOROUGH|SHENANGO TOWNSHIP|WEST SALEM TOWNSHIP) (NORTH|SOUTH|EAST|WEST) - DIST \\d$",
+     "\\1 \\2"
+    ],
+    [
+     "\\s*-\\s*DIST\\s*",
+     " "
+    ]
+   ],
+   "join": "87 of 90",
+   "note": "'VoterPrecincts', layer 1 of Mercer County's own ElectionGeography MapServer. 90 polygons for 90 precincts and the only county here that does not join completely: the four Farrell polygons are numbered DIST 1 to DIST 4 where the results label them by ward and district (1-1, 1-3, 2-3, 2-4), and nothing published says which is which, so three of them are left unjoined rather than guessed. Mercer Borough, Shenango Township and West Salem Township each keep a district number on a single-district half ('MERCER BOROUGH SOUTH - DIST 2'), which the fifth sub removes. The layer drops the municipal type everywhere ('CLARK' for 'Clark Borough'), which the loose pass of check_geo_join.py handles."
+  },
+  "Mifflin": {
+   "service": "https://gis.mifflincountypa.gov/arcgis/rest/services/Hosted/voting_districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "precinct"
+   ],
+   "name_sub": [
+    [
+     "\\bBV$",
+     "BIG VALLEY"
+    ]
+   ],
+   "vintage": "the county's own layer",
+   "join": "26 of 26",
+   "note": "**The 'serves only imagery and contours -- no election folder' recorded below was wrong**, and wrong in the same way Armstrong's note was wrong: it describes the top of a listing rather than the listing. gis.mifflincountypa.gov/arcgis/rest/services answers with three imagery services and three folder names, and the election layer is inside one of the folders -- Hosted/voting_districts, 26 polygons carrying MUNICIPALITY and PRECINCT, beside a voting_places point layer and a 'Mifflin County Elections Map_2026' web map. The host is a full ArcGIS Enterprise 12.1 stack: /arcgis is the server, /portal is an on-premises portal (its /portal/sharing/rest/search answers anonymously, which is what makes the folder searchable without guessing service names), and /arcgis/rest/info names the portal as its owningSystemUrl. All 26 join -- 26 polygons against 26 precincts -- and the one spelling rule is the county's own layer abbreviating, not a boundary disagreement: Brown Township's two precincts are 'Brown Township Reedsville/BV' and 'Brown Township Church Hill' where the results say BROWN-REEDSVILLE/BIG VALLEY and BROWN-CHURCH HILL. Everything else lands on the loose key, including the two precincts the results write inverted as 'BOROUGH OF KISTLER' and 'BOROUGH OF NEWTON HAMILTON'. This replaces the state's 2020 VTD slice, which joined only 77% here for the reason recorded below -- Lewistown's and Armagh's districts were renamed after 2020 -- so the county layer is not merely better keyed, it is a different and current map.",
+   "was": {
+    "state_vtd_join": "20 of 26 (77%)",
+    "why": "Has results, no geometry. gis.mifflincountypa.gov answers but serves only imagery and contours -- no election folder. The state's 2020 VTD slice joins 77%, and the shortfall is real: Lewistown was six wards in 2020 and is four named districts (North / South / West / Central) in 2026, and Armagh's two districts were New and Old and are now East and West."
+   }
+  },
+  "Monroe": {
+   "service": "https://services6.arcgis.com/AISpg3PNp6bMI13R/arcgis/rest/services/ElectionGeography_public_5f2acfab30e74ed7b79c7ed270b96f8a/FeatureServer",
+   "layer": 1,
+   "geometry_only": true,
+   "name_fields": [
+    "name"
+   ],
+   "join": "55 polygons, awaiting results",
+   "note": "'Voting Precincts' from Monroe County Pennsylvania's Esri election-solution service. **Monroe publishes this solution three times over and the copies disagree**: 'ElectionGeography_public' and 'ElectionGeography_Public_1' carry 52 precinct polygons and this one carries 55, which is the number the county's own results page (agencies2.monroecountypa.gov/ElectionResults) reports, so this is the current copy and the other two are stale. A county serving the same solution several times is a trap worth remembering: count the rows against the county's own precinct count before choosing. Monroe's results are not in this folder yet, so the join cannot be measured here; the polygon count already agrees with the county."
+  },
+  "Montgomery": {
+   "service": "https://gis.montcopa.org/arcgis/rest/services/Voters/Montgomery_County_Voting_Districts/FeatureServer",
+   "layer": 1,
+   "geometry_only": true,
+   "name_fields": [
+    "Precinct_Name",
+    "Precinct_Sort"
+   ],
+   "name_strip": "\\s+\\d+(?:st|nd|rd|th)\\s+(?:Congressional|State House|State Senate)$",
+   "webmap": "https://gis.montcopa.org/opendata/GE2026/",
+   "note": "'Montgomery County Voting Districts' on the county's own ArcGIS Server, carrying registration by party as well as the polygons. Results for this county come from fetch_montco.py, not here, so this entry is geometry only. 431 polygons for 428 precincts: Horsham 4-1, Lower Merion 11-3 and Upper Dublin 2-1 are each split between two districts and the layer names the portions, which name_strip folds back to the precinct the results name. That the layer marks exactly those three is independent confirmation of the split found in the results file, where each appears twice with its own registration."
+  },
+  "Montour": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42093%'",
+   "muni_label": "42093",
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "15 of 15",
+   "note": "Taken the same day Montour's results arrived, which is what the note below said was missing. 15 polygons against 15 precincts and every one joins with no spelling rules at all -- the second county here to reach a complete join on the state's 2020 layer, after Armstrong. A small county whose precincts are whole municipalities, bar Danville's four wards and Mahoning's two divisions, is the easy case for this layer.",
+   "was": {
+    "why": "No results and no geometry. Nothing anywhere; 2020 VTD slice is available if results ever arrive and can then be join-tested. Searched for boundaries on 2026-11-11; nothing public. The Department of State's 2020 VTD layer can supply polygons for any of these, but with no results here there is nothing to join-test them against, so none has been taken."
+   }
+  },
+  "Northampton": {
+   "service": "https://gis.northamptoncounty.org/arcgisweb/rest/services/ElectionPollingPlace/PollingPlaceLocator/MapServer",
+   "layer": 1,
+   "geometry_only": true,
+   "name_fields": [
+    "PRECINCTID",
+    "NAME"
+   ],
+   "join": "to be measured",
+   "note": "'Voting Precincts', layer 1 of Northampton County's own PollingPlaceLocator, on gis.northamptoncounty.org -- a host whose certificate chain is incomplete, so it needs the same AIA chain-completion fetch_arcgis.py already does for Clearfield. 157 polygons for 155 precincts. The label is the county's PRECINCTID and NAME concatenated, because the results string is exactly that -- '010001-1 ALLEN TWSP NORTH' -- so the GeoJSON carries the county's own precinct string and needs no res_sub at all. The two subs match the county's own abbreviations inside it (BORO, TWSP). Keying on PRECINCTID alone also joins all 155, but a bare code is a worse thing to hand a reader.",
+   "name_concat": true,
+   "name_sub": [
+    [
+     "\\bBOROUGH\\b",
+     "BORO"
+    ],
+    [
+     "\\bTOWNSHIP\\b",
+     "TWSP"
+    ]
+   ],
+   "key_sub": [
+    [
+     "\\s.*$",
+     ""
+    ]
+   ]
+  },
+  "Northumberland": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42097%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ],
+    [
+     "^MOUNT CARMEL DISTRICT (.*)$",
+     "\\1 Township"
+    ],
+    [
+     "\\s*\\(CD \\d+\\)",
+     ""
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "74 of 74",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. All 74. Two subs: the layer prefixes Mount Carmel Township's four districts with the township's name where the results name the district alone ('Locust Gap Township'), and Upper Mahanoy is two polygons in 2020 because it was cut by congressional district, which the second sub folds back to the one precinct the results have."
+  },
+  "Perry": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42099%'",
+   "muni_label": "42099",
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "30 of 31",
+   "note": "30 of 31. Liverpool's borough and township shared a name, and Madison Township is two 2020 districts ('NORTH EAST MADISON', 'SOUTH WEST MADISON') against one 2026 precinct, so both polygons now carry the township's name and the precinct keeps two. Sandy Hill District has no 2020 polygon of its own and is the one left short.",
+   "was": {
+    "state_vtd_join": "27 of 31 (87%)",
+    "why": "Has results, no geometry. perryco.org serves no ArcGIS endpoint; the county's ArcGIS Online organization (County of Perry) has 34 items and no election layer. The state's 2020 VTD slice joins 87%: Liverpool Borough and Liverpool Township share one NAME, and Madison Township is two VTDs (Northeast and Southwest) against one 2026 precinct, with Sandy Hill District unmatched."
+   },
+   "name_sub": [
+    [
+     "^(?:NORTH EAST|SOUTH WEST) MADISON$",
+     "MADISON TOWNSHIP"
+    ]
+   ]
+  },
+  "Philadelphia": {
+   "service": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Political_Divisions/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "division_num"
+   ],
+   "name_sub": [
+    [
+     "^(\\d{2})(\\d{2})$",
+     "\\1-\\2"
+    ]
+   ],
+   "join": "1,703 of 1,703",
+   "note": "'Political Divisions' from the city's own open-data organization: 1,703 polygons, one per division, keyed on a four-digit ward-division number that becomes the results file's '01-01' with a hyphen. Every one of them joins. This is also how we know the results file's 1,706 rows include three zero-vote placeholders named '2nd Congressional', '3rd Congressional' and '5th Congressional': Philadelphia has 1,703 divisions, and those three rows are not precincts. The city additionally publishes the Esri election solution's 'Voting Precincts' layer with the same 1,703 polygons named 'Ward 15 - Division 12'; the division number is the cleaner key."
+  },
+  "Potter": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42105%'",
+   "muni_label": "42105",
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "32 of 32",
+   "note": "All 32. Ulysses and Oswayo each have a borough and a township sharing one name, which the municipality label separates, and Eulalia Township arrives as 'EULALIA TOWNSHIP DISTRICT EULALIA' -- the municipality repeated as its own district.",
+   "was": {
+    "state_vtd_join": "27 of 32 (84%)",
+    "why": "Has results, no geometry. Potter County GIS has a 338-item ArcGIS Online organization with polling places, drop boxes and poll-worker pay in it, and no precinct polygons. The state's 2020 VTD slice joins 84% only because Ulysses and Oswayo each have a borough and a township sharing one NAME; all 32 polygons are present, four of them not separable by name."
+   },
+   "name_sub": [
+    [
+     "^(.+?) (TOWNSHIP|BOROUGH) DISTRICT \\1$",
+     "\\1 \\2"
+    ]
+   ]
+  },
+  "Schuylkill": {
+   "service": "https://services1.arcgis.com/5X0VJhfr7n6bBVwH/arcgis/rest/services/Elect_Precincts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "res_sub": [
+    [
+     "^\\d+\\s+",
+     ""
+    ]
+   ],
+   "join": "123 of 125",
+   "note": "'Elect_Precincts' from Schuylkill County, PA's own organization, which also serves it from services.co.schuylkill.pa.us. 125 polygons for 125 precincts. The results file prefixes each precinct with its ballot number ('002 Ashland Borough 1st'), which res_sub removes, and three of the county's village names are abbreviated or misspelled in the layer (FT SPRINGS, MAR LIN, ELIXER). Two do not join: the layer calls Cass Township's two precincts 01 and 02 where the results call them North and South, and nothing published says which is which.",
+   "name_sub": [
+    [
+     "\\bFT SPRINGS\\b",
+     "FOUNTAIN SPRINGS"
+    ],
+    [
+     "\\bMAR LIN\\b",
+     "MARLIN"
+    ],
+    [
+     "\\bELIXER\\b",
+     "ELIXIR"
+    ]
+   ]
+  },
+  "Snyder": {
+   "service": "https://services1.arcgis.com/oX0kbxItOpLtURFa/arcgis/rest/services/VotingPrecincts/FeatureServer",
+   "layer": 9,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "COUNTY='Snyder County'",
+   "join": "25 of 25",
+   "note": "The Snyder half of Union County's own VotingPrecincts layer -- Union publishes both counties in one service and separates them with a COUNTY field. All 25 join. This replaces the Department of State's 2020 VTD slice, which also joined 25 of 25 but is six years old: a county-published layer beats a Census-vintage one at the same join rate. Snyder has no GIS organization of its own -- snyder.maps.arcgis.com belongs to an engineering firm of that name -- so a neighbour publishing it was the only route."
+  },
+  "Somerset": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42111%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ],
+    [
+     "\\bNORTH WEST\\b",
+     "NORTHWEST"
+    ],
+    [
+     "\\bSOUTH WEST\\b",
+     "SOUTHWEST"
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "65 of 67",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. Two short: the layer gives Addison Borough and Addison Township the same NAME, 'ADDISON', so neither can be told from the other by name alone. Both polygons are there. Callimont has a polygon and no precinct."
+  },
+  "Sullivan": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42113%'",
+   "muni_label": "42113",
+   "name_sub": [
+    [
+     "^CHERRY(?: TOWNSHIP)? PRECINCT BERNICE$",
+     "BERNICE PRECINCT"
+    ],
+    [
+     "^COLLEY(?: TOWNSHIP)? PRECINCT LOPEZ$",
+     "LOPEZ PRECINCT"
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "15 of 15",
+   "note": "Sliced out of the Department of State's statewide Voting_Districts layer -- see _state_vtd. Taken from here only once Sullivan had results to join against, which it did not until 2026-11-14, when its 15 image-only precinct scans were transcribed by eye (fetch_transcribed.py). The slice holds 15 polygons -- the county's 13 municipalities plus the Bernice precinct of Cherry Township and the Lopez precinct of Colley Township -- and two fixes make all 15 join: muni_label, because Laporte Borough and the Laporte Township wrapped around it arrive as two polygons both named LAPORTE, the Forest/Tioga case exactly; and two name_subs, because the Census writes the split-off precincts municipality-first ('CHERRY PRECINCT BERNICE', 'COLLEY PRECINCT LOPEZ') where the county writes 'BERNICE PRECINCT' and 'LOPEZ PRECINCT'. 2020 vintage, but Sullivan's precincts are its municipalities and its 2026 precinct list is the same 15, so the set of units has not changed since the Census drew them.",
+   "was": {
+    "why": "No results and no geometry. Swept again on 2026-11-14 for a self-hosted portal of the kind that hid Bradford's and Mifflin's layers -- DNS probes for gis/maps/arcgis-style hostnames under every county domain, the county's own GIS pages read for links, the AGOL organization resolved by orgId rather than guessed by urlKey, and PASDA's per-county map service checked. Sullivan's organization was found and it has nothing usable: the urlKey is sullcopa -- not sullivancounty or sullivancountypa, which is why guessing failed; the county's own GIS page links three sullcopa.maps.arcgis.com apps and that is what names it. 93 public items under croenning_sullcopa (services/v23hD9oBVGlp45Zy), almost all of them dated tax-parcel snapshots, plus Municipalities (13 polygons) and one tantalising 'Lopez_Precint' which holds a single polygon whose Name field is a space and whose party columns are all zero. The 'Election Boundaries 2025' service the sweeps return is still Sullivan County NEW YORK. The state's 2020 VTD layer has 15 polygons for Sullivan, which is the right shape for the county -- its 13 municipalities plus the Bernice precinct of Cherry Township and the Lopez precinct of Colley Township -- and the county's single published results file so far is captioned BERNICE PRECINCT, so that split is real. Nothing to join-test against yet."
+   }
+  },
+  "Tioga": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42117%'",
+   "muni_label": "42117",
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "41 of 41",
+   "note": "All 41. Liberty, Tioga and Westfield each have a borough and a township sharing one name -- six precincts, three pairs, every polygon present and none of them separable until the municipality label went on.",
+   "was": {
+    "state_vtd_join": "35 of 41 (85%)",
+    "why": "Has results, no geometry. No ArcGIS endpoint on any tiogacountypa host and no county organization. The 'Election Districts' feature service that an ArcGIS Online search returns for 'Tioga' is Tioga County, NEW YORK (Candor, Owego). The state's 2020 VTD slice joins 85%, short only because Liberty, Tioga and Westfield each have a borough and a township sharing one NAME -- six precincts, three polygon pairs, all present."
+   }
+  },
+  "Union": {
+   "service": "https://services1.arcgis.com/oX0kbxItOpLtURFa/arcgis/rest/services/VotingPrecincts/FeatureServer",
+   "layer": 9,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "COUNTY='Union County'",
+   "join": "26 of 26",
+   "note": "'VotingPrecincts' from Union County's own organization, layer 9 of a service that carries several other boundary sets. **It is a two-county layer**: 52 polygons, 26 Union and 26 Snyder, told apart by its COUNTY field -- which is why the `where` is there and why Snyder below points at the same service. Without the filter the county looked like it stored each precinct twice, and it does not. All 26 join."
+  },
+  "Wayne": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "NAME"
+   ],
+   "where": "GEOID LIKE '42127%'",
+   "name_sub": [
+    [
+     "\\s+Voting District$",
+     ""
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "35 of 35",
+   "note": "Sliced out of the Department of State's own statewide Voting_Districts layer -- see _state_vtd below for what that is and what it is not. All 35, exactly."
+  },
+  "Wyoming": {
+   "service": "https://services.arcgis.com/0POQ0PQT9pHLMnL2/arcgis/rest/services/VOTING_gdb/FeatureServer",
+   "layer": 1,
+   "geometry_only": true,
+   "name_fields": [
+    "WARD"
+   ],
+   "join": "28 polygons; 28 of 28 against the 2024 and 2025 precinct sheets (with fixes), no 2026 results yet",
+   "note": "'VOTING_gdb' layer 1, 'Voting_Districts', in the 'Wyoming County - PA' organization (org 0POQ0PQT9pHLMnL2) -- its FIPS_COUNT field reads 131, which is Wyoming County, Pennsylvania, and settles the obvious ambiguity with the state of the same name. The WARD field carries the precinct name spelled out ('Factoryville Borough Ward 1', 'Forkston Township'). No results in this folder yet, so no join to measure; 28 polygons is exactly the county's 2020 VTD count.",
+   "join_tested": {
+    "date": "2026-11-15",
+    "result": "28 of 28 in both 2024 and 2025, with three results-side fixes",
+    "against": "the district rows of the county's own hand-built per-precinct sheets: 2024-OFFICIAL-PRECINCT-Presidential.pdf (Nov 2024) and 2025-Municipal-Totals-v2.pdf (Nov 2025); 2025-Municipal-Primary-Totals.pdf spells them as the latter does",
+    "as_typed": "26 of 28 each year. 2024 misses Factoryville ('Factoryville Boro Wards 1/2'); 2025 misses Nicholson ('Nicholson Borough at Large', 'Nicholson Towhsip')",
+    "results_side_fixes": [
+     [
+      "\\bWards\\b",
+      "Ward"
+     ],
+     [
+      "\\s+at Large$",
+      ""
+     ],
+     [
+      "\\bTowhsip\\b",
+      "Township"
+     ]
+    ],
+    "note": "The names are typed by hand each cycle, so a 2026 sheet needs its own check; these fixes are what the last two years needed, not a promise about the next."
+   }
+  },
+  "Venango": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42121%'",
+   "name_sub": [
+    [
+     "^SUGARCREEK DISTRICT 01$",
+     "SUGARCREEK DISTRICT 1/4"
+    ]
+   ],
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "44 of 44 (2026-11-15 test; to be re-measured by check_geo_join.py against the 2026 results)",
+   "note": "Moved from not_yet on 2026-11-26, when the county's OFFICIAL per-precinct report for 11/3/2026 became readable (pdf_sources.json). Join test of 2026-11-15: 44 of 44. 43 of 44 join on BASENAME as is, with no muni_label. The one left is the county's 'Sugarcreek Boro 1/4': the 2020 VTD layer has SUGARCREEK DISTRICT 01, 02, 03 and 05 and no 04, so district 01 is the merged 1/4 precinct (POP100 1,761 against 1,190 and 1,187 for 03 and 05). One name_sub makes it 44 of 44 in all five files. Earlier record, kept so the search is not repeated -- No results and no geometry. Swept again on 2026-11-14 for a self-hosted portal of the kind that hid Bradford's and Mifflin's layers -- DNS probes for gis/maps/arcgis-style hostnames under every county domain, the county's own GIS pages read for links, the AGOL organization resolved by orgId rather than guessed by urlKey, and PASDA's per-county map service checked. **'No county endpoint or organization' was wrong on both counts.** Venango's organization is venangocounty.maps.arcgis.com (services9/Ih2bYtLfRTeIFJsS), reached through a 'Venango County Municipal Zoning Summary' web map owned by ashreffler_VenangoCounty; it holds 33 public items -- zoning, municipal buildings and governments, cemeteries, schools, post offices, river mile markers, a housing-stock survey -- and no voting or precinct layer. PASDA carries two Venango layers, centerlines and parcels, neither of them precincts. The state's 2020 VTD layer can supply polygons once results arrive. Missed by the first sweep and checked 2026-11-14: the county runs a second domain, venangopa.us -- the one that serves vcresults/ElectionDay.pdf -- and its home page links http://gis.venangopa.us. The DNS probes covered venangocountypa.gov only. gis.venangopa.us resolves (74.142.138.12; a nonsense prefix does not, so it is not a wildcard) and is an IIS server whose root redirects to a WorldView Solutions ParcelViewer of about 2009. /arcgis/rest/services, /server/rest/services and /portal all 404, and the viewer page names no map service. Parcels only. The lesson stands even though this one came up empty: a county can have more than one domain, and its results host and its GIS host may share the one nobody swept. Built 2026-11-16 by build_muni_cells.py, before any 2026 results: geo/Venango_cells.geojson, 44 cells, municipality first and then down to the state's 2020 voting districts, against the county's own precinct names from its November 5, 2024 general precinct report (its latest precinct-level file) (stored in nomap_precincts.json). 27 precincts exact (the whole municipality), 17 provisional (a 2020 district clipped to its municipality, its name matching the county's). No votes, so nothing goes into pa_2026_governor_cells.csv. The cells stand in for boundaries on the coverage map only; the ready_config above is still what moves to sources once 2026 precinct results exist, and then this file is rebuilt or dropped. ONE BOUNDARY MOVED: Emlenton borough's Venango part is 1.74 km2 of land in the current Census county subdivisions against 1.26 km2 in the 2024 ones, with Scrubgrass and Richland townships smaller by the same amount, so the cell (the current municipal line) is larger than the 2020 EMLENTON district -- 29% of it lies in the 2020 SCRUBGRASS district and 7% in RICHLAND. Precincts follow municipal lines, so the cell's line is the one to expect in 2026."
+  },
+  "Warren": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42123%'",
+   "muni_label": "42123",
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "33 of 33 (2026-11-15 test; re-measured by check_geo_join.py against the 2026 results)",
+   "note": "Moved from not_yet on 2026-11-26, when the county's OFFICIAL per-precinct scan for 11/3/2026 was transcribed (transcriptions/Warren.csv). Join test of 2026-11-15: 33 of 33. The state's 2020 VTD slice for Warren is exactly 33 polygons. Without help 31 join through check_geo_join.match (it already reads 'CONEWANGO PRECINCT 01' as CONEWANGO #1 TWP and 'WARREN WARD SOUTH EAST' as WARREN SOUTHEAST); the two left are Sugar Grove Borough and the Sugar Grove Township around it, both named SUGAR GROVE. muni_label alone fixes that -- the Census subdivision containing each interior point labels 42123000290 (pop 564) the borough and 42123000255 (pop 1,609) the township -- giving 33 of 33 with no name_sub. Not yet moved to sources because Warren has no 2026 precinct results; the config is ready to move the day it does. Earlier record, kept so the search is not repeated -- No results and no geometry, and of the eight counties swept this is the one with no county GIS to find. Swept again on 2026-11-14 for a self-hosted portal of the kind that hid Bradford's and Mifflin's layers -- DNS probes for gis/maps/arcgis-style hostnames under every county domain, the county's own GIS pages read for links, the AGOL organization resolved by orgId rather than guessed by urlKey, and PASDA's per-county map service checked. No hostname under warrencountypa.gov or warrencounty.org resolves to an ArcGIS Server or portal; no ArcGIS Online organization answers for the county; the only mapping the county's own website links is gis.vgsi.com/warrencountyrevalpa, a Vision Government Solutions reassessment viewer, and tax.gss-pa.com/Warren, a tax-claim portal -- both assessment vendors, neither carrying precincts. PASDA has one Warren layer, 'Warren County Tax Parcels 202003'. Every 'Warren County Election Districts' layer the sweeps return is Warren County NEW JERSEY, KENTUCKY, NEW YORK, IOWA or OHIO; Warren is a common county name and the noise is heavy. The state's 2020 VTD layer can supply polygons once results arrive. Built 2026-11-16 by build_muni_cells.py, before any 2026 results: geo/Warren_cells.geojson, 33 cells, municipality first and then down to the state's 2020 voting districts, against the county's own precinct names from its May 19, 2026 primary per-precinct scans (View/3836, names OCR'd) (stored in nomap_precincts.json). 25 precincts exact (the whole municipality), 8 provisional (a 2020 district clipped to its municipality, its name matching the county's). No votes, so nothing goes into pa_2026_governor_cells.csv. The cells stand in for boundaries on the coverage map only; the ready_config above is still what moves to sources once 2026 precinct results exist, and then this file is rebuilt or dropped."
+  }
+ },
+ "not_yet": {
+  "Bedford": {
+   "dashboard": "https://bedfordplanning.maps.arcgis.com/apps/instant/nearby/index.html?appid=c7aa42533701415ab0520dcd3170449a",
+   "portal": "https://bedfordplanning.maps.arcgis.com",
+   "owner": "Bedford_Planning",
+   "item": "21838a2fa7e94065943aaefbf36df496",
+   "why": "**Bedford's BOUNDARIES are now in 'sources' above**, from a different layer in the same organization (ATCS_bedford's 'Voting_Precinct', 40 polygons, all joining). What is still not usable is its RESULTS: it runs the same Esri election solution as Berks -- same dashboard, same ElectionResults_dashboard service, so one line in 'sources' would fetch it -- but the published data is the 2022 election (Mastriano/Shapiro general plus the 2022 primary), with no election or date field to filter on, and the solution's own public 'Voting Precincts' layer returns 0 features. Re-check after Bedford republishes."
+  },
+  "Columbia": {
+   "why": "No results and no geometry. Swept again on 2026-11-14 for a self-hosted portal of the kind that hid Bradford's and Mifflin's layers -- DNS probes for gis/maps/arcgis-style hostnames under every county domain, the county's own GIS pages read for links, the AGOL organization resolved by orgId rather than guessed by urlKey, and PASDA's per-county map service checked. **Columbia runs its own ArcGIS Enterprise portal and it does not share a precinct layer.** gismaps.columbiapa.org is a full Enterprise 11.3 stack -- /portal answers portals/self, /server/rest/services lists folders Basemaps, FeatureServices, Hosted, Locators, Overlays and Utilities -- and it serves Montour County's parcel, zoning and flooding web apps as well as Columbia's, which is the first shared county GIS in this folder. What it will serve anonymously is a parking layer and Esri's shipped templates: a portal search for precinct, voting, election or ward returns nothing of the county's. The host was not findable by prefix guessing either -- it is 'gismaps', not gis or maps, and the only thing that names it is the county's own GIS page at gis.columbiapa.org, which is a separate http-only IIS host. The 'Election Districts 2025' layer an AGOL search returns belongs to owner columbiacounty1 whose app host is cc-ny.maps.arcgis.com: Columbia County NEW YORK. PASDA does carry four Columbia County layers, but its 'Geopolitical Areas 202402' is 35 NG911 municipal polygons, not precincts. The state's 2020 VTD layer has 43 polygons for Columbia and can supply them once results arrive.",
+   "join_tested": {
+    "date": "2026-11-15",
+    "result": "42 of 42 precincts (42 of 43 polygons)",
+    "against": "precinct names in the county's own Hart Verity precinct reports: the 2020 general Precinct Detail Report and the 2024 primary Statement of Votes Cast (the same 42 precincts in each)",
+    "note": "38 of 42 join on BASENAME alone. Benton and Catawissa each have a borough and a township with one BASENAME, so the raw keys are ambiguous and refused; muni_label tells them apart and gives 42 of 42. The one polygon left is 420370335P1 'ASHLAND', POP100 0: the Columbia County sliver of Schuylkill's Ashland Borough, with no voters and no results row.",
+    "ready_config": {
+     "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+     "layer": 0,
+     "geometry_only": true,
+     "name_fields": [
+      "BASENAME"
+     ],
+     "where": "GEOID LIKE '42037%'",
+     "muni_label": "42037",
+     "vintage": "2020 Census VTD, via the Department of State"
+    }
+   },
+   "stand_in": "Built 2026-11-16 by build_muni_cells.py, before any 2026 results: geo/Columbia_cells.geojson, 42 cells, municipality first and then down to the state's 2020 voting districts, against the county's own precinct names from its April 23, 2024 primary Statement of Votes Cast (its latest precinct-level file) (stored in nomap_precincts.json). 29 precincts exact (the whole municipality), 13 provisional (a 2020 district clipped to its municipality, its name matching the county's). No votes, so nothing goes into pa_2026_governor_cells.csv. The cells stand in for boundaries on the coverage map only; the ready_config above is still what moves to sources once 2026 precinct results exist, and then this file is rebuilt or dropped."
+  },
+  "Washington": {
+   "state_vtd_join": "133 of 156 (85%)",
+   "why": "Has results (Clarity EID 127563, 156 precincts, reconciling to the state to the vote), no geometry, and no in-platform geometry to hope for: Washington is the one Clarity county whose electionsettings.json has maptype 0 and an empty kmlmap, so the county never gave Scytl a precinct map, and /PA/Washington/elections.json returns [] so no previous cycle's map can be borrowed either. **The county's own GIS has the layer and will not serve it.** Washington County, PA GIS is org LgK9DpUhNjdU0HLy (washingtoncopa.maps.arcgis.com); its public 'Elections Precinct Map' web map names services2.arcgis.com/LgK9DpUhNjdU0HLy/.../Elections_Precincts/FeatureServer/0, and that service answers 'Token Required' -- the web map is public, the layer behind it is not. The only public polygon layer in the org, 'Political Polygons', is 66 municipalities rather than 156 precincts. No hostname under washcopa.gov, co.washington.pa.us or washingtongis resolves to an ArcGIS Server. The state's 2020 VTD slice has 180 polygons against 156 precincts and joins 85%, the county having consolidated and renumbered since 2020, so it is the wrong map rather than a mislabelled one. Ask the county for the layer, or wait.",
+   "pasda": "A second, public copy of the same wrong map. PASDA republishes the county's own layer as 'Washington County Election Precincts 202207', layer 5 of mapservices.pasda.psu.edu/server/rest/services/pasda/WashingtonCounty/MapServer -- 180 polygons carrying munic and district_n, credited to the county, served anonymously, no token. It is the SAME pre-consolidation districting as the state's 2020 VTD slice, and independently confirms what the shortfall below is: comparing its 180 keys against the 156 in the results, the differences are not spelling (the county drops a lone ' 1' for a single-district municipality, writes PETERS A1 for PETERS A 1, and MOUNT for MT) but membership -- the results have DONORA 1 and 2 where this layer has 4, 5 and 7, and SMITH 1 to 3 where it has 4 to 7. Two independent sources now say Washington's public precinct geography is the map it used before it consolidated and renumbered, and the current one is the layer its own org will not serve. Worth noting for the ask: PASDA is a route the county already uses, so the layer it declines to share from AGOL it has a standing habit of publishing here.",
+   "swept": "Swept again on 2026-11-14. Nothing has changed: Elections_Precincts/FeatureServer/0 still answers 'Token Required', and the org's only public polygon layer is still Political_Polygon's 66 municipalities. Confirmed the count from a third direction -- the state's 2020 VTD slice for Washington holds exactly 180, the same as PASDA's 2022 layer, against 156 precincts in results that reconcile to the state to the vote.",
+   "official_list": "The county's own current precinct list, and it matches the results exactly. washingtoncopa.gov/elections/precincts states 156 precincts and links cms.washingtoncopa.gov/uploads/11_3_26_Washington_County_Polling_Locations_bd015faa2a.pdf -- 7 pages, 156 rows, 156 distinct names. Against the 156 precinct names in long/clarity_Washington.csv, 155 are identical once case and punctuation are normalized, and the one difference is the PDF's WASHINGTON 8W 1 against the results' WASHINGTON 8W, the lone-district trailing '1' that check_geo_join.py's sole pass already drops. So the returns carry the county's own current precinct names, and this PDF is the crosswalk to check any layer the county sends against. Snapshotted as snapshots/Washington_bd015faa2a_precincts.pdf.gz because the CMS filename is a content hash that the next upload will not preserve.",
+   "consolidation": "How much of the 156 the public PASDA layer already describes: 120 of them. Comparing PASDA's 180 districts against the county's 156, grouped by municipality with municipal type and ward/letter suffixes stripped, all 66 municipalities match on both sides -- nothing unaccounted for on either -- and the consolidation is confined to 13 of them: Washington city 11->9, Smith 7->3, Union 6->5, Donora 5->2, Monongahela 5->3, California 4->3, Charleroi 4->2, Fallowfield 4->3, Mt Pleasant 4->2, Cross Creek 3->1, Robinson 3->1, Independence 2->1, West Finley 2->1 -- 60 districts where there are now 36 precincts. The other 53 municipalities carry the same count AND the same district numbers in both. Each consolidated precinct is therefore a union of whole 2022 districts inside one municipality, but WHICH districts cannot be read off the names, because several renumbered as they merged (Donora reported 1,2,4,5,7 and now reports 1,2; Charleroi had 2,3,4,6 and now has 1,2; Smith had 1-7 and now has 1-3). A 60-row crosswalk would close it, and a crosswalk is a list rather than a GIS deliverable, so it is the easier thing to ask for. **Do not treat the 120 as settled without the county saying so**: matching counts and numbers do not prove matching lines, a municipality could hold at three districts and still have moved them.",
+   "request": "Drafted 2026-11-14, not yet sent: requests/Washington_County_precinct_layer.md. Three routes in order -- (1) Christopher Jon Jursa, MS GISP, Director of GIS, 95 West Beau Street Suite G-11, Washington PA 15301, 724-250-4652, no email published, so phone first; asks for the layer by any of three routes (refresh PASDA, share Elections_Precincts publicly, or send an extract) OR for the 60-row crosswalk plus confirmation the 53 unchanged municipalities were not redrawn; (2) a formal RTKL request through Chief Clerk Cynthia Griffin, 724-228-6915, via the county's DocuSign web form, held back two to three weeks so the informal ask goes first; (3) a phone script. Sender details are left as brackets in the draft.",
+   "stand_in": "Built 2026-11-16 by build_muni_cells.py: geo/Washington_cells.geojson and pa_2026_governor_cells.csv, municipality first and then down. 142 cells for 156 precincts: 37 exact (the precinct is the whole municipality), 97 provisional (a 2020 voting district clipped to its municipality where the municipality's district names match its 2026 precincts one for one, or a whole ward rebuilt from its 2020 districts in Washington city and Monongahela), 1 ward cell (Washington city 7W, three 2020 districts now two precincts), and 7 municipality cells holding 20 precincts (California, Charleroi, Donora, Fallowfield, Mount Pleasant, Smith, Union). Every cell carries level, confidence and geometry_source. NONE OF IT IS THE COUNTY'S MAP: the 97 provisional cells rest on matching names, not confirmed lines, so this stays in not_yet and the request for the county's layer (or the 60-row crosswalk) still stands. When the layer arrives, it replaces the cells outright and Washington leaves build_muni_cells.COUNTIES.",
+   "now_public": "2026-11-26: Elections_Precincts/FeatureServer/0 no longer answers 'Token Required'; it is anonymous and returns 180 features (munic, district_n), data last edited 2024-05-16. That is the same pre-consolidation districting as PASDA's 202207 copy and the state's 2020 VTD slice, so it still cannot draw the 156 current precincts; the stand-in cells stay, and the ask for the current layer or the 60-row crosswalk stands."
+  }
+ },
+ "_state_vtd": "Eight of the counties in 'sources' above take their polygons from one statewide layer rather than from anything their own county publishes: https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer, in the Department of State's PennMap organization, 9,419 polygons for Pennsylvania plus one stray from Trumbull County, Ohio (hence the GEOID filter rather than the COUNTY code). It is the one place the state publishes precinct geography at all, which is worth saying out loud in a folder whose first sentence is that the state publishes no precinct results. What it is NOT is current: the fields (POP100, HU100, MTFCC G5240) give it away as the 2020 Census VTD layer, so it is the 2020 precinct map, not the 2026 one. Each county that uses it is marked with a 'vintage' and a measured 'join', and a county is only taken from here when there is no county source and the join clears 95%. Where the join is short the reason is recorded, and Blair is the one case where the shortfall is a genuine boundary change rather than a spelling.",
+ "superseded": {
+  "Luzerne": {
+   "service": "https://services3.arcgis.com/dBSpWiMm4bd648G0/arcgis/rest/services/Voting_Districts/FeatureServer",
+   "layer": 0,
+   "geometry_only": true,
+   "name_fields": [
+    "BASENAME"
+   ],
+   "where": "GEOID LIKE '42079%'",
+   "muni_label": "42079",
+   "vintage": "2020 Census VTD, via the Department of State",
+   "join": "184 of 186",
+   "note": "184 of 186, the largest county rescued here. The 85% was mostly the municipality label: Nescopeck's borough and township share a name, and -- the case worth recording -- 'WILKES-BARRE WARD 01' is a voting district in Wilkes-Barre city AND one in Wilkes-Barre township, so the type has to go in the middle of the name rather than on the end. The two left are Dallas Borough's wards, North and South in 2020 and 01 and 02 now, which is a genuine rename with nothing in either source to say which is which; mapping them by guess is worse than leaving them out.",
+   "was": {
+    "state_vtd_join": "159 of 186 (85%)",
+    "why": "Has results (Clarity EID, 186 precincts) and no outlines -- Clarity ships none for Luzerne. No county ArcGIS endpoint and no county organization; nothing in the PA-bbox ArcGIS Online sweep is Luzerne's. The state's 2020 VTD slice joins 85% and the shortfall is substantive, not cosmetic: Dallas Borough's wards were North and South in 2020 and are 01 and 02 now, Kingston's and Wilkes-Barre's wards are renumbered, and Hazle Township was cut by congressional district."
+   },
+   "name_sub": [
+    [
+     "\\s*\\([^)]*\\)\\s*$",
+     ""
+    ]
+   ],
+   "superseded": "2026-11-26: Luzerne's Clarity election (EID in fetch_results.py) now names a precinct map in its electionsettings.json -- the project had recorded 'Clarity ships none for Luzerne' -- and fetch_geo.py writes it to geo/Luzerne_precincts.geojson: 188 polygons carrying the county's own 2026 names ('Dallas Boro Ward 01', not the 2020 'DALLAS BOROUGH WARD NORTH'), joining 186 of 186 precincts against this layer's 184. This 2020 VTD config is kept here, out of 'sources', because fetch_arcgis.py and fetch_geo.py write the same file and the last to run wins. Move it back only if the Clarity map disappears."
+  }
+ }
+}

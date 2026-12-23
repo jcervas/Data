@@ -1,0 +1,15 @@
+{
+  "contest": "United States Representative (at-large)",
+  "source": "https://electionresults.sd.gov/resultsSW.aspx?type=SWR&map=CTY",
+  "source_snapshot": "_raw/SD/statewide_races_page.html",
+  "as_of": "Unofficial, results last updated 11/6/2026 8:00 PM CT; downloaded 11/7/2026 3:56 PM CT",
+  "precincts_reported": "671 of 671 fully reported, 0 partial",
+  "candidates": [
+    {"name": "Marty Jackley", "party": "Republican", "votes": 195588},
+    {"name": "Nicole \"Nikki\" Gronli", "party": "Democratic", "votes": 109997}
+  ],
+  "contest_total": 305585,
+  "statewide_ballots_cast": 310298,
+  "registered_voters": 628563,
+  "note": "Statewide ballots cast (310,298) exceeds the US House contest total (305,585) by 4,713 -- the SoS publishes no undervote/overvote rows, so that gap is the unreported blank/spoiled share and must not be allocated."
+}

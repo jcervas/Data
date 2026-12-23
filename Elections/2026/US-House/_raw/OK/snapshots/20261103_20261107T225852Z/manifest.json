@@ -1,0 +1,40 @@
+{
+  "state": "OK",
+  "elecdate": "20261103",
+  "retrieved_utc": "20261107T225852Z",
+  "api_base": "https://results.okelections.gov/OKERS/",
+  "config_url": "https://results.okelections.gov/OKER/assets/config.json",
+  "files": [
+    {
+      "kind": "PLCSV",
+      "url": "https://results.okelections.gov/OKERS/enrapi/GetExtract/PLCSV/20261103",
+      "filename": "20261103_PrecinctResults_csv.zip",
+      "bytes": 1024277,
+      "content_type": "application/zip",
+      "data_rows": 107352,
+      "zip_members": [
+        "20261103_PrecinctResults.csv"
+      ]
+    },
+    {
+      "kind": "CLCSV",
+      "url": "https://results.okelections.gov/OKERS/enrapi/GetExtract/CLCSV/20261103",
+      "filename": "20261103_CountyResults_csv.zip",
+      "bytes": 75906,
+      "content_type": "application/zip",
+      "data_rows": 4344,
+      "zip_members": [
+        "20261103_CountyResults.csv"
+      ]
+    },
+    {
+      "kind": "CSV",
+      "url": "https://results.okelections.gov/OKERS/enrapi/GetExtract/CSV/20261103",
+      "filename": "20261103_StateResults.csv",
+      "bytes": 50221,
+      "content_type": "application/csv",
+      "data_rows": 384,
+      "zip_members": null
+    }
+  ]
+}

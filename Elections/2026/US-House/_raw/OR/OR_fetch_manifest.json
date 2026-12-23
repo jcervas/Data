@@ -1,0 +1,107 @@
+{
+  "retrieved": "2026-12-10T16:40:17Z",
+  "snapshot": "snapshots/20261210T164017Z",
+  "election": {
+    "hidElectionType": "General",
+    "hidElectionDate": "11/3/2026",
+    "hidPrecinctsReported": "1318",
+    "hidPrecinctsNotReported": "0",
+    "hidVoterTurnout": "2012211",
+    "results_last_updated": "12/10/2026 | 8:30 AM PT"
+  },
+  "race_ids": {
+    "1": "300038696",
+    "2": "300038697",
+    "3": "300038698",
+    "4": "300038699",
+    "5": "300038700",
+    "6": "300038701"
+  },
+  "race_ids_discovered_from": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
+  "precinct_endpoints": {
+    "1": "https://orresultswebservices.azureedge.us/ResultsAjax.svc/GetMapData?type=FED&category=PREC&raceID=300038696&osn=0&county=0&party=0",
+    "2": "https://orresultswebservices.azureedge.us/ResultsAjax.svc/GetMapData?type=FED&category=PREC&raceID=300038697&osn=0&county=0&party=0",
+    "3": "https://orresultswebservices.azureedge.us/ResultsAjax.svc/GetMapData?type=FED&category=PREC&raceID=300038698&osn=0&county=0&party=0",
+    "4": "https://orresultswebservices.azureedge.us/ResultsAjax.svc/GetMapData?type=FED&category=PREC&raceID=300038699&osn=0&county=0&party=0",
+    "5": "https://orresultswebservices.azureedge.us/ResultsAjax.svc/GetMapData?type=FED&category=PREC&raceID=300038700&osn=0&county=0&party=0",
+    "6": "https://orresultswebservices.azureedge.us/ResultsAjax.svc/GetMapData?type=FED&category=PREC&raceID=300038701&osn=0&county=0&party=0"
+  },
+  "statewide_precinct_roster": 1318,
+  "precincts_split_across_districts": {
+    "10/27248": [
+      2,
+      5
+    ],
+    "10/27263": [
+      2,
+      5
+    ],
+    "10/27264": [
+      2,
+      5
+    ],
+    "10/27268": [
+      2,
+      5
+    ],
+    "26/100000970": [
+      3,
+      5
+    ],
+    "26/100000972": [
+      3,
+      5
+    ],
+    "28/28177": [
+      1,
+      6
+    ]
+  },
+  "reporting_counties": [
+    "Gilliam",
+    "Harney",
+    "Hood River",
+    "Jackson",
+    "Multnomah"
+  ],
+  "nonreporting_counties": [
+    "Baker",
+    "Benton",
+    "Clackamas",
+    "Clatsop",
+    "Columbia",
+    "Coos",
+    "Crook",
+    "Curry",
+    "Deschutes",
+    "Douglas",
+    "Grant",
+    "Jefferson",
+    "Josephine",
+    "Klamath",
+    "Lake",
+    "Lane",
+    "Lincoln",
+    "Linn",
+    "Malheur",
+    "Marion",
+    "Morrow",
+    "Polk",
+    "Sherman",
+    "Tillamook",
+    "Umatilla",
+    "Union",
+    "Wallowa",
+    "Wasco",
+    "Washington",
+    "Wheeler",
+    "Yamhill"
+  ],
+  "precinct_votes": 487148,
+  "statewide_house_votes": 1965597,
+  "precinct_coverage": 0.247837,
+  "county_level_share": 0.752163,
+  "archive_2026_general_present": false,
+  "archive_2026_general_records": [],
+  "check_2024": null
+}

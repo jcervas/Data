@@ -1,0 +1,28 @@
+{
+  "last_probe": "2026-12-01T04:50:06Z",
+  "last_result": {
+    "probe_id": "cd-workbooks-md5",
+    "found": true,
+    "blocked": false,
+    "official": false,
+    "fingerprint": "5d3bd4c8c867+79514705bb66",
+    "version": "5d3bd4c8c867+79514705bb66",
+    "timestamp": null,
+    "detail": "CD1 200 15223B ok; CD2 200 20042B ok",
+    "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-congressional-district-1.xlsx"
+  },
+  "probes": [
+    {
+      "at": "2026-12-01T04:50:06Z",
+      "probe_id": "cd-workbooks-md5",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "5d3bd4c8c867+79514705bb66",
+      "detail": "CD1 200 15223B ok; CD2 200 20042B ok"
+    }
+  ],
+  "built_fingerprint": "5d3bd4c8c867+79514705bb66",
+  "built_at": "2026-12-01T04:50:19Z",
+  "built_level": "certified"
+}

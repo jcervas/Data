@@ -1,0 +1,23 @@
+{
+  "state": "AZ",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-23",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "ev-data-publish-version",
+      "argv": ["python3", "-I", "_pipeline/probes/AZ.py"],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "AZ_fetch.py", "--new-dir", "--no-maricopa"],
+    ["python3", "-I", "AZ_build.py", "--latest"]
+  ],
+  "status_args": {
+    "validation": "precinct rows equal the SoS statewide payload exactly: 9 district totals, 30 county x district totals, 49 candidate x district totals"
+  },
+  "notes": "Certified. The Secretary of State canvasses the general election on the third Monday following it (A.R.S. 16-648(A); 16-642(A)(2)(b)), Monday, November 23, 2026; county boards by the third Thursday, November 19 (A.R.S. 16-642(A)(1)(b)). The feed's 2026-11-23T22:14:34Z publish carries isOfficialResults true statewide and in all 15 counties. Access: the data layer, app.enhancedvoting.com, serves normally; azsos.gov, apps.azsos.gov and results.arizona.vote stay behind a Cloudflare managed challenge and are refused by AZ_fetch.py itself; elections.maricopa.gov (Maricopa's own over/undervote .txt, not used by the build) returned a Cloudflare challenge on 2026-11-26, so the run steps pass --no-maricopa. The /data payload now also names mediaExportPath Arizona/export-110326GeneralElection.json; untested as a simpler route."
+}

@@ -1,0 +1,38 @@
+{
+  "state": "VA",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-12-07",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "ev-election-official-flag",
+      "argv": [
+        "python3",
+        "-I",
+        "_pipeline/probes/VA.py"
+      ],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "VA_fetch.py",
+      "--new-dir"
+    ],
+    [
+      "python3",
+      "-I",
+      "VA_build.py",
+      "--latest"
+    ]
+  ],
+  "status_args": {
+    "validation": "precinct rows equal the ENR's published district totals in all 11 CDs (any residual must be declared in the pull's VA_known_residuals.json); every precinct x candidate cell cross-checked against the bulk export; bymode sums to the main file"
+  },
+  "notes": "The State Board of Elections meets 'by the first Monday in December to ascertain the results of the November election' (Va. Code 24.2-679(A)), i.e. by Monday, December 7, 2026. Expect the certified numbers as a republish of the same ENR (isOfficialResults flipping to true); the probe makes ONE ~11 KB request to /api/elections/virginia/2026-November-General and reads isOfficialResults / publishVersionId from it, because the 27 MB export ignores Range requests and a probe of it is a full download. Also check historical.elections.virginia.gov after certification. VA_fetch.py --new-dir writes a fresh _raw/VA/<UTC>/ (nothing overwritten; ~165 serial requests, about 4 minutes; the 147 MB Election Change Log is skipped) and VA_build.py --latest reads the newest pull.",
+  "last_rebuilt": "2026-12-07T14:11:00Z"
+}

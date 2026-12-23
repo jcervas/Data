@@ -1,0 +1,24 @@
+{
+ "county": "Sullivan",
+ "source_page": "https://www.sullivancountypa.gov/offices/election-bureau",
+ "source_pattern": "https://www.sullivancountypa.gov/s/<file>",
+ "what": "15 one-page per-precinct Dominion 'Statement of Votes Cast' screenshots, image-only (11 RGB JPEG, 3 1-bit CCITT fax scans, plus the county total). One 'Votes' column per choice, no vote-method split.",
+ "how": "Read by eye from 110-150 dpi renders on 2026-11-14 and typed into Sullivan.csv. OCR is not used: tesseract misread about half the digits on these scans (a 94 came back 4194; Shapiro missing outright on 5 of 15).",
+ "check_against": "UNOFFICIAL-Results-General-111326.pdf -- the county's own Statement of Votes Cast by Geography, 'All Precincts', printed 2026-11-13 11:04:58, 15 of 15 precincts. Its governor rows equal the Department of State's figures for Sullivan exactly, vote method included (Garrity 1481/148/0, Shapiro 721/269/3, Krawchuk 42/7/0).",
+ "county_totals": {"garrity": 1629, "shapiro": 993, "krawchuk": 49, "gov_wi": 1,
+                   "meuser": 1786, "wallace": 890, "cong_wi": 5,
+                   "hamm": 2244, "gaa_wi": 73},
+ "second_check": "Within every precinct the governor and congressional ballots agree to within 4 votes, and Meuser runs ahead of Garrity in all 15 -- so a single transposed digit (56 read as 65) would show here even where two errors happened to cancel in a column sum.",
+ "doubtful_glyphs": "Four digits carry scanner specks and were read with care; each is confirmed by both checks: Eagles Mere Meuser 56, Lopez Wallace 46, Forksville Shapiro 29, Davidson congressional write-in 0.",
+ "order_note": "The screens sort choices by votes, so Eagles Mere and Laporte Borough list Shapiro above Garrity and Eagles Mere lists Wallace above Meuser. Transcribed by name, not by position.",
+ "contests": {
+  "gov":  {"contest": "GOVERNOR AND LIEUTENANT GOVERNOR",
+           "choices": [["garrity", "Stacy Garrity", "REP"], ["shapiro", "Josh Shapiro", "DEM"],
+                       ["krawchuk", "Ken Krawchuk", "LIB"], ["gov_wi", "Write-in", ""]]},
+  "cong": {"contest": "REPRESENTATIVE IN CONGRESS",
+           "choices": [["meuser", "Dan Meuser", "REP"], ["wallace", "Rachel Wallace", "DEM"],
+                       ["cong_wi", "Write-in", ""]]},
+  "gaa":  {"contest": "REPRESENTATIVE IN THE GENERAL ASSEMBLY",
+           "choices": [["hamm", "Joe Hamm", "REP"], ["gaa_wi", "Write-in", ""]]}
+ }
+}

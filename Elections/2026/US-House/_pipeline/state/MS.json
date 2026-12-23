@@ -1,0 +1,56 @@
+{
+  "last_probe": "2026-12-18T04:44:31Z",
+  "last_result": {
+    "probe_id": "ms-2026-general-page",
+    "found": false,
+    "blocked": true,
+    "official": null,
+    "fingerprint": null,
+    "version": null,
+    "timestamp": null,
+    "detail": "blocked: HTTP 403",
+    "url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_general.aspx"
+  },
+  "probes": [
+    {
+      "at": "2026-11-27T04:40:15Z",
+      "probe_id": "ms-2026-general-page",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-04T04:40:31Z",
+      "probe_id": "ms-2026-general-page",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-11T04:52:33Z",
+      "probe_id": "ms-2026-general-page",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-18T04:44:31Z",
+      "probe_id": "ms-2026-general-page",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    }
+  ],
+  "blocked_since": "2026-11-27T04:40:15Z",
+  "attention_sent": [
+    "blocked:2026-11-27"
+  ]
+}

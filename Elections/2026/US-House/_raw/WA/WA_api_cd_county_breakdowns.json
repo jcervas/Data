@@ -1,0 +1,362 @@
+{
+ "Congressional District 1 - U.S. Representative": {
+  "id": "54c40000-9064-bbec-bcf8-08df15c0a829",
+  "voteTotal": 267799,
+  "counties": [
+   [
+    "king-county-wa",
+    "01000000-f0b7-9b6a-0f8c-08df232198dc",
+    93117,
+    402
+   ],
+   [
+    "snohomish-county-wa",
+    "01000000-a3a2-e129-1fda-08df134d581a",
+    174682,
+    482
+   ]
+  ]
+ },
+ "Congressional District 2 - U.S. Representative": {
+  "id": "54c40000-9064-bbec-306c-08df15c0a82a",
+  "voteTotal": 327295,
+  "counties": [
+   [
+    "island-county-wa",
+    "01000000-0ae2-65ae-97fc-08df1040053d",
+    42788,
+    90
+   ],
+   [
+    "san-juan-county-wa",
+    "01000000-1c1b-2200-c62d-08df0857b7c2",
+    8677,
+    23
+   ],
+   [
+    "skagit-county-wa",
+    "01000000-bd5d-c14f-e5eb-08df12989022",
+    45129,
+    121
+   ],
+   [
+    "snohomish-county-wa",
+    "01000000-a3a2-e129-908b-08df134d581a",
+    116615,
+    311
+   ],
+   [
+    "whatcom-county-wa",
+    "01000000-9a88-e54e-56b8-08df1406363c",
+    114086,
+    176
+   ]
+  ]
+ },
+ "Congressional District 3 - U.S. Representative": {
+  "id": "54c40000-9064-bbec-4779-08df15c0a82a",
+  "voteTotal": 348597,
+  "counties": [
+   [
+    "clark-county-wa",
+    "01000000-1b8e-c128-9f67-08df08491fc5",
+    229454,
+    375
+   ],
+   [
+    "cowlitz-county-wa",
+    "01000000-4921-08d5-f199-08df144167d8",
+    47592,
+    92
+   ],
+   [
+    "lewis-county-wa",
+    "01000000-c23f-516e-f273-08df0ac5a6c3",
+    37984,
+    106
+   ],
+   [
+    "pacific-county-wa",
+    "01000000-0bac-9173-aeeb-08df14e9c1be",
+    11945,
+    42
+   ],
+   [
+    "skamania-county-wa",
+    "01000000-7c77-d3cb-2529-08df1f45b415",
+    5969,
+    23
+   ],
+   [
+    "thurston-county-wa",
+    "01000000-2afe-f1a0-c12b-08df09124097",
+    13114,
+    35
+   ],
+   [
+    "wahkiakum-county-wa",
+    "01000000-d5f6-060b-6238-08df12779436",
+    2539,
+    11
+   ]
+  ]
+ },
+ "Congressional District 4 - U.S. Representative": {
+  "id": "54c40000-9064-bbec-5bf3-08df15c0a82a",
+  "voteTotal": 220838,
+  "counties": [
+   [
+    "adams-county-wa",
+    "01000000-368f-c1af-7487-08df1022d105",
+    2021,
+    12
+   ],
+   [
+    "benton-county-wa",
+    "01000000-cd86-3a61-47d1-08df24a83e2b",
+    74488,
+    250
+   ],
+   [
+    "douglas-county-wa",
+    "01000000-3a9b-f5fa-af88-08df1837c0cd",
+    15431,
+    48
+   ],
+   [
+    "franklin-county-wa",
+    "01000000-826d-789f-cb3a-08df1f319e2e",
+    20668,
+    95
+   ],
+   [
+    "grant-county-wa",
+    "01000000-ecd8-2711-c9ed-08df0eab3d92",
+    21308,
+    81
+   ],
+   [
+    "klickitat-county-wa",
+    "01000000-3f87-a0fd-c8fa-08df078e257e",
+    9999,
+    33
+   ],
+   [
+    "okanogan-county-wa",
+    "01000000-7e64-87ed-1945-08df14415d43",
+    16193,
+    100
+   ],
+   [
+    "yakima-county-wa",
+    "01000000-525b-68c8-fc7a-08df0eb86bfc",
+    60730,
+    224
+   ]
+  ]
+ },
+ "Congressional District 5 - U.S. Representative": {
+  "id": "54c40000-9064-bbec-6f41-08df15c0a82a",
+  "voteTotal": 271604,
+  "counties": [
+   [
+    "adams-county-wa",
+    "01000000-368f-c1af-7547-08df1022d105",
+    1985,
+    18
+   ],
+   [
+    "asotin-county-wa",
+    "01000000-5a98-8b40-eaff-08df03ba90b7",
+    9140,
+    26
+   ],
+   [
+    "columbia-county-wa",
+    "01000000-525b-68c8-4211-08df0ec65665",
+    1945,
+    13
+   ],
+   [
+    "ferry-county-wa",
+    "01000000-cdbf-5612-4410-08df12a91ba0",
+    2410,
+    19
+   ],
+   [
+    "franklin-county-wa",
+    "01000000-826d-789f-cb79-08df1f319e2e",
+    2047,
+    28
+   ],
+   [
+    "garfield-county-wa",
+    "01000000-3f87-a0fd-5fbd-08df046bcd4a",
+    1259,
+    11
+   ],
+   [
+    "lincoln-county-wa",
+    "01000000-f837-7950-291b-08df0df8c180",
+    5512,
+    46
+   ],
+   [
+    "pend-oreille-county-wa",
+    "01000000-f837-7950-ed62-08df0de0e976",
+    6801,
+    27
+   ],
+   [
+    "spokane-county-wa",
+    "01000000-bd5d-c14f-0b84-08df12b2898e",
+    204863,
+    453
+   ],
+   [
+    "stevens-county-wa",
+    "01000000-bd5d-c14f-8d8c-08df12a609a8",
+    12654,
+    69
+   ],
+   [
+    "walla-walla-county-wa",
+    "01000000-bd5d-c14f-0b5f-08df128a2362",
+    12110,
+    62
+   ],
+   [
+    "whitman-county-wa",
+    "01000000-33ba-98a4-8e96-08df142002b1",
+    10878,
+    81
+   ]
+  ]
+ },
+ "Congressional District 6 - U.S. Representative": {
+  "id": "54c40000-9064-bbec-84fb-08df15c0a82a",
+  "voteTotal": 312738,
+  "counties": [
+   [
+    "clallam-county-wa",
+    "01000000-ddae-c1b1-fa39-08df0f5c0685",
+    25314,
+    67
+   ],
+   [
+    "grays-harbor-county-wa",
+    "01000000-cc5f-ae64-4394-08df2ef6a546",
+    24093,
+    97
+   ],
+   [
+    "jefferson-county-wa",
+    "01000000-c9bf-b8af-a19b-08df0abcacb0",
+    19823,
+    37
+   ],
+   [
+    "kitsap-county-wa",
+    "01000000-bd5d-c14f-25f6-08df12a97db2",
+    117608,
+    246
+   ],
+   [
+    "mason-county-wa",
+    "01000000-015f-2c84-0766-08df1046dfc4",
+    21396,
+    58
+   ],
+   [
+    "pierce-county-wa",
+    "01000000-f6f7-9c6e-fabb-08df143a0935",
+    104504,
+    180
+   ]
+  ]
+ },
+ "Congressional District 7 - U.S. Representative": {
+  "id": "54c40000-9064-bbec-97f2-08df15c0a82a",
+  "voteTotal": 315779,
+  "counties": [
+   [
+    "king-county-wa",
+    "01000000-f0b7-9b6a-109f-08df232198dc",
+    315779,
+    1186
+   ]
+  ]
+ },
+ "Congressional District 8 - U.S. Representative": {
+  "id": "54c40000-9064-bbec-ab7f-08df15c0a82a",
+  "voteTotal": 310430,
+  "counties": [
+   [
+    "chelan-county-wa",
+    "01000000-2afe-f1a0-c947-08df0944e2e1",
+    35013,
+    107
+   ],
+   [
+    "douglas-county-wa",
+    "01000000-3a9b-f5fa-ed98-08df1837c0cd",
+    265,
+    1
+   ],
+   [
+    "king-county-wa",
+    "01000000-f0b7-9b6a-118f-08df232198dc",
+    157803,
+    951
+   ],
+   [
+    "kittitas-county-wa",
+    "01000000-bd5d-c14f-08a9-08df12b22b81",
+    20597,
+    54
+   ],
+   [
+    "pierce-county-wa",
+    "01000000-f6f7-9c6e-1738-08df143a0936",
+    69176,
+    189
+   ],
+   [
+    "snohomish-county-wa",
+    "01000000-a3a2-e129-1a5c-08df134d581b",
+    27576,
+    82
+   ]
+  ]
+ },
+ "Congressional District 9 - U.S. Representative": {
+  "id": "54c40000-9064-bbec-bd9b-08df15c0a82a",
+  "voteTotal": 209928,
+  "counties": [
+   [
+    "king-county-wa",
+    "01000000-f0b7-9b6a-127e-08df232198dc",
+    209928,
+    1146
+   ]
+  ]
+ },
+ "Congressional District 10 - U.S. Representative": {
+  "id": "54c40000-9064-bbec-d064-08df15c0a82a",
+  "voteTotal": 245828,
+  "counties": [
+   [
+    "pierce-county-wa",
+    "01000000-f6f7-9c6e-314a-08df143a0936",
+    154114,
+    376
+   ],
+   [
+    "thurston-county-wa",
+    "01000000-2afe-f1a0-c731-08df09124097",
+    91714,
+    273
+   ]
+  ]
+ }
+}

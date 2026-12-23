@@ -1,0 +1,495 @@
+{
+ "fetched": "20261107T225953Z",
+ "index_url": "https://sos.wyo.gov/Elections/Docs/2026/2026GeneralResults.aspx",
+ "index_bytes": 56065,
+ "artifacts": {
+  "2026_General_Statewide_Candidates_Summary.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "331,659 bytes, application/pdf",
+   "bytes": 331659,
+   "sha256": "9bad3830a8413db6a375e8e2a072dfd7aa946b437fc8c91176c3c557faf51b41"
+  },
+  "2026_Albany_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Albany_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "118,753 bytes, application/pdf",
+   "bytes": 118753,
+   "sha256": "3f4e5819a5af5ffa5525128b39d1ffde366d3f581168446aef57021ac7d2243c"
+  },
+  "2026_Big_Horn_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Big_Horn_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "178,591 bytes, application/pdf",
+   "bytes": 178591,
+   "sha256": "930c3c44a35eaf4d8d8ba9dc8441afb7c0cecf9b39d0bb04b9c5b099cee8b923"
+  },
+  "2026_Campbell_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Campbell_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "306,630 bytes, application/pdf",
+   "bytes": 306630,
+   "sha256": "827e45a9a36776fb209e156563fb2d0abc431fcd99e03bf21281ba3742e99045"
+  },
+  "2026_Carbon_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Carbon_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "118,108 bytes, application/pdf",
+   "bytes": 118108,
+   "sha256": "e4a6db9a5d7e8ab3211050c3741e2782f1ab45d0849f082ba3f0e464405ca486"
+  },
+  "2026_Converse_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Converse_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "532,837 bytes, application/pdf",
+   "bytes": 532837,
+   "sha256": "afc68bb8515c0dd645bfca53816f6e373336618bb4d53219d4a76458e3a268db"
+  },
+  "2026_Crook_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Crook_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "178,773 bytes, application/pdf",
+   "bytes": 178773,
+   "sha256": "dec8ecb28a3fc1ef5c76d2c2dcd7374c3b5058a2ceb5137c740c48c814285238"
+  },
+  "2026_Fremont_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Fremont_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "198,735 bytes, application/pdf",
+   "bytes": 198735,
+   "sha256": "3352dec65912eb7459c1e503715856d5f32def0fd1d29bf83e1ef879bcf1ace1"
+  },
+  "2026_General_State_Canvassing_Board_Minutes.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf",
+   "http_status": 404,
+   "present": false
+  },
+  "2026_General_Statewide_Ballot_Proposition_Summary.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Ballot_Proposition_Summary.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "73,156 bytes, application/pdf",
+   "bytes": 73156,
+   "sha256": "825103775a76e7ede2d21185b9e9b5b2f44edad22ab1c65c7b02b0205ac985f6"
+  },
+  "2026_General_Statewide_House_Candidates_Summary.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "2,638,892 bytes, application/pdf",
+   "bytes": 2638892,
+   "sha256": "b1b57c01ea2f3bbaf24b168733dffc3b640c60ff4b8066dbf8fc21ee583b85f2"
+  },
+  "2026_General_Statewide_Judicial_Summary.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Judicial_Summary.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "902,633 bytes, application/pdf",
+   "bytes": 902633,
+   "sha256": "2a7561c3fc8cb2bfb1ac950af7663b9b50d91df1eca5dbd1c209565bbe19977d"
+  },
+  "2026_General_Statewide_Provisional_Ballot_Summary.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Provisional_Ballot_Summary.pdf",
+   "http_status": 404,
+   "present": false
+  },
+  "2026_General_Statewide_Senate_Candidates_Summary.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Senate_Candidates_Summary.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "733,195 bytes, application/pdf",
+   "bytes": 733195,
+   "sha256": "920f99f4a00e65e09e18bf8aae03e05f03e5fe3acff5398bfb60a5337a50673b"
+  },
+  "2026_General_Statewide_Total_Ballots_Cast_Summary.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Total_Ballots_Cast_Summary.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "68,654 bytes, application/pdf",
+   "bytes": 68654,
+   "sha256": "523709262a0568935fffb44ea40d47bca6d0d717d92eb5dbfe87d64b6c368c36"
+  },
+  "2026_Goshen_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Goshen_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "118,024 bytes, application/pdf",
+   "bytes": 118024,
+   "sha256": "2c74f29d96a0e5311a130a4e4ead0060224b6bf817ad1abdbd6c609b3d1986c0"
+  },
+  "2026_Hot_Springs_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Hot_Springs_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "168,198 bytes, application/pdf",
+   "bytes": 168198,
+   "sha256": "231a5d7d8cf7f143f8ff6690ef51dfe6d45534845d2c1d687409a69b5c4bbaf3"
+  },
+  "2026_Johnson_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Johnson_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "109,126 bytes, application/pdf",
+   "bytes": 109126,
+   "sha256": "39866fe44a5c50bbc93c45e35868b0b646151488addb267f408b5bf22f824570"
+  },
+  "2026_Laramie_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Laramie_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "2,174,276 bytes, application/pdf",
+   "bytes": 2174276,
+   "sha256": "11a859989ab4a33b49557fe3dada94ccfd15ecfba1cbab6dd0491aaa08722be6"
+  },
+  "2026_Lincoln_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Lincoln_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "595,342 bytes, application/pdf",
+   "bytes": 595342,
+   "sha256": "9187d578d67cbfbcad92eaf0378903846547f975ecb63f9eaf4eb19247de7dc9"
+  },
+  "2026_Natrona_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Natrona_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "213,088 bytes, application/pdf",
+   "bytes": 213088,
+   "sha256": "7c20346174fc30f4eb61d9a83394e3ab78a7514c4f23de99576b6872f2932e87"
+  },
+  "2026_Niobrara_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Niobrara_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "109,923 bytes, application/pdf",
+   "bytes": 109923,
+   "sha256": "ee214f72445a4c6a8b60b344fb67f9efc82db38f7a2b4fe7623baf42a3bbe33c"
+  },
+  "2026_Park_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Park_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "640,059 bytes, application/pdf",
+   "bytes": 640059,
+   "sha256": "c216fad96e4d727315904ed4bc6ba5abddffcde73abfc9f26258a1af8bd3c205"
+  },
+  "2026_Platte_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Platte_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "111,298 bytes, application/pdf",
+   "bytes": 111298,
+   "sha256": "886b929cf9cc10d3dd2048a3786acd67ccde944c358d12bb77129faf65b24a2f"
+  },
+  "2026_Sheridan_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Sheridan_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "126,631 bytes, application/pdf",
+   "bytes": 126631,
+   "sha256": "32da319205dc1fcdc00af018216d60c96d7378b65dae3ea428822b5a2ceef4a8"
+  },
+  "2026_Sublette_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Sublette_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "111,020 bytes, application/pdf",
+   "bytes": 111020,
+   "sha256": "a5b3f54ebe101da7ac5e36249b645386a57a9d1d419c649d4ece699ec2fc1061"
+  },
+  "2026_Sweetwater_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Sweetwater_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "189,845 bytes, application/pdf",
+   "bytes": 189845,
+   "sha256": "75448febcd5c26d181158781f04fbe548394121708fe5ee1c9361db952a52ff0"
+  },
+  "2026_Teton_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Teton_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "123,847 bytes, application/pdf",
+   "bytes": 123847,
+   "sha256": "87d42a9d8f2c8ba1fdaedb4000ffcf1ae4e1d289b202113d89fa09a67f3b8fb1"
+  },
+  "2026_Uinta_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Uinta_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "117,609 bytes, application/pdf",
+   "bytes": 117609,
+   "sha256": "785baaa0fb99a49d66d60ebed2184dfd2a6d58a524fd52401840eb86a3144aa0"
+  },
+  "2026_Washakie_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Washakie_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "105,828 bytes, application/pdf",
+   "bytes": 105828,
+   "sha256": "06dbafa44a53fd58f729ec5b72c5f113bd81c249cc553e5a06973a2403141fe9"
+  },
+  "2026_Weston_County_General_PbP.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Weston_County_General_PbP.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "115,287 bytes, application/pdf",
+   "bytes": 115287,
+   "sha256": "1ddd77825919bea67309ddfe28c4531b7116c8e5827dee8ac0c8f50b2a2e14f6"
+  },
+  "2026_Wyoming_General_Election_Results.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Election_Results.pdf",
+   "http_status": 404,
+   "present": false
+  },
+  "2026_Wyoming_General_Results.zip": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Results.zip",
+   "http_status": 404,
+   "present": false
+  },
+  "2026_Albany_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Albany_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "66,948 bytes, application/pdf",
+   "bytes": 66948,
+   "sha256": "ac6c1a46e1a3fab62a174832ff0160a3c9985fb5b197130694ca7ba487563078"
+  },
+  "2026_Big_Horn_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Big_Horn_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,519 bytes, application/pdf",
+   "bytes": 67519,
+   "sha256": "72fe6908e196c0a9530196a635f324418a97495b1ea3541045b5708c8ec21ad6"
+  },
+  "2026_Campbell_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Campbell_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,993 bytes, application/pdf",
+   "bytes": 67993,
+   "sha256": "c6d1798f6f05e5e76d25c16d8bfb0e7f75ff721fa5fe3d635f30dbadf1be9358"
+  },
+  "2026_Carbon_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Carbon_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,478 bytes, application/pdf",
+   "bytes": 67478,
+   "sha256": "c4549591212508020e099d5d8387a650c3a890c3098d165f1b6db420d612eeeb"
+  },
+  "2026_Converse_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Converse_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "50,591 bytes, application/pdf",
+   "bytes": 50591,
+   "sha256": "89be8e3549588d274af4d14ef009d13280332084cb1dde89c005cc5143aa741a"
+  },
+  "2026_Crook_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Crook_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,749 bytes, application/pdf",
+   "bytes": 67749,
+   "sha256": "58243d7ce021617fe698b7d8b1162e7fba7141d2f39ef0518f440eadcf774bca"
+  },
+  "2026_Fremont_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Fremont_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,683 bytes, application/pdf",
+   "bytes": 67683,
+   "sha256": "3842d7d9842e65eb5deb05c6a1d8b03c6c1be303fddc93550b565596290776af"
+  },
+  "2026_Goshen_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Goshen_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,580 bytes, application/pdf",
+   "bytes": 67580,
+   "sha256": "69aa39fc940cadd24df2ef45467c388fb2e70ba0001d2275b9948ca4eecb8b15"
+  },
+  "2026_Hot_Springs_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Hot_Springs_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,146 bytes, application/pdf",
+   "bytes": 67146,
+   "sha256": "42e045eaaa89331c7c69d160185f4f7cc59a6c9418e519ef9e897be7f78dc022"
+  },
+  "2026_Johnson_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Johnson_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,795 bytes, application/pdf",
+   "bytes": 67795,
+   "sha256": "76c004dbdf21ad818a3aad7d0b03f6e98b15a658c5562527a868ae07f2b4e34c"
+  },
+  "2026_Laramie_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Laramie_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,954 bytes, application/pdf",
+   "bytes": 67954,
+   "sha256": "65023232aaaa90392c7042fd2f42bd99be385dae3c2d4c990f84ef1631e7c37c"
+  },
+  "2026_Lincoln_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Lincoln_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "50,494 bytes, application/pdf",
+   "bytes": 50494,
+   "sha256": "55d8b1ae07141fcaf226721f649530b308251d49dcfce46a4e739457fda5da22"
+  },
+  "2026_Natrona_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Natrona_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,941 bytes, application/pdf",
+   "bytes": 67941,
+   "sha256": "4e8690a5a94d2727809d019a68e4a386ce722a5ee1f2ad18184519771a5bce76"
+  },
+  "2026_Niobrara_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Niobrara_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,105 bytes, application/pdf",
+   "bytes": 67105,
+   "sha256": "04383d14e2e9a9f7b9fabcd0bb32c3a2ef007f08c05fab3e0eb11f87a10121e9"
+  },
+  "2026_Park_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Park_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "52,231 bytes, application/pdf",
+   "bytes": 52231,
+   "sha256": "03697c1256b5c8e64f171b8e191e1020e1c910d8a31b467fef0647bad861dac9"
+  },
+  "2026_Platte_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Platte_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,178 bytes, application/pdf",
+   "bytes": 67178,
+   "sha256": "c1c28f388bb6033a0de7eedd2cd82e3767f5bc4d084c22e9d784a8823bf0c21b"
+  },
+  "2026_Sheridan_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Sheridan_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "68,055 bytes, application/pdf",
+   "bytes": 68055,
+   "sha256": "f05430420345645f3e72190380b5cf321cda0b0ba00ab6ae8e1aadd7f16dca45"
+  },
+  "2026_Sublette_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Sublette_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "66,912 bytes, application/pdf",
+   "bytes": 66912,
+   "sha256": "22aa24fd3d341860da217b958442d0a2f9a25b1c54e91c32036c0e598460d78c"
+  },
+  "2026_Sweetwater_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Sweetwater_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "68,135 bytes, application/pdf",
+   "bytes": 68135,
+   "sha256": "656f97b2d31bdf1f00043b3dff84dab1ea6b8ad689b703d6020112643b798915"
+  },
+  "2026_Teton_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Teton_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,440 bytes, application/pdf",
+   "bytes": 67440,
+   "sha256": "57a2edb8a810ae6bd8dd2738b5871b6a2e74e3e1a2ab7e5b75db759d363d6a56"
+  },
+  "2026_Uinta_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Uinta_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,312 bytes, application/pdf",
+   "bytes": 67312,
+   "sha256": "760923ac1b368dcdd197f927962478c0e0ade9f68a4401f7149e301cbd50dab4"
+  },
+  "2026_Washakie_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Washakie_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,040 bytes, application/pdf",
+   "bytes": 67040,
+   "sha256": "b77ba3e0fe2248af2e3b860a8da2b3ef9c87d43f730734b1a4cc9b3015b6ab2d"
+  },
+  "2026_Weston_County_General_PbP_TBC.pdf": {
+   "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Weston_County_General_PbP_TBC.pdf",
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "67,279 bytes, application/pdf",
+   "bytes": 67279,
+   "sha256": "8208a0117379bd656d7cde18f7b1c836b40368ef8abe4786789c62b06f4ed0a0"
+  }
+ }
+}

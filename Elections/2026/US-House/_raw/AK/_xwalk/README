@@ -1,0 +1,61 @@
+Alaska precinct -> borough / census area crosswalk
+==================================================
+Alaska has no counties and the results source has NO county field at all: it reports
+precincts inside the 40 state house districts.  This crosswalk had to be built.  It was
+built from geometry, not from precinct names.
+
+prec_county_xwalk.csv   one row per DOE precinct, with the area-majority county, the
+                        majority share, the runner-up share and the full share vector
+community_county.csv    545 DOE community points located in the county layer; used to
+                        resolve the precincts the area majority gets wrong
+precincts_3338.geojson  the 401 DOE precinct polygons, EPSG:3338
+ak_counties_3338.geojson the 30 Census county-equivalents, EPSG:3338
+writein.json            per-precinct write-ins parsed from the SOVC PDFs by AK_build.py
+                        (regenerated on every build; kept here for provenance)
+
+HOW IT WAS MADE
+1. Precinct polygons: the Division of Elections' own precinct layer, served by Alaska
+   DCCED at
+   https://maps.commerce.alaska.gov/server/rest/services/Govt_Related/Govt_House_and_Senate_Districts/MapServer/4
+   ("Alaska Election Precincts", described as sourced from
+   https://www.elections.alaska.gov/Core/districtmaps.php, AsOfDate 2022-05-24,
+   401 features, fields Precinct_Name / HouseDistrict / SenateDistrict /
+   ElectionRegion -- there is NO borough field, which is why the join is spatial).
+   Pulled as GeoJSON with outSR=3338 in pages of 25 (maxRecordCount is 1000 but the
+   coastline geometry is large).
+2. County-equivalents: Census TIGER/Line 2025 counties,
+   https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip,
+   STATEFP='02', reprojected with
+   `ogr2ogr -f GeoJSON -t_srs EPSG:3338 -where "STATEFP='02'"`.
+3. Overlay in shapely (STRtree + intersection area), both layers already in EPSG:3338 --
+   Alaska Albers, which is equal-area AND sidesteps the antimeridian entirely.  Doing
+   this in lon/lat would break the Aleutians.
+4. The 8 precincts whose area majority is below 0.95 were checked against where the
+   population actually is, by point-in-polygon of the Census TIGER 2025 place
+   (tl_2025_02_place) the precinct is named for, over the same county layer.
+
+WHY 30 AND NOT 29
+19 organized boroughs + 11 census areas.  Valdez-Cordova (02261) was split into
+Chugach (02063) and Copper River (02066) effective 2019.  Any list with 29 is pre-2019.
+
+EXCEPTIONS -- all asserted in AK_build.py, which refuses to write if they move
+2 deliberate overrides (area majority lands on the empty side of the borough line,
+resolved by the community's place polygon):
+  29-545 Valdez No. 3  area 02066 Copper River @ 0.552 -> 02063 Chugach
+  36-118 Mentasta      area 02240 SE Fairbanks  @ 0.528 -> 02066 Copper River
+6 genuine straddles kept as the area majority:
+  03-340 Klukwan @ 0.508 -> 02105 Hoonah-Angoon.  Counterintuitive and correct: the
+         Klukwan CDP lies entirely OUTSIDE Haines Borough.  Verified against TIGER.
+  37-730 Levelock @ 0.744, 01-680 Metlakatla @ 0.884, 37-716 Egegik @ 0.906,
+  36-042 Circle @ 0.919, 37-708 Chignik @ 0.940
+23 more precincts sit between 0.95 and 0.999; those are coastline/water differences
+between the DOE layer and TIGER, not real splits.  Every one of the 401 polygons was
+fully covered by the county layer, so there are no gaps.
+1 manual rule: 18-556 "JBER No.2" post-dates the 2022 GIS layer, which carries a single
+"18-555 JBER" polygon.  Joint Base Elmendorf-Richardson is wholly inside Anchorage
+Municipality, so 18-556 -> 02020.
+
+The 121 pooled by-house-district units (absentee / early / questioned, plus
+HD99 Fed Overseas Absentee) have no geography at all.  See AK_pooled_units.csv in the
+collection root: their county_fips is a PLACEHOLDER and must be nulled before any
+borough-level aggregation.

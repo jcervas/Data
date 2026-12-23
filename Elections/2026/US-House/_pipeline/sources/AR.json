@@ -1,0 +1,23 @@
+{
+  "state": "AR",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-18",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "tally-election-info",
+      "argv": ["python3", "-I", "_pipeline/probes/AR.py", "arkansas"],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "AR_fetch.py"],
+    ["python3", "-I", "AR_build.py"]
+  ],
+  "status_args": {
+    "validation": "precinct rows sum to the feed's official contest totals in all 4 CDs; county x choice rollups, per-choice vote-type sums and the absent-means-zero residual test all pass (asserted by AR_build.py); bymode sidecar sums equal the main file"
+  },
+  "notes": "Certified: the Tally prod API reports isOfficial=true, lastUpdated 2026-11-24T13:17:12Z, for election 11b07106-031e-4d7c-911a-d01fb473d6dd (read from GetElectionList, not guessed). County boards certify to the SoS no later than the 15th calendar day after the election, Ark. Code 7-5-701(a)(1) = 2026-11-18 (SoS 2026 Election Calendar p. 32, saved as _raw/AR/AR_2026_Election_Calendar.pdf). Nothing more is expected; the probe (two prod API GETs, never the dev host) fingerprints lastUpdated so an amended canvass or recount republish would be visible if someone re-enables this entry. FullDataFile.json is ~55 MB; AR_fetch.py snapshots it content-addressed."
+}

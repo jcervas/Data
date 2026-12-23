@@ -1,0 +1,34 @@
+{
+  "state": "HI",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-24",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "archive-media-txt",
+      "url": "https://files.hawaii.gov/elections/files/results/2026/General/media.txt",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "text/plain"},
+      "contains": "Precinct_Name",
+      "means": "certified"
+    },
+    {
+      "id": "election-night-media-txt",
+      "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "text/plain"},
+      "contains": "Precinct_Name",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "HI_fetch.py", "2026 General"],
+    ["python3", "-I", "HI_build.py", "_raw/HI", "HI_2026_house_precinct.csv"]
+  ],
+  "status_args": {
+    "validation": "precinct rows equal summary.txt (candidates, undervotes, overvotes, both CDs) and the four county summary PDFs exactly, asserted in HI_build.py"
+  },
+  "notes": "Final: the companion PDFs read 'FINAL', printed 11/10/2026 (election night was 'REPORT 4'), and sov.pdf is posted in the election-night directory (Last-Modified 2026-11-11). media.txt carries no report label, so official rests on the PDF header (SCHEMA.md). check_after is the survey's certified date of 2026-11-24. The permanent archive on files.hawaii.gov (SCHEMA.md 'Certified results may land on a DIFFERENT host') was still 404 on 2026-11-26; when it appears, its media.txt should be preferred, but HI_fetch.py/HI_build.py read only the election-night directory today, so a switch needs a code change. Hash the body: media.txt's Last-Modified advances without content changes. Undervotes/overvotes still come from precinct.pdf (the text feed has none)."
+}

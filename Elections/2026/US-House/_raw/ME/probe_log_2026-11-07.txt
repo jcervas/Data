@@ -1,0 +1,15 @@
+Probe log, 2026-11-07, for an already-posted November 3 2026 municipality-level US House tabulation on maine.gov.
+All 404 (text/html) except where noted:
+  inline-files/Nov26%20CG2%201st%20Choices.xlsx -> 404 text/html; charset=UTF-8
+  content/assets/Nov26%20CG2%201st%20Choices.xlsx -> 404 text/html; charset=UTF-8
+  inline-files/Rep%20to%20Congress%20-%20District%201%20FINAL.xlsx -> 404 text/html; charset=UTF-8
+  content/assets/Rep%20to%20Congress%20-%20District%201%20FINAL.xlsx -> 404 text/html; charset=UTF-8
+  inline-files/Rep%20to%20Congress%20District%201%20Nov26.xlsx -> 404 text/html; charset=UTF-8
+  content/assets/Rep%20to%20Congress%20District%201%20Nov26.xlsx -> 404 text/html; charset=UTF-8
+  inline-files/Nov26%20RCV%20CG2%20Summary%20Report.pdf -> 404 text/html; charset=UTF-8
+  content/assets/Nov26%20RCV%20CG2%20Summary%20Report.pdf -> 404 text/html; charset=UTF-8
+  inline-files/UOCAVA%20return%20of%20votes%20cast_2026%20General%20Election.pdf -> 200 application/pdf (statewide UOCAVA only, scanned warden's return with an OCR text layer, 15 pages)
+
+Legacy path https://www.maine.gov/sos/cec/elec/results/ -> 404 (site restructured; WebFetch gets 403, curl with a browser UA works).
+Current page: https://www.maine.gov/sos/elections-voting/election-results-data -> 200, newest content is the June 9 2026 primary. No November 3 2026 section.
+https://www.maine.gov/sos/elections-voting/elections-temp-site -> 200 but password protected (Drupal protected page). Only non-public elections path found.

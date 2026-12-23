@@ -1,0 +1,432 @@
+{
+  "district_totals_published": {
+    "1": 352696,
+    "2": 327775,
+    "3": 149292,
+    "4": 253819,
+    "5": 323569,
+    "6": 355825,
+    "7": 196624,
+    "8": 286141,
+    "9": 280752
+  },
+  "district_totals_from_precinct_rows": {
+    "1": 352696,
+    "2": 327775,
+    "3": 149292,
+    "4": 253819,
+    "5": 323569,
+    "6": 355825,
+    "7": 196624,
+    "8": 286141,
+    "9": 280752
+  },
+  "district_totals_from_bymode_rows": {
+    "1": 352696,
+    "2": 327775,
+    "3": 149292,
+    "4": 253819,
+    "5": 323569,
+    "6": 355825,
+    "7": 196624,
+    "8": 286141,
+    "9": 280752
+  },
+  "county_district_source": "AZ_county_district_totals_published.csv",
+  "n_county_district_pairs_checked": 30,
+  "county_district_mismatches": [],
+  "n_candidate_pairs_checked": 49,
+  "candidate_mismatches": [],
+  "script": "AZ_build.py",
+  "retrieved": "2026-11-07T22:44:29Z",
+  "publicElectionId": "110326GeneralElection",
+  "n_rows_main": 9618,
+  "n_rows_bymode": 48090,
+  "distinct_precincts": 1762,
+  "modes_seen": [
+    "Early A.R.S. 16-579",
+    "Early Voting",
+    "Election Day",
+    "Late Early*",
+    "Provisional"
+  ],
+  "total_votes": 2526493,
+  "county_meta": {
+    "Apache": {
+      "shortName": "apache-county-az",
+      "asOf": "2026-11-07T16:45:13.4363539Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 44,
+      "ballotsCast": 27267.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 2,
+          "county_contest_total": 26960,
+          "n_precinct_breakdowns": 44,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Cochise": {
+      "shortName": "cochise-county-az",
+      "asOf": "2026-11-07T16:45:10.1322563Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 55,
+      "ballotsCast": 46613.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 6,
+          "county_contest_total": 37745,
+          "n_precinct_breakdowns": 43,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 7,
+          "county_contest_total": 8330,
+          "n_precinct_breakdowns": 12,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Coconino": {
+      "shortName": "coconino-county-az",
+      "asOf": "2026-11-07T16:45:09.6878319Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 0.0,
+      "n_precincts_in_roster": 56,
+      "ballotsCast": 55479.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 2,
+          "county_contest_total": 54908,
+          "n_precinct_breakdowns": 56,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Gila": {
+      "shortName": "gila-county-az",
+      "asOf": "2026-11-07T16:45:09.7284944Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 39,
+      "ballotsCast": 21130.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 2,
+          "county_contest_total": 20841,
+          "n_precinct_breakdowns": 39,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Graham": {
+      "shortName": "graham-county-az",
+      "asOf": "2026-11-07T16:45:10.0855894Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 23,
+      "ballotsCast": 10525.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 2,
+          "county_contest_total": 732,
+          "n_precinct_breakdowns": 2,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 6,
+          "county_contest_total": 9661,
+          "n_precinct_breakdowns": 21,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Greenlee": {
+      "shortName": "greenlee-county-az",
+      "asOf": "2026-11-07T16:45:08.0452837Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 6,
+      "ballotsCast": 2088.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 6,
+          "county_contest_total": 2062,
+          "n_precinct_breakdowns": 6,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "La Paz": {
+      "shortName": "la-paz-county-az",
+      "asOf": "2026-11-07T16:45:13.0052779Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 11,
+      "ballotsCast": 5343.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 9,
+          "county_contest_total": 5207,
+          "n_precinct_breakdowns": 11,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Maricopa": {
+      "shortName": "maricopa-county-az",
+      "asOf": "2026-11-07T20:41:39.1757994Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 0.9832636,
+      "n_precincts_in_roster": 956,
+      "ballotsCast": 1549152.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 1,
+          "county_contest_total": 352696,
+          "n_precinct_breakdowns": 210,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 2,
+          "county_contest_total": 428,
+          "n_precinct_breakdowns": 6,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 3,
+          "county_contest_total": 149292,
+          "n_precinct_breakdowns": 135,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 4,
+          "county_contest_total": 253819,
+          "n_precinct_breakdowns": 151,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 5,
+          "county_contest_total": 263608,
+          "n_precinct_breakdowns": 127,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 7,
+          "county_contest_total": 27293,
+          "n_precinct_breakdowns": 24,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 8,
+          "county_contest_total": 286141,
+          "n_precinct_breakdowns": 186,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 9,
+          "county_contest_total": 179468,
+          "n_precinct_breakdowns": 117,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Mohave": {
+      "shortName": "mohave-county-az",
+      "asOf": "2026-11-07T16:45:08.3221767Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 25,
+      "ballotsCast": 78922.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 2,
+          "county_contest_total": 252,
+          "n_precinct_breakdowns": 2,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 9,
+          "county_contest_total": 77473,
+          "n_precinct_breakdowns": 22,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Navajo": {
+      "shortName": "navajo-county-az",
+      "asOf": "2026-11-07T16:45:11.9538393Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 19,
+      "ballotsCast": 40087.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 2,
+          "county_contest_total": 39662,
+          "n_precinct_breakdowns": 19,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Pima": {
+      "shortName": "pima-county-az",
+      "asOf": "2026-11-07T16:45:16.5126934Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 265,
+      "ballotsCast": 408135.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 6,
+          "county_contest_total": 273637,
+          "n_precinct_breakdowns": 151,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 7,
+          "county_contest_total": 130476,
+          "n_precinct_breakdowns": 114,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Pinal": {
+      "shortName": "pinal-county-az",
+      "asOf": "2026-11-07T16:45:12.7922113Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 136,
+      "ballotsCast": 160254.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 2,
+          "county_contest_total": 63921,
+          "n_precinct_breakdowns": 59,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 5,
+          "county_contest_total": 59961,
+          "n_precinct_breakdowns": 46,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 6,
+          "county_contest_total": 32720,
+          "n_precinct_breakdowns": 27,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 7,
+          "county_contest_total": 1806,
+          "n_precinct_breakdowns": 4,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Santa Cruz": {
+      "shortName": "santa-cruz-county-az",
+      "asOf": "2026-11-07T16:45:08.3453986Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 24,
+      "ballotsCast": 13880.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 7,
+          "county_contest_total": 13713,
+          "n_precinct_breakdowns": 24,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Yavapai": {
+      "shortName": "yavapai-county-az",
+      "asOf": "2026-11-07T16:45:11.7392859Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 0.9649123,
+      "n_precincts_in_roster": 57,
+      "ballotsCast": 121426.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 2,
+          "county_contest_total": 120071,
+          "n_precinct_breakdowns": 57,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    "Yuma": {
+      "shortName": "yuma-county-az",
+      "asOf": "2026-11-07T16:45:08.3951595Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "n_precincts_in_roster": 47,
+      "ballotsCast": 34233.0,
+      "showOverUnderVotes": false,
+      "districts": [
+        {
+          "district": 7,
+          "county_contest_total": 15006,
+          "n_precinct_breakdowns": 27,
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 9,
+          "county_contest_total": 18604,
+          "n_precinct_breakdowns": 20,
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    }
+  },
+  "reconciles": true
+}

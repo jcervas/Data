@@ -1,0 +1,41 @@
+{
+ "county": "Forest",
+ "source": "https://www.co.forest.pa.us/departments/docs/Official%20Precinct%20Report.pdf?t=202611190917130",
+ "results_label": "Official Precinct Report.pdf",
+ "what": "The county's OFFICIAL per-precinct Electionware 'Summary Results Report' for 11/3/2026, footer 'Precinct Summary - 11/19/2026 08:14 AM', scanned on a RICOH IM C3000 the same morning: 18 image-only pages, two per precinct, 9 precincts (Forest's 9 municipalities). Page one holds the precinct's statistics (registered, ballots cast, turnout) and the governor table; page two the 15th District congressional and the 65th District state house tables. Every table has TOTAL / Election Day / Mail Votes / Provisional Votes columns, so unlike the unofficial 11/6 file it replaces, this one carries the vote-method split.",
+ "how": "Read by eye on 2026-12-01 from 200 dpi renders of each table, all three contests and the statistics block. No OCR was tried; Warren's scan had already shown tesseract drops and misplaces digits on these copier scans. Overvotes are zero in every contest, method and precinct, so they are not kept as columns; undervotes and each table's printed Total Votes Cast are.",
+ "checks": "Five, all exact. (1) Across: in every row of every table, Election Day + Mail + Provisional equals the printed TOTAL. (2) Down: in every precinct, contest and method, the candidates plus Write-In Totals equal the printed Total Votes Cast. (3) Ballots: Total Votes Cast + overvotes + undervotes equals that precinct's Ballots Cast for that method, in all three contests independently, and each printed turnout equals ballots / registered to two decimals. (4) State: the 9 precincts sum to the Department of State's Forest figures in every candidate and method of all three contests -- Shapiro 498 / 215 / 5, Garrity 1,029 / 94 / 0, Krawchuk 32 / 5 / 0; Bilger 422 / 179 / 4, Thompson 1,137 / 134 / 1; Howard 373 / 164 / 3, Rapp 1,179 / 147 / 2. (5) Earlier file: every precinct total (63 candidate cells, the write-ins and the turnout figures) equals the county's unofficial 11/6/2026 11:51 AM Electionware report that this replaces, so the official canvass changed no Forest number; it only adds the split.",
+ "methods": {
+  "eday": "Election Day",
+  "mail": "Mail Votes",
+  "prov": "Provisional Votes"
+ },
+ "county_totals": {
+  "shapiro_eday": 498, "shapiro_mail": 215, "shapiro_prov": 5,
+  "garrity_eday": 1029, "garrity_mail": 94, "garrity_prov": 0,
+  "krawchuk_eday": 32, "krawchuk_mail": 5, "krawchuk_prov": 0,
+  "bilger_eday": 422, "bilger_mail": 179, "bilger_prov": 4,
+  "thompson_eday": 1137, "thompson_mail": 134, "thompson_prov": 1,
+  "howard_eday": 373, "howard_mail": 164, "howard_prov": 3,
+  "rapp_eday": 1179, "rapp_mail": 147, "rapp_prov": 2
+ },
+ "county_totals_source": "Department of State, electionreturns.pa.gov GetCountyBreak for electionid 117: officeId 3 / districtId 1 (governor), officeId 11 / districtId 16 (15th Congressional), officeId 13 / districtId 137 (65th Legislative), read 2026-12-01. The state does not report write-ins; they are held to checks (2) and (3) instead.",
+ "turnout": true,
+ "contests": {
+  "gov": {
+   "contest": "GOVERNOR and LIEUTENANT GOVERNOR",
+   "choices": [["shapiro", "Shapiro / Davis", "DEM"], ["garrity", "Garrity / Richey", "REP"],
+               ["krawchuk", "Krawchuk / Thomas", "LIB"], ["gov_wi", "Write-In Totals", ""]]
+  },
+  "cong": {
+   "contest": "REPRESENTATIVE IN CONGRESS 15TH DISTRICT",
+   "choices": [["bilger", "Ray Bilger", "DEM"], ["thompson", "Glenn GT Thompson", "REP"],
+               ["cong_wi", "Write-In Totals", ""]]
+  },
+  "house": {
+   "contest": "REPRESENTATIVE IN THE GENERAL ASSEMBLY",
+   "choices": [["howard", "Destiny Howard", "DEM"], ["rapp", "Kathy L Rapp", "REP"],
+               ["house_wi", "Write-In Totals", ""]]
+  }
+ }
+}

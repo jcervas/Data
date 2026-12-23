@@ -1,0 +1,39 @@
+{
+  "state": "WA",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-12-03",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "ev-data-publish-version",
+      "argv": [
+        "python3",
+        "-I",
+        "_pipeline/probes/WA.py"
+      ],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "WA_fetch.py",
+      "--new-dir"
+    ],
+    [
+      "python3",
+      "-I",
+      "WA_build.py",
+      "--latest"
+    ]
+  ],
+  "status_args": {
+    "status": "partial",
+    "validation": "every county x district pair either equals the published county totals choice by choice, or is short only by state-blanked small precincts (proven per pair), or is wholly unpopulated and excluded (King)"
+  },
+  "notes": "Counties certified their canvass 21 days after the election (RCW 29A.60.190, November 24); the Secretary of State certifies no later than the thirtieth day (RCW 29A.60.250), December 3, 2026. The feed already says isOfficialResults true (11/25 publish), so the CSV is official-flagged but partial: King County (931,691 candidate votes, all of CD7/CD9) still publishes all-zero precinct rows in both the workbook and export-20261103.json, and 86 small precincts are blanked (341 votes). Re-check after December 3 for a final republish and whether King loads; King's own county results site is the phase-two source. The primary source stays the 'Summary and Precinct Results Excel' (blobName GUID re-derived each run): export-20261103.json (72 MB) prints the blanked cells as 0, which is indistinguishable from a real zero, so it is not used. Each pull goes to a fresh _raw/WA/<UTC>/ (WA_fetch.py --new-dir).",
+  "last_rebuilt": "2026-12-03T04:46:01Z"
+}

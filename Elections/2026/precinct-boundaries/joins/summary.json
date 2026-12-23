@@ -1,0 +1,977 @@
+{
+ "AK": {
+  "boundary_gpkg": "AK_precincts_2026-08-06.gpkg",
+  "cardinality": {
+   "1:1": 402
+  },
+  "disagree_sample": [],
+  "excluded_sample": [
+   "District 1 - Absentee",
+   "District 1 - Early Voting",
+   "District 1 - Question",
+   "District 10 - Absentee",
+   "District 10 - Early Voting",
+   "District 10 - Question",
+   "District 11 - Absentee",
+   "District 11 - Early Voting",
+   "District 11 - Question",
+   "District 12 - Absentee"
+  ],
+  "features_matched": 402,
+  "features_total": 402,
+  "name_check": "402/402 matched pairs share a name token",
+  "results_csv": "../US-House/AK_2026_house_precinct.csv",
+  "results_csv_sha256": "a31d99932bcd696ac20e640b438ffbbebe7d78bfab17ec98ac0bdac39bd2e213",
+  "results_join": "402/402 results units placed (121 non-place units excluded); 402/402 features hit",
+  "rule": "results precinct_id (HD-precinct code, e.g. 17-520) = leading code of Precinct_N; statewide key (codes are unique statewide)",
+  "spot_check": [
+   "Ketchikan Gateway: 01-600 Ketchikan No. 1 -> Ketchikan No. 1",
+   "Kenai Peninsula: 07-020 Kenai No. 2 -> Kenai No. 2",
+   "Anchorage: 17-505 Downtown Anchorage No. 1 -> Downtown Anchorage No. 1",
+   "Matanuska-Susitna: 28-470 Seward Meridian -> Seward Meridian",
+   "Southeast Fairbanks: 36-058 Dot Lake -> Dot Lake",
+   "Bethel: 38-812 Chefornak -> Chefornak"
+  ],
+  "state": "AK",
+  "tiers": {
+   "precinct_id = leading NN-NNN of Precinct_N": 402
+  },
+  "units_excluded_nonplace": 121,
+  "units_matched": 402,
+  "units_place": 402,
+  "units_total": 523,
+  "unmatched_features_sample": [],
+  "unmatched_units_sample": [],
+  "votes_excluded_share": 0.4557,
+  "votes_matched_share": 0.5443
+ },
+ "AR": {
+  "boundary_gpkg": "AR_precincts_2026-03-12.gpkg",
+  "cardinality": {
+   "1:1": 2444,
+   "1:N": 6,
+   "N:1": 4
+  },
+  "disagree_sample": [
+   "CROSSROADS -> 10 - Cross Roads",
+   "VOTECH -> 07 - VO - Tech",
+   "Hurrican -> 06 - Hurricane",
+   "Languille -> L'Anguille",
+   "Mitchellville -> 12 - Mitcheville",
+   "Silverlake -> 20 - Silver Lake",
+   "Crossroads -> 11 Cross Roads",
+   "Springhill -> 23 Spring Hill"
+  ],
+  "excluded_sample": [],
+  "features_in_result_counties": 2928,
+  "features_matched": 2460,
+  "features_matched_in_result_counties": 2460,
+  "features_total": 2928,
+  "name_check": "2443/2453 matched pairs share a name token",
+  "result_counties": 75,
+  "results_csv": "../US-House/AR_2026_house_precinct.csv",
+  "results_csv_sha256": "6a2ee976dba81eb8757cb6384d0cf91cbc7be5e789544d7045d529a8559a2808",
+  "results_join": "2454/2768 results units placed (0 non-place units excluded); 2460/2928 features hit",
+  "rule": "within county: precinct name = precinct / precinct_code_1 (normalized: case, punctuation, 'Precinct', 'No.', Wd/Ward, spaces, leading zeros, a leading 'NN -' number). The results' precinct_id is a Tally internal id, not used; last, a fuzzy tier (difflib >= 0.85, mutual unique best within county, flagged REVIEW); then leading codes, district tags (SR97, LG44, .1) and the word Ward dropped",
+  "spot_check": [
+   "Arkansas: ALMYRA -> 15 - Almyra",
+   "Benton: PRECINCT 425 -> 425",
+   "Faulkner: PCT 45 -> 45",
+   "Jefferson: PCT 732 -> 732-1",
+   "Prairie: Roc Roe City -> Roc Roe City",
+   "Union: Aurelle SR97 -> Aurelle"
+  ],
+  "state": "AR",
+  "tiers": {
+   "county + leading code = all-digit precinct name (Lonoke '010 MAGNESS TWP' = '010')": 90,
+   "county + name = precinct": 517,
+   "county + name with district tags dropped ('Aurelle SR97', '0101/LG44', '10F131.1') REVIEW": 73,
+   "county + name with the word WARD dropped ('DEWITT WARD 1' = 'DeWitt 1')": 8,
+   "county + normalized name = precinct": 989,
+   "county + normalized name, leading number dropped = precinct": 711,
+   "fuzzy name (difflib >= 0.85, mutual best, within county) REVIEW": 66
+  },
+  "units_excluded_nonplace": 0,
+  "units_matched": 2454,
+  "units_place": 2768,
+  "units_total": 2768,
+  "unmatched_features_sample": [
+   "Emerson City",
+   "Elaine I",
+   "Precinct 2",
+   "29-3",
+   "30A",
+   "29-1",
+   "Elaine II",
+   "0037",
+   "413X",
+   "Tappan II",
+   "Searcy II",
+   "St Francis IV"
+  ],
+  "unmatched_units_sample": [
+   "Ashley: CW1 (35)",
+   "Ashley: CW2 (38)",
+   "Ashley: CW3 (41)",
+   "Ashley: FTN HILL CITY (96)",
+   "Ashley: FTN HILL RURAL (99)",
+   "Ashley: HBG RURAL (77)",
+   "Ashley: HW1 (73)",
+   "Ashley: HW2 (69)",
+   "Ashley: HW3 (65)",
+   "Ashley: NCE (44)",
+   "Ashley: NCW (47)",
+   "Ashley: WCR (50)"
+  ],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 0.8829
+ },
+ "CA": {
+  "results_join": "not attempted: no results CSV in US-House",
+  "state": "CA"
+ },
+ "DE": {
+  "boundary_gpkg": "DE_precincts_2023-11.gpkg",
+  "cardinality": {
+   "1:1": 527
+  },
+  "disagree_sample": [],
+  "excluded_sample": [],
+  "features_matched": 527,
+  "features_total": 531,
+  "name_check": "527/527 matched pairs share a name token",
+  "results_csv": "../US-House/DE_2026_house_precinct.csv",
+  "results_csv_sha256": "d18bbd105cc1e7b357fd0307fe5ce1478bbc5c90e81519ca0a8dd868d2458be3",
+  "results_join": "527/530 results units placed (0 non-place units excluded); 527/531 features hit",
+  "rule": "results precinct_id 'RD-ED' = RDED (representative district - election district)",
+  "spot_check": [
+   "Kent: Election District 11-05 -> Election District 11-05",
+   "Kent: Election District 34-02 -> Election District 34-02",
+   "New Castle: Election District 07-01 -> Election District 07-01",
+   "New Castle: Election District 15-02 -> Election District 15-02",
+   "New Castle: Election District 23-01 -> Election District 23-01",
+   "Sussex: Election District 20-04 -> Election District 20-04"
+  ],
+  "state": "DE",
+  "tiers": {
+   "precinct_id RD-ED = RDED": 527
+  },
+  "units_excluded_nonplace": 0,
+  "units_matched": 527,
+  "units_place": 530,
+  "units_total": 530,
+  "unmatched_features_sample": [
+   "Election District 01-17",
+   "Election District 02-22",
+   "Election District 02-23",
+   "Election District 06-16"
+  ],
+  "unmatched_units_sample": [
+   "Kent: Election District 31-16 (31-16)",
+   "New Castle: Election District 02-27 (02-27)",
+   "Sussex: Election District 41-16 (41-16)"
+  ],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 0.9985
+ },
+ "GA": {
+  "boundary_gpkg": "GA_precincts_2024-11.gpkg",
+  "cardinality": {
+   "1:1": 2517,
+   "N:1": 2
+  },
+  "disagree_sample": [
+   "East Milledgeville -> BODDIE",
+   "Bowdon Junction -> MT HOLLY",
+   "Burwell -> SHILOH",
+   "First Baptist -> BONNER",
+   "Hulett -> MARS HILL",
+   "Sandhill -> MIDWAY",
+   "W Carrollton -> CATHERINE HARDY",
+   "Gore -> DIRTTOWN"
+  ],
+  "excluded_sample": [],
+  "features_in_result_counties": 2697,
+  "features_matched": 2518,
+  "features_matched_in_result_counties": 2518,
+  "features_total": 2724,
+  "name_check": "1758/1804 matched pairs share a name token",
+  "result_counties": 159,
+  "results_csv": "../US-House/GA_2026_house_precinct.csv",
+  "results_csv_sha256": "b03949f0c7cca8cefcc1bc02cd460c7b6b4818f53844caa487507cbefb7c3fbc",
+  "results_join": "2519/2582 results units placed (0 non-place units excluded); 2518/2724 features hit",
+  "rule": "county FIPS + precinct code (results precinct_id; case, punctuation, leading zeros ignored) AND name = FIPS + PRECINCT_I + PRECINCT_N; then name alone (unique: renumbered precincts); then code alone onto a shape no name claimed (REVIEW); last a fuzzy name tier. Layer is the 2024 general's precincts",
+  "spot_check": [
+   "Appling: 1B -> 1B",
+   "Clayton: Ellenwood 1 -> ELLENWOOD 1",
+   "DeKalb: Stephenson Middle -> STEPHENSON MIDDLE",
+   "Fulton: CP07D -> CP07D",
+   "Gwinnett: 002 Rockbridge A -> ROCKBRIDGE A",
+   "Muscogee: Epworth UMC -> EPWORTH UMC"
+  ],
+  "state": "GA",
+  "tiers": {
+   "county + name = PRECINCT_N (unique; codes differ: renumbered)": 41,
+   "county + precinct code + name = FIPS + PRECINCT_I + PRECINCT_N": 2205,
+   "county + precinct code, names differ (polling-place labels) REVIEW": 265,
+   "fuzzy name (difflib >= 0.85, mutual best, within county) REVIEW": 8
+  },
+  "units_excluded_nonplace": 0,
+  "units_matched": 2519,
+  "units_place": 2582,
+  "units_total": 2582,
+  "unmatched_features_sample": [
+   "",
+   "",
+   "",
+   "",
+   "SC05J",
+   "UC02B",
+   "FACTORY SHOALS",
+   "ATLANTA WEST PENTECOSTAL",
+   "SC16A",
+   "SC33",
+   "SC16B",
+   "PEBBLE CITY"
+  ],
+  "unmatched_units_sample": [
+   "Burke: Blythe (17)",
+   "Burke: Sardis Original (1)",
+   "Chatham: 7-18C (7-18C)",
+   "Dodge: Chauncey (Chauncey)",
+   "Dodge: Chester (Chester)",
+   "Dodge: Eastman (Eastman)",
+   "Dodge: Gresston (Gresston)",
+   "Douglas: Douglas County CSB (DC06)",
+   "Douglas: Winston Elementary School (DC17)",
+   "Douglas: Atlanta West (DC19)",
+   "Douglas: Chapel Hill Middle School (DC08)",
+   "Douglas: Deer Lick Park (DC25)"
+  ],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 0.9684
+ },
+ "HI": {
+  "boundary_gpkg": "HI_precincts_2024-05.gpkg",
+  "cardinality": {
+   "1:1": 244,
+   "N:N": 3
+  },
+  "disagree_sample": [],
+  "excluded_sample": [],
+  "features_in_result_counties": 94,
+  "features_matched": 250,
+  "features_matched_in_result_counties": 94,
+  "features_total": 250,
+  "name_check": "no names on one side",
+  "result_counties": 4,
+  "results_csv": "../US-House/HI_2026_house_precinct.csv",
+  "results_csv_sha256": "a62d485d35a43b23b657f6012af00d0be53f28a8742ce7ffbb5fd84db7baa24a",
+  "results_join": "247/247 results units placed (0 non-place units excluded); 250/250 features hit",
+  "rule": "results precinct_id 'DD-PP' (house district - precinct) = dp; the layer is the Office of Elections' 2024 precinct set",
+  "spot_check": [
+   "Hawaii: 01-01 -> District-precinct 01-01",
+   "Hawaii: 08-04 -> District-precinct 08-04",
+   "Kauai: 16-01 -> District-precinct 16-01",
+   "Honolulu: 24-03 -> District-precinct 24-03",
+   "Honolulu: 34-03 -> District-precinct 34-03",
+   "Honolulu: 43-03 -> District-precinct 43-03"
+  ],
+  "state": "HI",
+  "tiers": {
+   "precinct_id DD-PP = dp": 247
+  },
+  "units_excluded_nonplace": 0,
+  "units_matched": 247,
+  "units_place": 247,
+  "units_total": 247,
+  "unmatched_features_sample": [],
+  "unmatched_units_sample": [],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 1.0
+ },
+ "IN": {
+  "boundary_gpkg": "IN_precincts_2026-09-11.gpkg",
+  "cardinality": {
+   "1:1": 5121
+  },
+  "disagree_sample": [
+   "Deercreek I -> DEER CREEK I",
+   "Deercreek V -> DEER CREEK V",
+   "Stoneycreek -> STONEY CREEK",
+   "Madjas North -> MADISON - JASPER N",
+   "Madjas South -> MADISON - JASPER S",
+   "Millcreek -> MILL CREEK",
+   "French Lick West West Baden -> FLW WESTBADEN",
+   "Northeast -> NORTH EAST"
+  ],
+  "excluded_sample": [],
+  "features_in_result_counties": 5121,
+  "features_matched": 5121,
+  "features_matched_in_result_counties": 5121,
+  "features_total": 5121,
+  "name_check": "5111/5120 matched pairs share a name token",
+  "result_counties": 92,
+  "results_csv": "../US-House/IN_2026_house_precinct.csv",
+  "results_csv_sha256": "b5fa9f26fa5350e502c9be5d5cb0e7c2d17ddeb21829d4a78779d261e157ff05",
+  "results_join": "5121/5123 results units placed (0 non-place units excluded); 5121/5121 features hit",
+  "rule": "sources.csv IN rule: normalized precinct NAME within county -> p26 (the tiers of IN-2026-precinct-sources/join_enr_statewide.py, bijective)",
+  "spot_check": [
+   "Lake: Cal 05 -> CAL 05",
+   "St. Joseph: 020019 -> 020019",
+   "Boone: Jackson 2 -> JACKSON 02",
+   "Hamilton: Westfield 22 -> WESTFIELD 22",
+   "Marion: Cn061 -> CN061",
+   "Vanderburgh: Center Precinct 11 -> CENTER PRECINCT 11"
+  ],
+  "state": "IN",
+  "tiers": {
+   "affix": 18,
+   "alias": 131,
+   "alias+": 2,
+   "combined": 1,
+   "compass": 6,
+   "exact": 4873,
+   "numword": 14,
+   "nv": 10,
+   "padding": 10,
+   "roman": 11,
+   "spacing": 8,
+   "township": 37
+  },
+  "units_excluded_nonplace": 0,
+  "units_matched": 5121,
+  "units_place": 5123,
+  "units_total": 5123,
+  "unmatched_features_sample": [],
+  "unmatched_units_sample": [
+   "Elkhart: Baugo A Nv (NA)",
+   "White: Nv (NA)"
+  ],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 1.0
+ },
+ "KY": {
+  "boundary_gpkg": "KY_precincts_2026-11-03.gpkg",
+  "cardinality": {
+   "1:1": 3161,
+   "N:1": 54
+  },
+  "disagree_sample": [
+   "B102 - COL -> East Columbia",
+   "B102 - S1 -> East Columbia",
+   "C102 - COL -> South Columbia-Harmony",
+   "C102 - S1 -> South Columbia-Harmony",
+   "C104 - S1 -> Glens Fork-Melson Ridge",
+   "D101 - S1 -> Gradyville-Nell",
+   "D103 - S1 -> Sparkesville-Breeding",
+   "D104 - COL -> South Columbia #2"
+  ],
+  "excluded_sample": [
+   "Federal Only - Provisional"
+  ],
+  "features_in_result_counties": 3194,
+  "features_matched": 3184,
+  "features_matched_in_result_counties": 3184,
+  "features_total": 3194,
+  "name_check": "743/867 matched pairs share a name token",
+  "result_counties": 120,
+  "results_csv": "../US-House/KY_2026_house_precinct.csv",
+  "results_csv_sha256": "2cc38434c9f6a5a41f2e3c91db88386bc4aa2da783fa83fc2c4ed6f91571a00b",
+  "results_join": "3215/3220 results units placed (1 non-place units excluded); 3184/3194 features hit",
+  "rule": "county FIPS + the precinct code leading precinct_id (A102; Fayette writes 'A101-ALEXANDRIA') = CoFIPS_str + PrecinctCode; then split-letter suffixes folded onto the base precinct",
+  "spot_check": [
+   "Adair: A102 -> White Oak",
+   "Clark: F102 -> Fairfax",
+   "Garrard: C102 -> Bryantsville",
+   "Jefferson: G186 -> Precinct 186 34 District",
+   "Kenton: C304 EDG 1 -> Edgewood #1",
+   "Ohio: C102 - S2-MCH -> Mchenry"
+  ],
+  "state": "KY",
+  "tiers": {
+   "county + code with split-letter suffix dropped (A114A -> A114) REVIEW": 55,
+   "county + precinct code = CoFIPS_str + PrecinctCode": 3160
+  },
+  "units_excluded_nonplace": 1,
+  "units_matched": 3215,
+  "units_place": 3220,
+  "units_total": 3221,
+  "unmatched_features_sample": [
+   "Ft. Knox",
+   "East Albany",
+   "Rivervalley",
+   "North Greensburg",
+   "West Greensburg",
+   "Mortons Gap 6",
+   "X001",
+   "Elk Lick",
+   "Fort Campbell",
+   "Land Between the Lakes"
+  ],
+  "unmatched_units_sample": [
+   "Clinton: A104 East Albany (A104)",
+   "Green: E101 (E101)",
+   "Green: E102 (E102)",
+   "Hopkins: A006MG (A006MG)",
+   "Owsley: B103 (B103)"
+  ],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 0.999
+ },
+ "LA": {
+  "boundary_gpkg": "LA_precincts_2026-01-27.gpkg",
+  "cardinality": {
+   "1:1": 3417,
+   "N:1": 305
+  },
+  "disagree_sample": [],
+  "excluded_sample": [
+   "Early Voting",
+   "Provisional Votes"
+  ],
+  "features_in_result_counties": 3574,
+  "features_matched": 3569,
+  "features_matched_in_result_counties": 3569,
+  "features_total": 3574,
+  "name_check": "3722/3722 matched pairs share a name token",
+  "result_counties": 64,
+  "results_csv": "../US-House/LA_2026_house_precinct.csv",
+  "results_csv_sha256": "40b4bc5a34dfc8e8d2508dd4a83f50fcca26f16c4c30e1fec9016e80f0efe8fc",
+  "results_join": "3722/3722 results units placed (128 non-place units excluded); 3569/3574 features hit",
+  "rule": "parish FIPS + results 'WW/PPP' = COUNTYFP20 + VTD, digit runs compared by value: ward-precinct parishes as 'W-P'; Jefferson's letter-prefixed codes as 'N-LL'; no-ward parishes on the precinct alone; then split parts ('A'/'B', '-1'/'-2', 'AK'/'LZ' suffixes) folded onto their precinct",
+  "spot_check": [
+   "Jefferson: 00/001 -> 1",
+   "East Baton Rouge: 02/030 A -> 2-30",
+   "Calcasieu: 00/367 -> 367",
+   "Bossier: 04/06A -1 -> 4-6A",
+   "Concordia: 00/1-3A -> 1-3A",
+   "Washington: 07/03 -> 7-3"
+  ],
+  "state": "LA",
+  "tiers": {
+   "parish + Jefferson letter-prefix precinct = VTD 'N-LL'": 65,
+   "parish + precinct (no-ward layer: ward ignored, separators dropped) = VTD": 55,
+   "parish + ward + precinct = COUNTYFP20 + VTD 'W-P'": 3309,
+   "split part folded onto its precinct ('002 A', '04 -1', 'C04 AK' -> base) REVIEW": 293
+  },
+  "units_excluded_nonplace": 128,
+  "units_matched": 3722,
+  "units_place": 3722,
+  "units_total": 3850,
+  "unmatched_features_sample": [
+   "ZZZZZZ",
+   "ZZZZZZ",
+   "ZZZZZZ",
+   "ZZZZZZ",
+   "ZZZZZZ"
+  ],
+  "unmatched_units_sample": [],
+  "votes_excluded_share": 0.3619,
+  "votes_matched_share": 0.6381
+ },
+ "MA": {
+  "boundary_gpkg": "MA_precincts_2023-11-08.gpkg",
+  "cardinality": {
+   "1:1": 2122,
+   "N:1": 270
+  },
+  "disagree_sample": [],
+  "excluded_sample": [],
+  "features_matched": 2256,
+  "features_total": 2256,
+  "name_check": "2392/2392 matched pairs share a name token",
+  "results_csv": "../US-House/MA_2026_house_precinct.csv",
+  "results_csv_sha256": "87e0a497596a601f13ea38e38bf0b68f9980bf66a965ce7815f80c237aa8a7d4",
+  "results_join": "2392/2393 results units placed (0 non-place units excluded); 2256/2256 features hit",
+  "rule": "results 'Town, [Ward W ]Precinct P' = TOWN + WARD + PRECINCT (towns normalized: N. = NORTH); then the layer's 'W-P' precincts; then town + precinct ignoring ward (unique); then district-split suffixes folded (5A -> 5, A1/AN -> A); a town with nothing matched on either side is drawn whole",
+  "spot_check": [
+   "Berkshire: Adams, Precinct 1 -> Adams Precinct 1",
+   "Worcester: Auburn, Precinct 3 -> Auburn Precinct 3",
+   "Worcester: Fitchburg, Ward 5 Precinct B -> Fitchburg Precinct 5-B",
+   "Middlesex: Medford, Ward 7 Precinct 2A -> Medford Precinct 7-2",
+   "Middlesex: Cambridge, Ward 6 Precinct 1 -> Cambridge Precinct 6-1",
+   "Norfolk: Weymouth, Precinct 17 -> Weymouth Precinct 17"
+  ],
+  "state": "MA",
+  "tiers": {
+   "town + ward + lettered precinct split dropped (A1, AN -> A) REVIEW": 25,
+   "town + ward + precinct = TOWN + WARD + PRECINCT": 2248,
+   "town + ward + precinct with split letter dropped (5A -> 5) REVIEW": 117,
+   "whole town: every unit and every shape unmatched (re-precincted) REVIEW": 2
+  },
+  "units_excluded_nonplace": 0,
+  "units_matched": 2392,
+  "units_place": 2393,
+  "units_total": 2393,
+  "unmatched_features_sample": [],
+  "unmatched_units_sample": [
+   "Essex: Newburyport, Ward 1 Precinct P (NA)"
+  ],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 0.9999
+ },
+ "MD": {
+  "results_join": "not attempted: no results CSV in US-House",
+  "state": "MD"
+ },
+ "MI": {
+  "results_join": "not attempted: no results CSV in US-House",
+  "state": "MI"
+ },
+ "MN": {
+  "boundary_gpkg": "MN_precincts_2026-10-09.gpkg",
+  "cardinality": {
+   "1:1": 4105
+  },
+  "disagree_sample": [],
+  "excluded_sample": [],
+  "features_in_result_counties": 4105,
+  "features_matched": 4105,
+  "features_matched_in_result_counties": 4105,
+  "features_total": 4105,
+  "name_check": "4104/4104 matched pairs share a name token",
+  "result_counties": 87,
+  "results_csv": "../US-House/MN_2026_house_precinct.csv",
+  "results_csv_sha256": "8e1f294ab762bd38a2e6587b65749fe4e797e79082f255d00b2fb35df34dc90e",
+  "results_join": "4105/4105 results units placed (0 non-place units excluded); 4105/4105 features hit",
+  "rule": "results precinct_id 'CC-PPPP' (SoS county code - precinct code) = countycode + pctcode (vtdid)",
+  "spot_check": [
+   "Blue Earth: AMBOY -> Amboy",
+   "Watonwan: DARFUR -> Darfur",
+   "Ramsey: ST. PAUL W-7 P-04 -> St. Paul W-7 P-4",
+   "Clay: GLYNDON CITY -> Glyndon City",
+   "Polk: ANDOVER TWP. -> Andover Twp",
+   "Carlton: MOOSE LAKE CITY -> Moose Lake City"
+  ],
+  "state": "MN",
+  "tiers": {
+   "precinct_id CC-PPPP = countycode + pctcode": 4105
+  },
+  "units_excluded_nonplace": 0,
+  "units_matched": 4105,
+  "units_place": 4105,
+  "units_total": 4105,
+  "unmatched_features_sample": [],
+  "unmatched_units_sample": [],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 1.0
+ },
+ "MT": {
+  "boundary_gpkg": "MT_precincts_2026-05-21.gpkg",
+  "cardinality": {
+   "1:1": 719,
+   "N:1": 9
+  },
+  "disagree_sample": [],
+  "excluded_sample": [],
+  "features_in_result_counties": 728,
+  "features_matched": 728,
+  "features_matched_in_result_counties": 728,
+  "features_total": 728,
+  "name_check": "728/728 matched pairs share a name token",
+  "result_counties": 56,
+  "results_csv": "../US-House/MT_2026_house_precinct.csv",
+  "results_csv_sha256": "3e30ac371d2bb917142c6cf16f2ae3246a8a04477275ff26c1e6ea214c606071",
+  "results_join": "728/728 results units placed (0 non-place units excluded); 728/728 features hit",
+  "rule": "within county: precinct name = NAME / SOSPRECINC / PrecinctNa (then normalized). The results' precinct_id is the SoS feed's internal id, not used; last, a fuzzy tier (difflib >= 0.85, mutual unique best within county, flagged REVIEW); bare precinct numbers matched by value",
+  "spot_check": [
+   "Beaverhead: PREC 01 -> PREC 01",
+   "Dawson: PRECINCT 02 -> PRECINCT 02",
+   "Gallatin: 67B -> 67B",
+   "Lewis & Clark: PRECINCT 31 -> PRECINCT 31",
+   "Park: 58L1 -> 58L1",
+   "Silver Bow: PREC_10.2 -> PREC_10.2"
+  ],
+  "state": "MT",
+  "tiers": {
+   "county + bare precinct number (PCT 01 = PRECINCT #1.80)": 13,
+   "county + name = NAME": 644,
+   "county + normalized name = NAME": 70,
+   "fuzzy name (difflib >= 0.85, mutual best, within county) REVIEW": 1
+  },
+  "units_excluded_nonplace": 0,
+  "units_matched": 728,
+  "units_place": 728,
+  "units_total": 728,
+  "unmatched_features_sample": [],
+  "unmatched_units_sample": [],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 1.0
+ },
+ "NC": {
+  "boundary_gpkg": "NC_precincts_2026-08-24.gpkg",
+  "cardinality": {
+   "1:1": 2625
+  },
+  "disagree_sample": [],
+  "excluded_sample": [
+   "ABS-SUPPLEMENTAL",
+   "ABSEN",
+   "ABSENTEE",
+   "ABSENTEE BY MAIL",
+   "ABSENTEE MAIL",
+   "ABSENTEE SUP",
+   "BOE TRANSFER",
+   "CV",
+   "DOB EV",
+   "EARLY VOTING"
+  ],
+  "features_in_result_counties": 2625,
+  "features_matched": 2625,
+  "features_matched_in_result_counties": 2625,
+  "features_total": 2625,
+  "name_check": "no names on one side",
+  "result_counties": 100,
+  "results_csv": "../US-House/NC_2026_house_precinct.csv",
+  "results_csv_sha256": "2d5524878f10c0873984c75eb4b8e7bf9df0dd6243ce1a92ac21c75658f68631",
+  "results_join": "2625/2625 results units placed (217 non-place units excluded); 2625/2625 features hit",
+  "rule": "sources.csv NC rule <COUNTY>-:-<Precinct>: county name + results precinct code = county_nam + prec_id; then leading zeros ignored (single hit only)",
+  "spot_check": [
+   "Alamance: 01 -> PATTERSON",
+   "Cherokee: BELL -> BELLVIEW",
+   "Forsyth: 805 -> MESSIAH MORAVIAN CHURCH",
+   "Jackson: GCK -> GREENS CREEK",
+   "New Hanover: H08 -> H08",
+   "Transylvania: B1 -> BREVARD  1"
+  ],
+  "state": "NC",
+  "tiers": {
+   "county name + precinct code = county_nam + prec_id (sources.csv NC rule <COUNTY>-:-<Precinct>)": 2625
+  },
+  "units_excluded_nonplace": 217,
+  "units_matched": 2625,
+  "units_place": 2625,
+  "units_total": 2842,
+  "unmatched_features_sample": [],
+  "unmatched_units_sample": [],
+  "votes_excluded_share": 0.2781,
+  "votes_matched_share": 0.7219
+ },
+ "ND": {
+  "boundary_gpkg": "ND_precincts_2026-05-05.gpkg",
+  "cardinality": {
+   "1:1": 132,
+   "1:N": 222,
+   "N:N": 4
+  },
+  "disagree_sample": [],
+  "excluded_sample": [],
+  "features_in_result_counties": 880,
+  "features_matched": 911,
+  "features_matched_in_result_counties": 879,
+  "features_total": 912,
+  "name_check": "358/358 matched pairs share a name token",
+  "result_counties": 53,
+  "results_csv": "../US-House/ND_2026_house_precinct.csv",
+  "results_csv_sha256": "0ee7ef95413920c1c09f9b28aad7721dd3e28f2e960af7876b940a841afcd7c8",
+  "results_join": "358/358 results units placed (0 non-place units excluded); 911/912 features hit",
+  "rule": "results precinct (6-digit code, e.g. 080701) = Precinct; the layer is precinct PARTS (splits by city, school, ward ...), so one unit maps to all its parts (1:N)",
+  "spot_check": [
+   "Adams: 013901 -> 013901 / 013901 / 013901 / 013901 / 013901 / 013901",
+   "Burleigh: 083004 -> 083004 / 083004",
+   "Eddy: 140903 -> 140903",
+   "McHenry: 250627 -> 250627 / 250627",
+   "Oliver: 333301 -> 333301 / 333301 / 333301 / 333301 / 333301",
+   "Stutsman: 471240 -> 471240 / 471240 / 471240 / 471240"
+  ],
+  "state": "ND",
+  "tiers": {
+   "precinct = Precinct (all its parts)": 358
+  },
+  "units_excluded_nonplace": 0,
+  "units_matched": 358,
+  "units_place": 358,
+  "units_total": 358,
+  "unmatched_features_sample": [
+   "48150"
+  ],
+  "unmatched_units_sample": [],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 1.0
+ },
+ "SC": {
+  "boundary_gpkg": "SC_precincts_2025-05-12.gpkg",
+  "cardinality": {
+   "1:1": 2298,
+   "N:1": 2
+  },
+  "disagree_sample": [
+   "Donald's -> Donalds",
+   "La France -> LaFrance",
+   "WOODARD -> Woodward",
+   "DREAM KEEPERS -> Dreamkeepers",
+   "PENNY ROYAL -> Pennyroyal",
+   "BROOKGLENN -> Brook Glenn",
+   "RIVERWALK -> River Walk",
+   "CRESENT -> Crescent"
+  ],
+  "excluded_sample": [
+   "Failsafe",
+   "Failsafe Provisioal",
+   "Failsafe Provisional",
+   "Provisional"
+  ],
+  "features_in_result_counties": 2315,
+  "features_matched": 2300,
+  "features_matched_in_result_counties": 2300,
+  "features_total": 2315,
+  "name_check": "2284/2298 matched pairs share a name token",
+  "result_counties": 46,
+  "results_csv": "../US-House/SC_2026_house_precinct.csv",
+  "results_csv_sha256": "d663d59ccfa47389be211c5ae78c3eac4c319745f3bc382b947c11e2c4f90bf9",
+  "results_join": "2300/2312 results units placed (138 non-place units excluded); 2300/2315 features hit",
+  "rule": "within county: precinct name = PName / Name (normalized). Clarity results carry no precinct code; last, a fuzzy tier (difflib >= 0.85, mutual unique best within county, flagged REVIEW)",
+  "spot_check": [
+   "Abbeville: Abbeville No. 1 -> Abbeville No. 1",
+   "Berkeley: Pinopolis -> Pinopolis",
+   "Colleton: Walterboro No. 3 -> Walterboro No. 3",
+   "Greenville: STONE VALLEY -> Stone Valley",
+   "Lexington: QUAIL HOLLOW -> Quail Hollow",
+   "Richland: Ward 20 -> Ward 20"
+  ],
+  "state": "SC",
+  "tiers": {
+   "county + name = Name": 27,
+   "county + name = PName": 2221,
+   "county + normalized name = PName": 29,
+   "fuzzy name (difflib >= 0.85, mutual best, within county) REVIEW": 23
+  },
+  "units_excluded_nonplace": 138,
+  "units_matched": 2300,
+  "units_place": 2312,
+  "units_total": 2450,
+  "unmatched_features_sample": [
+   "Cayce Ward No.1",
+   "Cayce Ward No.2",
+   "Cayce Ward No.3",
+   "Crocketville-Miley",
+   "Hampton No. 1",
+   "Hampton No. 2",
+   "Monarch, Box 1",
+   "Morningside",
+   "Oakland Plant 1",
+   "Oakland Plant 2",
+   "Pine Grove",
+   "Pomflant"
+  ],
+  "unmatched_units_sample": [
+   "Hampton: HAMPTON COURTHOUSE NO.1 (NA)",
+   "Hampton: HAMPTON COURTHOUSE NO.2 (NA)",
+   "Hampton: CROCKET-MILEY (NA)",
+   "Kershaw: Rabon'S X Roads (NA)",
+   "Laurens: OWINGS (NA)",
+   "Lexington: CAYCE NO. 1 (NA)",
+   "Lexington: CAYCE NO. 2 (NA)",
+   "Lexington: CAYCE NO. 3 (NA)",
+   "Spartanburg: Morningside Baptist (NA)",
+   "Sumter: OAKLAND PLANTATION 1 (NA)",
+   "Sumter: OAKLAND PLANTATION 2 (NA)",
+   "Union: Monarch (NA)"
+  ],
+  "votes_excluded_share": 0.0017,
+  "votes_matched_share": 0.994
+ },
+ "TX": {
+  "boundary_gpkg": "TX_precincts_2026-03-03.gpkg",
+  "cardinality": {
+   "1:1": 4927,
+   "N:1": 2026
+  },
+  "disagree_sample": [],
+  "excluded_sample": [
+   "355 - FED0001",
+   "FED ONLY"
+  ],
+  "features_in_result_counties": 5833,
+  "features_matched": 5804,
+  "features_matched_in_result_counties": 5804,
+  "features_total": 9614,
+  "name_check": "5729/5729 matched pairs share a name token",
+  "result_counties": 28,
+  "results_csv": "../US-House/TX_2026_house_precinct.csv",
+  "results_csv_sha256": "8dc895767cfc326283c5be8097aaa1b312324e51724eedc2957a11f3f27b5969",
+  "results_join": "6953/6983 results units placed (2 non-place units excluded); 5804/9614 features hit",
+  "rule": "county FIPS (layer CNTY is the FIPS code) + precinct label = PREC by value; then the label's leading number (split and ballot-style parts fold onto the precinct); then a trailing number. Layer is the MARCH 2026 PRIMARY precinct set",
+  "spot_check": [
+   "Bastrop: 4024 -> 4024",
+   "Dallas: 2200-01 -> 2200",
+   "Fort Bend: 4151 -> 4151",
+   "Harris: 0888 -> 0888",
+   "Nueces: 22 - 08 -> 0022",
+   "Tarrant: 3509 -> 3509"
+  ],
+  "state": "TX",
+  "tiers": {
+   "county + leading precinct number = PREC; split/ballot-style parts ('1005 - F99', '4640-01', '137 - BS1') fold N:1": 2134,
+   "county + precinct label = PREC (digit runs by value)": 4801,
+   "county + trailing number = PREC ('Bald Prairie 4' = 0004) REVIEW": 18
+  },
+  "units_excluded_nonplace": 2,
+  "units_matched": 6953,
+  "units_place": 6983,
+  "units_total": 6985,
+  "unmatched_features_sample": [
+   "0420",
+   "0419",
+   "0304",
+   "0306",
+   "0402",
+   "0102",
+   "0301",
+   "0103",
+   "0004",
+   "0002",
+   "0003",
+   "0007"
+  ],
+  "unmatched_units_sample": [
+   "Dallas: 30A6-01 (NA)",
+   "Dallas: 30T6-01 (NA)",
+   "Dallas: 31A4-01 (NA)",
+   "Dallas: 31A5-01 (NA)",
+   "Dallas: 32A0-01 (NA)",
+   "Dallas: 32A1-01 (NA)",
+   "Dallas: 32C1-01 (NA)",
+   "Dallas: 32T0-01 (NA)",
+   "Dallas: 32T1-01 (NA)",
+   "Dallas: 30A4-01 (NA)",
+   "Dallas: 30C4-01 (NA)",
+   "Dallas: 30T4-01 (NA)"
+  ],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 0.999
+ },
+ "UT": {
+  "results_join": "not attempted: no results CSV in US-House",
+  "state": "UT"
+ },
+ "VA": {
+  "boundary_gpkg": "VA_precincts_2026-09-11.gpkg",
+  "cardinality": {
+   "1:1": 2524,
+   "N:1": 2,
+   "N:N": 2
+  },
+  "disagree_sample": [
+   "601 - DISTRICT 1 -> Clifton Forge East",
+   "701 - DISTRICT 2 -> Clifton Forge West",
+   "704 - CHURCH OF GOD -> Bedford Central Library",
+   "301 - HOLLYBROOK -> Holly Brook",
+   "501 - TOTARO -> Lawrenceville",
+   "402 - COURTHOUSE -> COURT HOUSE",
+   "321 - CLAYPOINT -> Claypointe",
+   "501 - OLDMILL -> Old Mill"
+  ],
+  "excluded_sample": [],
+  "features_in_result_counties": 2532,
+  "features_matched": 2529,
+  "features_matched_in_result_counties": 2529,
+  "features_total": 2532,
+  "name_check": "2456/2524 matched pairs share a name token",
+  "result_counties": 133,
+  "results_csv": "../US-House/VA_2026_house_precinct.csv",
+  "results_csv_sha256": "1e2b4695e88b2035a09d1bc50aaa6305bb0d8ab28af144b68d540fa65aabf2d1",
+  "results_join": "2528/2529 results units placed (0 non-place units excluded); 2529/2532 features hit",
+  "rule": "locality FIPS + precinct code (results precinct_id, by value) AND name = LocalityFI/LocFIPS + PrecinctFI + PrecinctNa; then name alone; then code alone (flagged REVIEW: renamed or renumbered precincts)",
+  "spot_check": [
+   "Accomack: 101 - CHINCOTEAGUE -> Chincoteague",
+   "Culpeper: 703 - LIGNUM -> Lignum",
+   "Grayson: 106 - RUGBY -> Rugby",
+   "Mecklenburg: 302 - LACROSSE -> LaCrosse",
+   "Shenandoah: 501 - CEDAR CREEK -> Cedar Creek",
+   "Lynchburg City: 105 - FIRST WARD FIFTH PRECINCT -> Ward I Precinct 5"
+  ],
+  "state": "VA",
+  "tiers": {
+   "locality + name = PrecinctNa (unique)": 1,
+   "locality + precinct code + name = LocalityFI + PrecinctFI + PrecinctNa": 2366,
+   "locality + precinct code only, names differ REVIEW": 161
+  },
+  "units_excluded_nonplace": 0,
+  "units_matched": 2528,
+  "units_place": 2529,
+  "units_total": 2529,
+  "unmatched_features_sample": [
+   "FAIRFAX COURT",
+   "McAuliffe",
+   "Precinct 5-2"
+  ],
+  "unmatched_units_sample": [
+   "Norfolk City: 416 - NORFOLK STATE (0416)"
+  ],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 0.9997
+ },
+ "WA": {
+  "boundary_gpkg": "WA_precincts_2026-10-19.gpkg",
+  "cardinality": {
+   "1:1": 5229,
+   "1:N": 1,
+   "N:1": 24,
+   "N:N": 1
+  },
+  "disagree_sample": [],
+  "excluded_sample": [
+   "SAMPLE - SAMPLE",
+   "Sample"
+  ],
+  "features_in_result_counties": 5350,
+  "features_matched": 5242,
+  "features_matched_in_result_counties": 5242,
+  "features_total": 8119,
+  "name_check": "5255/5255 matched pairs share a name token",
+  "result_counties": 38,
+  "results_csv": "../US-House/WA_2026_house_precinct.csv",
+  "results_csv_sha256": "4753e3937207496d6c065dd9a8683a34f22af164fcc6d0c4e5f851c96eeb1400",
+  "results_join": "5255/5262 results units placed (2 non-place units excluded); 5242/8119 features hit",
+  "rule": "within county: precinct name = PrecinctNa, else the label's leading or trailing number = PrecinctNu (by value; '1001.01'-style parts fold onto 1001), else names with numbers dropped",
+  "spot_check": [
+   "Adams: OTHELLO CITY #1 -> 401 OTHELLO CITY #1",
+   "Cowlitz: HAUSSLER -> 26 HAUSSLER",
+   "Klickitat: 020 -> 20 20",
+   "Pierce: 25-372 -> 25372 25-372",
+   "Snohomish: ALICIA -> 22134150 ALICIA",
+   "Stevens: 045 -> 45 QUARTZITE 2"
+  ],
+  "state": "WA",
+  "tiers": {
+   "leading number = PrecinctNu": 1081,
+   "name = PrecinctNa": 3852,
+   "trailing number = PrecinctNu": 322
+  },
+  "units_excluded_nonplace": 2,
+  "units_matched": 5255,
+  "units_place": 5262,
+  "units_total": 5264,
+  "unmatched_features_sample": [
+   "1020 1020",
+   "1021 1021",
+   "1061 1061",
+   "1403 1403",
+   "1413 1413",
+   "2409 2409",
+   "4018 4018",
+   "5631 5631",
+   "5632 5632",
+   "5634 5634",
+   "5636 5636",
+   "152 152"
+  ],
+  "unmatched_units_sample": [
+   "Snohomish: LYNNWOOD 37 (NA)",
+   "Snohomish: SNOHOMISH 12 (NA)",
+   "Snohomish: EVERETT 100 (NA)",
+   "Snohomish: EVERETT 99 (NA)",
+   "Snohomish: WARM BEACH (NA)",
+   "Snohomish: ISABEL (NA)",
+   "Yakima: 3900 - 14 (NA)"
+  ],
+  "votes_excluded_share": 0.0,
+  "votes_matched_share": 0.9994
+ },
+ "WI": {
+  "results_join": "not attempted: no results CSV in US-House",
+  "state": "WI"
+ }
+}

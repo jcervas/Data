@@ -1,0 +1,332 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head><title>
+	Oregon Secretary of State
+</title><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /><meta content="text/html; charset=windows-1252" http-equiv="Content-Type" /><meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=10.0" /><link href='https://orresultswebservices.azureedge.us//Styles/styles.css' rel='stylesheet' /><link href='https://orresultswebservices.azureedge.us//Styles/stylesmobile.css' rel='stylesheet' /><link href='https://orresultswebservices.azureedge.us//Styles/sidemenu.css' rel='stylesheet' /><script src='https://orresultswebservices.azureedge.us//Scripts/jquery/jquery-3.6.1.min.js'></script><script src='https://orresultswebservices.azureedge.us//Scripts/utils.js'></script> <!--styles are called in .vb file-->
+    <!-- below is the hardcoded version -->
+    <!--<link href="&lt;%= ConfigurationManager.AppSettings(&quot;ServiceRoot&quot;) &amp; &quot;/Styles/styles.css&quot; %>" rel="stylesheet" /><link href="https://orresultswebservices.azureedge.us/Styles/stylesmobile.css" rel="stylesheet" /><link href="https://orresultswebservices.azureedge.us/Styles/sidemenu.css" rel="stylesheet" />
+    <script src="https://orresultswebservices.azureedge.us/Scripts/jquery/jquery-3.6.1.min.js"></script>
+    <script src="https://orresultswebservices.azureedge.us/Scripts/utils.js"></script>-->
+    <!-- Application Insights -->
+    <script type="text/javascript">
+      var appInsights=window.appInsights||function(config){
+        function i(config){t[config]=function(){var i=arguments;t.queue.push(function(){t[config].apply(t,i)})}}var t={config:config},u=document,e=window,o="script",s="AuthenticatedUserContext",h="start",c="stop",l="Track",a=l+"Event",v=l+"Page",y=u.createElement(o),r,f;y.src=config.url||"https://az416426.vo.msecnd.net/scripts/a/ai.0.js";u.getElementsByTagName(o)[0].parentNode.appendChild(y);try{t.cookie=u.cookie}catch(p){}for(t.queue=[],t.version="1.0",r=["Event","Exception","Metric","PageView","Trace","Dependency"];r.length;)i("track"+r.pop());return i("set"+s),i("clear"+s),i(h+a),i(c+a),i(h+v),i(c+v),i("flush"),config.disableExceptionTracking||(r="onerror",i("_"+r),f=e[r],e[r]=function(config,i,u,e,o){var s=f&&f(config,i,u,e,o);return s!==!0&&t["_"+r](config,i,u,e,o),s}),t
+        }({ instrumentationKey:"42e366ff-6ff4-4763-a817-12d140390b5b" });
+       
+        window.appInsights=appInsights;
+        appInsights.trackPageView();
+    </script>
+
+    <!-- Google Analytics -->
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-64L2GRDVP4"></script> 
+    <script>  
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+            dataLayer.push(arguments);
+        } gtag('js', new Date());
+        gtag('config', 'G-64L2GRDVP4');
+
+    </script>
+
+    <script>
+        var ServiceRoot = 'https://orresultswebservices.azureedge.us/';
+        var Maps = {};
+        var Bound = {};
+        var mapBuilt = [];
+
+        window.onload = function () {
+            var WatchList = getCookie("ORTracked");
+            if (WatchList == undefined)
+                WatchList = "";
+            
+            var checked = WatchList.split("_");
+            for (var i = 0; i < checked.length; i++) {
+                var checkbox = document.getElementById("chk-" + checked[i]);
+                if (checkbox !== null)
+                    checkbox.checked = true;
+            };
+        };
+    </script>
+    
+<link id="countyBackground" rel="stylesheet" type="text/css" /><link id="allcountystyles" rel="stylesheet" type="text/css" /></head>
+<body>
+    <form method="post" action="./ResultsList.aspx" id="ctl01">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="638F680F" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="DOfsc6uwcVJuvAA0AzvnPH1zIspWy3SnWucZpB6VtSYGvtbyAxSfoe7sdksmeWdceCrE/DpaRwrGBNxvoXN+m32XqoPqhhXHM01w/Rg7OOcdAfqR1S2SrDF6O5UH5f4NgDDfzfFOGDrRtjpMPajTZyqfDGkBfxyMNzO1vlEB+7NwOtTYlTSRUQy9VXKvn5goSkJD9rvlLQUY95p6mpwVctQh/1i2VOUUISwC3ZOEk3k=" />
+</div>
+        <input type="hidden" name="ctl00$hidElectionType" id="hidElectionType" value="General" />
+        <input type="hidden" name="ctl00$hidElectionDate" id="hidElectionDate" value="11/3/2026" />
+        <input type="hidden" name="ctl00$hidPrecinctsReported" id="hidPrecinctsReported" value="0" />
+        <input type="hidden" name="ctl00$hidPrecinctsNotReported" id="hidPrecinctsNotReported" value="1318" />
+        <input type="hidden" name="ctl00$hidVoterTurnout" id="hidVoterTurnout" value="1891605" />
+        <input type="hidden" name="ctl00$hidVoterTotal" id="hidVoterTotal" value="1217479" />
+        <div id="fader">
+            <h1>Preparing Export...</h1>
+        </div>
+        <div></div>
+        <div class="outside-wrapper">
+            <div class="top-colorbar">
+                
+            </div>
+            <!--End Top Blue Bar-->
+            <div class="top-header">
+                <div id="pnlHeader" class="section group">
+	
+                    <div id="pnlSeal" class="top-sos-seal">
+		
+                        
+                        <a id="lnkSOSimg" href="https://sos.oregon.gov/Pages/index.aspx" target="_blank"><img id="imgSOS" class="img-sos" src="https://orresultswebservices.azureedge.us//Images/Small_OregonSOSSecondaryLogo-Color.png" alt="Secretary of State portrait" /></a>
+                    
+	</div>					
+                    <div id="pnlHeaderBox1" class="col top-header-box1">
+		
+                        <h2><a id="lnkSOSName" href="https://sos.oregon.gov/Pages/index.aspx" target="_blank"></a></h2>
+                        <h1><a id="lnkStateSOS" href="https://sos.oregon.gov/Pages/index.aspx" target="_blank">Secretary of State, <span style='font-size: 70%;'>Oregon</span></a></h1>
+                    
+	</div>
+                    <!--End top-header-box1-->
+                    <div id="pnlHeaderBox2" class="col top-header-box2">
+		
+                        
+                        
+                        <h2>
+                            <a id="lnkTracked" href="MyTrackedContests.aspx">My Tracked Contests</a>
+                        </h2>
+                        <h3>
+                            
+    <a id="NavLinks_lnkHome" href="Default.aspx">Home</a>
+
+                        </h3>
+                    
+	</div>
+                    <!--End top-header-box2-->
+                
+</div>
+                <!--End Section Group-->
+            </div>
+            <!--End Top Header-->
+            <div class="header-box-wrapper">
+                <div class="section group">
+                    <div class="col header-box1">
+                        <h3>Unofficial</h3>
+                        <h2>General Election<br/>November 3, 2026</h2>
+                        
+                    </div>
+                    <!--End Header Box 1-->
+                    <div class="col header-box2">
+                        <div class="header-box-content-top">
+                            <h1><a id="lnkVoterTurnout" class="button" href="VoterTurnoutDetails.aspx?map=TURN">Statewide Voter Turnout<span>(details)</span></a></h1>
+                        </div>
+                        <!--End header-box2-content-top-->
+                        <div class="header-box-content-bottom">
+                            
+                            <div class="animate-position desktop">
+                                <div style="height: 100px;"><canvas id="voter-turnout"></canvas><div class="dough-percent"><span class="int">60</span><span class="dec">.84%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                            <div class="animate-position mobile">
+                                <div><canvas id="voter-turnout-mobile"></canvas><div class="dough-percent"><span class="int">60</span><span class="dec">.84%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                        </div>
+                        <!--End header-box-content-bottom-->
+                        <div class="header-box-content-reg"><h1 style="width:100%;font-size:95%"><span class="vt-text">Ballots Counted</span><span class="vt-number">1,891,605</span><br /><span class="vt-text">Active Registered Voters</span><span class="vt-number">3,109,084</span></h1></div>
+                        <div class="next-count">Results last updated: 11/7/2026 | 2:00 PM PT</div>
+                    </div>
+                    <!--End Header Box 2-->
+                    
+                    <div id="chartjs-tooltip"></div>
+                    <!--End Header Box 3-->
+                </div>
+                <!--End Section Group-->
+                
+            </div>
+            <!--End Header Box Wrapper-->
+            <!--Main Content-->
+            
+    <div class="wrapper-inside" style="padding-bottom: 10px;">
+        <div class="display-results-box-wrapper">
+            <h1 style="text-align: center; padding-bottom: 2px;">Results by County</h1>
+        </div>
+        <div id="MainContent_pnlCountyList" class="county-export-list">
+	<ul class="county-list"><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=20&amp;map=CTY">Baker</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=13&amp;map=CTY">Benton</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=23&amp;map=CTY">Clackamas</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=36&amp;map=CTY">Clatsop</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=35&amp;map=CTY">Columbia</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=04&amp;map=CTY">Coos</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=12&amp;map=CTY">Crook</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=02&amp;map=CTY">Curry</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=10&amp;map=CTY">Deschutes</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=07&amp;map=CTY">Douglas</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=30&amp;map=CTY">Gilliam</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=16&amp;map=CTY">Grant</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=08&amp;map=CTY">Harney</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=25&amp;map=CTY">Hood River</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=03&amp;map=CTY">Jackson</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=15&amp;map=CTY">Jefferson</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=01&amp;map=CTY">Josephine</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=05&amp;map=CTY">Klamath</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=06&amp;map=CTY">Lake</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=09&amp;map=CTY">Lane</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=17&amp;map=CTY">Lincoln</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=14&amp;map=CTY">Linn</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=11&amp;map=CTY">Malheur</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=21&amp;map=CTY">Marion</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=32&amp;map=CTY">Morrow</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=26&amp;map=CTY">Multnomah</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=19&amp;map=CTY">Polk</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=27&amp;map=CTY">Sherman</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=29&amp;map=CTY">Tillamook</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=34&amp;map=CTY">Umatilla</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=31&amp;map=CTY">Union</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=33&amp;map=CTY">Wallowa</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=24&amp;map=CTY">Wasco</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=28&amp;map=CTY">Washington</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=18&amp;map=CTY">Wheeler</a></li><li class="county-export-listitem"><a href="ResultsSW.aspx?type=CTYALL&amp;cty=22&amp;map=CTY">Yamhill</a></li></ul>
+</div>
+    </div>
+
+            
+            <input type="button" class="button" value="Election Resources" onclick="Show_Div(Div_1)" />
+            <div id="Div_1" style="display: none;" class="slidingDiv">
+                <ul style="margin: 15px 0 15px 16%; padding: 0;">
+                    <li>
+                        <a id="lnkCountyList" href="ResultsList.aspx">Results By County</a>
+                    </li>
+                    <li>
+                        <a id="lnkERVoterTurnout" href="VoterTurnoutDetails.aspx">Voter Turnout</a>
+                    </li>
+                    
+                    <li>
+                        <a id="lnkResultsExport" href="ResultsExport.aspx">Statewide and County Exports</a>
+                    </li>
+                    <li>
+                        <a id="lnkFAQResources" href="ElectionTerminology.aspx">Election Terminology</a>
+                    </li>
+                </ul>
+                <div class="disclaimer">
+                    Write-in results are not reported on this site. Unofficial write-in results for statewide or state district offices may be obtained from <a href="mailto:Elections.SOS@sos.oregon.gov" style="font-weight: bold;">Elections.SOS@sos.oregon.gov</a> after election day as counties finalize write-in totals. Unofficial write-in results for county and precinct offices may be obtained from the county election office.
+                </div>
+                <div class="disclaimer">
+                    Election Night Results Reporting is a free service provided by the Office of Oregon Secretary of State, in cooperation with the Oregon Association of County Clerks.
+                </div>
+                <div class="contact-info desktop">
+                    <span class="left" style="font-weight: bold;">Elections Division</span><span class="right">Public Service Building Suite 126, 255 Capitol St. NE, Salem OR, 97310</span>
+                    <br />
+                    <span class="left">503-986-1518</span><span>FAX 503-373-7414</span><span>TTY 800-735-2900</span><span class="right" style="font-weight: bold"><a href="mailto:Elections.SOS@sos.oregon.gov" target="_top">Elections.SOS@sos.oregon.gov</a></span>
+                </div>
+                <div class="contact-info mobile">
+                    <span class="left">Elections Division</span>
+                    <br />
+                    <span class="right">Public Service Building Suite 501,</span>
+                    <br />
+                    <span>255 Capitol St. NE, Salem OR, 97310</span>
+                    <br />
+                    <span class="left">503-986-1518 | FAX 503-373-7414</span>
+                    <br />
+                    <span>TTY 800-735-2900</span>
+                    <br />
+                    <span class="right"><a href="mailto:Elections.SOS@sos.oregon.gov" target="_top">Elections.SOS@sos.oregon.gov</a></span>
+                </div>
+            </div>
+            <div class="bottom-colorbar"></div>
+        </div>
+        <!--End Bottom Bluebar-->
+        <div class="outside-wrapper footer"></div>
+        <!--End Outside Wrapper-->
+        <nav class="navMenu">
+            <a href="" id="menuToggle" title="show menu"><span class="navClosed"><em>Menu</em></span></a><h1>Election Results</h1><a href="/Default.aspx">Home</a><a href="/resultsSW.aspx?type=FED&map=CTY" title="FEDERAL">Federal</a><a href="/resultsSW.aspx?type=SWPAR&map=CTY" title="STATE">State</a><a href="/resultsSW.aspx?type=SENATE&map=CTY" title="STATE SENATOR">State Senator</a><a href="/resultsSW.aspx?type=HOUSE&map=CTY" title="STATE REPRESENTATIVE">State Representative</a><a href="/resultsSW.aspx?type=SWNON&map=CTY" title="NONPARTISAN">Nonpartisan</a><a href="/resultsSW.aspx?type=LMEA&map=CTY" title="LOCAL MEASURE">Local Measure</a><a href="/resultsSW.aspx?type=MCR&map=CTY" title="SHARED COUNTY, CITY AND DISTRICT RACES AND MEASURES">Shared County, City And District Races And Measures</a><a href="/ResultsList.aspx">County Results</a><a href="/ElectionTerminology.aspx">FAQ</a>
+        </nav>
+        
+    </form>
+    <div id="dhtmltooltip"></div>
+    <link href='https://orresultswebservices.azureedge.us//Styles/Roboto.css' rel="stylesheet" />
+    <link href='https://orresultswebservices.azureedge.us//Images/favicon.ico' rel="shortcut icon" type="image/vnd.microsoft.icon" />
+    <script src='https://orresultswebservices.azureedge.us//Scripts/Chart.min.js'></script>
+    
+    <script>
+        (function ($) {
+            $(document).ready(function () {
+                $('#menuToggle').click(function (e) {
+                    var $parent = $(this).parent('nav');
+                    $parent.toggleClass('open');
+                    var navState = $parent.hasClass('open') ? 'hide' : 'show';
+                    $(this).attr('title', navState + ' navigation');
+                    setTimeout(function () {
+                        //console.log('timeout set');
+                        $('#menuToggle > span').toggleClass('navClosed').toggleClass('navOpen');
+                    }, 200);
+                    var $twitter = $('#twitterToggle').parent('nav');
+                    if ($twitter.hasClass('open')) {
+                        $twitter.toggleClass('open');
+                        $('#twitterToggle > span').toggleClass('navClosed').toggleClass('navOpen');
+                    }
+                    e.preventDefault();
+                });
+                $('#twitterToggle').click(function (e) {
+                    var $parent = $(this).parent('nav');
+                    $parent.toggleClass('open');
+                    var navState = $parent.hasClass('open') ? 'hide' : 'show';
+                    $(this).attr('title', navState + ' navigation');
+                    $('#twitterToggle > span').toggleClass('navClosed').toggleClass('navOpen');
+                    setTimeout(function () {
+                        //console.log('timeout set');
+                    }, 200);
+                    var $menu = $('#menuToggle').parent('nav');
+                    if ($menu.hasClass('open')) {
+                        $menu.toggleClass('open');
+                        $('#menuToggle > span').toggleClass('navClosed').toggleClass('navOpen');
+                    }
+                    e.preventDefault();
+                });
+            });
+        }(jQuery));
+        //@ sourceURL=pen.js
+    </script>
+    <script src='https://orresultswebservices.azureedge.us//Scripts/HeaderChart.js'></script>
+    
+    
+</body>
+<script type="text/javascript">
+
+    var offsetxpoint = -60 //Customize x offset of tooltip
+    var offsetypoint = 20 //Customize y offset of tooltip
+    var ie = document.all
+    var ns6 = document.getElementById && !document.all
+    var enabletip = false
+    if (ie || ns6)
+        var tipobj = document.all ? document.all["dhtmltooltip"] : document.getElementById ? document.getElementById("dhtmltooltip") : ""
+
+    function ietruebody() {
+        return (document.compatMode && document.compatMode != "BackCompat") ? document.documentElement : document.body
+    }
+
+    function ddrivetip(thetext, thecolor, thewidth) {
+        if (ns6 || ie) {
+            if (typeof thewidth != "undefined") tipobj.style.width = thewidth + "px"
+            if (typeof thecolor != "undefined" && thecolor != "") tipobj.style.backgroundColor = thecolor
+            tipobj.innerHTML = thetext
+            enabletip = true
+            return false
+        }
+    }
+
+    function positiontip(e) {
+        if (enabletip) {
+            var curX = (ns6) ? e.pageX : event.clientX + ietruebody().scrollLeft;
+            var curY = (ns6) ? e.pageY : event.clientY + ietruebody().scrollTop;
+            //Find out how close the mouse is to the corner of the window
+            var rightedge = ie && !window.opera ? ietruebody().clientWidth - event.clientX - offsetxpoint : window.innerWidth - e.clientX - offsetxpoint - 20
+            var bottomedge = ie && !window.opera ? ietruebody().clientHeight - event.clientY - offsetypoint : window.innerHeight - e.clientY - offsetypoint - 20
+
+            var leftedge = (offsetxpoint < 0) ? offsetxpoint * (-1) : -1000
+
+            //if the horizontal distance isn't enough to accomodate the width of the context menu
+            if (rightedge < tipobj.offsetWidth)
+            //move the horizontal position of the menu to the left by it's width
+                tipobj.style.left = ie ? ietruebody().scrollLeft + event.clientX - tipobj.offsetWidth + "px" : window.pageXOffset + e.clientX - tipobj.offsetWidth + "px"
+            else if (curX < leftedge)
+                tipobj.style.left = "5px"
+            else
+            //position the horizontal position of the menu where the mouse is positioned
+                tipobj.style.left = curX + offsetxpoint + "px"
+
+            //same concept with the vertical position
+            if (bottomedge < tipobj.offsetHeight)
+                tipobj.style.top = ie ? ietruebody().scrollTop + event.clientY - tipobj.offsetHeight - offsetypoint + "px" : window.pageYOffset + e.clientY - tipobj.offsetHeight - offsetypoint + "px"
+            else
+                tipobj.style.top = curY + offsetypoint + "px"
+            tipobj.style.visibility = "visible"
+        }
+    }
+
+    function hideddrivetip() {
+        if (ns6 || ie) {
+            enabletip = false
+            tipobj.style.visibility = "hidden"
+            tipobj.style.left = "-1000px"
+            tipobj.style.backgroundColor = ''
+            tipobj.style.width = ''
+        }
+    }
+
+    document.onmousemove = positiontip
+ 
+</script>
+</html>

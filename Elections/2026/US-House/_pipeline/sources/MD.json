@@ -1,0 +1,24 @@
+{
+  "state": "MD",
+  "current": "none",
+  "want": "certified",
+  "check_after": "2026-12-03",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "md-2026-election-data",
+      "url": "https://elections.maryland.gov/elections/2026/election_data/index.html",
+      "method": "GET",
+      "expect": {
+        "status": 200,
+        "content_type": "html"
+      },
+      "contains": "GG26|General\\s+Election[^<]{0,80}Precinct",
+      "means": "certified"
+    }
+  ],
+  "run": [],
+  "notes": "Maryland SBE posts per-county and statewide precinct CSVs on the 2026 election_data index after certification. The GG26 file stem is the expected naming, unconfirmed. No MD fetch/build yet.",
+  "status_args": {}
+}

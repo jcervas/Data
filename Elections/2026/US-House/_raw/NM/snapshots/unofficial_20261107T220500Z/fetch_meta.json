@@ -1,0 +1,26 @@
+{
+  "election_id": null,
+  "official": false,
+  "precinct_counts": {
+    "1": 778,
+    "2": 663,
+    "3": 763
+  },
+  "races": {
+    "1": {
+      "osn": "190",
+      "raceID": "11186"
+    },
+    "2": {
+      "osn": "190",
+      "raceID": "11187"
+    },
+    "3": {
+      "osn": "190",
+      "raceID": "11188"
+    }
+  },
+  "retrieved": "2026-11-07T23:00:46Z",
+  "service_root": "https://nmresultswebservice.azurewebsites.us",
+  "snapshot": "/Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NM/snapshots/unofficial_20261107T220500Z"
+}

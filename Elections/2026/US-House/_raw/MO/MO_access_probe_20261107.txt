@@ -1,0 +1,52 @@
+MISSOURI 2026 ACCESS PROBE LOG — retrieved 2026-11-07
+
+enr.sos.mo.gov (SoS Election Night Reporting, ASP.NET WebForms)
+  Cloudflare WAF "Sorry, you have been blocked" (HTTP 403, Ray ID a56f94c7b924226b) for:
+    - WebFetch
+    - curl with full browser header set (UA + sec-fetch-* + accept-language + referer + sec-ch-ua)
+    - curl with cookie jar, --http1.1, br encoding
+    - curl with default UA
+    - paths /, /PickaRace.aspx, /1, /8, /20200804_default  -> all 403
+  SERVED NORMALLY in a real browser engine (Claude built-in browser pane).
+  => Missouri ENR is browser-only this cycle. Scripted collection must drive a
+     real browser. A 403 here is NOT absence of data.
+  Additional WAF detail: the form carries a single-use __ncforminfo token
+  (Barracuda/NetContinuum). Re-POSTing a stale token fails. Each POST must first
+  GET PickaRace.aspx to mint a fresh token. A naive loop reusing one token
+  succeeds ~8 times then fails with a page that has no result tables.
+
+results.enr.clarityelections.com/MO/
+  Directory root: HTTP 403 (nginx) — expected, not informative.
+  All 115 county-equivalents probed SERIALLY at /MO/<slug>/elections.json:
+    113 x HTTP 404 (clean absence, Clarity 404 page, 2616 bytes)
+      1 x HTTP 200 application/json, EMPTY election array  -> Lincoln
+      1 x HTTP 403                                          -> St Louis
+    0 counties with any election content; 0 with 11/3/2026 staged.
+  St_Louis 403 persists for elections.json, current_ver.txt and the directory;
+  slug variants StLouis / St_Louis_County / SaintLouis are plain 404s. The 403
+  is the same "exists but withheld" signature seen for GA this cycle.
+  => CLARITY IS NOT A MISSOURI PATH. Do not build phase two on it.
+  Full per-county status codes: MO_clarity_probe_20261107.tsv
+
+web.archive.org CDX
+  One query succeeded (enr.sos.mo.gov historical paths: /1../29 all 301,
+  /20200804_default 307). Subsequent queries returned the Internet Archive
+  "Temporarily Offline" interstitial, so CDX could not be used to separate
+  "never published" from "not yet published" for county sites. Retry on revisit.
+
+Local election authority spot check (inventory only, no harvest)
+  jcebmo.org   200  Jackson County Election Board — WordPress, one page per
+                    election; results index lists Feb 3 / Apr 7 / Aug 4 / Sep 1
+                    2026 but NO Nov 3 2026 page yet as of 2026-11-07.
+  kceb.org     200  Kansas City Election Board — WordPress; publishes
+                    "Precinct_Summary_Official_<M-YY>.pdf" per election under
+                    /useruploads/. PRECINCT LEVEL, but PDF and only post-canvass
+                    ("Official"). No Nov 2026 file yet.
+  stlouiscountymo.gov 403 Cloudflare "Just a moment..." challenge.
+  sccmo.org / claycountymo.gov  CivicPlus / CivicEngage CMS (soft 404s on guessed paths).
+  jeffcomo.org 200  CivicPlus / CivicEngage + ArcGIS.
+  greenecountymo.gov, showmeboone.com  guessed paths 404 (real paths not yet found).
+  => No single vendor. Heterogeneous county CMSs (CivicPlus/CivicEngage and
+     WordPress dominate), precinct results delivered as per-election canvass PDFs.
+     Guessed URLs are mostly wrong; phase two needs the SoS authority directory
+     as the seed list, not URL guessing.

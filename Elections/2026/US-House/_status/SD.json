@@ -1,0 +1,51 @@
+{
+  "state": "SD",
+  "status": "collected",
+  "precinct_level_available": true,
+  "official": false,
+  "source_name": "South Dakota Secretary of State election-night reporting site, per-county precinct exports",
+  "source_url": "https://electionresults.sd.gov/ResultsExport.aspx",
+  "source_version": "electionresults.sd.gov 'Unofficial Results' as served 2026-11-26 (66 county Precinct postbacks, snapshot 20261126T215850Z; Ballots Cast 310,298); no last-updated stamp printed",
+  "source_timestamp": null,
+  "format": "XLSX per county, one sheet per contest, fetched by ASP.NET __doPostBack on ResultsExport.aspx (66 county buttons ctl00$MainContent$ctl04..ctl134, even increments of 2)",
+  "retrieved": "2026-11-26T21:58:50Z",
+  "refreshed": "2026-11-26T22:02:16Z",
+  "n_precincts": 670,
+  "n_counties": 66,
+  "n_districts": 1,
+  "n_rows": 1340,
+  "total_votes": 305586,
+  "validation": "EXACT, three levels: precinct rows equal each county export's TOTALS row (66/66), all 132 county x candidate cells equal the Statewide Export, and the grand total equals the SoS statewide-races page (Jackley 195,589 + Gronli 109,997 = 305,586).",
+  "county_level_share": 0.0707,
+  "expected_precinct_date": null,
+  "revisit_after": "2026-11-12",
+  "county_site_fallback": false,
+  "notes": "[2026-11-26] Re-pulled 11/26: still labeled unofficial and essentially unchanged since Nov 7 (+1 vote for Jackley, 305,585 -> 305,586); SD's state canvass (SDCL 12-20-47, by 11/10 plus up to 10 days' adjournment) has not been republished as 'Official' on this site. SD_fetch.py pacing raised from 0.5 s to 1.1 s; SD_build.py gained --latest and now stamps retrieved from the snapshot manifest. | SD has ONE at-large US House seat; district = 1 on every row. Only two candidates on the ballot: Marty Jackley (REP) and Nicole \"Nikki\" Gronli (DEM). DISCOVERY: the whole state is behind an 'Exports' nav link on electionresults.sd.gov -> ResultsExport.aspx, which offers a Statewide Export (county-level only), a Legislative Export, and one button per county (precinct-level). The county buttons are ASP.NET postbacks, not hrefs: POST the page's __VIEWSTATE/__EVENTVALIDATION back with __EVENTTARGET=ctl00$MainContent$ctl<NN>; a single viewstate served all 66 downloads. No eid parameter is needed -- bare electionresults.sd.gov is the Nov 3, 2026 general; eid=773 is the June 2, 2026 primary. PRECINCT IDs: the exports publish no precinct code, so precinct_id = NA throughout. Precinct names are each county's own printed label and are wildly heterogeneous (Minnehaha-style 'Precinct-1', Beadle's 'Precinct 8', polling-place names in Brookings/Brown/Charles Mix/Corson/Oglala Lakota, ALL-CAPS township strings in Codington) and are preserved verbatim per SCHEMA. Several counties print consolidated units with the absorbed precincts in parentheses, e.g. Codington 'Precinct-C2 (ELMIRA, Precinct-D2, Precinct-D4)' and Clay 'Precinct-C1 (Precinct-C2)' -- kept as the single reporting unit the source prints. POOLED ABSENTEE: 11 of 66 counties (Brown, Brookings, Lawrence, Yankton, Hughes, Douglas, Walworth, Haakon, Potter, Sully, Union) report a countywide 'Absentee Precinct' unit, 21,597 votes = 7.07% of the state total, kept as its own precinct and NOT allocated (SCHEMA rule 3). Union's 'Absentee Precinct' is genuinely 0/0 in the source (verified against the raw sheet, not a parse failure); the other 55 counties fold absentee into precinct totals. 670 NOT 671: Oglala Lakota prints two separate rows both labeled 'Sacred Heart Church Hall', one of which is 0 in every contest on the sheet; the two were SUMMED (0+74, 0+722) per the SCHEMA rule that parts of a split reporting unit are summed, never dropped, so the state's 671-precinct count maps to 670 distinct printed names. NO MODE SPLIT and NO UNDERVOTE/OVERVOTE are published, so no _bymode sidecar and no UNDER/OVER rows. Statewide ballots cast is 310,298 against a 305,585 contest total; the 4,713 gap is unpublished blanks and was left alone. COUNTY FIPS taken from the Census 2020 national_county2020.txt (cached in _raw/SD/), which independently confirms 66 SD counties: odd 46003-46137 minus 46113 (Shannon, renamed), 46131 (Washabaugh, dissolved) and 46133 (Washington, dissolved), plus Oglala Lakota 46102. All 66 export county names matched Census names exactly with no fuzzy matching; the county name was read from each sheet's own header block ('<Name> County'), not from the filename, so the file-to-county mapping is self-verifying. The statewide export labels Brookings 'Brookings (Vote Center)'; the suffix was stripped only for the cross-check, never written. PHASE TWO: these are unofficial. SDCL 12-20-36 requires the county canvass 'Within six calendar days after the close of any election' (by Mon Nov 9, 2026) and SDCL 12-20-47 requires the state board of canvassers to open and examine the county returns 'Within seven days after the day of election' (by Tue Nov 10, 2026), with an adjournment of up to ten more days permitted to obtain late county returns. Re-pull the same 66 postbacks after Nov 10 for certified numbers; the site republishes in place rather than at a new path. ACCESS: no header tricks needed -- a plain browser User-Agent on curl/urllib was enough, and no 403s were seen. Raw: _raw/SD/counties/*.xlsx (66 files), _raw/SD/Statewide_Results.xlsx, _raw/SD/statewide_races_page.html, _raw/SD/published_statewide_total.json, _raw/SD/census_national_county2020.txt. Builder: SD_build.py.",
+  "reproducibility": {
+    "fetch_script": "SD_fetch.py",
+    "build_script": "SD_build.py",
+    "rerun": "python3 -I SD_fetch.py _raw/SD   # then run the SD_build.py line it prints",
+    "snapshots": "_raw/SD/snapshots/<UTC stamp>/ ; never overwritten, so the post-canvass pull diffs against election night. _raw/SD/LATEST_SNAPSHOT.txt names the newest.",
+    "clean_rerun_verified": "2026-11-07T22:59:56Z re-fetch of all 66 county postbacks + the statewide control reproduced SD_2026_house_precinct.csv BYTE FOR BYTE (md5 4c7842da03bbcbd315bc38a2dbd36799).",
+    "fetch_guards": "Refuses to download unless the host's own ctl00$hidElectionType / ctl00$hidElectionDate say General 11/3/2026 (verified to reject the eid=773 June primary page); asserts 66 county buttons at ctl04..ctl134 step 2; per file asserts ZIP magic bytes + openxml Content-Type, exactly one sheet matching the contest, and that the '<Name> County' line INSIDE the sheet matches the button pressed; 66/66 or the run exits non-zero. Serial, with viewstate re-read on any non-xlsx response.",
+    "build_guards": "Writes nothing unless all three reconciliation levels pass, with every published figure read from the raw files: L1 precinct rows to each county export's own TOTALS row (66/66), L2 all 132 county x candidate cells to the Statewide Export, L3 per-candidate and grand totals to the SoS statewide-races page. Party labels parsed from that page, county FIPS from the Census file, and the contest id (14869) cross-checked across county sheets, statewide sheet and the SoS page. All three gates were tested by tampering and each refused to write.",
+    "join_note": "The Statewide Export orders the two candidates (Gronli, Jackley) opposite to the county exports (Jackley, Gronli); the build joins on candidate NAME, never column position. Verified during gate testing.",
+    "fips_assertion": "The 66 Census FIPS are asserted equal to an explicitly constructed set: odd 46003-46137 MINUS 46113 (Shannon, renamed/renumbered), 46131 (Washabaugh, dissolved) and 46133 (Washington, dissolved), PLUS the even 46102 (Oglala Lakota). An odd-range rule alone gets this wrong.",
+    "pooled_share_recomputed_each_run": "11 units in 11 of 66 counties, 21,597 votes, 0.0707 of the state total, unallocated; Union's is genuinely 0/0 in the raw sheet.",
+    "duplicate_label_rule": "Implemented as an unconditional summing rule over all rows, not a per-county exception: any two reporting units printed under an identical name in the same county are SUMMED per SCHEMA's split-unit rule. Currently trips only Oglala Lakota 'Sacred Heart Church Hall' (0+74, 0+722)."
+  },
+  "history": [
+    {
+      "refreshed": "2026-11-26T22:02:16Z",
+      "by": "manual",
+      "status": "collected",
+      "official": false,
+      "source_version": "electionresults.sd.gov 'Unofficial Results' as served 2026-11-26 (66 county Precinct postbacks, snapshot 20261126T215850Z; Ballots Cast 310,298); no last-updated stamp printed",
+      "source_timestamp": null,
+      "retrieved": "2026-11-26T21:58:50Z",
+      "n_rows": 1340,
+      "total_votes": 305586,
+      "note": "Re-pulled 11/26: still labeled unofficial and essentially unchanged since Nov 7 (+1 vote for Jackley, 305,585 -> 305,586); SD's state canvass (SDCL 12-20-47, by 11/10 plus up to 10 days' adjournment) has not been republished as 'Official' on this site. SD_fetch.py pacing raised from 0.5 s to 1.1 s; SD_build.py gained --latest and now stamps retrieved from the snapshot manifest."
+    }
+  ]
+}

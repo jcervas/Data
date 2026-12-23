@@ -1,0 +1,26 @@
+{
+  "state": "OK",
+  "current": "unofficial",
+  "want": null,
+  "check_after": "2026-11-10",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "oker-config",
+      "url": "https://results.okelections.gov/OKER/assets/config.json",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "json"},
+      "first_bytes": "[",
+      "means": "posted"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "OK_fetch.py", "20261103"],
+    ["python3", "-I", "OK_build.py", "_raw/OK", "."]
+  ],
+  "status_args": {
+    "validation": "14 candidates in 5 CDs equal the Election Board's 20261103_StateResults.csv extract exactly, asserted in OK_build.py"
+  },
+  "notes": "The State Election Board certified state and federal results on Tuesday, November 10, 2026 (per OK_fetch.py's docstring; the board certifies the Tuesday after the general). The 2026-11-26 re-fetch returned an extract byte-identical to the 11/7 pull, so the collection already holds the post-certification numbers, but the extract carries no certified/official marker, so 'current' stays 'unofficial' by rule and 'want' is null: nothing more is expected and no probe can read a certified flag. The data sits behind a JWT from the app's public login (OK_fetch.py), so a plain URL probe can only see config.json. ACCESS: on 2026-11-26 results.okelections.gov's API answered OK_fetch.py normally; the 50-state survey recorded the OKER app (results.okelections.us) as refusing scripted access. If OK_fetch.py ever gets a 403 or a challenge, stop, keep the CSV, and set access to blocked."
+}

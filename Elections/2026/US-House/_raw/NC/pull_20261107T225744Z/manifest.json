@@ -1,0 +1,65 @@
+{
+  "election_date": "2026-11-03",
+  "files": {
+    "enr_county.txt": {
+      "bytes": 26946,
+      "content_type": "text/plain",
+      "last_modified": null,
+      "sha256": "192f2965e884827b26c47cac14e78f29c30937fc04cc7e8d649557cf3b5089f0",
+      "url": "https://er.ncsbe.gov/enr/20261103/data/county.txt?v=29901537"
+    },
+    "enr_results_0.txt": {
+      "bytes": 191621,
+      "content_type": "text/plain",
+      "last_modified": null,
+      "sha256": "d2b09b1563f90e259efe24126140242ca4ecf9d291c27afd69b101c36ff03e4b",
+      "url": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt?v=29901537"
+    },
+    "national_county2020.txt": {
+      "bytes": 126639,
+      "content_type": "text/plain",
+      "last_modified": "Mon, 13 Feb 2023 20:11:55 GMT",
+      "sha256": "9f6e5f6eb6ac2f5e9a36d5fd01dec77991bddc75118f748a069441a4782970d6",
+      "url": "https://www2.census.gov/geo/docs/reference/codes2020/national_county2020.txt"
+    },
+    "results_pct_20261103.txt": {
+      "bytes": 15309518,
+      "content_type": null,
+      "last_modified": null,
+      "sha256": "12c293f412649514ee58a19f8ae9de6b90cd4fcfd4a6a3c5b19cc668dba746f4",
+      "url": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip (zip member, verbatim)"
+    },
+    "results_pct_20261103.zip": {
+      "bytes": 1985532,
+      "content_type": "application/x-zip-compressed",
+      "last_modified": "Fri, 06 Nov 2026 22:05:53 GMT",
+      "sha256": "800ab7f33a461428eea885699f3211bd1d0e8fb9adb470690137e038ab22fc02",
+      "url": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip"
+    }
+  },
+  "ncsbe_imported": "November 6, 2026 5:01 pm",
+  "precinct_sort": {
+    "files": [],
+    "keys_seen": 35,
+    "present": false
+  },
+  "precincts_reporting": "2626/2626",
+  "published_district_totals": {
+    "1": 312740,
+    "10": 293976,
+    "11": 342409,
+    "12": 270536,
+    "13": 316789,
+    "14": 288361,
+    "2": 326962,
+    "3": 237904,
+    "4": 358015,
+    "5": 285498,
+    "6": 273738,
+    "7": 320680,
+    "8": 291899,
+    "9": 271399
+  },
+  "pulled": "20261107T225744Z",
+  "snapshot": "/Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_20261107T225744Z"
+}

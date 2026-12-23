@@ -1,0 +1,3218 @@
+<?xml version="1.0"?>
+<!--Election result snapshot imported from Tabulation System
+-->
+<ElectionResult>
+    <Timestamp>11/3/2026 11:01:05 PM MST</Timestamp>
+    <ElectionName>2026 General</ElectionName>
+    <ElectionDate>11/3/2026</ElectionDate>
+    <Region>Kit Carson</Region>
+    <VoterTurnout totalVoters="4688" ballotsCast="2956" voterTurnout="63.05">
+        <Precincts>
+            <Precinct name="4355632001" totalVoters="462" ballotsCast="277" voterTurnout="59.96" percentReporting="2" />
+            <Precinct name="4355632002" totalVoters="364" ballotsCast="196" voterTurnout="53.85" percentReporting="2" />
+            <Precinct name="4355632003" totalVoters="415" ballotsCast="225" voterTurnout="54.22" percentReporting="2" />
+            <Precinct name="4355632004 - 2" totalVoters="363" ballotsCast="239" voterTurnout="65.84" percentReporting="2" />
+            <Precinct name="4355632004 - 1" totalVoters="16" ballotsCast="12" voterTurnout="75.00" percentReporting="2" />
+            <Precinct name="4355632005 - 2" totalVoters="559" ballotsCast="355" voterTurnout="63.51" percentReporting="2" />
+            <Precinct name="4355632005 - 1" totalVoters="0" ballotsCast="0" voterTurnout="0.00" percentReporting="2" />
+            <Precinct name="4355632006" totalVoters="361" ballotsCast="229" voterTurnout="63.43" percentReporting="2" />
+            <Precinct name="4355632007 - 2" totalVoters="21" ballotsCast="17" voterTurnout="80.95" percentReporting="2" />
+            <Precinct name="4355632007 - 1" totalVoters="325" ballotsCast="224" voterTurnout="68.92" percentReporting="2" />
+            <Precinct name="4355632008" totalVoters="300" ballotsCast="209" voterTurnout="69.67" percentReporting="2" />
+            <Precinct name="4355632009" totalVoters="416" ballotsCast="282" voterTurnout="67.79" percentReporting="2" />
+            <Precinct name="4355632010" totalVoters="178" ballotsCast="105" voterTurnout="58.99" percentReporting="2" />
+            <Precinct name="4355632011" totalVoters="270" ballotsCast="155" voterTurnout="57.41" percentReporting="2" />
+            <Precinct name="4355632012" totalVoters="303" ballotsCast="193" voterTurnout="63.70" percentReporting="2" />
+            <Precinct name="4355632013" totalVoters="335" ballotsCast="236" voterTurnout="70.45" percentReporting="2" />
+            <Precinct name="STATE" totalVoters="0" ballotsCast="2" voterTurnout="0.00" percentReporting="2" />
+        </Precincts>
+    </VoterTurnout>
+    <Contest key="1" text="United States Senator" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="38">
+            <Precinct name="4355632001" votes="7" />
+            <Precinct name="4355632002" votes="6" />
+            <Precinct name="4355632003" votes="3" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="5" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="2" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="3" />
+            <Precinct name="4355632008" votes="3" />
+            <Precinct name="4355632009" votes="2" />
+            <Precinct name="4355632010" votes="2" />
+            <Precinct name="4355632011" votes="2" />
+            <Precinct name="4355632012" votes="1" />
+            <Precinct name="4355632013" votes="2" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="1" text="Mark Baisley" party="REP" totalVotes="2269">
+            <VoteType name="Election Day Total Votes" votes="2269">
+                <Precinct name="4355632001" votes="211" />
+                <Precinct name="4355632002" votes="126" />
+                <Precinct name="4355632003" votes="152" />
+                <Precinct name="4355632004 - 2" votes="200" />
+                <Precinct name="4355632004 - 1" votes="5" />
+                <Precinct name="4355632005 - 2" votes="280" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="153" />
+                <Precinct name="4355632007 - 2" votes="16" />
+                <Precinct name="4355632007 - 1" votes="198" />
+                <Precinct name="4355632008" votes="160" />
+                <Precinct name="4355632009" votes="221" />
+                <Precinct name="4355632010" votes="87" />
+                <Precinct name="4355632011" votes="122" />
+                <Precinct name="4355632012" votes="155" />
+                <Precinct name="4355632013" votes="181" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="2" text="John Hickenlooper" party="DEM" totalVotes="533">
+            <VoteType name="Election Day Total Votes" votes="533">
+                <Precinct name="4355632001" votes="48" />
+                <Precinct name="4355632002" votes="57" />
+                <Precinct name="4355632003" votes="56" />
+                <Precinct name="4355632004 - 2" votes="32" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="60" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="67" />
+                <Precinct name="4355632007 - 2" votes="1" />
+                <Precinct name="4355632007 - 1" votes="20" />
+                <Precinct name="4355632008" votes="34" />
+                <Precinct name="4355632009" votes="49" />
+                <Precinct name="4355632010" votes="12" />
+                <Precinct name="4355632011" votes="25" />
+                <Precinct name="4355632012" votes="34" />
+                <Precinct name="4355632013" votes="32" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="3" text="Bob Chew" party="FWD" totalVotes="71">
+            <VoteType name="Election Day Total Votes" votes="71">
+                <Precinct name="4355632001" votes="5" />
+                <Precinct name="4355632002" votes="1" />
+                <Precinct name="4355632003" votes="10" />
+                <Precinct name="4355632004 - 2" votes="5" />
+                <Precinct name="4355632004 - 1" votes="1" />
+                <Precinct name="4355632005 - 2" votes="8" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="5" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="2" />
+                <Precinct name="4355632008" votes="8" />
+                <Precinct name="4355632009" votes="6" />
+                <Precinct name="4355632010" votes="4" />
+                <Precinct name="4355632011" votes="2" />
+                <Precinct name="4355632012" votes="2" />
+                <Precinct name="4355632013" votes="12" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="4" text="Christopher Baum" party="APV" totalVotes="3">
+            <VoteType name="Election Day Total Votes" votes="3">
+                <Precinct name="4355632001" votes="0" />
+                <Precinct name="4355632002" votes="1" />
+                <Precinct name="4355632003" votes="1" />
+                <Precinct name="4355632004 - 2" votes="0" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="0" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="1" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="0" />
+                <Precinct name="4355632008" votes="0" />
+                <Precinct name="4355632009" votes="0" />
+                <Precinct name="4355632010" votes="0" />
+                <Precinct name="4355632011" votes="0" />
+                <Precinct name="4355632012" votes="0" />
+                <Precinct name="4355632013" votes="0" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="5" text="Blake Huber" party="LBR" totalVotes="34">
+            <VoteType name="Election Day Total Votes" votes="34">
+                <Precinct name="4355632001" votes="5" />
+                <Precinct name="4355632002" votes="3" />
+                <Precinct name="4355632003" votes="2" />
+                <Precinct name="4355632004 - 2" votes="2" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="2" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="1" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="0" />
+                <Precinct name="4355632008" votes="3" />
+                <Precinct name="4355632009" votes="4" />
+                <Precinct name="4355632010" votes="0" />
+                <Precinct name="4355632011" votes="4" />
+                <Precinct name="4355632012" votes="1" />
+                <Precinct name="4355632013" votes="7" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="6" text="Adam Withrow" party="UNI" totalVotes="8">
+            <VoteType name="Election Day Total Votes" votes="8">
+                <Precinct name="4355632001" votes="1" />
+                <Precinct name="4355632002" votes="2" />
+                <Precinct name="4355632003" votes="1" />
+                <Precinct name="4355632004 - 2" votes="0" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="0" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="0" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="1" />
+                <Precinct name="4355632008" votes="1" />
+                <Precinct name="4355632009" votes="0" />
+                <Precinct name="4355632010" votes="0" />
+                <Precinct name="4355632011" votes="0" />
+                <Precinct name="4355632012" votes="0" />
+                <Precinct name="4355632013" votes="2" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="2" text="Representative to the 120th United States Congress - District 4" voteFor="1" isQuestion="false" precinctsReporting="16" precinctsReported="0">
+        <VoteType name="Undervotes" votes="75">
+            <Precinct name="4355632001" votes="6" />
+            <Precinct name="4355632002" votes="9" />
+            <Precinct name="4355632003" votes="6" />
+            <Precinct name="4355632004 - 2" votes="6" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="8" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="6" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="7" />
+            <Precinct name="4355632008" votes="5" />
+            <Precinct name="4355632009" votes="4" />
+            <Precinct name="4355632010" votes="5" />
+            <Precinct name="4355632011" votes="4" />
+            <Precinct name="4355632012" votes="4" />
+            <Precinct name="4355632013" votes="5" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+        </VoteType>
+        <Choice key="7" text="Lauren Boebert" party="REP" totalVotes="2200">
+            <VoteType name="Election Day Total Votes" votes="2200">
+                <Precinct name="4355632001" votes="200" />
+                <Precinct name="4355632002" votes="128" />
+                <Precinct name="4355632003" votes="148" />
+                <Precinct name="4355632004 - 2" votes="189" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="273" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="148" />
+                <Precinct name="4355632007 - 2" votes="16" />
+                <Precinct name="4355632007 - 1" votes="187" />
+                <Precinct name="4355632008" votes="158" />
+                <Precinct name="4355632009" votes="209" />
+                <Precinct name="4355632010" votes="85" />
+                <Precinct name="4355632011" votes="121" />
+                <Precinct name="4355632012" votes="150" />
+                <Precinct name="4355632013" votes="182" />
+            </VoteType>
+        </Choice>
+        <Choice key="8" text="Eileen Laubacher" party="DEM" totalVotes="589">
+            <VoteType name="Election Day Total Votes" votes="589">
+                <Precinct name="4355632001" votes="59" />
+                <Precinct name="4355632002" votes="53" />
+                <Precinct name="4355632003" votes="59" />
+                <Precinct name="4355632004 - 2" votes="42" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="69" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="71" />
+                <Precinct name="4355632007 - 2" votes="1" />
+                <Precinct name="4355632007 - 1" votes="25" />
+                <Precinct name="4355632008" votes="38" />
+                <Precinct name="4355632009" votes="56" />
+                <Precinct name="4355632010" votes="13" />
+                <Precinct name="4355632011" votes="25" />
+                <Precinct name="4355632012" votes="36" />
+                <Precinct name="4355632013" votes="36" />
+            </VoteType>
+        </Choice>
+        <Choice key="9" text="Douglas Mangeris" party="LBR" totalVotes="90">
+            <VoteType name="Election Day Total Votes" votes="90">
+                <Precinct name="4355632001" votes="12" />
+                <Precinct name="4355632002" votes="6" />
+                <Precinct name="4355632003" votes="12" />
+                <Precinct name="4355632004 - 2" votes="2" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="5" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="4" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="5" />
+                <Precinct name="4355632008" votes="8" />
+                <Precinct name="4355632009" votes="13" />
+                <Precinct name="4355632010" votes="2" />
+                <Precinct name="4355632011" votes="5" />
+                <Precinct name="4355632012" votes="3" />
+                <Precinct name="4355632013" votes="13" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="3" text="Governor / Lieutenant Governor" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="90">
+            <Precinct name="4355632001" votes="6" />
+            <Precinct name="4355632002" votes="9" />
+            <Precinct name="4355632003" votes="10" />
+            <Precinct name="4355632004 - 2" votes="4" />
+            <Precinct name="4355632004 - 1" votes="1" />
+            <Precinct name="4355632005 - 2" votes="16" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="4" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="5" />
+            <Precinct name="4355632008" votes="6" />
+            <Precinct name="4355632009" votes="10" />
+            <Precinct name="4355632010" votes="6" />
+            <Precinct name="4355632011" votes="5" />
+            <Precinct name="4355632012" votes="3" />
+            <Precinct name="4355632013" votes="5" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="10" text="Victor Marx / George Washington Markert" party="REP" totalVotes="2069">
+            <VoteType name="Election Day Total Votes" votes="2069">
+                <Precinct name="4355632001" votes="198" />
+                <Precinct name="4355632002" votes="116" />
+                <Precinct name="4355632003" votes="136" />
+                <Precinct name="4355632004 - 2" votes="180" />
+                <Precinct name="4355632004 - 1" votes="5" />
+                <Precinct name="4355632005 - 2" votes="251" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="147" />
+                <Precinct name="4355632007 - 2" votes="16" />
+                <Precinct name="4355632007 - 1" votes="179" />
+                <Precinct name="4355632008" votes="145" />
+                <Precinct name="4355632009" votes="200" />
+                <Precinct name="4355632010" votes="77" />
+                <Precinct name="4355632011" votes="111" />
+                <Precinct name="4355632012" votes="133" />
+                <Precinct name="4355632013" votes="174" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+        <Choice key="11" text="Phil Weiser / Lesley Dahlkemper" party="DEM" totalVotes="526">
+            <VoteType name="Election Day Total Votes" votes="526">
+                <Precinct name="4355632001" votes="51" />
+                <Precinct name="4355632002" votes="56" />
+                <Precinct name="4355632003" votes="58" />
+                <Precinct name="4355632004 - 2" votes="33" />
+                <Precinct name="4355632004 - 1" votes="5" />
+                <Precinct name="4355632005 - 2" votes="58" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="66" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="20" />
+                <Precinct name="4355632008" votes="28" />
+                <Precinct name="4355632009" votes="46" />
+                <Precinct name="4355632010" votes="14" />
+                <Precinct name="4355632011" votes="24" />
+                <Precinct name="4355632012" votes="34" />
+                <Precinct name="4355632013" votes="33" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="12" text="Stephen T. Hamilton / James K Treibert" party="ACN" totalVotes="20">
+            <VoteType name="Election Day Total Votes" votes="20">
+                <Precinct name="4355632001" votes="3" />
+                <Precinct name="4355632002" votes="1" />
+                <Precinct name="4355632003" votes="0" />
+                <Precinct name="4355632004 - 2" votes="1" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="2" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="1" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="1" />
+                <Precinct name="4355632008" votes="3" />
+                <Precinct name="4355632009" votes="1" />
+                <Precinct name="4355632010" votes="1" />
+                <Precinct name="4355632011" votes="0" />
+                <Precinct name="4355632012" votes="3" />
+                <Precinct name="4355632013" votes="3" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="13" text="Eric Mulder / Wayne Harlos" party="LBR" totalVotes="46">
+            <VoteType name="Election Day Total Votes" votes="46">
+                <Precinct name="4355632001" votes="5" />
+                <Precinct name="4355632002" votes="4" />
+                <Precinct name="4355632003" votes="4" />
+                <Precinct name="4355632004 - 2" votes="6" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="4" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="2" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="3" />
+                <Precinct name="4355632008" votes="6" />
+                <Precinct name="4355632009" votes="3" />
+                <Precinct name="4355632010" votes="0" />
+                <Precinct name="4355632011" votes="4" />
+                <Precinct name="4355632012" votes="2" />
+                <Precinct name="4355632013" votes="3" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="14" text="Jeff Peckman / T.J. Cole" party="UNI" totalVotes="0">
+            <VoteType name="Election Day Total Votes" votes="0">
+                <Precinct name="4355632001" votes="0" />
+                <Precinct name="4355632002" votes="0" />
+                <Precinct name="4355632003" votes="0" />
+                <Precinct name="4355632004 - 2" votes="0" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="0" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="0" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="0" />
+                <Precinct name="4355632008" votes="0" />
+                <Precinct name="4355632009" votes="0" />
+                <Precinct name="4355632010" votes="0" />
+                <Precinct name="4355632011" votes="0" />
+                <Precinct name="4355632012" votes="0" />
+                <Precinct name="4355632013" votes="0" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="15" text="Erik Underwood / Frank Atwood" party="APV" totalVotes="4">
+            <VoteType name="Election Day Total Votes" votes="4">
+                <Precinct name="4355632001" votes="0" />
+                <Precinct name="4355632002" votes="1" />
+                <Precinct name="4355632003" votes="0" />
+                <Precinct name="4355632004 - 2" votes="0" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="1" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="1" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="0" />
+                <Precinct name="4355632008" votes="1" />
+                <Precinct name="4355632009" votes="0" />
+                <Precinct name="4355632010" votes="0" />
+                <Precinct name="4355632011" votes="0" />
+                <Precinct name="4355632012" votes="0" />
+                <Precinct name="4355632013" votes="0" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="16" text="Greg Lopez / Taralyn Romero" party="UAF" totalVotes="201">
+            <VoteType name="Election Day Total Votes" votes="201">
+                <Precinct name="4355632001" votes="14" />
+                <Precinct name="4355632002" votes="9" />
+                <Precinct name="4355632003" votes="17" />
+                <Precinct name="4355632004 - 2" votes="15" />
+                <Precinct name="4355632004 - 1" votes="1" />
+                <Precinct name="4355632005 - 2" votes="23" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="8" />
+                <Precinct name="4355632007 - 2" votes="1" />
+                <Precinct name="4355632007 - 1" votes="16" />
+                <Precinct name="4355632008" votes="20" />
+                <Precinct name="4355632009" votes="22" />
+                <Precinct name="4355632010" votes="7" />
+                <Precinct name="4355632011" votes="11" />
+                <Precinct name="4355632012" votes="18" />
+                <Precinct name="4355632013" votes="18" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="4" text="Secretary of State" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="94">
+            <Precinct name="4355632001" votes="12" />
+            <Precinct name="4355632002" votes="10" />
+            <Precinct name="4355632003" votes="9" />
+            <Precinct name="4355632004 - 2" votes="7" />
+            <Precinct name="4355632004 - 1" votes="1" />
+            <Precinct name="4355632005 - 2" votes="9" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="4" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="8" />
+            <Precinct name="4355632008" votes="4" />
+            <Precinct name="4355632009" votes="5" />
+            <Precinct name="4355632010" votes="6" />
+            <Precinct name="4355632011" votes="3" />
+            <Precinct name="4355632012" votes="10" />
+            <Precinct name="4355632013" votes="6" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="17" text="Amanda Gonzalez" party="DEM" totalVotes="480">
+            <VoteType name="Election Day Total Votes" votes="480">
+                <Precinct name="4355632001" votes="46" />
+                <Precinct name="4355632002" votes="51" />
+                <Precinct name="4355632003" votes="47" />
+                <Precinct name="4355632004 - 2" votes="27" />
+                <Precinct name="4355632004 - 1" votes="4" />
+                <Precinct name="4355632005 - 2" votes="55" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="65" />
+                <Precinct name="4355632007 - 2" votes="1" />
+                <Precinct name="4355632007 - 1" votes="18" />
+                <Precinct name="4355632008" votes="27" />
+                <Precinct name="4355632009" votes="41" />
+                <Precinct name="4355632010" votes="12" />
+                <Precinct name="4355632011" votes="25" />
+                <Precinct name="4355632012" votes="28" />
+                <Precinct name="4355632013" votes="33" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="18" text="James Wiley" party="REP" totalVotes="2281">
+            <VoteType name="Election Day Total Votes" votes="2281">
+                <Precinct name="4355632001" votes="203" />
+                <Precinct name="4355632002" votes="126" />
+                <Precinct name="4355632003" votes="162" />
+                <Precinct name="4355632004 - 2" votes="196" />
+                <Precinct name="4355632004 - 1" votes="7" />
+                <Precinct name="4355632005 - 2" votes="286" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="157" />
+                <Precinct name="4355632007 - 2" votes="16" />
+                <Precinct name="4355632007 - 1" votes="193" />
+                <Precinct name="4355632008" votes="170" />
+                <Precinct name="4355632009" votes="219" />
+                <Precinct name="4355632010" votes="86" />
+                <Precinct name="4355632011" votes="124" />
+                <Precinct name="4355632012" votes="151" />
+                <Precinct name="4355632013" votes="183" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="19" text="Sean Vadney" party="LBR" totalVotes="57">
+            <VoteType name="Election Day Total Votes" votes="57">
+                <Precinct name="4355632001" votes="9" />
+                <Precinct name="4355632002" votes="6" />
+                <Precinct name="4355632003" votes="2" />
+                <Precinct name="4355632004 - 2" votes="7" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="3" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="1" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="2" />
+                <Precinct name="4355632008" votes="4" />
+                <Precinct name="4355632009" votes="10" />
+                <Precinct name="4355632010" votes="1" />
+                <Precinct name="4355632011" votes="3" />
+                <Precinct name="4355632012" votes="3" />
+                <Precinct name="4355632013" votes="6" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="20" text="Amanda Campbell" party="ACN" totalVotes="31">
+            <VoteType name="Election Day Total Votes" votes="31">
+                <Precinct name="4355632001" votes="4" />
+                <Precinct name="4355632002" votes="1" />
+                <Precinct name="4355632003" votes="3" />
+                <Precinct name="4355632004 - 2" votes="1" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="1" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="2" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="3" />
+                <Precinct name="4355632008" votes="3" />
+                <Precinct name="4355632009" votes="6" />
+                <Precinct name="4355632010" votes="0" />
+                <Precinct name="4355632011" votes="0" />
+                <Precinct name="4355632012" votes="1" />
+                <Precinct name="4355632013" votes="6" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="21" text="Celeste Landry" party="FWD" totalVotes="13">
+            <VoteType name="Election Day Total Votes" votes="13">
+                <Precinct name="4355632001" votes="3" />
+                <Precinct name="4355632002" votes="2" />
+                <Precinct name="4355632003" votes="2" />
+                <Precinct name="4355632004 - 2" votes="1" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="1" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="0" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="0" />
+                <Precinct name="4355632008" votes="1" />
+                <Precinct name="4355632009" votes="1" />
+                <Precinct name="4355632010" votes="0" />
+                <Precinct name="4355632011" votes="0" />
+                <Precinct name="4355632012" votes="0" />
+                <Precinct name="4355632013" votes="2" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="5" text="State Treasurer" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="120">
+            <Precinct name="4355632001" votes="13" />
+            <Precinct name="4355632002" votes="13" />
+            <Precinct name="4355632003" votes="12" />
+            <Precinct name="4355632004 - 2" votes="7" />
+            <Precinct name="4355632004 - 1" votes="1" />
+            <Precinct name="4355632005 - 2" votes="13" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="7" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="11" />
+            <Precinct name="4355632008" votes="7" />
+            <Precinct name="4355632009" votes="8" />
+            <Precinct name="4355632010" votes="8" />
+            <Precinct name="4355632011" votes="4" />
+            <Precinct name="4355632012" votes="8" />
+            <Precinct name="4355632013" votes="8" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="22" text="Jeff Bridges" party="DEM" totalVotes="461">
+            <VoteType name="Election Day Total Votes" votes="461">
+                <Precinct name="4355632001" votes="45" />
+                <Precinct name="4355632002" votes="49" />
+                <Precinct name="4355632003" votes="49" />
+                <Precinct name="4355632004 - 2" votes="26" />
+                <Precinct name="4355632004 - 1" votes="4" />
+                <Precinct name="4355632005 - 2" votes="54" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="62" />
+                <Precinct name="4355632007 - 2" votes="1" />
+                <Precinct name="4355632007 - 1" votes="17" />
+                <Precinct name="4355632008" votes="27" />
+                <Precinct name="4355632009" votes="41" />
+                <Precinct name="4355632010" votes="11" />
+                <Precinct name="4355632011" votes="22" />
+                <Precinct name="4355632012" votes="25" />
+                <Precinct name="4355632013" votes="28" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="23" text="Kevin Grantham" party="REP" totalVotes="2314">
+            <VoteType name="Election Day Total Votes" votes="2314">
+                <Precinct name="4355632001" votes="210" />
+                <Precinct name="4355632002" votes="128" />
+                <Precinct name="4355632003" votes="162" />
+                <Precinct name="4355632004 - 2" votes="199" />
+                <Precinct name="4355632004 - 1" votes="7" />
+                <Precinct name="4355632005 - 2" votes="285" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="159" />
+                <Precinct name="4355632007 - 2" votes="16" />
+                <Precinct name="4355632007 - 1" votes="192" />
+                <Precinct name="4355632008" votes="170" />
+                <Precinct name="4355632009" votes="223" />
+                <Precinct name="4355632010" votes="86" />
+                <Precinct name="4355632011" votes="126" />
+                <Precinct name="4355632012" votes="157" />
+                <Precinct name="4355632013" votes="192" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="24" text="Jodie Barr" party="LBR" totalVotes="57">
+            <VoteType name="Election Day Total Votes" votes="57">
+                <Precinct name="4355632001" votes="9" />
+                <Precinct name="4355632002" votes="6" />
+                <Precinct name="4355632003" votes="2" />
+                <Precinct name="4355632004 - 2" votes="6" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="3" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="1" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="3" />
+                <Precinct name="4355632008" votes="4" />
+                <Precinct name="4355632009" votes="9" />
+                <Precinct name="4355632010" votes="0" />
+                <Precinct name="4355632011" votes="3" />
+                <Precinct name="4355632012" votes="3" />
+                <Precinct name="4355632013" votes="8" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="25" text="Marilee Langner Sturgis" party="APV" totalVotes="4">
+            <VoteType name="Election Day Total Votes" votes="4">
+                <Precinct name="4355632001" votes="0" />
+                <Precinct name="4355632002" votes="0" />
+                <Precinct name="4355632003" votes="0" />
+                <Precinct name="4355632004 - 2" votes="1" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="0" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="0" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="1" />
+                <Precinct name="4355632008" votes="1" />
+                <Precinct name="4355632009" votes="1" />
+                <Precinct name="4355632010" votes="0" />
+                <Precinct name="4355632011" votes="0" />
+                <Precinct name="4355632012" votes="0" />
+                <Precinct name="4355632013" votes="0" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="6" text="Attorney General" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="69">
+            <Precinct name="4355632001" votes="4" />
+            <Precinct name="4355632002" votes="14" />
+            <Precinct name="4355632003" votes="4" />
+            <Precinct name="4355632004 - 2" votes="6" />
+            <Precinct name="4355632004 - 1" votes="1" />
+            <Precinct name="4355632005 - 2" votes="6" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="5" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="8" />
+            <Precinct name="4355632008" votes="4" />
+            <Precinct name="4355632009" votes="5" />
+            <Precinct name="4355632010" votes="4" />
+            <Precinct name="4355632011" votes="3" />
+            <Precinct name="4355632012" votes="2" />
+            <Precinct name="4355632013" votes="3" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="26" text="Michael J. Allen" party="REP" totalVotes="2413">
+            <VoteType name="Election Day Total Votes" votes="2413">
+                <Precinct name="4355632001" votes="224" />
+                <Precinct name="4355632002" votes="132" />
+                <Precinct name="4355632003" votes="167" />
+                <Precinct name="4355632004 - 2" votes="210" />
+                <Precinct name="4355632004 - 1" votes="7" />
+                <Precinct name="4355632005 - 2" votes="292" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="166" />
+                <Precinct name="4355632007 - 2" votes="17" />
+                <Precinct name="4355632007 - 1" votes="197" />
+                <Precinct name="4355632008" votes="181" />
+                <Precinct name="4355632009" votes="229" />
+                <Precinct name="4355632010" votes="91" />
+                <Precinct name="4355632011" votes="126" />
+                <Precinct name="4355632012" votes="166" />
+                <Precinct name="4355632013" votes="206" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="27" text="Jena Griswold" party="DEM" totalVotes="474">
+            <VoteType name="Election Day Total Votes" votes="474">
+                <Precinct name="4355632001" votes="49" />
+                <Precinct name="4355632002" votes="50" />
+                <Precinct name="4355632003" votes="54" />
+                <Precinct name="4355632004 - 2" votes="23" />
+                <Precinct name="4355632004 - 1" votes="4" />
+                <Precinct name="4355632005 - 2" votes="57" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="58" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="19" />
+                <Precinct name="4355632008" votes="24" />
+                <Precinct name="4355632009" votes="48" />
+                <Precinct name="4355632010" votes="10" />
+                <Precinct name="4355632011" votes="26" />
+                <Precinct name="4355632012" votes="25" />
+                <Precinct name="4355632013" votes="27" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="7" text="State Senator - District 35" voteFor="1" isQuestion="false" precinctsReporting="16" precinctsReported="0">
+        <VoteType name="Undervotes" votes="442">
+            <Precinct name="4355632001" votes="43" />
+            <Precinct name="4355632002" votes="52" />
+            <Precinct name="4355632003" votes="48" />
+            <Precinct name="4355632004 - 2" votes="24" />
+            <Precinct name="4355632004 - 1" votes="6" />
+            <Precinct name="4355632005 - 2" votes="46" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="57" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="18" />
+            <Precinct name="4355632008" votes="24" />
+            <Precinct name="4355632009" votes="37" />
+            <Precinct name="4355632010" votes="14" />
+            <Precinct name="4355632011" votes="27" />
+            <Precinct name="4355632012" votes="22" />
+            <Precinct name="4355632013" votes="24" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+        </VoteType>
+        <Choice key="28" text="Rod Pelton" party="REP" totalVotes="2435">
+            <VoteType name="Election Day Total Votes" votes="2435">
+                <Precinct name="4355632001" votes="221" />
+                <Precinct name="4355632002" votes="135" />
+                <Precinct name="4355632003" votes="168" />
+                <Precinct name="4355632004 - 2" votes="211" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="303" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="171" />
+                <Precinct name="4355632007 - 2" votes="17" />
+                <Precinct name="4355632007 - 1" votes="199" />
+                <Precinct name="4355632008" votes="182" />
+                <Precinct name="4355632009" votes="236" />
+                <Precinct name="4355632010" votes="90" />
+                <Precinct name="4355632011" votes="125" />
+                <Precinct name="4355632012" votes="170" />
+                <Precinct name="4355632013" votes="201" />
+            </VoteType>
+        </Choice>
+        <Choice key="30" text="Richard Graf" party="LBR" totalVotes="49">
+            <VoteType name="Election Day Total Votes" votes="49">
+                <Precinct name="4355632001" votes="12" />
+                <Precinct name="4355632002" votes="5" />
+                <Precinct name="4355632003" votes="5" />
+                <Precinct name="4355632004 - 2" votes="2" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="3" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="1" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="4" />
+                <Precinct name="4355632008" votes="3" />
+                <Precinct name="4355632009" votes="7" />
+                <Precinct name="4355632010" votes="0" />
+                <Precinct name="4355632011" votes="3" />
+                <Precinct name="4355632012" votes="1" />
+                <Precinct name="4355632013" votes="3" />
+            </VoteType>
+        </Choice>
+        <Choice key="31" text="Travis Star Nelson" party="UAF" totalVotes="28">
+            <VoteType name="Election Day Total Votes" votes="28">
+                <Precinct name="4355632001" votes="1" />
+                <Precinct name="4355632002" votes="4" />
+                <Precinct name="4355632003" votes="4" />
+                <Precinct name="4355632004 - 2" votes="2" />
+                <Precinct name="4355632004 - 1" votes="0" />
+                <Precinct name="4355632005 - 2" votes="3" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="0" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="3" />
+                <Precinct name="4355632008" votes="0" />
+                <Precinct name="4355632009" votes="2" />
+                <Precinct name="4355632010" votes="1" />
+                <Precinct name="4355632011" votes="0" />
+                <Precinct name="4355632012" votes="0" />
+                <Precinct name="4355632013" votes="8" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="8" text="State Representative - District 56" voteFor="1" isQuestion="false" precinctsReporting="16" precinctsReported="0">
+        <VoteType name="Undervotes" votes="261">
+            <Precinct name="4355632001" votes="25" />
+            <Precinct name="4355632002" votes="32" />
+            <Precinct name="4355632003" votes="24" />
+            <Precinct name="4355632004 - 2" votes="20" />
+            <Precinct name="4355632004 - 1" votes="4" />
+            <Precinct name="4355632005 - 2" votes="17" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="26" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="23" />
+            <Precinct name="4355632008" votes="10" />
+            <Precinct name="4355632009" votes="21" />
+            <Precinct name="4355632010" votes="12" />
+            <Precinct name="4355632011" votes="13" />
+            <Precinct name="4355632012" votes="11" />
+            <Precinct name="4355632013" votes="23" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+        </VoteType>
+        <Choice key="32" text="Chris Richardson" party="REP" totalVotes="2389">
+            <VoteType name="Election Day Total Votes" votes="2389">
+                <Precinct name="4355632001" votes="211" />
+                <Precinct name="4355632002" votes="134" />
+                <Precinct name="4355632003" votes="169" />
+                <Precinct name="4355632004 - 2" votes="203" />
+                <Precinct name="4355632004 - 1" votes="7" />
+                <Precinct name="4355632005 - 2" votes="300" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="169" />
+                <Precinct name="4355632007 - 2" votes="17" />
+                <Precinct name="4355632007 - 1" votes="194" />
+                <Precinct name="4355632008" votes="182" />
+                <Precinct name="4355632009" votes="232" />
+                <Precinct name="4355632010" votes="86" />
+                <Precinct name="4355632011" votes="124" />
+                <Precinct name="4355632012" votes="164" />
+                <Precinct name="4355632013" votes="197" />
+            </VoteType>
+        </Choice>
+        <Choice key="33" text="Amy L. Lunde" party="LBR" totalVotes="304">
+            <VoteType name="Election Day Total Votes" votes="304">
+                <Precinct name="4355632001" votes="41" />
+                <Precinct name="4355632002" votes="30" />
+                <Precinct name="4355632003" votes="32" />
+                <Precinct name="4355632004 - 2" votes="16" />
+                <Precinct name="4355632004 - 1" votes="1" />
+                <Precinct name="4355632005 - 2" votes="38" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="34" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="7" />
+                <Precinct name="4355632008" votes="17" />
+                <Precinct name="4355632009" votes="29" />
+                <Precinct name="4355632010" votes="7" />
+                <Precinct name="4355632011" votes="18" />
+                <Precinct name="4355632012" votes="18" />
+                <Precinct name="4355632013" votes="16" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="9" text="Kit Carson County Commissioner - District 2" voteFor="1" isQuestion="false" precinctsReporting="16" precinctsReported="0">
+        <VoteType name="Undervotes" votes="535">
+            <Precinct name="4355632001" votes="42" />
+            <Precinct name="4355632002" votes="46" />
+            <Precinct name="4355632003" votes="41" />
+            <Precinct name="4355632004 - 2" votes="38" />
+            <Precinct name="4355632004 - 1" votes="4" />
+            <Precinct name="4355632005 - 2" votes="44" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="45" />
+            <Precinct name="4355632007 - 2" votes="2" />
+            <Precinct name="4355632007 - 1" votes="50" />
+            <Precinct name="4355632008" votes="50" />
+            <Precinct name="4355632009" votes="54" />
+            <Precinct name="4355632010" votes="16" />
+            <Precinct name="4355632011" votes="37" />
+            <Precinct name="4355632012" votes="35" />
+            <Precinct name="4355632013" votes="31" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+        </VoteType>
+        <Choice key="34" text="Cory Wall" party="REP" totalVotes="2419">
+            <VoteType name="Election Day Total Votes" votes="2419">
+                <Precinct name="4355632001" votes="235" />
+                <Precinct name="4355632002" votes="150" />
+                <Precinct name="4355632003" votes="184" />
+                <Precinct name="4355632004 - 2" votes="201" />
+                <Precinct name="4355632004 - 1" votes="8" />
+                <Precinct name="4355632005 - 2" votes="311" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="184" />
+                <Precinct name="4355632007 - 2" votes="15" />
+                <Precinct name="4355632007 - 1" votes="174" />
+                <Precinct name="4355632008" votes="159" />
+                <Precinct name="4355632009" votes="228" />
+                <Precinct name="4355632010" votes="89" />
+                <Precinct name="4355632011" votes="118" />
+                <Precinct name="4355632012" votes="158" />
+                <Precinct name="4355632013" votes="205" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="10" text="Kit Carson County Clerk and Recorder" voteFor="1" isQuestion="false" precinctsReporting="16" precinctsReported="0">
+        <VoteType name="Undervotes" votes="453">
+            <Precinct name="4355632001" votes="38" />
+            <Precinct name="4355632002" votes="37" />
+            <Precinct name="4355632003" votes="41" />
+            <Precinct name="4355632004 - 2" votes="33" />
+            <Precinct name="4355632004 - 1" votes="3" />
+            <Precinct name="4355632005 - 2" votes="41" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="41" />
+            <Precinct name="4355632007 - 2" votes="2" />
+            <Precinct name="4355632007 - 1" votes="41" />
+            <Precinct name="4355632008" votes="37" />
+            <Precinct name="4355632009" votes="37" />
+            <Precinct name="4355632010" votes="12" />
+            <Precinct name="4355632011" votes="35" />
+            <Precinct name="4355632012" votes="29" />
+            <Precinct name="4355632013" votes="26" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+        </VoteType>
+        <Choice key="35" text="Susan Corliss" party="REP" totalVotes="2501">
+            <VoteType name="Election Day Total Votes" votes="2501">
+                <Precinct name="4355632001" votes="239" />
+                <Precinct name="4355632002" votes="159" />
+                <Precinct name="4355632003" votes="184" />
+                <Precinct name="4355632004 - 2" votes="206" />
+                <Precinct name="4355632004 - 1" votes="9" />
+                <Precinct name="4355632005 - 2" votes="314" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="188" />
+                <Precinct name="4355632007 - 2" votes="15" />
+                <Precinct name="4355632007 - 1" votes="183" />
+                <Precinct name="4355632008" votes="172" />
+                <Precinct name="4355632009" votes="245" />
+                <Precinct name="4355632010" votes="93" />
+                <Precinct name="4355632011" votes="120" />
+                <Precinct name="4355632012" votes="164" />
+                <Precinct name="4355632013" votes="210" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="11" text="Kit Carson County Treasurer" voteFor="1" isQuestion="false" precinctsReporting="16" precinctsReported="0">
+        <VoteType name="Undervotes" votes="438">
+            <Precinct name="4355632001" votes="35" />
+            <Precinct name="4355632002" votes="41" />
+            <Precinct name="4355632003" votes="34" />
+            <Precinct name="4355632004 - 2" votes="39" />
+            <Precinct name="4355632004 - 1" votes="2" />
+            <Precinct name="4355632005 - 2" votes="36" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="42" />
+            <Precinct name="4355632007 - 2" votes="1" />
+            <Precinct name="4355632007 - 1" votes="35" />
+            <Precinct name="4355632008" votes="28" />
+            <Precinct name="4355632009" votes="33" />
+            <Precinct name="4355632010" votes="16" />
+            <Precinct name="4355632011" votes="38" />
+            <Precinct name="4355632012" votes="31" />
+            <Precinct name="4355632013" votes="27" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+        </VoteType>
+        <Choice key="36" text="Pamela J. Mills" party="REP" totalVotes="2516">
+            <VoteType name="Election Day Total Votes" votes="2516">
+                <Precinct name="4355632001" votes="242" />
+                <Precinct name="4355632002" votes="155" />
+                <Precinct name="4355632003" votes="191" />
+                <Precinct name="4355632004 - 2" votes="200" />
+                <Precinct name="4355632004 - 1" votes="10" />
+                <Precinct name="4355632005 - 2" votes="319" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="187" />
+                <Precinct name="4355632007 - 2" votes="16" />
+                <Precinct name="4355632007 - 1" votes="189" />
+                <Precinct name="4355632008" votes="181" />
+                <Precinct name="4355632009" votes="249" />
+                <Precinct name="4355632010" votes="89" />
+                <Precinct name="4355632011" votes="117" />
+                <Precinct name="4355632012" votes="162" />
+                <Precinct name="4355632013" votes="209" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="12" text="Kit Carson County Assessor" voteFor="1" isQuestion="false" precinctsReporting="16" precinctsReported="0">
+        <VoteType name="Undervotes" votes="108">
+            <Precinct name="4355632001" votes="8" />
+            <Precinct name="4355632002" votes="5" />
+            <Precinct name="4355632003" votes="4" />
+            <Precinct name="4355632004 - 2" votes="6" />
+            <Precinct name="4355632004 - 1" votes="1" />
+            <Precinct name="4355632005 - 2" votes="16" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="7" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="6" />
+            <Precinct name="4355632008" votes="12" />
+            <Precinct name="4355632009" votes="8" />
+            <Precinct name="4355632010" votes="8" />
+            <Precinct name="4355632011" votes="11" />
+            <Precinct name="4355632012" votes="6" />
+            <Precinct name="4355632013" votes="10" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+        </VoteType>
+        <Choice key="37" text="Alexandra Navarro" party="REP" totalVotes="1656">
+            <VoteType name="Election Day Total Votes" votes="1656">
+                <Precinct name="4355632001" votes="143" />
+                <Precinct name="4355632002" votes="92" />
+                <Precinct name="4355632003" votes="104" />
+                <Precinct name="4355632004 - 2" votes="121" />
+                <Precinct name="4355632004 - 1" votes="5" />
+                <Precinct name="4355632005 - 2" votes="198" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="104" />
+                <Precinct name="4355632007 - 2" votes="10" />
+                <Precinct name="4355632007 - 1" votes="131" />
+                <Precinct name="4355632008" votes="126" />
+                <Precinct name="4355632009" votes="155" />
+                <Precinct name="4355632010" votes="71" />
+                <Precinct name="4355632011" votes="101" />
+                <Precinct name="4355632012" votes="128" />
+                <Precinct name="4355632013" votes="167" />
+            </VoteType>
+        </Choice>
+        <Choice key="38" text="Abbey Mullis" party="DEM" totalVotes="1190">
+            <VoteType name="Election Day Total Votes" votes="1190">
+                <Precinct name="4355632001" votes="126" />
+                <Precinct name="4355632002" votes="99" />
+                <Precinct name="4355632003" votes="117" />
+                <Precinct name="4355632004 - 2" votes="112" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="141" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="118" />
+                <Precinct name="4355632007 - 2" votes="7" />
+                <Precinct name="4355632007 - 1" votes="87" />
+                <Precinct name="4355632008" votes="71" />
+                <Precinct name="4355632009" votes="119" />
+                <Precinct name="4355632010" votes="26" />
+                <Precinct name="4355632011" votes="43" />
+                <Precinct name="4355632012" votes="59" />
+                <Precinct name="4355632013" votes="59" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="13" text="Kit Carson County Sheriff" voteFor="1" isQuestion="false" precinctsReporting="16" precinctsReported="0">
+        <VoteType name="Undervotes" votes="490">
+            <Precinct name="4355632001" votes="36" />
+            <Precinct name="4355632002" votes="39" />
+            <Precinct name="4355632003" votes="41" />
+            <Precinct name="4355632004 - 2" votes="38" />
+            <Precinct name="4355632004 - 1" votes="4" />
+            <Precinct name="4355632005 - 2" votes="40" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="41" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="33" />
+            <Precinct name="4355632008" votes="37" />
+            <Precinct name="4355632009" votes="50" />
+            <Precinct name="4355632010" votes="16" />
+            <Precinct name="4355632011" votes="40" />
+            <Precinct name="4355632012" votes="36" />
+            <Precinct name="4355632013" votes="39" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+        </VoteType>
+        <Choice key="39" text="Travis Belden" party="REP" totalVotes="2464">
+            <VoteType name="Election Day Total Votes" votes="2464">
+                <Precinct name="4355632001" votes="241" />
+                <Precinct name="4355632002" votes="157" />
+                <Precinct name="4355632003" votes="184" />
+                <Precinct name="4355632004 - 2" votes="201" />
+                <Precinct name="4355632004 - 1" votes="8" />
+                <Precinct name="4355632005 - 2" votes="315" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="188" />
+                <Precinct name="4355632007 - 2" votes="17" />
+                <Precinct name="4355632007 - 1" votes="191" />
+                <Precinct name="4355632008" votes="172" />
+                <Precinct name="4355632009" votes="232" />
+                <Precinct name="4355632010" votes="89" />
+                <Precinct name="4355632011" votes="115" />
+                <Precinct name="4355632012" votes="157" />
+                <Precinct name="4355632013" votes="197" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="15" text="Kit Carson County Coroner" voteFor="1" isQuestion="false" precinctsReporting="16" precinctsReported="0">
+        <VoteType name="Undervotes" votes="435">
+            <Precinct name="4355632001" votes="38" />
+            <Precinct name="4355632002" votes="35" />
+            <Precinct name="4355632003" votes="31" />
+            <Precinct name="4355632004 - 2" votes="30" />
+            <Precinct name="4355632004 - 1" votes="4" />
+            <Precinct name="4355632005 - 2" votes="34" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="44" />
+            <Precinct name="4355632007 - 2" votes="1" />
+            <Precinct name="4355632007 - 1" votes="25" />
+            <Precinct name="4355632008" votes="32" />
+            <Precinct name="4355632009" votes="49" />
+            <Precinct name="4355632010" votes="12" />
+            <Precinct name="4355632011" votes="39" />
+            <Precinct name="4355632012" votes="27" />
+            <Precinct name="4355632013" votes="34" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+        </VoteType>
+        <Choice key="41" text="Randy B. Gorton" party="REP" totalVotes="2519">
+            <VoteType name="Election Day Total Votes" votes="2519">
+                <Precinct name="4355632001" votes="239" />
+                <Precinct name="4355632002" votes="161" />
+                <Precinct name="4355632003" votes="194" />
+                <Precinct name="4355632004 - 2" votes="209" />
+                <Precinct name="4355632004 - 1" votes="8" />
+                <Precinct name="4355632005 - 2" votes="321" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="185" />
+                <Precinct name="4355632007 - 2" votes="16" />
+                <Precinct name="4355632007 - 1" votes="199" />
+                <Precinct name="4355632008" votes="177" />
+                <Precinct name="4355632009" votes="233" />
+                <Precinct name="4355632010" votes="93" />
+                <Precinct name="4355632011" votes="116" />
+                <Precinct name="4355632012" votes="166" />
+                <Precinct name="4355632013" votes="202" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="37" text="Colorado Supreme Court Justice - Hood" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="664">
+            <Precinct name="4355632001" votes="54" />
+            <Precinct name="4355632002" votes="36" />
+            <Precinct name="4355632003" votes="42" />
+            <Precinct name="4355632004 - 2" votes="56" />
+            <Precinct name="4355632004 - 1" votes="3" />
+            <Precinct name="4355632005 - 2" votes="75" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="56" />
+            <Precinct name="4355632007 - 2" votes="6" />
+            <Precinct name="4355632007 - 1" votes="58" />
+            <Precinct name="4355632008" votes="49" />
+            <Precinct name="4355632009" votes="71" />
+            <Precinct name="4355632010" votes="37" />
+            <Precinct name="4355632011" votes="43" />
+            <Precinct name="4355632012" votes="38" />
+            <Precinct name="4355632013" votes="40" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="1">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="1" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="84" text="Yes" party="Y" totalVotes="1040">
+            <VoteType name="Election Day Total Votes" votes="1040">
+                <Precinct name="4355632001" votes="102" />
+                <Precinct name="4355632002" votes="82" />
+                <Precinct name="4355632003" votes="94" />
+                <Precinct name="4355632004 - 2" votes="64" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="139" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="98" />
+                <Precinct name="4355632007 - 2" votes="5" />
+                <Precinct name="4355632007 - 1" votes="64" />
+                <Precinct name="4355632008" votes="68" />
+                <Precinct name="4355632009" votes="97" />
+                <Precinct name="4355632010" votes="25" />
+                <Precinct name="4355632011" votes="42" />
+                <Precinct name="4355632012" votes="68" />
+                <Precinct name="4355632013" votes="84" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="85" text="No" party="N" totalVotes="1251">
+            <VoteType name="Election Day Total Votes" votes="1251">
+                <Precinct name="4355632001" votes="121" />
+                <Precinct name="4355632002" votes="78" />
+                <Precinct name="4355632003" votes="89" />
+                <Precinct name="4355632004 - 2" votes="119" />
+                <Precinct name="4355632004 - 1" votes="3" />
+                <Precinct name="4355632005 - 2" votes="140" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="75" />
+                <Precinct name="4355632007 - 2" votes="6" />
+                <Precinct name="4355632007 - 1" votes="102" />
+                <Precinct name="4355632008" votes="92" />
+                <Precinct name="4355632009" votes="114" />
+                <Precinct name="4355632010" votes="43" />
+                <Precinct name="4355632011" votes="70" />
+                <Precinct name="4355632012" votes="87" />
+                <Precinct name="4355632013" votes="112" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="16" text="Colorado Court of Appeals Judge - Freyre" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="661">
+            <Precinct name="4355632001" votes="62" />
+            <Precinct name="4355632002" votes="35" />
+            <Precinct name="4355632003" votes="46" />
+            <Precinct name="4355632004 - 2" votes="59" />
+            <Precinct name="4355632004 - 1" votes="4" />
+            <Precinct name="4355632005 - 2" votes="69" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="56" />
+            <Precinct name="4355632007 - 2" votes="6" />
+            <Precinct name="4355632007 - 1" votes="54" />
+            <Precinct name="4355632008" votes="49" />
+            <Precinct name="4355632009" votes="67" />
+            <Precinct name="4355632010" votes="39" />
+            <Precinct name="4355632011" votes="39" />
+            <Precinct name="4355632012" votes="36" />
+            <Precinct name="4355632013" votes="40" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="42" text="Yes" party="Y" totalVotes="1015">
+            <VoteType name="Election Day Total Votes" votes="1015">
+                <Precinct name="4355632001" votes="95" />
+                <Precinct name="4355632002" votes="83" />
+                <Precinct name="4355632003" votes="83" />
+                <Precinct name="4355632004 - 2" votes="65" />
+                <Precinct name="4355632004 - 1" votes="5" />
+                <Precinct name="4355632005 - 2" votes="146" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="102" />
+                <Precinct name="4355632007 - 2" votes="3" />
+                <Precinct name="4355632007 - 1" votes="67" />
+                <Precinct name="4355632008" votes="65" />
+                <Precinct name="4355632009" votes="97" />
+                <Precinct name="4355632010" votes="21" />
+                <Precinct name="4355632011" votes="43" />
+                <Precinct name="4355632012" votes="64" />
+                <Precinct name="4355632013" votes="74" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="43" text="No" party="N" totalVotes="1280">
+            <VoteType name="Election Day Total Votes" votes="1280">
+                <Precinct name="4355632001" votes="120" />
+                <Precinct name="4355632002" votes="78" />
+                <Precinct name="4355632003" votes="96" />
+                <Precinct name="4355632004 - 2" votes="115" />
+                <Precinct name="4355632004 - 1" votes="3" />
+                <Precinct name="4355632005 - 2" votes="140" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="71" />
+                <Precinct name="4355632007 - 2" votes="8" />
+                <Precinct name="4355632007 - 1" votes="103" />
+                <Precinct name="4355632008" votes="95" />
+                <Precinct name="4355632009" votes="118" />
+                <Precinct name="4355632010" votes="45" />
+                <Precinct name="4355632011" votes="73" />
+                <Precinct name="4355632012" votes="93" />
+                <Precinct name="4355632013" votes="122" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="17" text="Colorado Court of Appeals Judge - Harris" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="674">
+            <Precinct name="4355632001" votes="62" />
+            <Precinct name="4355632002" votes="37" />
+            <Precinct name="4355632003" votes="50" />
+            <Precinct name="4355632004 - 2" votes="57" />
+            <Precinct name="4355632004 - 1" votes="4" />
+            <Precinct name="4355632005 - 2" votes="70" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="56" />
+            <Precinct name="4355632007 - 2" votes="6" />
+            <Precinct name="4355632007 - 1" votes="55" />
+            <Precinct name="4355632008" votes="49" />
+            <Precinct name="4355632009" votes="69" />
+            <Precinct name="4355632010" votes="39" />
+            <Precinct name="4355632011" votes="40" />
+            <Precinct name="4355632012" votes="40" />
+            <Precinct name="4355632013" votes="40" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="1">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="1" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="44" text="Yes" party="Y" totalVotes="986">
+            <VoteType name="Election Day Total Votes" votes="986">
+                <Precinct name="4355632001" votes="93" />
+                <Precinct name="4355632002" votes="80" />
+                <Precinct name="4355632003" votes="84" />
+                <Precinct name="4355632004 - 2" votes="63" />
+                <Precinct name="4355632004 - 1" votes="5" />
+                <Precinct name="4355632005 - 2" votes="136" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="96" />
+                <Precinct name="4355632007 - 2" votes="4" />
+                <Precinct name="4355632007 - 1" votes="64" />
+                <Precinct name="4355632008" votes="68" />
+                <Precinct name="4355632009" votes="99" />
+                <Precinct name="4355632010" votes="21" />
+                <Precinct name="4355632011" votes="39" />
+                <Precinct name="4355632012" votes="61" />
+                <Precinct name="4355632013" votes="71" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="45" text="No" party="N" totalVotes="1295">
+            <VoteType name="Election Day Total Votes" votes="1295">
+                <Precinct name="4355632001" votes="122" />
+                <Precinct name="4355632002" votes="79" />
+                <Precinct name="4355632003" votes="91" />
+                <Precinct name="4355632004 - 2" votes="119" />
+                <Precinct name="4355632004 - 1" votes="3" />
+                <Precinct name="4355632005 - 2" votes="149" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="77" />
+                <Precinct name="4355632007 - 2" votes="7" />
+                <Precinct name="4355632007 - 1" votes="105" />
+                <Precinct name="4355632008" votes="92" />
+                <Precinct name="4355632009" votes="114" />
+                <Precinct name="4355632010" votes="44" />
+                <Precinct name="4355632011" votes="76" />
+                <Precinct name="4355632012" votes="92" />
+                <Precinct name="4355632013" votes="125" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="18" text="Colorado Court of Appeals Judge - Lum" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="665">
+            <Precinct name="4355632001" votes="63" />
+            <Precinct name="4355632002" votes="41" />
+            <Precinct name="4355632003" votes="46" />
+            <Precinct name="4355632004 - 2" votes="56" />
+            <Precinct name="4355632004 - 1" votes="4" />
+            <Precinct name="4355632005 - 2" votes="66" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="59" />
+            <Precinct name="4355632007 - 2" votes="6" />
+            <Precinct name="4355632007 - 1" votes="52" />
+            <Precinct name="4355632008" votes="48" />
+            <Precinct name="4355632009" votes="70" />
+            <Precinct name="4355632010" votes="36" />
+            <Precinct name="4355632011" votes="41" />
+            <Precinct name="4355632012" votes="39" />
+            <Precinct name="4355632013" votes="38" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="46" text="Yes" party="Y" totalVotes="1002">
+            <VoteType name="Election Day Total Votes" votes="1002">
+                <Precinct name="4355632001" votes="92" />
+                <Precinct name="4355632002" votes="76" />
+                <Precinct name="4355632003" votes="83" />
+                <Precinct name="4355632004 - 2" votes="61" />
+                <Precinct name="4355632004 - 1" votes="5" />
+                <Precinct name="4355632005 - 2" votes="142" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="95" />
+                <Precinct name="4355632007 - 2" votes="3" />
+                <Precinct name="4355632007 - 1" votes="72" />
+                <Precinct name="4355632008" votes="69" />
+                <Precinct name="4355632009" votes="94" />
+                <Precinct name="4355632010" votes="21" />
+                <Precinct name="4355632011" votes="42" />
+                <Precinct name="4355632012" votes="64" />
+                <Precinct name="4355632013" votes="81" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="47" text="No" party="N" totalVotes="1289">
+            <VoteType name="Election Day Total Votes" votes="1289">
+                <Precinct name="4355632001" votes="122" />
+                <Precinct name="4355632002" votes="79" />
+                <Precinct name="4355632003" votes="96" />
+                <Precinct name="4355632004 - 2" votes="122" />
+                <Precinct name="4355632004 - 1" votes="3" />
+                <Precinct name="4355632005 - 2" votes="147" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="75" />
+                <Precinct name="4355632007 - 2" votes="8" />
+                <Precinct name="4355632007 - 1" votes="100" />
+                <Precinct name="4355632008" votes="92" />
+                <Precinct name="4355632009" votes="118" />
+                <Precinct name="4355632010" votes="48" />
+                <Precinct name="4355632011" votes="72" />
+                <Precinct name="4355632012" votes="90" />
+                <Precinct name="4355632013" votes="117" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="19" text="Colorado Court of Appeals Judge - Moultrie" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="678">
+            <Precinct name="4355632001" votes="64" />
+            <Precinct name="4355632002" votes="42" />
+            <Precinct name="4355632003" votes="49" />
+            <Precinct name="4355632004 - 2" votes="59" />
+            <Precinct name="4355632004 - 1" votes="4" />
+            <Precinct name="4355632005 - 2" votes="67" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="59" />
+            <Precinct name="4355632007 - 2" votes="6" />
+            <Precinct name="4355632007 - 1" votes="54" />
+            <Precinct name="4355632008" votes="49" />
+            <Precinct name="4355632009" votes="70" />
+            <Precinct name="4355632010" votes="36" />
+            <Precinct name="4355632011" votes="41" />
+            <Precinct name="4355632012" votes="39" />
+            <Precinct name="4355632013" votes="39" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="48" text="Yes" party="Y" totalVotes="999">
+            <VoteType name="Election Day Total Votes" votes="999">
+                <Precinct name="4355632001" votes="87" />
+                <Precinct name="4355632002" votes="76" />
+                <Precinct name="4355632003" votes="86" />
+                <Precinct name="4355632004 - 2" votes="61" />
+                <Precinct name="4355632004 - 1" votes="5" />
+                <Precinct name="4355632005 - 2" votes="148" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="94" />
+                <Precinct name="4355632007 - 2" votes="4" />
+                <Precinct name="4355632007 - 1" votes="68" />
+                <Precinct name="4355632008" votes="67" />
+                <Precinct name="4355632009" votes="96" />
+                <Precinct name="4355632010" votes="23" />
+                <Precinct name="4355632011" votes="41" />
+                <Precinct name="4355632012" votes="63" />
+                <Precinct name="4355632013" votes="78" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="49" text="No" party="N" totalVotes="1279">
+            <VoteType name="Election Day Total Votes" votes="1279">
+                <Precinct name="4355632001" votes="126" />
+                <Precinct name="4355632002" votes="78" />
+                <Precinct name="4355632003" votes="90" />
+                <Precinct name="4355632004 - 2" votes="119" />
+                <Precinct name="4355632004 - 1" votes="3" />
+                <Precinct name="4355632005 - 2" votes="140" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="76" />
+                <Precinct name="4355632007 - 2" votes="7" />
+                <Precinct name="4355632007 - 1" votes="102" />
+                <Precinct name="4355632008" votes="93" />
+                <Precinct name="4355632009" votes="116" />
+                <Precinct name="4355632010" votes="46" />
+                <Precinct name="4355632011" votes="73" />
+                <Precinct name="4355632012" votes="91" />
+                <Precinct name="4355632013" votes="119" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="20" text="Colorado Court of Appeals Judge - Schock" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="675">
+            <Precinct name="4355632001" votes="66" />
+            <Precinct name="4355632002" votes="39" />
+            <Precinct name="4355632003" votes="50" />
+            <Precinct name="4355632004 - 2" votes="58" />
+            <Precinct name="4355632004 - 1" votes="4" />
+            <Precinct name="4355632005 - 2" votes="69" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="57" />
+            <Precinct name="4355632007 - 2" votes="6" />
+            <Precinct name="4355632007 - 1" votes="54" />
+            <Precinct name="4355632008" votes="49" />
+            <Precinct name="4355632009" votes="70" />
+            <Precinct name="4355632010" votes="36" />
+            <Precinct name="4355632011" votes="40" />
+            <Precinct name="4355632012" votes="39" />
+            <Precinct name="4355632013" votes="38" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="50" text="Yes" party="Y" totalVotes="1004">
+            <VoteType name="Election Day Total Votes" votes="1004">
+                <Precinct name="4355632001" votes="90" />
+                <Precinct name="4355632002" votes="72" />
+                <Precinct name="4355632003" votes="83" />
+                <Precinct name="4355632004 - 2" votes="59" />
+                <Precinct name="4355632004 - 1" votes="5" />
+                <Precinct name="4355632005 - 2" votes="143" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="98" />
+                <Precinct name="4355632007 - 2" votes="4" />
+                <Precinct name="4355632007 - 1" votes="68" />
+                <Precinct name="4355632008" votes="69" />
+                <Precinct name="4355632009" votes="97" />
+                <Precinct name="4355632010" votes="24" />
+                <Precinct name="4355632011" votes="41" />
+                <Precinct name="4355632012" votes="67" />
+                <Precinct name="4355632013" votes="82" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="51" text="No" party="N" totalVotes="1277">
+            <VoteType name="Election Day Total Votes" votes="1277">
+                <Precinct name="4355632001" votes="121" />
+                <Precinct name="4355632002" votes="85" />
+                <Precinct name="4355632003" votes="92" />
+                <Precinct name="4355632004 - 2" votes="122" />
+                <Precinct name="4355632004 - 1" votes="3" />
+                <Precinct name="4355632005 - 2" votes="143" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="74" />
+                <Precinct name="4355632007 - 2" votes="7" />
+                <Precinct name="4355632007 - 1" votes="102" />
+                <Precinct name="4355632008" votes="91" />
+                <Precinct name="4355632009" votes="115" />
+                <Precinct name="4355632010" votes="45" />
+                <Precinct name="4355632011" votes="74" />
+                <Precinct name="4355632012" votes="87" />
+                <Precinct name="4355632013" votes="116" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="21" text="Colorado Court of Appeals Judge - Sullivan" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="698">
+            <Precinct name="4355632001" votes="68" />
+            <Precinct name="4355632002" votes="41" />
+            <Precinct name="4355632003" votes="52" />
+            <Precinct name="4355632004 - 2" votes="59" />
+            <Precinct name="4355632004 - 1" votes="4" />
+            <Precinct name="4355632005 - 2" votes="71" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="58" />
+            <Precinct name="4355632007 - 2" votes="6" />
+            <Precinct name="4355632007 - 1" votes="57" />
+            <Precinct name="4355632008" votes="49" />
+            <Precinct name="4355632009" votes="72" />
+            <Precinct name="4355632010" votes="36" />
+            <Precinct name="4355632011" votes="41" />
+            <Precinct name="4355632012" votes="41" />
+            <Precinct name="4355632013" votes="43" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="52" text="Yes" party="Y" totalVotes="1009">
+            <VoteType name="Election Day Total Votes" votes="1009">
+                <Precinct name="4355632001" votes="92" />
+                <Precinct name="4355632002" votes="76" />
+                <Precinct name="4355632003" votes="82" />
+                <Precinct name="4355632004 - 2" votes="60" />
+                <Precinct name="4355632004 - 1" votes="5" />
+                <Precinct name="4355632005 - 2" votes="144" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="98" />
+                <Precinct name="4355632007 - 2" votes="4" />
+                <Precinct name="4355632007 - 1" votes="69" />
+                <Precinct name="4355632008" votes="68" />
+                <Precinct name="4355632009" votes="100" />
+                <Precinct name="4355632010" votes="23" />
+                <Precinct name="4355632011" votes="41" />
+                <Precinct name="4355632012" votes="67" />
+                <Precinct name="4355632013" votes="78" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="53" text="No" party="N" totalVotes="1249">
+            <VoteType name="Election Day Total Votes" votes="1249">
+                <Precinct name="4355632001" votes="117" />
+                <Precinct name="4355632002" votes="79" />
+                <Precinct name="4355632003" votes="91" />
+                <Precinct name="4355632004 - 2" votes="120" />
+                <Precinct name="4355632004 - 1" votes="3" />
+                <Precinct name="4355632005 - 2" votes="140" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="73" />
+                <Precinct name="4355632007 - 2" votes="7" />
+                <Precinct name="4355632007 - 1" votes="98" />
+                <Precinct name="4355632008" votes="92" />
+                <Precinct name="4355632009" votes="110" />
+                <Precinct name="4355632010" votes="46" />
+                <Precinct name="4355632011" votes="73" />
+                <Precinct name="4355632012" votes="85" />
+                <Precinct name="4355632013" votes="115" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="22" text="District Court Judge - 13th Judicial District - Christiansen" voteFor="1" isQuestion="false" precinctsReporting="16" precinctsReported="0">
+        <VoteType name="Undervotes" votes="627">
+            <Precinct name="4355632001" votes="55" />
+            <Precinct name="4355632002" votes="38" />
+            <Precinct name="4355632003" votes="39" />
+            <Precinct name="4355632004 - 2" votes="55" />
+            <Precinct name="4355632004 - 1" votes="4" />
+            <Precinct name="4355632005 - 2" votes="64" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="59" />
+            <Precinct name="4355632007 - 2" votes="6" />
+            <Precinct name="4355632007 - 1" votes="49" />
+            <Precinct name="4355632008" votes="42" />
+            <Precinct name="4355632009" votes="70" />
+            <Precinct name="4355632010" votes="34" />
+            <Precinct name="4355632011" votes="39" />
+            <Precinct name="4355632012" votes="35" />
+            <Precinct name="4355632013" votes="38" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="2">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="1" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="1" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+        </VoteType>
+        <Choice key="54" text="Yes" party="Y" totalVotes="854">
+            <VoteType name="Election Day Total Votes" votes="854">
+                <Precinct name="4355632001" votes="83" />
+                <Precinct name="4355632002" votes="56" />
+                <Precinct name="4355632003" votes="73" />
+                <Precinct name="4355632004 - 2" votes="61" />
+                <Precinct name="4355632004 - 1" votes="2" />
+                <Precinct name="4355632005 - 2" votes="119" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="73" />
+                <Precinct name="4355632007 - 2" votes="3" />
+                <Precinct name="4355632007 - 1" votes="51" />
+                <Precinct name="4355632008" votes="68" />
+                <Precinct name="4355632009" votes="97" />
+                <Precinct name="4355632010" votes="23" />
+                <Precinct name="4355632011" votes="33" />
+                <Precinct name="4355632012" votes="45" />
+                <Precinct name="4355632013" votes="67" />
+            </VoteType>
+        </Choice>
+        <Choice key="55" text="No" party="N" totalVotes="1471">
+            <VoteType name="Election Day Total Votes" votes="1471">
+                <Precinct name="4355632001" votes="139" />
+                <Precinct name="4355632002" votes="102" />
+                <Precinct name="4355632003" votes="113" />
+                <Precinct name="4355632004 - 2" votes="123" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="171" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="97" />
+                <Precinct name="4355632007 - 2" votes="8" />
+                <Precinct name="4355632007 - 1" votes="124" />
+                <Precinct name="4355632008" votes="98" />
+                <Precinct name="4355632009" votes="115" />
+                <Precinct name="4355632010" votes="48" />
+                <Precinct name="4355632011" votes="83" />
+                <Precinct name="4355632012" votes="113" />
+                <Precinct name="4355632013" votes="131" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="23" text="Amendment 81 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="81">
+            <Precinct name="4355632001" votes="3" />
+            <Precinct name="4355632002" votes="8" />
+            <Precinct name="4355632003" votes="5" />
+            <Precinct name="4355632004 - 2" votes="9" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="5" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="8" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="12" />
+            <Precinct name="4355632008" votes="8" />
+            <Precinct name="4355632009" votes="5" />
+            <Precinct name="4355632010" votes="1" />
+            <Precinct name="4355632011" votes="4" />
+            <Precinct name="4355632012" votes="7" />
+            <Precinct name="4355632013" votes="6" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="1">
+            <Precinct name="4355632001" votes="1" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="56" text="Yes/For" party="Y" totalVotes="2355">
+            <VoteType name="Election Day Total Votes" votes="2355">
+                <Precinct name="4355632001" votes="228" />
+                <Precinct name="4355632002" votes="139" />
+                <Precinct name="4355632003" votes="169" />
+                <Precinct name="4355632004 - 2" votes="196" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="295" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="154" />
+                <Precinct name="4355632007 - 2" votes="15" />
+                <Precinct name="4355632007 - 1" votes="192" />
+                <Precinct name="4355632008" votes="178" />
+                <Precinct name="4355632009" votes="226" />
+                <Precinct name="4355632010" votes="89" />
+                <Precinct name="4355632011" votes="119" />
+                <Precinct name="4355632012" votes="151" />
+                <Precinct name="4355632013" votes="196" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="57" text="No/Against" party="N" totalVotes="519">
+            <VoteType name="Election Day Total Votes" votes="519">
+                <Precinct name="4355632001" votes="45" />
+                <Precinct name="4355632002" votes="49" />
+                <Precinct name="4355632003" votes="51" />
+                <Precinct name="4355632004 - 2" votes="34" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="55" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="67" />
+                <Precinct name="4355632007 - 2" votes="2" />
+                <Precinct name="4355632007 - 1" votes="20" />
+                <Precinct name="4355632008" votes="23" />
+                <Precinct name="4355632009" votes="51" />
+                <Precinct name="4355632010" votes="15" />
+                <Precinct name="4355632011" votes="32" />
+                <Precinct name="4355632012" votes="35" />
+                <Precinct name="4355632013" votes="34" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="24" text="Amendment 82 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="104">
+            <Precinct name="4355632001" votes="6" />
+            <Precinct name="4355632002" votes="10" />
+            <Precinct name="4355632003" votes="8" />
+            <Precinct name="4355632004 - 2" votes="9" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="7" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="14" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="10" />
+            <Precinct name="4355632008" votes="10" />
+            <Precinct name="4355632009" votes="6" />
+            <Precinct name="4355632010" votes="4" />
+            <Precinct name="4355632011" votes="8" />
+            <Precinct name="4355632012" votes="5" />
+            <Precinct name="4355632013" votes="7" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="2">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="1" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="1" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="58" text="Yes/For" party="Y" totalVotes="2333">
+            <VoteType name="Election Day Total Votes" votes="2333">
+                <Precinct name="4355632001" votes="236" />
+                <Precinct name="4355632002" votes="132" />
+                <Precinct name="4355632003" votes="170" />
+                <Precinct name="4355632004 - 2" votes="208" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="297" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="154" />
+                <Precinct name="4355632007 - 2" votes="14" />
+                <Precinct name="4355632007 - 1" votes="187" />
+                <Precinct name="4355632008" votes="156" />
+                <Precinct name="4355632009" votes="223" />
+                <Precinct name="4355632010" votes="92" />
+                <Precinct name="4355632011" votes="122" />
+                <Precinct name="4355632012" votes="146" />
+                <Precinct name="4355632013" votes="189" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+        <Choice key="59" text="No/Against" party="N" totalVotes="517">
+            <VoteType name="Election Day Total Votes" votes="517">
+                <Precinct name="4355632001" votes="35" />
+                <Precinct name="4355632002" votes="54" />
+                <Precinct name="4355632003" votes="47" />
+                <Precinct name="4355632004 - 2" votes="22" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="51" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="60" />
+                <Precinct name="4355632007 - 2" votes="3" />
+                <Precinct name="4355632007 - 1" votes="27" />
+                <Precinct name="4355632008" votes="43" />
+                <Precinct name="4355632009" votes="53" />
+                <Precinct name="4355632010" votes="9" />
+                <Precinct name="4355632011" votes="25" />
+                <Precinct name="4355632012" votes="42" />
+                <Precinct name="4355632013" votes="39" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="25" text="Amendment 83 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="96">
+            <Precinct name="4355632001" votes="6" />
+            <Precinct name="4355632002" votes="9" />
+            <Precinct name="4355632003" votes="8" />
+            <Precinct name="4355632004 - 2" votes="11" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="8" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="11" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="7" />
+            <Precinct name="4355632008" votes="6" />
+            <Precinct name="4355632009" votes="8" />
+            <Precinct name="4355632010" votes="3" />
+            <Precinct name="4355632011" votes="8" />
+            <Precinct name="4355632012" votes="5" />
+            <Precinct name="4355632013" votes="6" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="60" text="Yes/For" party="Y" totalVotes="2282">
+            <VoteType name="Election Day Total Votes" votes="2282">
+                <Precinct name="4355632001" votes="230" />
+                <Precinct name="4355632002" votes="132" />
+                <Precinct name="4355632003" votes="170" />
+                <Precinct name="4355632004 - 2" votes="191" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="290" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="152" />
+                <Precinct name="4355632007 - 2" votes="15" />
+                <Precinct name="4355632007 - 1" votes="183" />
+                <Precinct name="4355632008" votes="162" />
+                <Precinct name="4355632009" votes="216" />
+                <Precinct name="4355632010" votes="87" />
+                <Precinct name="4355632011" votes="126" />
+                <Precinct name="4355632012" votes="147" />
+                <Precinct name="4355632013" votes="173" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="61" text="No/Against" party="N" totalVotes="578">
+            <VoteType name="Election Day Total Votes" votes="578">
+                <Precinct name="4355632001" votes="41" />
+                <Precinct name="4355632002" votes="55" />
+                <Precinct name="4355632003" votes="47" />
+                <Precinct name="4355632004 - 2" votes="37" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="57" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="66" />
+                <Precinct name="4355632007 - 2" votes="2" />
+                <Precinct name="4355632007 - 1" votes="34" />
+                <Precinct name="4355632008" votes="41" />
+                <Precinct name="4355632009" votes="58" />
+                <Precinct name="4355632010" votes="15" />
+                <Precinct name="4355632011" votes="21" />
+                <Precinct name="4355632012" votes="41" />
+                <Precinct name="4355632013" votes="57" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="26" text="Amendment 84 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="69">
+            <Precinct name="4355632001" votes="6" />
+            <Precinct name="4355632002" votes="8" />
+            <Precinct name="4355632003" votes="5" />
+            <Precinct name="4355632004 - 2" votes="8" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="6" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="5" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="6" />
+            <Precinct name="4355632008" votes="7" />
+            <Precinct name="4355632009" votes="7" />
+            <Precinct name="4355632010" votes="1" />
+            <Precinct name="4355632011" votes="4" />
+            <Precinct name="4355632012" votes="4" />
+            <Precinct name="4355632013" votes="2" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="62" text="Yes/For" party="Y" totalVotes="2113">
+            <VoteType name="Election Day Total Votes" votes="2113">
+                <Precinct name="4355632001" votes="212" />
+                <Precinct name="4355632002" votes="122" />
+                <Precinct name="4355632003" votes="148" />
+                <Precinct name="4355632004 - 2" votes="186" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="266" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="135" />
+                <Precinct name="4355632007 - 2" votes="16" />
+                <Precinct name="4355632007 - 1" votes="178" />
+                <Precinct name="4355632008" votes="155" />
+                <Precinct name="4355632009" votes="201" />
+                <Precinct name="4355632010" votes="74" />
+                <Precinct name="4355632011" votes="111" />
+                <Precinct name="4355632012" votes="131" />
+                <Precinct name="4355632013" votes="170" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="63" text="No/Against" party="N" totalVotes="774">
+            <VoteType name="Election Day Total Votes" votes="774">
+                <Precinct name="4355632001" votes="59" />
+                <Precinct name="4355632002" votes="66" />
+                <Precinct name="4355632003" votes="72" />
+                <Precinct name="4355632004 - 2" votes="45" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="83" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="89" />
+                <Precinct name="4355632007 - 2" votes="1" />
+                <Precinct name="4355632007 - 1" votes="40" />
+                <Precinct name="4355632008" votes="47" />
+                <Precinct name="4355632009" votes="74" />
+                <Precinct name="4355632010" votes="30" />
+                <Precinct name="4355632011" votes="40" />
+                <Precinct name="4355632012" votes="58" />
+                <Precinct name="4355632013" votes="64" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="27" text="Amendment 85 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="94">
+            <Precinct name="4355632001" votes="8" />
+            <Precinct name="4355632002" votes="8" />
+            <Precinct name="4355632003" votes="7" />
+            <Precinct name="4355632004 - 2" votes="10" />
+            <Precinct name="4355632004 - 1" votes="1" />
+            <Precinct name="4355632005 - 2" votes="10" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="8" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="7" />
+            <Precinct name="4355632008" votes="6" />
+            <Precinct name="4355632009" votes="11" />
+            <Precinct name="4355632010" votes="3" />
+            <Precinct name="4355632011" votes="6" />
+            <Precinct name="4355632012" votes="5" />
+            <Precinct name="4355632013" votes="4" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="64" text="Yes/For" party="Y" totalVotes="2316">
+            <VoteType name="Election Day Total Votes" votes="2316">
+                <Precinct name="4355632001" votes="237" />
+                <Precinct name="4355632002" votes="136" />
+                <Precinct name="4355632003" votes="172" />
+                <Precinct name="4355632004 - 2" votes="199" />
+                <Precinct name="4355632004 - 1" votes="8" />
+                <Precinct name="4355632005 - 2" votes="289" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="167" />
+                <Precinct name="4355632007 - 2" votes="16" />
+                <Precinct name="4355632007 - 1" votes="195" />
+                <Precinct name="4355632008" votes="163" />
+                <Precinct name="4355632009" votes="207" />
+                <Precinct name="4355632010" votes="89" />
+                <Precinct name="4355632011" votes="112" />
+                <Precinct name="4355632012" votes="139" />
+                <Precinct name="4355632013" votes="185" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="65" text="No/Against" party="N" totalVotes="546">
+            <VoteType name="Election Day Total Votes" votes="546">
+                <Precinct name="4355632001" votes="32" />
+                <Precinct name="4355632002" votes="52" />
+                <Precinct name="4355632003" votes="46" />
+                <Precinct name="4355632004 - 2" votes="30" />
+                <Precinct name="4355632004 - 1" votes="3" />
+                <Precinct name="4355632005 - 2" votes="56" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="54" />
+                <Precinct name="4355632007 - 2" votes="1" />
+                <Precinct name="4355632007 - 1" votes="22" />
+                <Precinct name="4355632008" votes="40" />
+                <Precinct name="4355632009" votes="64" />
+                <Precinct name="4355632010" votes="13" />
+                <Precinct name="4355632011" votes="37" />
+                <Precinct name="4355632012" votes="49" />
+                <Precinct name="4355632013" votes="47" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="28" text="Amendment 86 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="141">
+            <Precinct name="4355632001" votes="13" />
+            <Precinct name="4355632002" votes="8" />
+            <Precinct name="4355632003" votes="15" />
+            <Precinct name="4355632004 - 2" votes="13" />
+            <Precinct name="4355632004 - 1" votes="1" />
+            <Precinct name="4355632005 - 2" votes="15" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="12" />
+            <Precinct name="4355632007 - 2" votes="1" />
+            <Precinct name="4355632007 - 1" votes="13" />
+            <Precinct name="4355632008" votes="10" />
+            <Precinct name="4355632009" votes="9" />
+            <Precinct name="4355632010" votes="7" />
+            <Precinct name="4355632011" votes="9" />
+            <Precinct name="4355632012" votes="8" />
+            <Precinct name="4355632013" votes="7" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="66" text="Yes/For" party="Y" totalVotes="2059">
+            <VoteType name="Election Day Total Votes" votes="2059">
+                <Precinct name="4355632001" votes="206" />
+                <Precinct name="4355632002" votes="126" />
+                <Precinct name="4355632003" votes="157" />
+                <Precinct name="4355632004 - 2" votes="185" />
+                <Precinct name="4355632004 - 1" votes="7" />
+                <Precinct name="4355632005 - 2" votes="269" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="134" />
+                <Precinct name="4355632007 - 2" votes="12" />
+                <Precinct name="4355632007 - 1" votes="155" />
+                <Precinct name="4355632008" votes="147" />
+                <Precinct name="4355632009" votes="208" />
+                <Precinct name="4355632010" votes="77" />
+                <Precinct name="4355632011" votes="100" />
+                <Precinct name="4355632012" votes="133" />
+                <Precinct name="4355632013" votes="142" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+        <Choice key="67" text="No/Against" party="N" totalVotes="756">
+            <VoteType name="Election Day Total Votes" votes="756">
+                <Precinct name="4355632001" votes="58" />
+                <Precinct name="4355632002" votes="62" />
+                <Precinct name="4355632003" votes="53" />
+                <Precinct name="4355632004 - 2" votes="41" />
+                <Precinct name="4355632004 - 1" votes="4" />
+                <Precinct name="4355632005 - 2" votes="71" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="83" />
+                <Precinct name="4355632007 - 2" votes="4" />
+                <Precinct name="4355632007 - 1" votes="56" />
+                <Precinct name="4355632008" votes="52" />
+                <Precinct name="4355632009" votes="65" />
+                <Precinct name="4355632010" votes="21" />
+                <Precinct name="4355632011" votes="46" />
+                <Precinct name="4355632012" votes="52" />
+                <Precinct name="4355632013" votes="87" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="29" text="Amendment 87 (CONSTITUTIONAL)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="92">
+            <Precinct name="4355632001" votes="10" />
+            <Precinct name="4355632002" votes="6" />
+            <Precinct name="4355632003" votes="11" />
+            <Precinct name="4355632004 - 2" votes="10" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="6" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="6" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="7" />
+            <Precinct name="4355632008" votes="7" />
+            <Precinct name="4355632009" votes="11" />
+            <Precinct name="4355632010" votes="6" />
+            <Precinct name="4355632011" votes="2" />
+            <Precinct name="4355632012" votes="5" />
+            <Precinct name="4355632013" votes="5" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="68" text="Yes/For" party="Y" totalVotes="469">
+            <VoteType name="Election Day Total Votes" votes="469">
+                <Precinct name="4355632001" votes="43" />
+                <Precinct name="4355632002" votes="30" />
+                <Precinct name="4355632003" votes="44" />
+                <Precinct name="4355632004 - 2" votes="33" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="70" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="53" />
+                <Precinct name="4355632007 - 2" votes="1" />
+                <Precinct name="4355632007 - 1" votes="22" />
+                <Precinct name="4355632008" votes="25" />
+                <Precinct name="4355632009" votes="37" />
+                <Precinct name="4355632010" votes="17" />
+                <Precinct name="4355632011" votes="23" />
+                <Precinct name="4355632012" votes="23" />
+                <Precinct name="4355632013" votes="41" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+        <Choice key="69" text="No/Against" party="N" totalVotes="2395">
+            <VoteType name="Election Day Total Votes" votes="2395">
+                <Precinct name="4355632001" votes="224" />
+                <Precinct name="4355632002" votes="160" />
+                <Precinct name="4355632003" votes="170" />
+                <Precinct name="4355632004 - 2" votes="196" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="279" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="170" />
+                <Precinct name="4355632007 - 2" votes="16" />
+                <Precinct name="4355632007 - 1" votes="195" />
+                <Precinct name="4355632008" votes="177" />
+                <Precinct name="4355632009" votes="234" />
+                <Precinct name="4355632010" votes="82" />
+                <Precinct name="4355632011" votes="130" />
+                <Precinct name="4355632012" votes="165" />
+                <Precinct name="4355632013" votes="190" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="30" text="Proposition NN (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="87">
+            <Precinct name="4355632001" votes="8" />
+            <Precinct name="4355632002" votes="9" />
+            <Precinct name="4355632003" votes="12" />
+            <Precinct name="4355632004 - 2" votes="14" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="7" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="5" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="4" />
+            <Precinct name="4355632008" votes="6" />
+            <Precinct name="4355632009" votes="7" />
+            <Precinct name="4355632010" votes="2" />
+            <Precinct name="4355632011" votes="3" />
+            <Precinct name="4355632012" votes="7" />
+            <Precinct name="4355632013" votes="3" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="1">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="1" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="70" text="Yes/For" party="Y" totalVotes="596">
+            <VoteType name="Election Day Total Votes" votes="596">
+                <Precinct name="4355632001" votes="71" />
+                <Precinct name="4355632002" votes="48" />
+                <Precinct name="4355632003" votes="51" />
+                <Precinct name="4355632004 - 2" votes="42" />
+                <Precinct name="4355632004 - 1" votes="8" />
+                <Precinct name="4355632005 - 2" votes="73" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="55" />
+                <Precinct name="4355632007 - 2" votes="2" />
+                <Precinct name="4355632007 - 1" votes="29" />
+                <Precinct name="4355632008" votes="40" />
+                <Precinct name="4355632009" votes="45" />
+                <Precinct name="4355632010" votes="26" />
+                <Precinct name="4355632011" votes="25" />
+                <Precinct name="4355632012" votes="39" />
+                <Precinct name="4355632013" votes="42" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+        <Choice key="71" text="No/Against" party="N" totalVotes="2272">
+            <VoteType name="Election Day Total Votes" votes="2272">
+                <Precinct name="4355632001" votes="198" />
+                <Precinct name="4355632002" votes="139" />
+                <Precinct name="4355632003" votes="162" />
+                <Precinct name="4355632004 - 2" votes="183" />
+                <Precinct name="4355632004 - 1" votes="4" />
+                <Precinct name="4355632005 - 2" votes="274" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="169" />
+                <Precinct name="4355632007 - 2" votes="15" />
+                <Precinct name="4355632007 - 1" votes="191" />
+                <Precinct name="4355632008" votes="163" />
+                <Precinct name="4355632009" votes="230" />
+                <Precinct name="4355632010" votes="77" />
+                <Precinct name="4355632011" votes="127" />
+                <Precinct name="4355632012" votes="147" />
+                <Precinct name="4355632013" votes="191" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="31" text="Proposition 132 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="116">
+            <Precinct name="4355632001" votes="10" />
+            <Precinct name="4355632002" votes="11" />
+            <Precinct name="4355632003" votes="8" />
+            <Precinct name="4355632004 - 2" votes="17" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="9" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="8" />
+            <Precinct name="4355632007 - 2" votes="1" />
+            <Precinct name="4355632007 - 1" votes="7" />
+            <Precinct name="4355632008" votes="9" />
+            <Precinct name="4355632009" votes="15" />
+            <Precinct name="4355632010" votes="3" />
+            <Precinct name="4355632011" votes="7" />
+            <Precinct name="4355632012" votes="5" />
+            <Precinct name="4355632013" votes="6" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="72" text="Yes/For" party="Y" totalVotes="2376">
+            <VoteType name="Election Day Total Votes" votes="2376">
+                <Precinct name="4355632001" votes="229" />
+                <Precinct name="4355632002" votes="140" />
+                <Precinct name="4355632003" votes="177" />
+                <Precinct name="4355632004 - 2" votes="195" />
+                <Precinct name="4355632004 - 1" votes="9" />
+                <Precinct name="4355632005 - 2" votes="309" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="166" />
+                <Precinct name="4355632007 - 2" votes="16" />
+                <Precinct name="4355632007 - 1" votes="186" />
+                <Precinct name="4355632008" votes="177" />
+                <Precinct name="4355632009" votes="226" />
+                <Precinct name="4355632010" votes="89" />
+                <Precinct name="4355632011" votes="119" />
+                <Precinct name="4355632012" votes="150" />
+                <Precinct name="4355632013" votes="187" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+        <Choice key="73" text="No/Against" party="N" totalVotes="464">
+            <VoteType name="Election Day Total Votes" votes="464">
+                <Precinct name="4355632001" votes="38" />
+                <Precinct name="4355632002" votes="45" />
+                <Precinct name="4355632003" votes="40" />
+                <Precinct name="4355632004 - 2" votes="27" />
+                <Precinct name="4355632004 - 1" votes="3" />
+                <Precinct name="4355632005 - 2" votes="37" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="55" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="31" />
+                <Precinct name="4355632008" votes="23" />
+                <Precinct name="4355632009" votes="41" />
+                <Precinct name="4355632010" votes="13" />
+                <Precinct name="4355632011" votes="29" />
+                <Precinct name="4355632012" votes="38" />
+                <Precinct name="4355632013" votes="43" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="32" text="Proposition 133 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="117">
+            <Precinct name="4355632001" votes="7" />
+            <Precinct name="4355632002" votes="12" />
+            <Precinct name="4355632003" votes="11" />
+            <Precinct name="4355632004 - 2" votes="13" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="8" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="6" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="7" />
+            <Precinct name="4355632008" votes="8" />
+            <Precinct name="4355632009" votes="15" />
+            <Precinct name="4355632010" votes="2" />
+            <Precinct name="4355632011" votes="11" />
+            <Precinct name="4355632012" votes="9" />
+            <Precinct name="4355632013" votes="8" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="74" text="Yes/For" party="Y" totalVotes="2547">
+            <VoteType name="Election Day Total Votes" votes="2547">
+                <Precinct name="4355632001" votes="255" />
+                <Precinct name="4355632002" votes="149" />
+                <Precinct name="4355632003" votes="186" />
+                <Precinct name="4355632004 - 2" votes="210" />
+                <Precinct name="4355632004 - 1" votes="10" />
+                <Precinct name="4355632005 - 2" votes="324" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="179" />
+                <Precinct name="4355632007 - 2" votes="17" />
+                <Precinct name="4355632007 - 1" votes="198" />
+                <Precinct name="4355632008" votes="192" />
+                <Precinct name="4355632009" votes="242" />
+                <Precinct name="4355632010" votes="90" />
+                <Precinct name="4355632011" votes="130" />
+                <Precinct name="4355632012" votes="160" />
+                <Precinct name="4355632013" votes="203" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="75" text="No/Against" party="N" totalVotes="292">
+            <VoteType name="Election Day Total Votes" votes="292">
+                <Precinct name="4355632001" votes="15" />
+                <Precinct name="4355632002" votes="35" />
+                <Precinct name="4355632003" votes="28" />
+                <Precinct name="4355632004 - 2" votes="16" />
+                <Precinct name="4355632004 - 1" votes="2" />
+                <Precinct name="4355632005 - 2" votes="23" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="44" />
+                <Precinct name="4355632007 - 2" votes="0" />
+                <Precinct name="4355632007 - 1" votes="19" />
+                <Precinct name="4355632008" votes="9" />
+                <Precinct name="4355632009" votes="25" />
+                <Precinct name="4355632010" votes="13" />
+                <Precinct name="4355632011" votes="14" />
+                <Precinct name="4355632012" votes="24" />
+                <Precinct name="4355632013" votes="25" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="33" text="Proposition 134 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="91">
+            <Precinct name="4355632001" votes="5" />
+            <Precinct name="4355632002" votes="9" />
+            <Precinct name="4355632003" votes="7" />
+            <Precinct name="4355632004 - 2" votes="14" />
+            <Precinct name="4355632004 - 1" votes="2" />
+            <Precinct name="4355632005 - 2" votes="8" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="5" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="7" />
+            <Precinct name="4355632008" votes="7" />
+            <Precinct name="4355632009" votes="9" />
+            <Precinct name="4355632010" votes="4" />
+            <Precinct name="4355632011" votes="5" />
+            <Precinct name="4355632012" votes="4" />
+            <Precinct name="4355632013" votes="5" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="76" text="Yes/For" party="Y" totalVotes="2415">
+            <VoteType name="Election Day Total Votes" votes="2415">
+                <Precinct name="4355632001" votes="239" />
+                <Precinct name="4355632002" votes="149" />
+                <Precinct name="4355632003" votes="172" />
+                <Precinct name="4355632004 - 2" votes="203" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="310" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="171" />
+                <Precinct name="4355632007 - 2" votes="14" />
+                <Precinct name="4355632007 - 1" votes="197" />
+                <Precinct name="4355632008" votes="177" />
+                <Precinct name="4355632009" votes="223" />
+                <Precinct name="4355632010" votes="86" />
+                <Precinct name="4355632011" votes="127" />
+                <Precinct name="4355632012" votes="156" />
+                <Precinct name="4355632013" votes="183" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="77" text="No/Against" party="N" totalVotes="450">
+            <VoteType name="Election Day Total Votes" votes="450">
+                <Precinct name="4355632001" votes="33" />
+                <Precinct name="4355632002" votes="38" />
+                <Precinct name="4355632003" votes="46" />
+                <Precinct name="4355632004 - 2" votes="22" />
+                <Precinct name="4355632004 - 1" votes="4" />
+                <Precinct name="4355632005 - 2" votes="37" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="53" />
+                <Precinct name="4355632007 - 2" votes="3" />
+                <Precinct name="4355632007 - 1" votes="20" />
+                <Precinct name="4355632008" votes="25" />
+                <Precinct name="4355632009" votes="50" />
+                <Precinct name="4355632010" votes="15" />
+                <Precinct name="4355632011" votes="23" />
+                <Precinct name="4355632012" votes="33" />
+                <Precinct name="4355632013" votes="48" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="34" text="Proposition 135 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="100">
+            <Precinct name="4355632001" votes="6" />
+            <Precinct name="4355632002" votes="11" />
+            <Precinct name="4355632003" votes="8" />
+            <Precinct name="4355632004 - 2" votes="11" />
+            <Precinct name="4355632004 - 1" votes="1" />
+            <Precinct name="4355632005 - 2" votes="7" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="6" />
+            <Precinct name="4355632007 - 2" votes="3" />
+            <Precinct name="4355632007 - 1" votes="10" />
+            <Precinct name="4355632008" votes="8" />
+            <Precinct name="4355632009" votes="10" />
+            <Precinct name="4355632010" votes="4" />
+            <Precinct name="4355632011" votes="6" />
+            <Precinct name="4355632012" votes="3" />
+            <Precinct name="4355632013" votes="6" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="78" text="Yes/For" party="Y" totalVotes="2423">
+            <VoteType name="Election Day Total Votes" votes="2423">
+                <Precinct name="4355632001" votes="237" />
+                <Precinct name="4355632002" votes="145" />
+                <Precinct name="4355632003" votes="175" />
+                <Precinct name="4355632004 - 2" votes="199" />
+                <Precinct name="4355632004 - 1" votes="6" />
+                <Precinct name="4355632005 - 2" votes="308" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="170" />
+                <Precinct name="4355632007 - 2" votes="13" />
+                <Precinct name="4355632007 - 1" votes="198" />
+                <Precinct name="4355632008" votes="176" />
+                <Precinct name="4355632009" votes="230" />
+                <Precinct name="4355632010" votes="92" />
+                <Precinct name="4355632011" votes="127" />
+                <Precinct name="4355632012" votes="157" />
+                <Precinct name="4355632013" votes="188" />
+                <Precinct name="STATE" votes="2" />
+            </VoteType>
+        </Choice>
+        <Choice key="79" text="No/Against" party="N" totalVotes="433">
+            <VoteType name="Election Day Total Votes" votes="433">
+                <Precinct name="4355632001" votes="34" />
+                <Precinct name="4355632002" votes="40" />
+                <Precinct name="4355632003" votes="42" />
+                <Precinct name="4355632004 - 2" votes="29" />
+                <Precinct name="4355632004 - 1" votes="5" />
+                <Precinct name="4355632005 - 2" votes="40" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="53" />
+                <Precinct name="4355632007 - 2" votes="1" />
+                <Precinct name="4355632007 - 1" votes="16" />
+                <Precinct name="4355632008" votes="25" />
+                <Precinct name="4355632009" votes="42" />
+                <Precinct name="4355632010" votes="9" />
+                <Precinct name="4355632011" votes="22" />
+                <Precinct name="4355632012" votes="33" />
+                <Precinct name="4355632013" votes="42" />
+                <Precinct name="STATE" votes="0" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="35" text="Proposition 136 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="116">
+            <Precinct name="4355632001" votes="10" />
+            <Precinct name="4355632002" votes="12" />
+            <Precinct name="4355632003" votes="11" />
+            <Precinct name="4355632004 - 2" votes="11" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="7" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="9" />
+            <Precinct name="4355632007 - 2" votes="2" />
+            <Precinct name="4355632007 - 1" votes="10" />
+            <Precinct name="4355632008" votes="11" />
+            <Precinct name="4355632009" votes="14" />
+            <Precinct name="4355632010" votes="3" />
+            <Precinct name="4355632011" votes="5" />
+            <Precinct name="4355632012" votes="5" />
+            <Precinct name="4355632013" votes="6" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="80" text="Yes/For" party="Y" totalVotes="2260">
+            <VoteType name="Election Day Total Votes" votes="2260">
+                <Precinct name="4355632001" votes="219" />
+                <Precinct name="4355632002" votes="131" />
+                <Precinct name="4355632003" votes="170" />
+                <Precinct name="4355632004 - 2" votes="191" />
+                <Precinct name="4355632004 - 1" votes="8" />
+                <Precinct name="4355632005 - 2" votes="300" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="152" />
+                <Precinct name="4355632007 - 2" votes="12" />
+                <Precinct name="4355632007 - 1" votes="188" />
+                <Precinct name="4355632008" votes="161" />
+                <Precinct name="4355632009" votes="201" />
+                <Precinct name="4355632010" votes="85" />
+                <Precinct name="4355632011" votes="116" />
+                <Precinct name="4355632012" votes="144" />
+                <Precinct name="4355632013" votes="181" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+        <Choice key="81" text="No/Against" party="N" totalVotes="580">
+            <VoteType name="Election Day Total Votes" votes="580">
+                <Precinct name="4355632001" votes="48" />
+                <Precinct name="4355632002" votes="53" />
+                <Precinct name="4355632003" votes="44" />
+                <Precinct name="4355632004 - 2" votes="37" />
+                <Precinct name="4355632004 - 1" votes="4" />
+                <Precinct name="4355632005 - 2" votes="48" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="68" />
+                <Precinct name="4355632007 - 2" votes="3" />
+                <Precinct name="4355632007 - 1" votes="26" />
+                <Precinct name="4355632008" votes="37" />
+                <Precinct name="4355632009" votes="67" />
+                <Precinct name="4355632010" votes="17" />
+                <Precinct name="4355632011" votes="34" />
+                <Precinct name="4355632012" votes="44" />
+                <Precinct name="4355632013" votes="49" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="36" text="Proposition 137 (STATUTORY)" voteFor="1" isQuestion="false" precinctsReporting="17" precinctsReported="0">
+        <VoteType name="Undervotes" votes="124">
+            <Precinct name="4355632001" votes="8" />
+            <Precinct name="4355632002" votes="11" />
+            <Precinct name="4355632003" votes="10" />
+            <Precinct name="4355632004 - 2" votes="11" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="9" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="8" />
+            <Precinct name="4355632007 - 2" votes="1" />
+            <Precinct name="4355632007 - 1" votes="9" />
+            <Precinct name="4355632008" votes="17" />
+            <Precinct name="4355632009" votes="12" />
+            <Precinct name="4355632010" votes="2" />
+            <Precinct name="4355632011" votes="7" />
+            <Precinct name="4355632012" votes="11" />
+            <Precinct name="4355632013" votes="8" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632004 - 1" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632005 - 1" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+            <Precinct name="4355632007 - 1" votes="0" />
+            <Precinct name="4355632008" votes="0" />
+            <Precinct name="4355632009" votes="0" />
+            <Precinct name="4355632010" votes="0" />
+            <Precinct name="4355632011" votes="0" />
+            <Precinct name="4355632012" votes="0" />
+            <Precinct name="4355632013" votes="0" />
+            <Precinct name="STATE" votes="0" />
+        </VoteType>
+        <Choice key="82" text="Yes/For" party="Y" totalVotes="791">
+            <VoteType name="Election Day Total Votes" votes="791">
+                <Precinct name="4355632001" votes="101" />
+                <Precinct name="4355632002" votes="54" />
+                <Precinct name="4355632003" votes="68" />
+                <Precinct name="4355632004 - 2" votes="64" />
+                <Precinct name="4355632004 - 1" votes="8" />
+                <Precinct name="4355632005 - 2" votes="100" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="63" />
+                <Precinct name="4355632007 - 2" votes="4" />
+                <Precinct name="4355632007 - 1" votes="50" />
+                <Precinct name="4355632008" votes="41" />
+                <Precinct name="4355632009" votes="75" />
+                <Precinct name="4355632010" votes="25" />
+                <Precinct name="4355632011" votes="29" />
+                <Precinct name="4355632012" votes="44" />
+                <Precinct name="4355632013" votes="64" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+        <Choice key="83" text="No/Against" party="N" totalVotes="2041">
+            <VoteType name="Election Day Total Votes" votes="2041">
+                <Precinct name="4355632001" votes="168" />
+                <Precinct name="4355632002" votes="131" />
+                <Precinct name="4355632003" votes="147" />
+                <Precinct name="4355632004 - 2" votes="164" />
+                <Precinct name="4355632004 - 1" votes="4" />
+                <Precinct name="4355632005 - 2" votes="246" />
+                <Precinct name="4355632005 - 1" votes="0" />
+                <Precinct name="4355632006" votes="158" />
+                <Precinct name="4355632007 - 2" votes="12" />
+                <Precinct name="4355632007 - 1" votes="165" />
+                <Precinct name="4355632008" votes="151" />
+                <Precinct name="4355632009" votes="195" />
+                <Precinct name="4355632010" votes="78" />
+                <Precinct name="4355632011" votes="119" />
+                <Precinct name="4355632012" votes="138" />
+                <Precinct name="4355632013" votes="164" />
+                <Precinct name="STATE" votes="1" />
+            </VoteType>
+        </Choice>
+    </Contest>
+    <Contest key="38" text="Burlington School District RE-6J Ballot Issue 5D" voteFor="1" isQuestion="false" precinctsReporting="7" precinctsReported="0">
+        <VoteType name="Undervotes" votes="63">
+            <Precinct name="4355632001" votes="8" />
+            <Precinct name="4355632002" votes="13" />
+            <Precinct name="4355632003" votes="9" />
+            <Precinct name="4355632004 - 2" votes="11" />
+            <Precinct name="4355632005 - 2" votes="13" />
+            <Precinct name="4355632006" votes="7" />
+            <Precinct name="4355632007 - 2" votes="2" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="4355632001" votes="0" />
+            <Precinct name="4355632002" votes="0" />
+            <Precinct name="4355632003" votes="0" />
+            <Precinct name="4355632004 - 2" votes="0" />
+            <Precinct name="4355632005 - 2" votes="0" />
+            <Precinct name="4355632006" votes="0" />
+            <Precinct name="4355632007 - 2" votes="0" />
+        </VoteType>
+        <Choice key="86" text="Yes/For" party="Y" totalVotes="969">
+            <VoteType name="Election Day Total Votes" votes="969">
+                <Precinct name="4355632001" votes="168" />
+                <Precinct name="4355632002" votes="123" />
+                <Precinct name="4355632003" votes="143" />
+                <Precinct name="4355632004 - 2" votes="150" />
+                <Precinct name="4355632005 - 2" votes="236" />
+                <Precinct name="4355632006" votes="142" />
+                <Precinct name="4355632007 - 2" votes="7" />
+            </VoteType>
+        </Choice>
+        <Choice key="87" text="No/Against" party="N" totalVotes="506">
+            <VoteType name="Election Day Total Votes" votes="506">
+                <Precinct name="4355632001" votes="101" />
+                <Precinct name="4355632002" votes="60" />
+                <Precinct name="4355632003" votes="73" />
+                <Precinct name="4355632004 - 2" votes="78" />
+                <Precinct name="4355632005 - 2" votes="106" />
+                <Precinct name="4355632006" votes="80" />
+                <Precinct name="4355632007 - 2" votes="8" />
+            </VoteType>
+        </Choice>
+    </Contest>
+</ElectionResult>

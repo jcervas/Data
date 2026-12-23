@@ -1,0 +1,56 @@
+{
+  "last_probe": "2026-12-22T04:40:44Z",
+  "last_result": {
+    "probe_id": "wec-results-page",
+    "found": false,
+    "blocked": true,
+    "official": null,
+    "fingerprint": null,
+    "version": null,
+    "timestamp": null,
+    "detail": "blocked: HTTP 403",
+    "url": "https://elections.wi.gov/elections/election-results"
+  },
+  "probes": [
+    {
+      "at": "2026-12-01T04:50:55Z",
+      "probe_id": "wec-results-page",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-08T04:44:01Z",
+      "probe_id": "wec-results-page",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-15T04:40:12Z",
+      "probe_id": "wec-results-page",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-22T04:40:44Z",
+      "probe_id": "wec-results-page",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    }
+  ],
+  "blocked_since": "2026-12-01T04:50:55Z",
+  "attention_sent": [
+    "blocked:2026-12-01"
+  ]
+}

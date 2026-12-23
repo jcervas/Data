@@ -1,0 +1,21 @@
+{
+  "_note": "Counties publishing through Enhanced Voting. A jurisdiction is two strings -- the slug in the URL and the election's public id -- and nothing else here is county-specific, because the ballot items, the precincts and the vote-method groups are all read off the API. Enhanced Voting serves other jurisdictions in and out of Pennsylvania on the same shape, so adding one is one entry here.",
+  "sources": {
+    "Lancaster": {
+      "jurisdiction": "lancaster-county-pa",
+      "election": "2026GeneralElection",
+      "public_page": "https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection"
+    }
+  },
+  "checked": {
+    "Lancaster": {
+      "api": "https://electionresults.lancastercountypa.gov/results/public/api/elections/lancaster-county-pa/2026GeneralElection/data returns the whole election minus the per-precinct numbers: 14 ballot items with county-wide summaryResults, the 241 precincts, and voterTurnout. .../data/ballot-item/<id> repeats that and adds breakdownResults, one entry per precinct, each candidate carrying groupResults for Election Day / Mail / Provisional. 15 requests for the county.",
+      "split": "eday/mail/prov, published per precinct per candidate. The three groupNames are 'Election Day Voting', 'Mail Voting' and 'Provisional Voting'. groupResults are NOT in a fixed order -- Garrity's first precinct lists Provisional, Election Day, Mail in that order while Shapiro's lists Election Day, Mail, Provisional -- so a reader that takes them positionally silently swaps a county's mail and provisional columns.",
+      "turnout": "voterTurnout in the index gives all 241 precincts' voterRegistration and ballotsCast, so turnout is complete and needs no second source. The separate statistics and voterRegistration arrays are both empty for this county.",
+      "write_ins": "two buckets, disjoint rather than nested: 'Write-In' (isWriteIn, the unresolved bucket, 0 everywhere) and 'SCATTERED' (isQualifiedWriteIn, 236 votes). They sum to the contest's write-in total -- 111,637 + 101,640 + 2,979 + 0 + 236 = the published 216,492 -- so neither may be dropped for the other. A ballot option with no votes at all in a precinct is not written, which keeps 'Write-In' out of long/ and stops build.py treating it as the aggregate and discarding SCATTERED. If the county ever reports votes in both at once, the fetcher says so loudly, because build.py's aggregate rule would then undercount. Zero vote-method buckets for an option that does have votes ARE written, so every precinct's split reads eday/mail/prov rather than eday/mail wherever no provisional ballot was cast.",
+      "state_total": "the state's own Lancaster figures are internally inconsistent by 3 votes: its split columns (eday 176,522 + mail 38,787 + prov 947) sum to 216,256 while its total column sums to 216,253, because its Shapiro total is 2 below its own splits and its Garrity total 1 below. The county's API agrees with the state's splits exactly, in all nine cells. So state_counties.py --check reports Lancaster +3 on the total with every split matching to the vote, and the discrepancy is the state's arithmetic, not this county's.",
+      "election_id": "2026GeneralElection is the publishPublicElectionId, a human-written slug rather than a number, and election.isOfficialResults is still false; election.asOf is the snapshot stamp and election.publishVersionId changes with each publish.",
+      "reports": "the election carries publicReportCategories naming PDFs served from the same site -- 'Precinct/District Results by Contest Table' among them. Nothing here reads them: the JSON is the same data without a parser."
+    }
+  }
+}

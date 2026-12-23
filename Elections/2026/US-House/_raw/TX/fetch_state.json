@@ -1,0 +1,399 @@
+{
+ "clarity": {
+  "Bastrop": {
+   "bytes": 358656,
+   "districts": [
+    10,
+    27
+   ],
+   "retrieved": "2026-11-26T09:19:37Z",
+   "sha256": "7aa964f735324301e51761bf15bd367b016633a0f16c0ef2c75b92bd62606b3f",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Bastrop/127476/386593/reports/detailxml.zip",
+   "ver": "386593"
+  },
+  "Bell": {
+   "bytes": 1041819,
+   "districts": [
+    17,
+    31
+   ],
+   "retrieved": "2026-11-26T09:19:37Z",
+   "sha256": "2b32f53c85d438320f99dc391842835770ead7038fa8d881bb6bdacebe3e3873",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Bell/127475/386724/reports/detailxml.zip",
+   "ver": "386724"
+  },
+  "Bexar": {
+   "bytes": 15122805,
+   "districts": [
+    20,
+    21,
+    23,
+    35
+   ],
+   "retrieved": "2026-11-26T09:19:37Z",
+   "sha256": "850f649f133adac6a6efbdba21d1a06f8f9e99f83641f21b945862db2e27c81a",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Bexar/127291/387079/reports/detailxml.zip",
+   "ver": "387079"
+  },
+  "Dallas": {
+   "bytes": 12812858,
+   "districts": [
+    5,
+    6,
+    24,
+    30,
+    32,
+    33
+   ],
+   "retrieved": "2026-11-26T09:19:38Z",
+   "sha256": "7d2c98b4557aa9b8d00057061425d52d6096761ddcb0fac8c2d2a9d5c48d1a28",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Dallas/127396/386630/reports/detailxml.zip",
+   "ver": "386630"
+  },
+  "Denton": {
+   "bytes": 5164999,
+   "districts": [
+    4,
+    13,
+    26
+   ],
+   "retrieved": "2026-11-26T09:19:38Z",
+   "sha256": "91822f6a21af7a31d145332a87a0dc737dbb80b2df1707857602e5bdddecf57b",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Denton/127398/386687/reports/detailxml.zip",
+   "ver": "386687"
+  },
+  "El Paso": {
+   "bytes": 3162045,
+   "districts": [
+    16,
+    23
+   ],
+   "retrieved": "2026-11-26T09:19:38Z",
+   "sha256": "a94c3a62a255ad2b3bfbd1aeaf49a858dfc50add48b82d04af08f2117c57f29a",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/El_Paso/127348/387377/reports/detailxml.zip",
+   "ver": "387377"
+  },
+  "Fort Bend": {
+   "bytes": 3607999,
+   "districts": [
+    7,
+    14,
+    18,
+    22
+   ],
+   "retrieved": "2026-11-26T09:19:47Z",
+   "sha256": "c9f9eb049603c97bdf0f0d28b18455f0e7182c0b25c42988750f8c322a4b58cc",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Fort_Bend/127480/386662/reports/detailxml.zip",
+   "ver": "386662"
+  },
+  "Galveston": {
+   "bytes": 1787610,
+   "districts": [
+    14
+   ],
+   "retrieved": "2026-11-26T09:19:42Z",
+   "sha256": "4febbf3f1ca6980a9931842112d864014967d3f8f414fc8b4302f0a720dac5be",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Galveston/127478/386804/reports/detailxml.zip",
+   "ver": "386804"
+  },
+  "Gregg": {
+   "bytes": 396138,
+   "districts": [
+    1
+   ],
+   "retrieved": "2026-11-26T09:19:41Z",
+   "sha256": "cf79051c37b3218e93a010a1fbec28be5231483ba92efc9cd1406587cce96baf",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Gregg/127493/387157/reports/detailxml.zip",
+   "ver": "387157"
+  },
+  "Hidalgo": {
+   "bytes": 5219427,
+   "districts": [
+    15,
+    28
+   ],
+   "retrieved": "2026-11-26T09:28:18Z",
+   "sha256": "d268a03a4fc90e998a6e40282e580248511c7b83163d1d59aa6146fcd506c899",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Hidalgo/127350/387121/reports/detailxml.zip",
+   "ver": "387121"
+  },
+  "Hood": {
+   "bytes": 648672,
+   "note": "baseline recorded from the poller's download, not re-fetched",
+   "retrieved": "2026-11-07T12:57:07Z",
+   "sha256": "35822301255c6427ab01e355f5e47446167a3b3fb3018d039fb2b6c64251fc92",
+   "snapshot": "20261107T125700Z-poller",
+   "ver": null
+  },
+  "Hunt": {
+   "bytes": 1313469,
+   "districts": [
+    3,
+    32
+   ],
+   "retrieved": "2026-11-26T09:28:18Z",
+   "sha256": "e1a45cd47b685705026370637b5e5c6a639fc01691a765e6fbfbd204a8a6e9bd",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Hunt/127589/387387/reports/detailxml.zip",
+   "ver": "387387"
+  },
+  "Jefferson": {
+   "bytes": 1278697,
+   "districts": [
+    14,
+    36
+   ],
+   "retrieved": "2026-11-26T09:28:20Z",
+   "sha256": "9c6078618f727e1c8d43eaa4149bb8f4677689a11872240342acc07adf3fd4b0",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Jefferson/127579/386708/reports/detailxml.zip",
+   "ver": "386708"
+  },
+  "Kaufman": {
+   "bytes": 544635,
+   "districts": [
+    5
+   ],
+   "retrieved": "2026-11-26T09:28:20Z",
+   "sha256": "c0e60817639b9c1d7fc3013a0a10fc89b9cca8702f43056217d2fa9ea65ef8d4",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Kaufman/127485/387125/reports/detailxml.zip",
+   "ver": "387125"
+  },
+  "Kendall": {
+   "bytes": 208387,
+   "districts": [
+    21
+   ],
+   "retrieved": "2026-11-26T09:28:20Z",
+   "sha256": "1a08fae82221b3a1e954f547ac3064e035af1b7a4310ea9392fe7dda6f71ed2a",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Kendall/127404/387282/reports/detailxml.zip",
+   "ver": "387282"
+  },
+  "Lamar": {
+   "bytes": 403178,
+   "note": "baseline recorded from the poller's download, not re-fetched",
+   "retrieved": "2026-11-07T12:57:08Z",
+   "sha256": "96744088a8cf854322f1b0bcbfd64abe45d33cdb678a74bd1b95f4125b738d9e",
+   "snapshot": "20261107T125700Z-poller",
+   "ver": null
+  },
+  "Lubbock": {
+   "bytes": 1517911,
+   "note": "baseline recorded from the poller's download, not re-fetched",
+   "retrieved": "2026-11-07T12:57:09Z",
+   "sha256": "3dbf7f004ceb2eda4e60dad907fc2e6da945a5c7e78bdfce9b895b4085b535bc",
+   "snapshot": "20261107T125700Z-poller",
+   "ver": null
+  },
+  "Midland": {
+   "bytes": 633736,
+   "districts": [
+    11
+   ],
+   "retrieved": "2026-11-26T09:28:22Z",
+   "sha256": "2eb92e0c057b2722aab887ce5489dc3fe0c43069d94387cf111627d496cf8212",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Midland/127299/387433/reports/detailxml.zip",
+   "ver": "387433"
+  },
+  "Nueces": {
+   "bytes": 5241084,
+   "note": "baseline recorded from the poller's download, not re-fetched",
+   "retrieved": "2026-11-07T12:57:10Z",
+   "sha256": "600cdc134ecedce967a8845769569f47a8d8bb64acc8c193e8e96f79602b4664",
+   "snapshot": "20261107T125700Z-poller",
+   "ver": null
+  },
+  "Parker": {
+   "bytes": 579180,
+   "districts": [
+    12,
+    25
+   ],
+   "retrieved": "2026-11-26T09:43:26Z",
+   "sha256": "fa5222cc470da0f96fb141ff48b8829469812065bf0c1effdbbf6027107d41f1",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Parker/127479/386636/reports/detailxml.zip",
+   "ver": "386636"
+  },
+  "Robertson": {
+   "bytes": 267939,
+   "districts": [
+    17
+   ],
+   "retrieved": "2026-11-26T09:43:26Z",
+   "sha256": "dd5abff9380f1d84a6780c1d8e3765e02a4de06a1f8e36b7a5d29534f83fdb2c",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Robertson/127573/386828/reports/detailxml.zip",
+   "ver": "386828"
+  },
+  "Rockwall": {
+   "bytes": 341201,
+   "districts": [
+    32
+   ],
+   "retrieved": "2026-11-26T09:43:28Z",
+   "sha256": "685508a0958f0643a8171fda2cfdb8923d67f85f32fd19ca689e0780263aeeba",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Rockwall/127294/387082/reports/detailxml.zip",
+   "ver": "387082"
+  },
+  "Rusk": {
+   "bytes": 286753,
+   "note": "baseline recorded from the poller's download, not re-fetched",
+   "retrieved": "2026-11-07T12:57:11Z",
+   "sha256": "a11079473e593bdba748fb8c6c4c134e069951c229c3027068470e6b6667e344",
+   "snapshot": "20261107T125700Z-poller",
+   "ver": null
+  },
+  "Tarrant": {
+   "bytes": 36266531,
+   "districts": [
+    6,
+    12,
+    24,
+    25,
+    30
+   ],
+   "retrieved": "2026-11-26T09:46:09Z",
+   "sha256": "0b6c950b79914becb735b463fcae38bb9a1973741aee8f952ee979dd03f82474",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Tarrant/127297/387105/reports/detailxml.zip",
+   "ver": "387105"
+  },
+  "Travis": {
+   "bytes": 9356105,
+   "districts": [
+    10,
+    11,
+    27,
+    37
+   ],
+   "retrieved": "2026-11-25T05:53:10Z",
+   "sha256": "1a042e99217f60a6d970c31f9170fc5ad5d89659d71d7dcf31d61da89cc3be51",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261125-0053.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Travis/127492/386718/reports/detailxml.zip",
+   "ver": "386718"
+  },
+  "Victoria": {
+   "bytes": 408035,
+   "districts": [
+    27
+   ],
+   "retrieved": "2026-11-26T09:43:36Z",
+   "sha256": "959eda3aa6b733ba32f62a40e576b0e8ab0c3fe63cb3fb3afff79eb4af6cfc7d",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Victoria/127359/387111/reports/detailxml.zip",
+   "ver": "387111"
+  },
+  "Williamson": {
+   "bytes": 4208215,
+   "districts": [
+    11,
+    17,
+    31
+   ],
+   "retrieved": "2026-11-26T09:46:11Z",
+   "sha256": "f8df8ebf6ff5430bea481929370a130b55cc7ac177ff12c062366bed7e958069",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Williamson/127488/387228/reports/detailxml.zip",
+   "ver": "387228"
+  },
+  "Wood": {
+   "bytes": 446346,
+   "districts": [
+    32
+   ],
+   "retrieved": "2026-11-26T09:46:10Z",
+   "sha256": "4f04cd87dbfc642663da51e69a4035305ef1fcfb5e11c1fd2d21612f0a371df0",
+   "silent_districts": [],
+   "snapshot": "20261126T214957Z",
+   "source": "poller manifest-20261126-0419.csv",
+   "url": "https://results.enr.clarityelections.com/TX/Wood/127355/386257/reports/detailxml.zip",
+   "ver": "386257"
+  }
+ },
+ "harris": {
+  "districts": [
+   2,
+   7,
+   8,
+   9,
+   18,
+   22,
+   29,
+   36,
+   38
+  ],
+  "pv": {
+   "9288": "1c8528224ac773c55c469d834b87abaf8adc2ab615cf6ef68c03f53e27ef7b9c",
+   "9290": "531e4750e20ec395479350de91d6d7b684bfe2c9c913283989d4460b2be0304c",
+   "9292": "584d8e8d0123aed2abb8973c7f209811163a4591dd393f02b7c51726a21d8e9d",
+   "9294": "d4e9cade984c28d39043906c979f51548021c60acc006fcb658baf6899423082",
+   "9296": "c4679c8280a5203ceddda7607598f20e2d56953999c2e561039af7f94f49f4af",
+   "9298": "f745441fb32f94c5c6de08b2d60f6ae792bfb50a2399e6e42fda57fe93e8e8d2",
+   "9300": "e9e95858c554192673b63ad38860d4df26bc52eeb8ddd752a55473d70b4e90d0",
+   "9302": "9aa35e17322ac6bf636acba5ef685d889a812222ed7e9f211a1d32baa83e9256",
+   "9328": "41dbfd7f2b28a70c50e67aa9cf8eb4bffed6b508635a9ef9c269a96ecbe160d2"
+  },
+  "retrieved": "2026-11-26T21:50:15Z",
+  "snapshot": "20261126T214957Z",
+  "summary_sha256": "57d8073851e73372175ecc96263a72ffd16363570f36117556cf04e96314dd7c"
+ }
+}

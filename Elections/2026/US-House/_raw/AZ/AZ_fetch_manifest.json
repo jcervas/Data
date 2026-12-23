@@ -1,0 +1,1197 @@
+{
+  "script": "AZ_fetch.py",
+  "state": "AZ",
+  "run_utc": "20261107T230153Z",
+  "retrieved": "2026-11-07T23:01:53Z",
+  "api_base": "https://app.enhancedvoting.com/results/public/api",
+  "spa": "https://app.enhancedvoting.com/results/public/Arizona/elections/<publicElectionId>",
+  "jurisdiction": "Arizona",
+  "election_date_requested": "2026-11-03",
+  "files": [
+    {
+      "file": "ev_Arizona_jurisdiction.json",
+      "bytes": 34522,
+      "sha256": "56952da7317415348179b1e54666272a6ff9def1d2818557e02f7c34d0e01a8f"
+    },
+    {
+      "file": "ev_Arizona_statewide_data.json",
+      "bytes": 821294,
+      "sha256": "0c554b86ee302df765b5c7726d96236591ddb908e813dd19283e1083546f28a1"
+    },
+    {
+      "file": "ev_Arizona_statewide_bi_CD01.json",
+      "bytes": 841914,
+      "sha256": "918a6e7e7afb9b3822befda4a98fb40da744333f2eb381638e309ae8fce3a68a"
+    },
+    {
+      "file": "ev_Arizona_statewide_bi_CD02.json",
+      "bytes": 897830,
+      "sha256": "c8a7a07013d907863744de75737f8773f5bcb10f8ff9183f3be645fd54ac047b"
+    },
+    {
+      "file": "ev_Arizona_statewide_bi_CD03.json",
+      "bytes": 839110,
+      "sha256": "f090ddbbe5f26c8c9637ccf437e7dd7d8ac91205b339df565beaf5ff78b7c97f"
+    },
+    {
+      "file": "ev_Arizona_statewide_bi_CD04.json",
+      "bytes": 839128,
+      "sha256": "6b0c3738969c3f5ade49e7d8f5eb1b894ee80a9b9aae052d5bdabe2590edefe9"
+    },
+    {
+      "file": "ev_Arizona_statewide_bi_CD05.json",
+      "bytes": 839966,
+      "sha256": "67a649bee9dc83209fd628515941398d1a4c60dbd7ff177280b584ff30b6f680"
+    },
+    {
+      "file": "ev_Arizona_statewide_bi_CD06.json",
+      "bytes": 883717,
+      "sha256": "767b5198d197cea93c277c723615b183741c8afe1b621bd1d4687209ba0438c5"
+    },
+    {
+      "file": "ev_Arizona_statewide_bi_CD07.json",
+      "bytes": 865527,
+      "sha256": "7a9204dfaeabdfb4f5f0b9786bb8a245cac6e691fb3de749541aa3faf173a3e6"
+    },
+    {
+      "file": "ev_Arizona_statewide_bi_CD08.json",
+      "bytes": 833738,
+      "sha256": "7d988da49c03709b18243f35ad797f85164ff0bb748911081d99a2c5cbca146e"
+    },
+    {
+      "file": "ev_Arizona_statewide_bi_CD09.json",
+      "bytes": 866639,
+      "sha256": "500369986690c9d2e8039692d58bf845f64c7d87a1910cadce3421d44e1eeeb6"
+    },
+    {
+      "file": "ev_apache-county-az_data.json",
+      "bytes": 169919,
+      "sha256": "91245d5429fcfe7db8f967d580909400654e1f25111a00384c37766a5208055b"
+    },
+    {
+      "file": "ev_apache-county-az_bi_CD02.json",
+      "bytes": 474778,
+      "sha256": "f2bdeae181b32aacc90efc10bcc12faac9d05d9af73a3d2538b81792b1abeede"
+    },
+    {
+      "file": "ev_cochise-county-az_data.json",
+      "bytes": 209016,
+      "sha256": "6299372904c88bd743d51f891819e9ae50822c5995417b7fbd3b8e6b563c7e0f"
+    },
+    {
+      "file": "ev_cochise-county-az_bi_CD06.json",
+      "bytes": 624463,
+      "sha256": "8dc2fc98c30638ecc5355a45ce4a249b39722372af156823b1753a3f5e020b1b"
+    },
+    {
+      "file": "ev_cochise-county-az_bi_CD07.json",
+      "bytes": 280908,
+      "sha256": "aa1ca8693a7d0ece1c5c9fcfd7f29ba8957e4c983a3762f4228913b6193df680"
+    },
+    {
+      "file": "ev_coconino-county-az_data.json",
+      "bytes": 206532,
+      "sha256": "ae5db56e1e0ff5912fef6811f66d59f8266ff7360fd84163af91bc567e8c014f"
+    },
+    {
+      "file": "ev_coconino-county-az_bi_CD02.json",
+      "bytes": 592784,
+      "sha256": "b2ea48048f47b6003594338ad6eb44897b14647835099db5a309a7a64c784229"
+    },
+    {
+      "file": "ev_gila-county-az_data.json",
+      "bytes": 194708,
+      "sha256": "b94a7867f56b8ef0d66ebb058d77466394480205d001a2822284aecae848ed1a"
+    },
+    {
+      "file": "ev_gila-county-az_bi_CD02.json",
+      "bytes": 464948,
+      "sha256": "825cec198c74755e48dcf13f5a8137650b2251ef4dfb5f1f802a62fe5f2b5ce0"
+    },
+    {
+      "file": "ev_graham-county-az_data.json",
+      "bytes": 201153,
+      "sha256": "085803f43e1ecaa246556448593a11f145bedaa6335e02742a2e8e8f77e68260"
+    },
+    {
+      "file": "ev_graham-county-az_bi_CD02.json",
+      "bytes": 222186,
+      "sha256": "88987d7eb04a12a7d34871906a7014e3a5d7d5bf9dd61435a181a122757efe5e"
+    },
+    {
+      "file": "ev_graham-county-az_bi_CD06.json",
+      "bytes": 409944,
+      "sha256": "67b915f0d9289e458f276b31876ae7bf6df4862d3e5ecd880c2fcbf01f3e8414"
+    },
+    {
+      "file": "ev_greenlee-county-az_data.json",
+      "bytes": 172933,
+      "sha256": "3cf36d3eb76fa9ad38017bca5f87f30ea6a950f31742c51d17e814a92219763f"
+    },
+    {
+      "file": "ev_greenlee-county-az_bi_CD06.json",
+      "bytes": 239816,
+      "sha256": "f57b50a4d2802ff57dc205302e4031ea11f459e88e1313be26c6dc971dd96dcb"
+    },
+    {
+      "file": "ev_la-paz-county-az_data.json",
+      "bytes": 158225,
+      "sha256": "c84334e567bc63dd0cb8869a8f92b3d621b82d3815a8661a66e349acca66c709"
+    },
+    {
+      "file": "ev_la-paz-county-az_bi_CD09.json",
+      "bytes": 256465,
+      "sha256": "9f6a7c0387c82b48b185d29f399b0f52fd0537de2fae26303a33baaf28a95c33"
+    },
+    {
+      "file": "ev_maricopa-county-az_data.json",
+      "bytes": 857013,
+      "sha256": "bb4310455781bfa37484e616a72b4e4fea090db0dc482f387d2c7468c51f0a45"
+    },
+    {
+      "file": "ev_maricopa-county-az_bi_CD01.json",
+      "bytes": 2834940,
+      "sha256": "1cd8e8e2d4cfe5adcbd5dccba3e6659bdbdd6e3b83b2d600c84ffe2726c62662"
+    },
+    {
+      "file": "ev_maricopa-county-az_bi_CD02.json",
+      "bytes": 904861,
+      "sha256": "3da1ee29bc7549be57a3fb809f438e7b7632dea47ceba515394b111821ebac05"
+    },
+    {
+      "file": "ev_maricopa-county-az_bi_CD03.json",
+      "bytes": 1948367,
+      "sha256": "99e62adca44ebd2b7f88cfb1a8c42dbfbb1855b2b6569d652f17b82f9d8037ae"
+    },
+    {
+      "file": "ev_maricopa-county-az_bi_CD04.json",
+      "bytes": 2077420,
+      "sha256": "70f053e4e8a9a76cf521c9984a6ffcc36eddd6ef4fdee29cdf2f5784a17c2056"
+    },
+    {
+      "file": "ev_maricopa-county-az_bi_CD05.json",
+      "bytes": 1551115,
+      "sha256": "bbd6a3962035d6210b2a1ac66d6700e133d3d2e4a5b56ed59e04a999a6cdcfcb"
+    },
+    {
+      "file": "ev_maricopa-county-az_bi_CD07.json",
+      "bytes": 994111,
+      "sha256": "fe5948bad33d9a831443acabac9468ef8a6b07fcb3e3340036f56e1341f9f8bb"
+    },
+    {
+      "file": "ev_maricopa-county-az_bi_CD08.json",
+      "bytes": 1880707,
+      "sha256": "e56df2a95aa117ee1a69017c7518cb60e0537f0b4cbcec4ba5591b3659bb75db"
+    },
+    {
+      "file": "ev_maricopa-county-az_bi_CD09.json",
+      "bytes": 1808204,
+      "sha256": "d9f1bc7424ac355f4996bcbb12eeb8b2586d72cb3730fb48ed881986b53e2f64"
+    },
+    {
+      "file": "ev_mohave-county-az_data.json",
+      "bytes": 180517,
+      "sha256": "670eab776db10dc0d4190c7b63fbb41858915a5830111c1a4bae952143514e53"
+    },
+    {
+      "file": "ev_mohave-county-az_bi_CD02.json",
+      "bytes": 200784,
+      "sha256": "0aa399a90035c4f3f4e81befb7e529d147bcf28fc1abb62c9cfe81c24a00860c"
+    },
+    {
+      "file": "ev_mohave-county-az_bi_CD09.json",
+      "bytes": 362441,
+      "sha256": "c0a3fb212bfbc29df40768497d3cbe1349b92674632c669c1052bdc53122d4c3"
+    },
+    {
+      "file": "ev_navajo-county-az_data.json",
+      "bytes": 173422,
+      "sha256": "9f79ee0c1237a24c6a61498f21c12a034106af333164825a88a43184a03a4fad"
+    },
+    {
+      "file": "ev_navajo-county-az_bi_CD02.json",
+      "bytes": 304324,
+      "sha256": "04836016110692f7362991411f0840492121a2f0e1646013a5afa9a3db9463ea"
+    },
+    {
+      "file": "ev_pima-county-az_data.json",
+      "bytes": 346022,
+      "sha256": "9ab05e320c06096b79a0efee90def31eba8a5399b7d0033ae0e3fd86b460f6aa"
+    },
+    {
+      "file": "ev_pima-county-az_bi_CD06.json",
+      "bytes": 1777497,
+      "sha256": "867350c16440e42068543eb9a87deb26a5835146466c493b7d4ba9262cadfdf1"
+    },
+    {
+      "file": "ev_pima-county-az_bi_CD07.json",
+      "bytes": 976489,
+      "sha256": "aecbf6e01ad75ac54d262d08c4e40ecdac9084b647112719292f825c0c29e9d0"
+    },
+    {
+      "file": "ev_pinal-county-az_data.json",
+      "bytes": 327453,
+      "sha256": "daccd616f9806689ddf33e2d1a248469af37074dc27840a782304f338f928e77"
+    },
+    {
+      "file": "ev_pinal-county-az_bi_CD02.json",
+      "bytes": 733112,
+      "sha256": "7d21d31e9d243e02daae25d3c6af545333fc95cbc6045410a48fd9a2c67c55d4"
+    },
+    {
+      "file": "ev_pinal-county-az_bi_CD05.json",
+      "bytes": 583076,
+      "sha256": "a42359c43d83ca97bc66f0f2a92033f26f3c0c930f4976e176a1f5271a2ed2aa"
+    },
+    {
+      "file": "ev_pinal-county-az_bi_CD06.json",
+      "bytes": 591984,
+      "sha256": "f8f7b6da1fd7b10528f92bca354d4e11704b8a2aa6580af31d6b76bbae091853"
+    },
+    {
+      "file": "ev_pinal-county-az_bi_CD07.json",
+      "bytes": 355492,
+      "sha256": "28331abcc6e3c5a9aac81a963a0c068a46477701b6e02fc36edd1c44a774640a"
+    },
+    {
+      "file": "ev_santa-cruz-county-az_data.json",
+      "bytes": 187095,
+      "sha256": "d6e2c49146607ddc8c7bd6d593488af9fc71b3e8f24077081e463cdeac3f6f46"
+    },
+    {
+      "file": "ev_santa-cruz-county-az_bi_CD07.json",
+      "bytes": 324217,
+      "sha256": "c676d53b6183d619b907667de18c9f51aca9b871fddede914c5c9be5e0696280"
+    },
+    {
+      "file": "ev_yavapai-county-az_data.json",
+      "bytes": 188259,
+      "sha256": "bcf4e6d2afeea2b2ed46544d2e5403d644c9d73970315b3952fed524336cbbdd"
+    },
+    {
+      "file": "ev_yavapai-county-az_bi_CD02.json",
+      "bytes": 584901,
+      "sha256": "7af65d65f20cada66eba45062db20065839e1912e7d3ddf875fb21891993ed2e"
+    },
+    {
+      "file": "ev_yuma-county-az_data.json",
+      "bytes": 193851,
+      "sha256": "7c9fc3cb304ed70fbde4de00a3ea1d4cad9208758f078fa21d1c4199d2d16bb1"
+    },
+    {
+      "file": "ev_yuma-county-az_bi_CD07.json",
+      "bytes": 347848,
+      "sha256": "00115deacc9fd5969c59683a2d286ac8f679f55a457710492f949f24396ada2a"
+    },
+    {
+      "file": "ev_yuma-county-az_bi_CD09.json",
+      "bytes": 366262,
+      "sha256": "842cd82256f16b2c443aa0068d6a511b98771ac93ed12d1e7023c021b429c260"
+    },
+    {
+      "file": "ev_Arizona_stats.json",
+      "bytes": 24371,
+      "sha256": "ab634a01d2967e2b0893a9f072774af2391751a02002c9dbf21f9ebbc1cca2d6"
+    },
+    {
+      "file": "ev_Arizona_vr.json",
+      "bytes": 3043,
+      "sha256": "0dd472f0fc44021d10b02df7f144dd978a4eebfeae987551eba1089f5cb9f759"
+    }
+  ],
+  "election_candidates": [
+    {
+      "publicElectionId": "110326GeneralElection",
+      "electionDate": "2026-11-03",
+      "name": "2026 General Election"
+    }
+  ],
+  "publicElectionId": "110326GeneralElection",
+  "statewide": {
+    "url": "https://app.enhancedvoting.com/results/public/api/elections/Arizona/110326GeneralElection/data",
+    "asOf": "2026-11-07T20:41:38.8851048Z",
+    "lastUpdated": "2026-11-07T20:41:27.9325587Z",
+    "publishDate": "2026-11-07T20:45:17.2684944Z",
+    "isOfficialResults": false,
+    "includePrecinctResults": true,
+    "showOverUnderVotes": false,
+    "totalVoters": 4374827.0,
+    "ballotsCast": 0.0,
+    "statewide_precinct_array_len": 0,
+    "n_childLocalities": 15
+  },
+  "n_published_candidate_rows": 49,
+  "n_published_county_district_rows": 30,
+  "counties": [
+    {
+      "shortName": "apache-county-az",
+      "county": "Apache",
+      "county_fips": "04001",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/apache-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:13.4363539Z",
+      "lastUpdated": "2026-11-07T00:19:31.5906845Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 27267.0,
+      "n_precincts_in_roster": 44,
+      "ballot_item_ids": {
+        "2": "01000000-ae43-29c7-f176-08df263fbd07"
+      },
+      "districts": [
+        {
+          "district": 2,
+          "ballot_item_id": "01000000-ae43-29c7-f176-08df263fbd07",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/apache-county-az/110326GeneralElection/data/ballot-item/01000000-ae43-29c7-f176-08df263fbd07",
+          "contest_total": 26960,
+          "precinct_sum": 26960,
+          "n_precinct_breakdowns": 44,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "cochise-county-az",
+      "county": "Cochise",
+      "county_fips": "04003",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/cochise-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:10.1322563Z",
+      "lastUpdated": "2026-11-07T01:02:44.3224644Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 46613.0,
+      "n_precincts_in_roster": 55,
+      "ballot_item_ids": {
+        "6": "01000000-f0c4-e619-1c5f-08df29429bc7",
+        "7": "01000000-f0c4-e619-e09e-08df29429bc7"
+      },
+      "districts": [
+        {
+          "district": 6,
+          "ballot_item_id": "01000000-f0c4-e619-1c5f-08df29429bc7",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/cochise-county-az/110326GeneralElection/data/ballot-item/01000000-f0c4-e619-1c5f-08df29429bc7",
+          "contest_total": 37745,
+          "precinct_sum": 37745,
+          "n_precinct_breakdowns": 43,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 7,
+          "ballot_item_id": "01000000-f0c4-e619-e09e-08df29429bc7",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/cochise-county-az/110326GeneralElection/data/ballot-item/01000000-f0c4-e619-e09e-08df29429bc7",
+          "contest_total": 8330,
+          "precinct_sum": 8330,
+          "n_precinct_breakdowns": 12,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "coconino-county-az",
+      "county": "Coconino",
+      "county_fips": "04005",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/coconino-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:09.6878319Z",
+      "lastUpdated": "2026-11-06T22:21:08.7118748Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 0.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 55479.0,
+      "n_precincts_in_roster": 56,
+      "ballot_item_ids": {
+        "2": "01000000-2cfb-27a5-a68f-08df19c58798"
+      },
+      "districts": [
+        {
+          "district": 2,
+          "ballot_item_id": "01000000-2cfb-27a5-a68f-08df19c58798",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/coconino-county-az/110326GeneralElection/data/ballot-item/01000000-2cfb-27a5-a68f-08df19c58798",
+          "contest_total": 54908,
+          "precinct_sum": 54908,
+          "n_precinct_breakdowns": 56,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "gila-county-az",
+      "county": "Gila",
+      "county_fips": "04007",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/gila-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:09.7284944Z",
+      "lastUpdated": "2026-11-07T01:56:06.9240077Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 21130.0,
+      "n_precincts_in_roster": 39,
+      "ballot_item_ids": {
+        "2": "01000000-ff2f-1409-c66a-08df2b175a41"
+      },
+      "districts": [
+        {
+          "district": 2,
+          "ballot_item_id": "01000000-ff2f-1409-c66a-08df2b175a41",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/gila-county-az/110326GeneralElection/data/ballot-item/01000000-ff2f-1409-c66a-08df2b175a41",
+          "contest_total": 20841,
+          "precinct_sum": 20841,
+          "n_precinct_breakdowns": 39,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "graham-county-az",
+      "county": "Graham",
+      "county_fips": "04009",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/graham-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:10.0855894Z",
+      "lastUpdated": "2026-11-05T23:46:08.0959043Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 10525.0,
+      "n_precincts_in_roster": 23,
+      "ballot_item_ids": {
+        "2": "01000000-4272-2096-8b68-08df200b102f",
+        "6": "01000000-4272-2096-24ce-08df200b1032"
+      },
+      "districts": [
+        {
+          "district": 2,
+          "ballot_item_id": "01000000-4272-2096-8b68-08df200b102f",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/graham-county-az/110326GeneralElection/data/ballot-item/01000000-4272-2096-8b68-08df200b102f",
+          "contest_total": 732,
+          "precinct_sum": 732,
+          "n_precinct_breakdowns": 2,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 6,
+          "ballot_item_id": "01000000-4272-2096-24ce-08df200b1032",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/graham-county-az/110326GeneralElection/data/ballot-item/01000000-4272-2096-24ce-08df200b1032",
+          "contest_total": 9661,
+          "precinct_sum": 9661,
+          "n_precinct_breakdowns": 21,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "greenlee-county-az",
+      "county": "Greenlee",
+      "county_fips": "04011",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/greenlee-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:08.0452837Z",
+      "lastUpdated": "2026-11-04T22:15:10.7543431Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 2088.0,
+      "n_precincts_in_roster": 6,
+      "ballot_item_ids": {
+        "6": "01000000-c639-6905-541e-08df1d7ee036"
+      },
+      "districts": [
+        {
+          "district": 6,
+          "ballot_item_id": "01000000-c639-6905-541e-08df1d7ee036",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/greenlee-county-az/110326GeneralElection/data/ballot-item/01000000-c639-6905-541e-08df1d7ee036",
+          "contest_total": 2062,
+          "precinct_sum": 2062,
+          "n_precinct_breakdowns": 6,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "la-paz-county-az",
+      "county": "La Paz",
+      "county_fips": "04012",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/la-paz-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:13.0052779Z",
+      "lastUpdated": "2026-11-05T23:08:54.4215538Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 5343.0,
+      "n_precincts_in_roster": 11,
+      "ballot_item_ids": {
+        "9": "01000000-5929-ea70-6807-08df23f30c84"
+      },
+      "districts": [
+        {
+          "district": 9,
+          "ballot_item_id": "01000000-5929-ea70-6807-08df23f30c84",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/la-paz-county-az/110326GeneralElection/data/ballot-item/01000000-5929-ea70-6807-08df23f30c84",
+          "contest_total": 5207,
+          "precinct_sum": 5207,
+          "n_precinct_breakdowns": 11,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "maricopa-county-az",
+      "county": "Maricopa",
+      "county_fips": "04013",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/maricopa-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T20:41:39.1757994Z",
+      "lastUpdated": "2026-11-07T20:41:23.5241722Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 0.9832636,
+      "showOverUnderVotes": false,
+      "ballotsCast": 1549152.0,
+      "n_precincts_in_roster": 956,
+      "ballot_item_ids": {
+        "1": "01000000-ba19-e6b8-358d-08df1d836d31",
+        "2": "01000000-ba19-e6b8-495c-08df1d836d31",
+        "3": "01000000-ba19-e6b8-4b66-08df1d836d31",
+        "4": "01000000-ba19-e6b8-4dbd-08df1d836d31",
+        "5": "01000000-ba19-e6b8-500a-08df1d836d31",
+        "7": "01000000-ba19-e6b8-5164-08df1d836d31",
+        "8": "01000000-ba19-e6b8-52b1-08df1d836d31",
+        "9": "01000000-ba19-e6b8-5407-08df1d836d31"
+      },
+      "districts": [
+        {
+          "district": 1,
+          "ballot_item_id": "01000000-ba19-e6b8-358d-08df1d836d31",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/maricopa-county-az/110326GeneralElection/data/ballot-item/01000000-ba19-e6b8-358d-08df1d836d31",
+          "contest_total": 352696,
+          "precinct_sum": 352696,
+          "n_precinct_breakdowns": 210,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 2,
+          "ballot_item_id": "01000000-ba19-e6b8-495c-08df1d836d31",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/maricopa-county-az/110326GeneralElection/data/ballot-item/01000000-ba19-e6b8-495c-08df1d836d31",
+          "contest_total": 428,
+          "precinct_sum": 428,
+          "n_precinct_breakdowns": 6,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 3,
+          "ballot_item_id": "01000000-ba19-e6b8-4b66-08df1d836d31",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/maricopa-county-az/110326GeneralElection/data/ballot-item/01000000-ba19-e6b8-4b66-08df1d836d31",
+          "contest_total": 149292,
+          "precinct_sum": 149292,
+          "n_precinct_breakdowns": 135,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 4,
+          "ballot_item_id": "01000000-ba19-e6b8-4dbd-08df1d836d31",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/maricopa-county-az/110326GeneralElection/data/ballot-item/01000000-ba19-e6b8-4dbd-08df1d836d31",
+          "contest_total": 253819,
+          "precinct_sum": 253819,
+          "n_precinct_breakdowns": 151,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 5,
+          "ballot_item_id": "01000000-ba19-e6b8-500a-08df1d836d31",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/maricopa-county-az/110326GeneralElection/data/ballot-item/01000000-ba19-e6b8-500a-08df1d836d31",
+          "contest_total": 263608,
+          "precinct_sum": 263608,
+          "n_precinct_breakdowns": 127,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 7,
+          "ballot_item_id": "01000000-ba19-e6b8-5164-08df1d836d31",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/maricopa-county-az/110326GeneralElection/data/ballot-item/01000000-ba19-e6b8-5164-08df1d836d31",
+          "contest_total": 27293,
+          "precinct_sum": 27293,
+          "n_precinct_breakdowns": 24,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 8,
+          "ballot_item_id": "01000000-ba19-e6b8-52b1-08df1d836d31",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/maricopa-county-az/110326GeneralElection/data/ballot-item/01000000-ba19-e6b8-52b1-08df1d836d31",
+          "contest_total": 286141,
+          "precinct_sum": 286141,
+          "n_precinct_breakdowns": 186,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 9,
+          "ballot_item_id": "01000000-ba19-e6b8-5407-08df1d836d31",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/maricopa-county-az/110326GeneralElection/data/ballot-item/01000000-ba19-e6b8-5407-08df1d836d31",
+          "contest_total": 179468,
+          "precinct_sum": 179468,
+          "n_precinct_breakdowns": 117,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "mohave-county-az",
+      "county": "Mohave",
+      "county_fips": "04015",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/mohave-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:08.3221767Z",
+      "lastUpdated": "2026-11-07T00:39:40.9953186Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 78922.0,
+      "n_precincts_in_roster": 25,
+      "ballot_item_ids": {
+        "2": "01000000-68b8-edcd-12a0-08df2653ea60",
+        "9": "01000000-68b8-edcd-712c-08df2653ea60"
+      },
+      "districts": [
+        {
+          "district": 2,
+          "ballot_item_id": "01000000-68b8-edcd-12a0-08df2653ea60",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/mohave-county-az/110326GeneralElection/data/ballot-item/01000000-68b8-edcd-12a0-08df2653ea60",
+          "contest_total": 252,
+          "precinct_sum": 252,
+          "n_precinct_breakdowns": 2,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 9,
+          "ballot_item_id": "01000000-68b8-edcd-712c-08df2653ea60",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/mohave-county-az/110326GeneralElection/data/ballot-item/01000000-68b8-edcd-712c-08df2653ea60",
+          "contest_total": 77473,
+          "precinct_sum": 77473,
+          "n_precinct_breakdowns": 22,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "navajo-county-az",
+      "county": "Navajo",
+      "county_fips": "04017",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/navajo-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:11.9538393Z",
+      "lastUpdated": "2026-11-06T21:05:48.710094Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 40087.0,
+      "n_precincts_in_roster": 19,
+      "ballot_item_ids": {
+        "2": "01000000-52a3-1e99-7449-08df1a82444c"
+      },
+      "districts": [
+        {
+          "district": 2,
+          "ballot_item_id": "01000000-52a3-1e99-7449-08df1a82444c",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/navajo-county-az/110326GeneralElection/data/ballot-item/01000000-52a3-1e99-7449-08df1a82444c",
+          "contest_total": 39662,
+          "precinct_sum": 39662,
+          "n_precinct_breakdowns": 19,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "pima-county-az",
+      "county": "Pima",
+      "county_fips": "04019",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/pima-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:16.5126934Z",
+      "lastUpdated": "2026-11-07T03:09:48.2564392Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 408135.0,
+      "n_precincts_in_roster": 265,
+      "ballot_item_ids": {
+        "6": "01000000-58fd-503a-bd74-08df200eb9f6",
+        "7": "01000000-58fd-503a-fee9-08df200eb9fd"
+      },
+      "districts": [
+        {
+          "district": 6,
+          "ballot_item_id": "01000000-58fd-503a-bd74-08df200eb9f6",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/pima-county-az/110326GeneralElection/data/ballot-item/01000000-58fd-503a-bd74-08df200eb9f6",
+          "contest_total": 273637,
+          "precinct_sum": 273637,
+          "n_precinct_breakdowns": 151,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 7,
+          "ballot_item_id": "01000000-58fd-503a-fee9-08df200eb9fd",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/pima-county-az/110326GeneralElection/data/ballot-item/01000000-58fd-503a-fee9-08df200eb9fd",
+          "contest_total": 130476,
+          "precinct_sum": 130476,
+          "n_precinct_breakdowns": 114,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "pinal-county-az",
+      "county": "Pinal",
+      "county_fips": "04021",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/pinal-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:12.7922113Z",
+      "lastUpdated": "2026-11-07T01:59:57.6786008Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 160254.0,
+      "n_precincts_in_roster": 136,
+      "ballot_item_ids": {
+        "2": "01000000-e648-bf54-0b79-08df1f098355",
+        "5": "01000000-e648-bf54-68dc-08df1f098356",
+        "6": "01000000-e648-bf54-92d1-08df1f098356",
+        "7": "01000000-e648-bf54-b0a9-08df1f098356"
+      },
+      "districts": [
+        {
+          "district": 2,
+          "ballot_item_id": "01000000-e648-bf54-0b79-08df1f098355",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/pinal-county-az/110326GeneralElection/data/ballot-item/01000000-e648-bf54-0b79-08df1f098355",
+          "contest_total": 63921,
+          "precinct_sum": 63921,
+          "n_precinct_breakdowns": 59,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 5,
+          "ballot_item_id": "01000000-e648-bf54-68dc-08df1f098356",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/pinal-county-az/110326GeneralElection/data/ballot-item/01000000-e648-bf54-68dc-08df1f098356",
+          "contest_total": 59961,
+          "precinct_sum": 59961,
+          "n_precinct_breakdowns": 46,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 6,
+          "ballot_item_id": "01000000-e648-bf54-92d1-08df1f098356",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/pinal-county-az/110326GeneralElection/data/ballot-item/01000000-e648-bf54-92d1-08df1f098356",
+          "contest_total": 32720,
+          "precinct_sum": 32720,
+          "n_precinct_breakdowns": 27,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 7,
+          "ballot_item_id": "01000000-e648-bf54-b0a9-08df1f098356",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/pinal-county-az/110326GeneralElection/data/ballot-item/01000000-e648-bf54-b0a9-08df1f098356",
+          "contest_total": 1806,
+          "precinct_sum": 1806,
+          "n_precinct_breakdowns": 4,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "santa-cruz-county-az",
+      "county": "Santa Cruz",
+      "county_fips": "04023",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/santa-cruz-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:08.3453986Z",
+      "lastUpdated": "2026-11-07T03:07:42.2207518Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 13880.0,
+      "n_precincts_in_roster": 24,
+      "ballot_item_ids": {
+        "7": "01000000-8a24-abe2-5da7-08df2a4d02d9"
+      },
+      "districts": [
+        {
+          "district": 7,
+          "ballot_item_id": "01000000-8a24-abe2-5da7-08df2a4d02d9",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/santa-cruz-county-az/110326GeneralElection/data/ballot-item/01000000-8a24-abe2-5da7-08df2a4d02d9",
+          "contest_total": 13713,
+          "precinct_sum": 13713,
+          "n_precinct_breakdowns": 24,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "yavapai-county-az",
+      "county": "Yavapai",
+      "county_fips": "04025",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/yavapai-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:11.7392859Z",
+      "lastUpdated": "2026-11-07T00:38:33.9959099Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 0.9649123,
+      "showOverUnderVotes": false,
+      "ballotsCast": 121426.0,
+      "n_precincts_in_roster": 57,
+      "ballot_item_ids": {
+        "2": "01000000-63f1-c82f-18b4-08df1e60d0e4"
+      },
+      "districts": [
+        {
+          "district": 2,
+          "ballot_item_id": "01000000-63f1-c82f-18b4-08df1e60d0e4",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/yavapai-county-az/110326GeneralElection/data/ballot-item/01000000-63f1-c82f-18b4-08df1e60d0e4",
+          "contest_total": 120071,
+          "precinct_sum": 120071,
+          "n_precinct_breakdowns": 57,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    },
+    {
+      "shortName": "yuma-county-az",
+      "county": "Yuma",
+      "county_fips": "04027",
+      "data_url": "https://app.enhancedvoting.com/results/public/api/elections/yuma-county-az/110326GeneralElection/data",
+      "asOf": "2026-11-07T16:45:08.3951595Z",
+      "lastUpdated": "2026-11-07T00:00:41.0298931Z",
+      "isOfficialResults": false,
+      "precinctsReporting": 1.0,
+      "showOverUnderVotes": false,
+      "ballotsCast": 34233.0,
+      "n_precincts_in_roster": 47,
+      "ballot_item_ids": {
+        "7": "01000000-2a9c-7504-39ae-08df1a95e3c8",
+        "9": "01000000-2a9c-7504-ade9-08df1a95e3cb"
+      },
+      "districts": [
+        {
+          "district": 7,
+          "ballot_item_id": "01000000-2a9c-7504-39ae-08df1a95e3c8",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/yuma-county-az/110326GeneralElection/data/ballot-item/01000000-2a9c-7504-39ae-08df1a95e3c8",
+          "contest_total": 15006,
+          "precinct_sum": 15006,
+          "n_precinct_breakdowns": 27,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        },
+        {
+          "district": 9,
+          "ballot_item_id": "01000000-2a9c-7504-ade9-08df1a95e3cb",
+          "ballot_item_url": "https://app.enhancedvoting.com/results/public/api/elections/yuma-county-az/110326GeneralElection/data/ballot-item/01000000-2a9c-7504-ade9-08df1a95e3cb",
+          "contest_total": 18604,
+          "precinct_sum": 18604,
+          "n_precinct_breakdowns": 20,
+          "modes": [
+            "Early A.R.S. 16-579",
+            "Early Voting",
+            "Election Day",
+            "Late Early*",
+            "Provisional"
+          ],
+          "underVoteCount": null,
+          "overVoteCount": null
+        }
+      ]
+    }
+  ],
+  "districts_seen": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "n_county_district_pairs": 30,
+  "ballot_progress": {
+    "tabulated": 2574590.0,
+    "early_left": 26424.0,
+    "provisional_left": 12481.0,
+    "ready_for_tabulation": 7297.0,
+    "estimated_outstanding": 46202.0,
+    "outstanding_share_of_tabulated": 0.01795,
+    "groups_present": [
+      "Ballots Already Tabulated",
+      "Estimated ballots ready for tabulation",
+      "Estimated early ballots left to process",
+      "Estimated provisional ballots left to process",
+      "Estimated total uncounted ballots"
+    ]
+  },
+  "over_under_sources": {
+    "maricopa": {
+      "ok": true,
+      "url": "https://elections.maricopa.gov/asset/jcr:bd0ce4f7-2378-408e-a205-800cd7cf6983/ArizonaExportByPrecinct_1107_1116AM.txt",
+      "page": "https://elections.maricopa.gov/results-and-data/election-results.html",
+      "bytes": 35314472,
+      "sha256": "96f97359d2b8578cce81d83819f43683f8b8d91ef3a6f2773b41d87caa139ec1",
+      "has_overvotes_undervotes": true,
+      "n_us_house_rows": 4961,
+      "saved_as": "AZ_maricopa_precinct_export.txt",
+      "note": "tab-delimited; Overvotes/Undervotes plus per-mode Overvotes_*/Undervotes_* columns; House contests are named \"US Rep Dist CD-<n>\""
+    },
+    "pima": {
+      "ok": true,
+      "url": "https://content.civicplus.com/api/assets/az-pimacounty/1a3813ac-4338-43d8-be51-0349dea80c19",
+      "page": "https://www.pima.gov/2865/Election-Results",
+      "bytes": 736917,
+      "sha256": "f9db4ab70ce5d360d4b837f0c9d5c39f3190d1fdf78c05b2009b1d12d5cce990",
+      "has_precinct_name": true,
+      "has_us_house_columns": true,
+      "has_over_under_votes": true,
+      "n_rows": 799,
+      "saved_as": "AZ_pima_precinct_export.csv",
+      "note": "labelled \"Summary Results (CSV)\" on the page but is the full AZ SoS precinct EXPORT: row 1 contest names, row 3 candidates, OVER VOTES / UNDER VOTES columns per contest; three unlabelled rows per precinct whose mode order is NOT documented"
+    }
+  },
+  "over_under_gap": "The Enhanced Voting feed publishes NO undervotes/overvotes (showOverUnderVotes false statewide and in all 15 counties; underVoteCount/overVoteCount null everywhere), so AZ_2026_house_precinct.csv carries no UNDER/OVER rows. Maricopa and Pima are fetched here because they do publish them per precinct. The certified county canvass PDFs also report them.",
+  "fips_verified": true,
+  "county_fips": {
+    "Apache": "04001",
+    "Cochise": "04003",
+    "Coconino": "04005",
+    "Gila": "04007",
+    "Graham": "04009",
+    "Greenlee": "04011",
+    "La Paz": "04012",
+    "Maricopa": "04013",
+    "Mohave": "04015",
+    "Navajo": "04017",
+    "Pima": "04019",
+    "Pinal": "04021",
+    "Santa Cruz": "04023",
+    "Yavapai": "04025",
+    "Yuma": "04027"
+  },
+  "failures": [],
+  "warnings": [],
+  "ok": true
+}

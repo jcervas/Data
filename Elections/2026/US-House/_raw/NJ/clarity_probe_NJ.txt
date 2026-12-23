@@ -1,0 +1,22 @@
+NJ: 9 of 21 counties on Clarity; 4 with 11/3/2026 staged
+  Atlantic            6 elections  --           latest 7/7/2020 1
+  Bergen            err elections  --           latest HTTPError
+  Burlington          2 elections  --           latest 6/7/2022 1
+  Camden            err elections  --           latest HTTPError
+  Cape_May            0 elections  --           latest empty
+  Cumberland         25 elections  EID 127562   latest 7/7/2020 1
+  Essex              55 elections  EID 127486   latest 9/26/2023 
+  Gloucester          0 elections  --           latest empty
+  Hudson              0 elections  --           latest empty
+  Hunterdon         err elections  --           latest HTTPError
+  Mercer              3 elections  --           latest 9/17/2024 
+  Middlesex           0 elections  --           latest empty
+  Monmouth            0 elections  --           latest empty
+  Morris              0 elections  --           latest empty
+  Ocean              30 elections  --           latest 9/30/2014 
+  Passaic            28 elections  EID 127401   latest 6/7/2022 1
+  Salem             err elections  --           latest HTTPError
+  Somerset           44 elections  EID 127569   latest 9/24/2019 
+  Sussex            err elections  --           latest HTTPError
+  Union               0 elections  --           latest empty
+  Warren              1 elections  --           latest 8/13/2013 

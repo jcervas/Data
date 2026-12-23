@@ -1,0 +1,24 @@
+{
+  "state": "UT",
+  "current": "partial",
+  "want": "posted",
+  "check_after": "2026-11-27",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "ev-precinct-flag-and-spreadsheets",
+      "argv": ["python3", "-I", "_pipeline/probes/UT.py"],
+      "means": "posted"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "UT_fetch.py"],
+    ["python3", "-I", "UT_build.py", "--latest"]
+  ],
+  "status_args": {
+    "status": "partial",
+    "validation": "Davis equals its report and the state export exactly; Salt Lake equals them except votes in '****' privacy-redacted precincts, bounded by their Times Cast"
+  },
+  "notes": "Partial: 2 of 29 counties (Davis, Salt Lake). County boards canvass 7-14 days after the election (Utah Code 20A-4-301(1)(b), November 10-17) and the state board convenes the fourth Monday of November at noon (20A-4-306(1)(a)(i), November 23, 2026); as of 2026-11-26 the state feed is still isOfficialResults false with includePrecinctResults false and empty export precinctResults. Waiting for the statewide precinct republish of the export at mediaExportPath (Utah/export-General11032026.json), which is how the 2024 general appeared; when the probe reports includePrecinctResults true, UT_build.py needs an export route (it currently prints a NOTE and still builds only the spreadsheet counties). The probe also fires if more counties post spreadsheet precinct reports; UT_build.py fails loudly on a county it has no parser for. The 27 PDF-only counties are not parsed (SCHEMA.md format rule)."
+}

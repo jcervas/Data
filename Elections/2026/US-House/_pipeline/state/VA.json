@@ -1,0 +1,28 @@
+{
+  "last_probe": "2026-12-07T05:29:36Z",
+  "last_result": {
+    "probe_id": "ev-election-official-flag",
+    "found": true,
+    "blocked": false,
+    "official": false,
+    "fingerprint": "24175450-eaf8-4890-9200-51462972ab89",
+    "version": "24175450-eaf8-4890-9200-51462972ab89",
+    "timestamp": "2026-11-25T15:12:19Z",
+    "detail": "isOfficialResults=False includePrecinctResults=True lastUpdated=2026-11-25T14:37:04.4714612Z",
+    "url": "https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General"
+  },
+  "probes": [
+    {
+      "at": "2026-12-07T05:29:36Z",
+      "probe_id": "ev-election-official-flag",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "24175450-eaf8-4890-9200-51462972ab89",
+      "detail": "isOfficialResults=False includePrecinctResults=True lastUpdated=2026-11-25T14:37:04.4714612Z"
+    }
+  ],
+  "built_fingerprint": "24175450-eaf8-4890-9200-51462972ab89",
+  "built_at": "2026-12-07T14:11:00Z",
+  "built_level": "certified"
+}

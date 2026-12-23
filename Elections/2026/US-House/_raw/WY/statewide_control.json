@@ -1,0 +1,28 @@
+{
+ "contest": "United States Representative",
+ "columns": [
+  "Gray, Chuck",
+  "Kinney, Lisa",
+  "Johnson, Shawn",
+  "Haggit, Jeffrey",
+  "Write-Ins",
+  "Overvotes",
+  "Undervotes"
+ ],
+ "votes": [
+  99891,
+  61684,
+  13665,
+  7960,
+  1031,
+  1231,
+  6226
+ ],
+ "source_name": "Wyoming SoS 2026 General Statewide Candidates Summary",
+ "source_file": "2026_General_Statewide_Candidates_Summary.pdf",
+ "source_url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf",
+ "official": false,
+ "independent": false,
+ "derivation": "The PDF uses Type3 fonts with no /ToUnicode map and has no digit-bearing text anchor of its own, so the glyph->digit map was fitted by matching its 23 county rows to the 23 county totals measured from the county PbP PDFs (512 digit characters, one consistent 11-glyph permutation, no conflict). The Total row recorded in `votes` was decoded with that map and was NOT part of the fit, so it confirms the county figures rather than merely restating them. It is a consistency control, not an independent read; superseded by the summaries workbook in 2026_Wyoming_General_Results.zip once certified.",
+ "recorded": "2026-11-07T23:05:05Z"
+}

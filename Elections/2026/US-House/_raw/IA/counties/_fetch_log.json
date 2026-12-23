@@ -1,0 +1,2477 @@
+[
+ {
+  "county": "Adair",
+  "slug": "Adair",
+  "eid": 127078,
+  "ver_status": 200,
+  "ver": "384979",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 5081,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Adair/127078/384979/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8671,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Adair/127078/384979/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 125,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Adair/127078/384979/json/status.json"
+  }
+ },
+ {
+  "county": "Adams",
+  "slug": "Adams",
+  "eid": 127079,
+  "ver_status": 200,
+  "ver": "384888",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 4207,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Adams/127079/384888/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25525,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Adams/127079/384888/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 140,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Adams/127079/384888/json/status.json"
+  }
+ },
+ {
+  "county": "Allamakee",
+  "slug": "Allamakee",
+  "eid": 127080,
+  "ver_status": 200,
+  "ver": "385099",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 10029,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Allamakee/127080/385099/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8755,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Allamakee/127080/385099/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 485,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Allamakee/127080/385099/json/status.json"
+  }
+ },
+ {
+  "county": "Appanoose",
+  "slug": "Appanoose",
+  "eid": 127081,
+  "ver_status": 200,
+  "ver": "384445",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8857,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Appanoose/127081/384445/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8743,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Appanoose/127081/384445/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 288,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Appanoose/127081/384445/json/status.json"
+  }
+ },
+ {
+  "county": "Audubon",
+  "slug": "Audubon",
+  "eid": 127082,
+  "ver_status": 200,
+  "ver": "385878",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 4732,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Audubon/127082/385878/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25589,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Audubon/127082/385878/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 140,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Audubon/127082/385878/json/status.json"
+  }
+ },
+ {
+  "county": "Benton",
+  "slug": "Benton",
+  "eid": 127083,
+  "ver_status": 200,
+  "ver": "384845",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 14818,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Benton/127083/384845/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25579,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Benton/127083/384845/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 417,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Benton/127083/384845/json/status.json"
+  }
+ },
+ {
+  "county": "Black Hawk",
+  "slug": "Black_Hawk",
+  "eid": 127084,
+  "ver_status": 200,
+  "ver": "384733",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 38979,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Black_Hawk/127084/384733/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8968,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Black_Hawk/127084/384733/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 705,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Black_Hawk/127084/384733/json/status.json"
+  }
+ },
+ {
+  "county": "Boone",
+  "slug": "Boone",
+  "eid": 127085,
+  "ver_status": 200,
+  "ver": "384695",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 11063,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Boone/127085/384695/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25525,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Boone/127085/384695/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 260,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Boone/127085/384695/json/status.json"
+  }
+ },
+ {
+  "county": "Bremer",
+  "slug": "Bremer",
+  "eid": 127086,
+  "ver_status": 200,
+  "ver": "384749",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 12604,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Bremer/127086/384749/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8841,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Bremer/127086/384749/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 388,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Bremer/127086/384749/json/status.json"
+  }
+ },
+ {
+  "county": "Buchanan",
+  "slug": "Buchanan",
+  "eid": 127087,
+  "ver_status": 200,
+  "ver": "384582",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 9972,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Buchanan/127087/384582/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8651,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Buchanan/127087/384582/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 282,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Buchanan/127087/384582/json/status.json"
+  }
+ },
+ {
+  "county": "Buena Vista",
+  "slug": "Buena_Vista",
+  "eid": 127088,
+  "ver_status": 200,
+  "ver": "385096",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8067,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Buena_Vista/127088/385096/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8695,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Buena_Vista/127088/385096/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 172,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Buena_Vista/127088/385096/json/status.json"
+  }
+ },
+ {
+  "county": "Butler",
+  "slug": "Butler",
+  "eid": 127089,
+  "ver_status": 200,
+  "ver": "385926",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8790,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Butler/127089/385926/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 30089,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Butler/127089/385926/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 157,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Butler/127089/385926/json/status.json"
+  }
+ },
+ {
+  "county": "Calhoun",
+  "slug": "Calhoun",
+  "eid": 127090,
+  "ver_status": 200,
+  "ver": "384542",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7116,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Calhoun/127090/384542/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8629,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Calhoun/127090/384542/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 283,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Calhoun/127090/384542/json/status.json"
+  }
+ },
+ {
+  "county": "Carroll",
+  "slug": "Carroll",
+  "eid": 127091,
+  "ver_status": 200,
+  "ver": "384774",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 10397,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Carroll/127091/384774/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8846,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Carroll/127091/384774/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 343,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Carroll/127091/384774/json/status.json"
+  }
+ },
+ {
+  "county": "Cass",
+  "slug": "Cass",
+  "eid": 127092,
+  "ver_status": 200,
+  "ver": "385614",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 9518,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Cass/127092/385614/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25568,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Cass/127092/385614/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 330,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Cass/127092/385614/json/status.json"
+  }
+ },
+ {
+  "county": "Cedar",
+  "slug": "Cedar",
+  "eid": 127093,
+  "ver_status": 200,
+  "ver": "385005",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 11224,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Cedar/127093/385005/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8587,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Cedar/127093/385005/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 302,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Cedar/127093/385005/json/status.json"
+  }
+ },
+ {
+  "county": "Cerro Gordo",
+  "slug": "Cerro_Gordo",
+  "eid": 127094,
+  "ver_status": 200,
+  "ver": "384584",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 15960,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Cerro_Gordo/127094/384584/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8639,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Cerro_Gordo/127094/384584/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 426,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Cerro_Gordo/127094/384584/json/status.json"
+  }
+ },
+ {
+  "county": "Cherokee",
+  "slug": "Cherokee",
+  "eid": 127095,
+  "ver_status": 200,
+  "ver": "385850",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6530,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Cherokee/127095/385850/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8632,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Cherokee/127095/385850/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 197,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Cherokee/127095/385850/json/status.json"
+  }
+ },
+ {
+  "county": "Chickasaw",
+  "slug": "Chickasaw",
+  "eid": 127096,
+  "ver_status": 200,
+  "ver": "384740",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8135,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Chickasaw/127096/384740/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8626,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Chickasaw/127096/384740/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 236,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Chickasaw/127096/384740/json/status.json"
+  }
+ },
+ {
+  "county": "Clarke",
+  "slug": "Clarke",
+  "eid": 127097,
+  "ver_status": 200,
+  "ver": "384699",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7087,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Clarke/127097/384699/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8671,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Clarke/127097/384699/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 192,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Clarke/127097/384699/json/status.json"
+  }
+ },
+ {
+  "county": "Clay",
+  "slug": "Clay",
+  "eid": 127098,
+  "ver_status": 200,
+  "ver": "385995",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 10135,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Clay/127098/385995/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 9730,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Clay/127098/385995/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 308,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Clay/127098/385995/json/status.json"
+  }
+ },
+ {
+  "county": "Clayton",
+  "slug": "Clayton",
+  "eid": 127099,
+  "ver_status": 200,
+  "ver": "384747",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8162,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Clayton/127099/384747/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25566,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Clayton/127099/384747/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 267,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Clayton/127099/384747/json/status.json"
+  }
+ },
+ {
+  "county": "Clinton",
+  "slug": "Clinton",
+  "eid": 127100,
+  "ver_status": 200,
+  "ver": "385265",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 18548,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Clinton/127100/385265/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25525,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Clinton/127100/385265/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 407,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Clinton/127100/385265/json/status.json"
+  }
+ },
+ {
+  "county": "Crawford",
+  "slug": "Crawford",
+  "eid": 127101,
+  "ver_status": 200,
+  "ver": "384540",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6727,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Crawford/127101/384540/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8722,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Crawford/127101/384540/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 228,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Crawford/127101/384540/json/status.json"
+  }
+ },
+ {
+  "county": "Dallas",
+  "slug": "Dallas",
+  "eid": 127102,
+  "ver_status": 200,
+  "ver": "385563",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 39148,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Dallas/127102/385563/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 26394,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Dallas/127102/385563/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 615,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Dallas/127102/385563/json/status.json"
+  }
+ },
+ {
+  "county": "Davis",
+  "slug": "Davis",
+  "eid": 127103,
+  "ver_status": 200,
+  "ver": "384630",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7977,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Davis/127103/384630/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25702,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Davis/127103/384630/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 192,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Davis/127103/384630/json/status.json"
+  }
+ },
+ {
+  "county": "Decatur",
+  "slug": "Decatur",
+  "eid": 127104,
+  "ver_status": 200,
+  "ver": "385974",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6370,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Decatur/127104/385974/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 9635,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Decatur/127104/385974/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 222,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Decatur/127104/385974/json/status.json"
+  }
+ },
+ {
+  "county": "Delaware",
+  "slug": "Delaware",
+  "eid": 127105,
+  "ver_status": 200,
+  "ver": "384672",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8402,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Delaware/127105/384672/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25542,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Delaware/127105/384672/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 301,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Delaware/127105/384672/json/status.json"
+  }
+ },
+ {
+  "county": "Des Moines",
+  "slug": "Des_Moines",
+  "eid": 127106,
+  "ver_status": 200,
+  "ver": "384638",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 10081,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Des_Moines/127106/384638/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25735,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Des_Moines/127106/384638/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 245,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Des_Moines/127106/384638/json/status.json"
+  }
+ },
+ {
+  "county": "Dickinson",
+  "slug": "Dickinson",
+  "eid": 127107,
+  "ver_status": 200,
+  "ver": "384769",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8342,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Dickinson/127107/384769/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8799,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Dickinson/127107/384769/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 174,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Dickinson/127107/384769/json/status.json"
+  }
+ },
+ {
+  "county": "Dubuque",
+  "slug": "Dubuque",
+  "eid": 127108,
+  "ver_status": 200,
+  "ver": "384606",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 27610,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Dubuque/127108/384606/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 9115,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Dubuque/127108/384606/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 756,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Dubuque/127108/384606/json/status.json"
+  }
+ },
+ {
+  "county": "Emmet",
+  "slug": "Emmet",
+  "eid": 127109,
+  "ver_status": 200,
+  "ver": "384946",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7520,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Emmet/127109/384946/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8786,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Emmet/127109/384946/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 306,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Emmet/127109/384946/json/status.json"
+  }
+ },
+ {
+  "county": "Fayette",
+  "slug": "Fayette",
+  "eid": 127110,
+  "ver_status": 200,
+  "ver": "385949",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 15104,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Fayette/127110/385949/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25544,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Fayette/127110/385949/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 363,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Fayette/127110/385949/json/status.json"
+  }
+ },
+ {
+  "county": "Floyd",
+  "slug": "Floyd",
+  "eid": 127111,
+  "ver_status": 200,
+  "ver": "384860",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8730,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Floyd/127111/384860/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25794,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Floyd/127111/384860/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 279,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Floyd/127111/384860/json/status.json"
+  }
+ },
+ {
+  "county": "Franklin",
+  "slug": "Franklin",
+  "eid": 127112,
+  "ver_status": 200,
+  "ver": "384902",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 10135,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Franklin/127112/384902/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8649,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Franklin/127112/384902/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 277,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Franklin/127112/384902/json/status.json"
+  }
+ },
+ {
+  "county": "Fremont",
+  "slug": "Fremont",
+  "eid": 127113,
+  "ver_status": 200,
+  "ver": "386019",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6534,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Fremont/127113/386019/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25560,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Fremont/127113/386019/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 255,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Fremont/127113/386019/json/status.json"
+  }
+ },
+ {
+  "county": "Greene",
+  "slug": "Greene",
+  "eid": 127114,
+  "ver_status": 200,
+  "ver": "384666",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7343,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Greene/127114/384666/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8678,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Greene/127114/384666/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 179,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Greene/127114/384666/json/status.json"
+  }
+ },
+ {
+  "county": "Grundy",
+  "slug": "Grundy",
+  "eid": 127115,
+  "ver_status": 200,
+  "ver": "384931",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 5515,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Grundy/127115/384931/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25709,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Grundy/127115/384931/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 141,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Grundy/127115/384931/json/status.json"
+  }
+ },
+ {
+  "county": "Guthrie",
+  "slug": "Guthrie",
+  "eid": 127116,
+  "ver_status": 200,
+  "ver": "384881",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6722,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Guthrie/127116/384881/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8634,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Guthrie/127116/384881/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 172,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Guthrie/127116/384881/json/status.json"
+  }
+ },
+ {
+  "county": "Hamilton",
+  "slug": "Hamilton",
+  "eid": 127117,
+  "ver_status": 200,
+  "ver": "384813",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7622,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Hamilton/127117/384813/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8616,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Hamilton/127117/384813/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 189,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Hamilton/127117/384813/json/status.json"
+  }
+ },
+ {
+  "county": "Hancock",
+  "slug": "Hancock",
+  "eid": 127118,
+  "ver_status": 200,
+  "ver": "384708",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 9071,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Hancock/127118/384708/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8665,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Hancock/127118/384708/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 160,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Hancock/127118/384708/json/status.json"
+  }
+ },
+ {
+  "county": "Hardin",
+  "slug": "Hardin",
+  "eid": 127119,
+  "ver_status": 200,
+  "ver": "385109",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7319,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Hardin/127119/385109/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8633,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Hardin/127119/385109/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 256,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Hardin/127119/385109/json/status.json"
+  }
+ },
+ {
+  "county": "Harrison",
+  "slug": "Harrison",
+  "eid": 127120,
+  "ver_status": 200,
+  "ver": "384909",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 11326,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Harrison/127120/384909/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25862,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Harrison/127120/384909/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 281,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Harrison/127120/384909/json/status.json"
+  }
+ },
+ {
+  "county": "Henry",
+  "slug": "Henry",
+  "eid": 127121,
+  "ver_status": 200,
+  "ver": "385228",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6811,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Henry/127121/385228/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8655,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Henry/127121/385228/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 186,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Henry/127121/385228/json/status.json"
+  }
+ },
+ {
+  "county": "Howard",
+  "slug": "Howard",
+  "eid": 127122,
+  "ver_status": 200,
+  "ver": "385753",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 9397,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Howard/127122/385753/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 9787,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Howard/127122/385753/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 307,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Howard/127122/385753/json/status.json"
+  }
+ },
+ {
+  "county": "Humboldt",
+  "slug": "Humboldt",
+  "eid": 127123,
+  "ver_status": 200,
+  "ver": "384455",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6658,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Humboldt/127123/384455/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8687,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Humboldt/127123/384455/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 154,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Humboldt/127123/384455/json/status.json"
+  }
+ },
+ {
+  "county": "Ida",
+  "slug": "Ida",
+  "eid": 127124,
+  "ver_status": 200,
+  "ver": "384752",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6727,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Ida/127124/384752/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25474,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Ida/127124/384752/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 262,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Ida/127124/384752/json/status.json"
+  }
+ },
+ {
+  "county": "Iowa",
+  "slug": "Iowa",
+  "eid": 127125,
+  "ver_status": 200,
+  "ver": "385304",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8733,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Iowa/127125/385304/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8753,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Iowa/127125/385304/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 299,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Iowa/127125/385304/json/status.json"
+  }
+ },
+ {
+  "county": "Jackson",
+  "slug": "Jackson",
+  "eid": 127126,
+  "ver_status": 200,
+  "ver": "384815",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 13147,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Jackson/127126/384815/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 26023,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Jackson/127126/384815/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 332,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Jackson/127126/384815/json/status.json"
+  }
+ },
+ {
+  "county": "Jasper",
+  "slug": "Jasper",
+  "eid": 127127,
+  "ver_status": 200,
+  "ver": "385736",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 18286,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Jasper/127127/385736/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 32151,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Jasper/127127/385736/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 254,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Jasper/127127/385736/json/status.json"
+  }
+ },
+ {
+  "county": "Jefferson",
+  "slug": "Jefferson",
+  "eid": 127128,
+  "ver_status": 200,
+  "ver": "385114",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 10412,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Jefferson/127128/385114/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25899,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Jefferson/127128/385114/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 345,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Jefferson/127128/385114/json/status.json"
+  }
+ },
+ {
+  "county": "Johnson",
+  "slug": "Johnson",
+  "eid": 127129,
+  "ver_status": 200,
+  "ver": "384984",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 48642,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Johnson/127129/384984/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8638,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Johnson/127129/384984/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 492,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Johnson/127129/384984/json/status.json"
+  }
+ },
+ {
+  "county": "Jones",
+  "slug": "Jones",
+  "eid": 127130,
+  "ver_status": 200,
+  "ver": "385842",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 12286,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Jones/127130/385842/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8667,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Jones/127130/385842/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 341,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Jones/127130/385842/json/status.json"
+  }
+ },
+ {
+  "county": "Keokuk",
+  "slug": "Keokuk",
+  "eid": 127131,
+  "ver_status": 200,
+  "ver": "384546",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 9973,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Keokuk/127131/384546/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25512,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Keokuk/127131/384546/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 210,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Keokuk/127131/384546/json/status.json"
+  }
+ },
+ {
+  "county": "Kossuth",
+  "slug": "Kossuth",
+  "eid": 127132,
+  "ver_status": 200,
+  "ver": "384744",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 12199,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Kossuth/127132/384744/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25803,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Kossuth/127132/384744/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 238,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Kossuth/127132/384744/json/status.json"
+  }
+ },
+ {
+  "county": "Lee",
+  "slug": "Lee",
+  "eid": 127133,
+  "ver_status": 200,
+  "ver": "385618",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 13250,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Lee/127133/385618/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8661,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Lee/127133/385618/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 278,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Lee/127133/385618/json/status.json"
+  }
+ },
+ {
+  "county": "Linn",
+  "slug": "Linn",
+  "eid": 127134,
+  "ver_status": 200,
+  "ver": "385054",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 73510,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Linn/127134/385054/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8623,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Linn/127134/385054/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 962,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Linn/127134/385054/json/status.json"
+  }
+ },
+ {
+  "county": "Louisa",
+  "slug": "Louisa",
+  "eid": 127135,
+  "ver_status": 200,
+  "ver": "384614",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 5543,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Louisa/127135/384614/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25500,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Louisa/127135/384614/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 195,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Louisa/127135/384614/json/status.json"
+  }
+ },
+ {
+  "county": "Lucas",
+  "slug": "Lucas",
+  "eid": 127136,
+  "ver_status": 200,
+  "ver": "385211",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 5549,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Lucas/127136/385211/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8672,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Lucas/127136/385211/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 224,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Lucas/127136/385211/json/status.json"
+  }
+ },
+ {
+  "county": "Lyon",
+  "slug": "Lyon",
+  "eid": 127137,
+  "ver_status": 200,
+  "ver": "384579",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6987,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Lyon/127137/384579/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8617,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Lyon/127137/384579/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 267,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Lyon/127137/384579/json/status.json"
+  }
+ },
+ {
+  "county": "Madison",
+  "slug": "Madison",
+  "eid": 127138,
+  "ver_status": 200,
+  "ver": "385629",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 9911,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Madison/127138/385629/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8770,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Madison/127138/385629/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 287,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Madison/127138/385629/json/status.json"
+  }
+ },
+ {
+  "county": "Mahaska",
+  "slug": "Mahaska",
+  "eid": 127139,
+  "ver_status": 200,
+  "ver": "385610",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8835,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Mahaska/127139/385610/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8706,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Mahaska/127139/385610/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 195,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Mahaska/127139/385610/json/status.json"
+  }
+ },
+ {
+  "county": "Marion",
+  "slug": "Marion",
+  "eid": 127140,
+  "ver_status": 200,
+  "ver": "384795",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 14735,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Marion/127140/384795/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25865,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Marion/127140/384795/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 338,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Marion/127140/384795/json/status.json"
+  }
+ },
+ {
+  "county": "Marshall",
+  "slug": "Marshall",
+  "eid": 127141,
+  "ver_status": 200,
+  "ver": "384847",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 12895,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Marshall/127141/384847/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8858,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Marshall/127141/384847/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 337,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Marshall/127141/384847/json/status.json"
+  }
+ },
+ {
+  "county": "Mills",
+  "slug": "Mills",
+  "eid": 127142,
+  "ver_status": 200,
+  "ver": "384937",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 9170,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Mills/127142/384937/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8863,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Mills/127142/384937/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 357,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Mills/127142/384937/json/status.json"
+  }
+ },
+ {
+  "county": "Mitchell",
+  "slug": "Mitchell",
+  "eid": 127143,
+  "ver_status": 200,
+  "ver": "385024",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 10423,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Mitchell/127143/385024/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8669,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Mitchell/127143/385024/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 168,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Mitchell/127143/385024/json/status.json"
+  }
+ },
+ {
+  "county": "Monona",
+  "slug": "Monona",
+  "eid": 127144,
+  "ver_status": 200,
+  "ver": "384973",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7538,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Monona/127144/384973/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25741,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Monona/127144/384973/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 260,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Monona/127144/384973/json/status.json"
+  }
+ },
+ {
+  "county": "Monroe",
+  "slug": "Monroe",
+  "eid": 127145,
+  "ver_status": 200,
+  "ver": "385935",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6250,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Monroe/127145/385935/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25801,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Monroe/127145/385935/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 467,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Monroe/127145/385935/json/status.json"
+  }
+ },
+ {
+  "county": "Montgomery",
+  "slug": "Montgomery",
+  "eid": 127146,
+  "ver_status": 200,
+  "ver": "384893",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6916,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Montgomery/127146/384893/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25526,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Montgomery/127146/384893/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 238,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Montgomery/127146/384893/json/status.json"
+  }
+ },
+ {
+  "county": "Muscatine",
+  "slug": "Muscatine",
+  "eid": 127147,
+  "ver_status": 200,
+  "ver": "385180",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 18712,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Muscatine/127147/385180/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8743,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Muscatine/127147/385180/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 346,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Muscatine/127147/385180/json/status.json"
+  }
+ },
+ {
+  "county": "O'Brien",
+  "slug": "O'Brien",
+  "eid": 127148,
+  "ver_status": 200,
+  "ver": "385776",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6991,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/O'Brien/127148/385776/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 9182,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/O'Brien/127148/385776/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 269,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/O'Brien/127148/385776/json/status.json"
+  }
+ },
+ {
+  "county": "Osceola",
+  "slug": "Osceola",
+  "eid": 127149,
+  "ver_status": 200,
+  "ver": "384741",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 5680,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Osceola/127149/384741/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25525,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Osceola/127149/384741/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 191,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Osceola/127149/384741/json/status.json"
+  }
+ },
+ {
+  "county": "Page",
+  "slug": "Page",
+  "eid": 127150,
+  "ver_status": 200,
+  "ver": "384800",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8278,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Page/127150/384800/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8621,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Page/127150/384800/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 255,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Page/127150/384800/json/status.json"
+  }
+ },
+ {
+  "county": "Palo Alto",
+  "slug": "Palo_Alto",
+  "eid": 127151,
+  "ver_status": 200,
+  "ver": "385771",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7416,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Palo_Alto/127151/385771/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8764,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Palo_Alto/127151/385771/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 374,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Palo_Alto/127151/385771/json/status.json"
+  }
+ },
+ {
+  "county": "Plymouth",
+  "slug": "Plymouth",
+  "eid": 127152,
+  "ver_status": 200,
+  "ver": "384871",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 9333,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Plymouth/127152/384871/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8629,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Plymouth/127152/384871/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 308,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Plymouth/127152/384871/json/status.json"
+  }
+ },
+ {
+  "county": "Pocahontas",
+  "slug": "Pocahontas",
+  "eid": 127153,
+  "ver_status": 200,
+  "ver": "384745",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7755,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Pocahontas/127153/384745/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8743,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Pocahontas/127153/384745/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 262,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Pocahontas/127153/384745/json/status.json"
+  }
+ },
+ {
+  "county": "Polk",
+  "slug": "Polk",
+  "eid": 127154,
+  "ver_status": 200,
+  "ver": "385135",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 183419,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Polk/127154/385135/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8654,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Polk/127154/385135/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 1620,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Polk/127154/385135/json/status.json"
+  }
+ },
+ {
+  "county": "Pottawattamie",
+  "slug": "Pottawattamie",
+  "eid": 127155,
+  "ver_status": 200,
+  "ver": "385964",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 31592,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Pottawattamie/127155/385964/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 32343,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Pottawattamie/127155/385964/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 474,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Pottawattamie/127155/385964/json/status.json"
+  }
+ },
+ {
+  "county": "Poweshiek",
+  "slug": "Poweshiek",
+  "eid": 127156,
+  "ver_status": 200,
+  "ver": "384882",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 9119,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Poweshiek/127156/384882/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25512,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Poweshiek/127156/384882/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 231,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Poweshiek/127156/384882/json/status.json"
+  }
+ },
+ {
+  "county": "Ringgold",
+  "slug": "Ringgold",
+  "eid": 127157,
+  "ver_status": 200,
+  "ver": "384573",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6037,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Ringgold/127157/384573/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8668,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Ringgold/127157/384573/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 193,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Ringgold/127157/384573/json/status.json"
+  }
+ },
+ {
+  "county": "Sac",
+  "slug": "Sac",
+  "eid": 127158,
+  "ver_status": 200,
+  "ver": "384819",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7155,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Sac/127158/384819/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25627,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Sac/127158/384819/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 211,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Sac/127158/384819/json/status.json"
+  }
+ },
+ {
+  "county": "Scott",
+  "slug": "Scott",
+  "eid": 127159,
+  "ver_status": 200,
+  "ver": "384855",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 61742,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Scott/127159/384855/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 9065,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Scott/127159/384855/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 843,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Scott/127159/384855/json/status.json"
+  }
+ },
+ {
+  "county": "Shelby",
+  "slug": "Shelby",
+  "eid": 127160,
+  "ver_status": 200,
+  "ver": "384784",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 9319,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Shelby/127160/384784/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8746,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Shelby/127160/384784/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 278,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Shelby/127160/384784/json/status.json"
+  }
+ },
+ {
+  "county": "Sioux",
+  "slug": "Sioux",
+  "eid": 127161,
+  "ver_status": 200,
+  "ver": "384557",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 8961,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Sioux/127161/384557/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8860,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Sioux/127161/384557/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 412,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Sioux/127161/384557/json/status.json"
+  }
+ },
+ {
+  "county": "Story",
+  "slug": "Story",
+  "eid": 127162,
+  "ver_status": 200,
+  "ver": "385598",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 37555,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Story/127162/385598/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 26301,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Story/127162/385598/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 621,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Story/127162/385598/json/status.json"
+  }
+ },
+ {
+  "county": "Tama",
+  "slug": "Tama",
+  "eid": 127163,
+  "ver_status": 200,
+  "ver": "384857",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 10543,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Tama/127163/384857/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25688,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Tama/127163/384857/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 250,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Tama/127163/384857/json/status.json"
+  }
+ },
+ {
+  "county": "Taylor",
+  "slug": "Taylor",
+  "eid": 127164,
+  "ver_status": 200,
+  "ver": "385132",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 5900,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Taylor/127164/385132/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25501,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Taylor/127164/385132/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 188,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Taylor/127164/385132/json/status.json"
+  }
+ },
+ {
+  "county": "Union",
+  "slug": "Union",
+  "eid": 127165,
+  "ver_status": 200,
+  "ver": "385913",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 6743,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Union/127165/385913/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 27439,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Union/127165/385913/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 257,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Union/127165/385913/json/status.json"
+  }
+ },
+ {
+  "county": "Van Buren",
+  "slug": "Van_Buren",
+  "eid": 127166,
+  "ver_status": 200,
+  "ver": "384611",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 5803,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Van_Buren/127166/384611/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8643,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Van_Buren/127166/384611/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 132,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Van_Buren/127166/384611/json/status.json"
+  }
+ },
+ {
+  "county": "Wapello",
+  "slug": "Wapello",
+  "eid": 127167,
+  "ver_status": 200,
+  "ver": "385119",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 15131,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Wapello/127167/385119/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8619,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Wapello/127167/385119/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 283,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Wapello/127167/385119/json/status.json"
+  }
+ },
+ {
+  "county": "Warren",
+  "slug": "Warren",
+  "eid": 127168,
+  "ver_status": 200,
+  "ver": "385009",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 27203,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Warren/127168/385009/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 26107,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Warren/127168/385009/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 1131,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Warren/127168/385009/json/status.json"
+  }
+ },
+ {
+  "county": "Washington",
+  "slug": "Washington",
+  "eid": 127169,
+  "ver_status": 200,
+  "ver": "384876",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7774,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Washington/127169/384876/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25636,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Washington/127169/384876/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 184,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Washington/127169/384876/json/status.json"
+  }
+ },
+ {
+  "county": "Wayne",
+  "slug": "Wayne",
+  "eid": 127170,
+  "ver_status": 200,
+  "ver": "384563",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 5976,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Wayne/127170/384563/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25555,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Wayne/127170/384563/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 134,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Wayne/127170/384563/json/status.json"
+  }
+ },
+ {
+  "county": "Webster",
+  "slug": "Webster",
+  "eid": 127171,
+  "ver_status": 200,
+  "ver": "385065",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 14748,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Webster/127171/385065/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8643,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Webster/127171/385065/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 389,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Webster/127171/385065/json/status.json"
+  }
+ },
+ {
+  "county": "Winnebago",
+  "slug": "Winnebago",
+  "eid": 127172,
+  "ver_status": 200,
+  "ver": "384831",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7446,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Winnebago/127172/384831/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 8747,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Winnebago/127172/384831/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 252,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Winnebago/127172/384831/json/status.json"
+  }
+ },
+ {
+  "county": "Winneshiek",
+  "slug": "Winneshiek",
+  "eid": 127173,
+  "ver_status": 200,
+  "ver": "384807",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 12146,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Winneshiek/127173/384807/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25742,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Winneshiek/127173/384807/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 276,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Winneshiek/127173/384807/json/status.json"
+  }
+ },
+ {
+  "county": "Woodbury",
+  "slug": "Woodbury",
+  "eid": 127174,
+  "ver_status": 200,
+  "ver": "384977",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 32746,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Woodbury/127174/384977/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25612,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Woodbury/127174/384977/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 577,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Woodbury/127174/384977/json/status.json"
+  }
+ },
+ {
+  "county": "Worth",
+  "slug": "Worth",
+  "eid": 127175,
+  "ver_status": 200,
+  "ver": "385089",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7469,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Worth/127175/385089/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25695,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Worth/127175/385089/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 236,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Worth/127175/385089/json/status.json"
+  }
+ },
+ {
+  "county": "Wright",
+  "slug": "Wright",
+  "eid": 127176,
+  "ver_status": 200,
+  "ver": "385653",
+  "detailxml.zip": {
+   "status": 200,
+   "bytes": 7664,
+   "ctype": "application/zip",
+   "url": "https://electionresults.iowa.gov/IA/Wright/127176/385653/reports/detailxml.zip"
+  },
+  "electionsettings.json": {
+   "status": 200,
+   "bytes": 25806,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Wright/127176/385653/json/en/electionsettings.json"
+  },
+  "status.json": {
+   "status": 200,
+   "bytes": 490,
+   "ctype": "application/json",
+   "url": "https://electionresults.iowa.gov/IA/Wright/127176/385653/json/status.json"
+  }
+ }
+]

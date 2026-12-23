@@ -1,0 +1,10 @@
+TX_fetch 20261107T230456Z  targets=33  raw=/Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/TX
+  Texas SoS publishes no precinct results, ever: this is inherently a county harvest and there is no statewide fallback.
+  SoS ElectionConstants years: 2019-2024  (no 2026)
+  Gregg (48183, clarity)
+    -> UNCHANGED: same bytes as 20261107T125700Z-poller
+  Harris (48201, harris)
+    Harris: 9 US House contests, districts [2, 7, 8, 9, 18, 22, 29, 36, 38], every one reconciles to its contest tv
+    -> UNCHANGED: same bytes as the recorded snapshot
+  Rusk (48401, clarity)
+    -> UNCHANGED: same bytes as 20261107T125700Z-poller

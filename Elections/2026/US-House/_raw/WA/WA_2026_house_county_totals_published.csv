@@ -1,0 +1,301 @@
+county,district,office_name,contest_id,ballot_name,choice_id,party,total
+Adams County,4,Congressional District 4 - U.S. Representative,186950,Ballots Cast,,,2052
+Adams County,4,Congressional District 4 - U.S. Representative,186950,Amanda McKinney,1601894,(Prefers Republican Party),1158
+Adams County,4,Congressional District 4 - U.S. Representative,186950,John Duresky,1601895,(Prefers Democratic Party),855
+Adams County,4,Congressional District 4 - U.S. Representative,186950,Write-in,9910,,8
+Adams County,4,Congressional District 4 - U.S. Representative,186950,Over Votes,,,0
+Adams County,4,Congressional District 4 - U.S. Representative,186950,Under Votes,,,31
+Adams County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,2037
+Adams County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),1543
+Adams County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),431
+Adams County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,11
+Adams County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,0
+Adams County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,52
+Asotin County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,9336
+Asotin County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),5503
+Asotin County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),3614
+Asotin County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,23
+Asotin County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,1
+Asotin County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,195
+Benton County,4,Congressional District 4 - U.S. Representative,186950,Ballots Cast,,,76106
+Benton County,4,Congressional District 4 - U.S. Representative,186950,Amanda McKinney,1601894,(Prefers Republican Party),41491
+Benton County,4,Congressional District 4 - U.S. Representative,186950,John Duresky,1601895,(Prefers Democratic Party),32840
+Benton County,4,Congressional District 4 - U.S. Representative,186950,Write-in,9910,,157
+Benton County,4,Congressional District 4 - U.S. Representative,186950,Over Votes,,,160
+Benton County,4,Congressional District 4 - U.S. Representative,186950,Under Votes,,,1458
+Chelan County,8,Congressional District 8 - U.S. Representative,186954,Ballots Cast,,,35631
+Chelan County,8,Congressional District 8 - U.S. Representative,186954,Kim Schrier,1601904,(Prefers Democratic Party),18057
+Chelan County,8,Congressional District 8 - U.S. Representative,186954,Spencer Meline,1601903,(Prefers Republican Party),16890
+Chelan County,8,Congressional District 8 - U.S. Representative,186954,Write-in,9910,,66
+Chelan County,8,Congressional District 8 - U.S. Representative,186954,Over Votes,,,4
+Chelan County,8,Congressional District 8 - U.S. Representative,186954,Under Votes,,,614
+Clallam County,6,Congressional District 6 - U.S. Representative,186952,Ballots Cast,,,25766
+Clallam County,6,Congressional District 6 - U.S. Representative,186952,Emily Randall,1601898,(Prefers Democratic Party),15386
+Clallam County,6,Congressional District 6 - U.S. Representative,186952,Teresa Fox,1601899,(Prefers Republican Party),9898
+Clallam County,6,Congressional District 6 - U.S. Representative,186952,Write-in,9910,,30
+Clallam County,6,Congressional District 6 - U.S. Representative,186952,Over Votes,,,0
+Clallam County,6,Congressional District 6 - U.S. Representative,186952,Under Votes,,,452
+Clark County,3,Congressional District 3 - U.S. Representative,186949,Ballots Cast,,,233869
+Clark County,3,Congressional District 3 - U.S. Representative,186949,John Braun,1601893,(Prefers Republican Party),91521
+Clark County,3,Congressional District 3 - U.S. Representative,186949,Marie Gluesenkamp Perez,1601892,(Prefers Democratic Party),135653
+Clark County,3,Congressional District 3 - U.S. Representative,186949,Write-in,9910,,2280
+Clark County,3,Congressional District 3 - U.S. Representative,186949,Over Votes,,,14
+Clark County,3,Congressional District 3 - U.S. Representative,186949,Under Votes,,,4401
+Columbia County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,1986
+Columbia County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),1365
+Columbia County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),572
+Columbia County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,8
+Columbia County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,0
+Columbia County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,41
+Cowlitz County,3,Congressional District 3 - U.S. Representative,186949,Ballots Cast,,,48341
+Cowlitz County,3,Congressional District 3 - U.S. Representative,186949,John Braun,1601893,(Prefers Republican Party),25390
+Cowlitz County,3,Congressional District 3 - U.S. Representative,186949,Marie Gluesenkamp Perez,1601892,(Prefers Democratic Party),21767
+Cowlitz County,3,Congressional District 3 - U.S. Representative,186949,Write-in,9910,,435
+Cowlitz County,3,Congressional District 3 - U.S. Representative,186949,Over Votes,,,1
+Cowlitz County,3,Congressional District 3 - U.S. Representative,186949,Under Votes,,,748
+Douglas County,4,Congressional District 4 - U.S. Representative,186950,Ballots Cast,,,15837
+Douglas County,4,Congressional District 4 - U.S. Representative,186950,Amanda McKinney,1601894,(Prefers Republican Party),9314
+Douglas County,4,Congressional District 4 - U.S. Representative,186950,John Duresky,1601895,(Prefers Democratic Party),6092
+Douglas County,4,Congressional District 4 - U.S. Representative,186950,Write-in,9910,,25
+Douglas County,4,Congressional District 4 - U.S. Representative,186950,Over Votes,,,0
+Douglas County,4,Congressional District 4 - U.S. Representative,186950,Under Votes,,,406
+Douglas County,8,Congressional District 8 - U.S. Representative,186954,Ballots Cast,,,277
+Douglas County,8,Congressional District 8 - U.S. Representative,186954,Kim Schrier,1601904,(Prefers Democratic Party),117
+Douglas County,8,Congressional District 8 - U.S. Representative,186954,Spencer Meline,1601903,(Prefers Republican Party),147
+Douglas County,8,Congressional District 8 - U.S. Representative,186954,Write-in,9910,,1
+Douglas County,8,Congressional District 8 - U.S. Representative,186954,Over Votes,,,0
+Douglas County,8,Congressional District 8 - U.S. Representative,186954,Under Votes,,,12
+Ferry County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,2498
+Ferry County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),1561
+Ferry County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),843
+Ferry County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,6
+Ferry County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,0
+Ferry County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,88
+Franklin County,4,Congressional District 4 - U.S. Representative,186950,Ballots Cast,,,21290
+Franklin County,4,Congressional District 4 - U.S. Representative,186950,Amanda McKinney,1601894,(Prefers Republican Party),10353
+Franklin County,4,Congressional District 4 - U.S. Representative,186950,John Duresky,1601895,(Prefers Democratic Party),10287
+Franklin County,4,Congressional District 4 - U.S. Representative,186950,Write-in,9910,,28
+Franklin County,4,Congressional District 4 - U.S. Representative,186950,Over Votes,,,0
+Franklin County,4,Congressional District 4 - U.S. Representative,186950,Under Votes,,,622
+Franklin County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,2121
+Franklin County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),1615
+Franklin County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),423
+Franklin County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,9
+Franklin County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,0
+Franklin County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,74
+Garfield County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,1304
+Garfield County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),975
+Garfield County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),280
+Garfield County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,4
+Garfield County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,0
+Garfield County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,45
+Grant County,4,Congressional District 4 - U.S. Representative,186950,Ballots Cast,,,21960
+Grant County,4,Congressional District 4 - U.S. Representative,186950,Amanda McKinney,1601894,(Prefers Republican Party),14112
+Grant County,4,Congressional District 4 - U.S. Representative,186950,John Duresky,1601895,(Prefers Democratic Party),7174
+Grant County,4,Congressional District 4 - U.S. Representative,186950,Write-in,9910,,22
+Grant County,4,Congressional District 4 - U.S. Representative,186950,Over Votes,,,0
+Grant County,4,Congressional District 4 - U.S. Representative,186950,Under Votes,,,652
+Grays Harbor County,6,Congressional District 6 - U.S. Representative,186952,Ballots Cast,,,24595
+Grays Harbor County,6,Congressional District 6 - U.S. Representative,186952,Emily Randall,1601898,(Prefers Democratic Party),12067
+Grays Harbor County,6,Congressional District 6 - U.S. Representative,186952,Teresa Fox,1601899,(Prefers Republican Party),12001
+Grays Harbor County,6,Congressional District 6 - U.S. Representative,186952,Write-in,9910,,25
+Grays Harbor County,6,Congressional District 6 - U.S. Representative,186952,Over Votes,,,11
+Grays Harbor County,6,Congressional District 6 - U.S. Representative,186952,Under Votes,,,491
+Island County,2,Congressional District 2 - U.S. Representative,186948,Ballots Cast,,,43477
+Island County,2,Congressional District 2 - U.S. Representative,186948,Rick Larsen,1601890,(Prefers Democratic Party),26821
+Island County,2,Congressional District 2 - U.S. Representative,186948,Edwin H. Feller,1601891,(Prefers Republican Party),15873
+Island County,2,Congressional District 2 - U.S. Representative,186948,Write-in,9910,,94
+Island County,2,Congressional District 2 - U.S. Representative,186948,Over Votes,,,2
+Island County,2,Congressional District 2 - U.S. Representative,186948,Under Votes,,,687
+Jefferson County,6,Congressional District 6 - U.S. Representative,186952,Ballots Cast,,,0
+Jefferson County,6,Congressional District 6 - U.S. Representative,186952,Emily Randall,1601898,(Prefers Democratic Party),15051
+Jefferson County,6,Congressional District 6 - U.S. Representative,186952,Teresa Fox,1601899,(Prefers Republican Party),4746
+Jefferson County,6,Congressional District 6 - U.S. Representative,186952,Write-in,9910,,26
+Jefferson County,6,Congressional District 6 - U.S. Representative,186952,Over Votes,,,0
+Jefferson County,6,Congressional District 6 - U.S. Representative,186952,Under Votes,,,310
+King County,1,Congressional District 1 - U.S. Representative,186947,Ballots Cast,,,95589
+King County,1,Congressional District 1 - U.S. Representative,186947,Suzan DelBene,1601889,(Prefers Democratic Party),69665
+King County,1,Congressional District 1 - U.S. Representative,186947,Mary Silva,1601888,(Prefers Republican Party),23148
+King County,1,Congressional District 1 - U.S. Representative,186947,Write-in,9910,,304
+King County,1,Congressional District 1 - U.S. Representative,186947,Over Votes,,,0
+King County,1,Congressional District 1 - U.S. Representative,186947,Under Votes,,,0
+King County,7,Congressional District 7 - U.S. Representative,186953,Ballots Cast,,,322863
+King County,7,Congressional District 7 - U.S. Representative,186953,Pramila Jayapal,1601900,(Prefers Democratic Party),276134
+King County,7,Congressional District 7 - U.S. Representative,186953,Nirav Sheth,1601901,(Prefers Republican Party),38437
+King County,7,Congressional District 7 - U.S. Representative,186953,Write-in,9910,,1208
+King County,7,Congressional District 7 - U.S. Representative,186953,Over Votes,,,0
+King County,7,Congressional District 7 - U.S. Representative,186953,Under Votes,,,0
+King County,8,Congressional District 8 - U.S. Representative,186954,Ballots Cast,,,161083
+King County,8,Congressional District 8 - U.S. Representative,186954,Kim Schrier,1601904,(Prefers Democratic Party),102731
+King County,8,Congressional District 8 - U.S. Representative,186954,Spencer Meline,1601903,(Prefers Republican Party),54605
+King County,8,Congressional District 8 - U.S. Representative,186954,Write-in,9910,,467
+King County,8,Congressional District 8 - U.S. Representative,186954,Over Votes,,,0
+King County,8,Congressional District 8 - U.S. Representative,186954,Under Votes,,,0
+King County,9,Congressional District 9 - U.S. Representative,186955,Ballots Cast,,,215349
+King County,9,Congressional District 9 - U.S. Representative,186955,Adam Smith,1601906,(Prefers Democratic Party),157887
+King County,9,Congressional District 9 - U.S. Representative,186955,Doug Basler,1601905,(Prefers Republican Party),50593
+King County,9,Congressional District 9 - U.S. Representative,186955,Write-in,9910,,1448
+King County,9,Congressional District 9 - U.S. Representative,186955,Over Votes,,,0
+King County,9,Congressional District 9 - U.S. Representative,186955,Under Votes,,,0
+Kitsap County,6,Congressional District 6 - U.S. Representative,186952,Ballots Cast,,,120095
+Kitsap County,6,Congressional District 6 - U.S. Representative,186952,Emily Randall,1601898,(Prefers Democratic Party),75221
+Kitsap County,6,Congressional District 6 - U.S. Representative,186952,Teresa Fox,1601899,(Prefers Republican Party),42211
+Kitsap County,6,Congressional District 6 - U.S. Representative,186952,Write-in,9910,,176
+Kitsap County,6,Congressional District 6 - U.S. Representative,186952,Over Votes,,,6
+Kitsap County,6,Congressional District 6 - U.S. Representative,186952,Under Votes,,,2481
+Kittitas County,8,Congressional District 8 - U.S. Representative,186954,Ballots Cast,,,20950
+Kittitas County,8,Congressional District 8 - U.S. Representative,186954,Kim Schrier,1601904,(Prefers Democratic Party),9691
+Kittitas County,8,Congressional District 8 - U.S. Representative,186954,Spencer Meline,1601903,(Prefers Republican Party),10856
+Kittitas County,8,Congressional District 8 - U.S. Representative,186954,Write-in,9910,,50
+Kittitas County,8,Congressional District 8 - U.S. Representative,186954,Over Votes,,,0
+Kittitas County,8,Congressional District 8 - U.S. Representative,186954,Under Votes,,,353
+Klickitat County,4,Congressional District 4 - U.S. Representative,186950,Ballots Cast,,,10240
+Klickitat County,4,Congressional District 4 - U.S. Representative,186950,Amanda McKinney,1601894,(Prefers Republican Party),5155
+Klickitat County,4,Congressional District 4 - U.S. Representative,186950,John Duresky,1601895,(Prefers Democratic Party),4835
+Klickitat County,4,Congressional District 4 - U.S. Representative,186950,Write-in,9910,,9
+Klickitat County,4,Congressional District 4 - U.S. Representative,186950,Over Votes,,,0
+Klickitat County,4,Congressional District 4 - U.S. Representative,186950,Under Votes,,,241
+Lewis County,3,Congressional District 3 - U.S. Representative,186949,Ballots Cast,,,38695
+Lewis County,3,Congressional District 3 - U.S. Representative,186949,John Braun,1601893,(Prefers Republican Party),23953
+Lewis County,3,Congressional District 3 - U.S. Representative,186949,Marie Gluesenkamp Perez,1601892,(Prefers Democratic Party),13803
+Lewis County,3,Congressional District 3 - U.S. Representative,186949,Write-in,9910,,228
+Lewis County,3,Congressional District 3 - U.S. Representative,186949,Over Votes,,,8
+Lewis County,3,Congressional District 3 - U.S. Representative,186949,Under Votes,,,703
+Lincoln County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,5597
+Lincoln County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),4122
+Lincoln County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),1374
+Lincoln County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,16
+Lincoln County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,1
+Lincoln County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,84
+Mason County,6,Congressional District 6 - U.S. Representative,186952,Ballots Cast,,,21759
+Mason County,6,Congressional District 6 - U.S. Representative,186952,Emily Randall,1601898,(Prefers Democratic Party),11352
+Mason County,6,Congressional District 6 - U.S. Representative,186952,Teresa Fox,1601899,(Prefers Republican Party),10022
+Mason County,6,Congressional District 6 - U.S. Representative,186952,Write-in,9910,,22
+Mason County,6,Congressional District 6 - U.S. Representative,186952,Over Votes,,,14
+Mason County,6,Congressional District 6 - U.S. Representative,186952,Under Votes,,,349
+Okanogan County,4,Congressional District 4 - U.S. Representative,186950,Ballots Cast,,,16740
+Okanogan County,4,Congressional District 4 - U.S. Representative,186950,Amanda McKinney,1601894,(Prefers Republican Party),8738
+Okanogan County,4,Congressional District 4 - U.S. Representative,186950,John Duresky,1601895,(Prefers Democratic Party),7438
+Okanogan County,4,Congressional District 4 - U.S. Representative,186950,Write-in,9910,,17
+Okanogan County,4,Congressional District 4 - U.S. Representative,186950,Over Votes,,,3
+Okanogan County,4,Congressional District 4 - U.S. Representative,186950,Under Votes,,,544
+Pacific County,3,Congressional District 3 - U.S. Representative,186949,Ballots Cast,,,12275
+Pacific County,3,Congressional District 3 - U.S. Representative,186949,John Braun,1601893,(Prefers Republican Party),5477
+Pacific County,3,Congressional District 3 - U.S. Representative,186949,Marie Gluesenkamp Perez,1601892,(Prefers Democratic Party),6372
+Pacific County,3,Congressional District 3 - U.S. Representative,186949,Write-in,9910,,96
+Pacific County,3,Congressional District 3 - U.S. Representative,186949,Over Votes,,,0
+Pacific County,3,Congressional District 3 - U.S. Representative,186949,Under Votes,,,330
+Pend Oreille County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,6983
+Pend Oreille County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),4612
+Pend Oreille County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),2165
+Pend Oreille County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,24
+Pend Oreille County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,0
+Pend Oreille County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,182
+Pierce County,6,Congressional District 6 - U.S. Representative,186952,Ballots Cast,,,107464
+Pierce County,6,Congressional District 6 - U.S. Representative,186952,Emily Randall,1601898,(Prefers Democratic Party),70359
+Pierce County,6,Congressional District 6 - U.S. Representative,186952,Teresa Fox,1601899,(Prefers Republican Party),33875
+Pierce County,6,Congressional District 6 - U.S. Representative,186952,Write-in,9910,,270
+Pierce County,6,Congressional District 6 - U.S. Representative,186952,Over Votes,,,162
+Pierce County,6,Congressional District 6 - U.S. Representative,186952,Under Votes,,,2798
+Pierce County,8,Congressional District 8 - U.S. Representative,186954,Ballots Cast,,,70701
+Pierce County,8,Congressional District 8 - U.S. Representative,186954,Kim Schrier,1601904,(Prefers Democratic Party),30827
+Pierce County,8,Congressional District 8 - U.S. Representative,186954,Spencer Meline,1601903,(Prefers Republican Party),38182
+Pierce County,8,Congressional District 8 - U.S. Representative,186954,Write-in,9910,,167
+Pierce County,8,Congressional District 8 - U.S. Representative,186954,Over Votes,,,128
+Pierce County,8,Congressional District 8 - U.S. Representative,186954,Under Votes,,,1397
+Pierce County,10,Congressional District 10 - U.S. Representative,186956,Ballots Cast,,,158876
+Pierce County,10,Congressional District 10 - U.S. Representative,186956,Marilyn Strickland,1601908,(Prefers Democratic Party),95225
+Pierce County,10,Congressional District 10 - U.S. Representative,186956,Chris D. Chung,1601907,(Prefers Republican Party),58056
+Pierce County,10,Congressional District 10 - U.S. Representative,186956,Write-in,9910,,833
+Pierce County,10,Congressional District 10 - U.S. Representative,186956,Over Votes,,,348
+Pierce County,10,Congressional District 10 - U.S. Representative,186956,Under Votes,,,4414
+San Juan County,2,Congressional District 2 - U.S. Representative,186948,Ballots Cast,,,8847
+San Juan County,2,Congressional District 2 - U.S. Representative,186948,Rick Larsen,1601890,(Prefers Democratic Party),6823
+San Juan County,2,Congressional District 2 - U.S. Representative,186948,Edwin H. Feller,1601891,(Prefers Republican Party),1819
+San Juan County,2,Congressional District 2 - U.S. Representative,186948,Write-in,9910,,35
+San Juan County,2,Congressional District 2 - U.S. Representative,186948,Over Votes,,,0
+San Juan County,2,Congressional District 2 - U.S. Representative,186948,Under Votes,,,168
+Skagit County,2,Congressional District 2 - U.S. Representative,186948,Ballots Cast,,,45828
+Skagit County,2,Congressional District 2 - U.S. Representative,186948,Rick Larsen,1601890,(Prefers Democratic Party),27674
+Skagit County,2,Congressional District 2 - U.S. Representative,186948,Edwin H. Feller,1601891,(Prefers Republican Party),17355
+Skagit County,2,Congressional District 2 - U.S. Representative,186948,Write-in,9910,,100
+Skagit County,2,Congressional District 2 - U.S. Representative,186948,Over Votes,,,2
+Skagit County,2,Congressional District 2 - U.S. Representative,186948,Under Votes,,,697
+Skamania County,3,Congressional District 3 - U.S. Representative,186949,Ballots Cast,,,6085
+Skamania County,3,Congressional District 3 - U.S. Representative,186949,John Braun,1601893,(Prefers Republican Party),2925
+Skamania County,3,Congressional District 3 - U.S. Representative,186949,Marie Gluesenkamp Perez,1601892,(Prefers Democratic Party),3003
+Skamania County,3,Congressional District 3 - U.S. Representative,186949,Write-in,9910,,41
+Skamania County,3,Congressional District 3 - U.S. Representative,186949,Over Votes,,,0
+Skamania County,3,Congressional District 3 - U.S. Representative,186949,Under Votes,,,116
+Snohomish County,1,Congressional District 1 - U.S. Representative,186947,Ballots Cast,,,178189
+Snohomish County,1,Congressional District 1 - U.S. Representative,186947,Suzan DelBene,1601889,(Prefers Democratic Party),109256
+Snohomish County,1,Congressional District 1 - U.S. Representative,186947,Mary Silva,1601888,(Prefers Republican Party),64968
+Snohomish County,1,Congressional District 1 - U.S. Representative,186947,Write-in,9910,,458
+Snohomish County,1,Congressional District 1 - U.S. Representative,186947,Over Votes,,,195
+Snohomish County,1,Congressional District 1 - U.S. Representative,186947,Under Votes,,,3312
+Snohomish County,2,Congressional District 2 - U.S. Representative,186948,Ballots Cast,,,119098
+Snohomish County,2,Congressional District 2 - U.S. Representative,186948,Rick Larsen,1601890,(Prefers Democratic Party),81950
+Snohomish County,2,Congressional District 2 - U.S. Representative,186948,Edwin H. Feller,1601891,(Prefers Republican Party),34277
+Snohomish County,2,Congressional District 2 - U.S. Representative,186948,Write-in,9910,,388
+Snohomish County,2,Congressional District 2 - U.S. Representative,186948,Over Votes,,,155
+Snohomish County,2,Congressional District 2 - U.S. Representative,186948,Under Votes,,,2328
+Snohomish County,8,Congressional District 8 - U.S. Representative,186954,Ballots Cast,,,28084
+Snohomish County,8,Congressional District 8 - U.S. Representative,186954,Kim Schrier,1601904,(Prefers Democratic Party),12995
+Snohomish County,8,Congressional District 8 - U.S. Representative,186954,Spencer Meline,1601903,(Prefers Republican Party),14548
+Snohomish County,8,Congressional District 8 - U.S. Representative,186954,Write-in,9910,,33
+Snohomish County,8,Congressional District 8 - U.S. Representative,186954,Over Votes,,,30
+Snohomish County,8,Congressional District 8 - U.S. Representative,186954,Under Votes,,,478
+Spokane County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,207099
+Spokane County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),99419
+Spokane County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),104705
+Spokane County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,739
+Spokane County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,7
+Spokane County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,2229
+Stevens County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,12853
+Stevens County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),8556
+Stevens County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),4042
+Stevens County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,56
+Stevens County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,1
+Stevens County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,198
+Thurston County,3,Congressional District 3 - U.S. Representative,186949,Ballots Cast,,,13446
+Thurston County,3,Congressional District 3 - U.S. Representative,186949,John Braun,1601893,(Prefers Republican Party),7863
+Thurston County,3,Congressional District 3 - U.S. Representative,186949,Marie Gluesenkamp Perez,1601892,(Prefers Democratic Party),5134
+Thurston County,3,Congressional District 3 - U.S. Representative,186949,Write-in,9910,,117
+Thurston County,3,Congressional District 3 - U.S. Representative,186949,Over Votes,,,1
+Thurston County,3,Congressional District 3 - U.S. Representative,186949,Under Votes,,,331
+Thurston County,10,Congressional District 10 - U.S. Representative,186956,Ballots Cast,,,93837
+Thurston County,10,Congressional District 10 - U.S. Representative,186956,Marilyn Strickland,1601908,(Prefers Democratic Party),60785
+Thurston County,10,Congressional District 10 - U.S. Representative,186956,Chris D. Chung,1601907,(Prefers Republican Party),30300
+Thurston County,10,Congressional District 10 - U.S. Representative,186956,Write-in,9910,,629
+Thurston County,10,Congressional District 10 - U.S. Representative,186956,Over Votes,,,3
+Thurston County,10,Congressional District 10 - U.S. Representative,186956,Under Votes,,,2120
+Wahkiakum County,3,Congressional District 3 - U.S. Representative,186949,Ballots Cast,,,2612
+Wahkiakum County,3,Congressional District 3 - U.S. Representative,186949,John Braun,1601893,(Prefers Republican Party),1349
+Wahkiakum County,3,Congressional District 3 - U.S. Representative,186949,Marie Gluesenkamp Perez,1601892,(Prefers Democratic Party),1171
+Wahkiakum County,3,Congressional District 3 - U.S. Representative,186949,Write-in,9910,,19
+Wahkiakum County,3,Congressional District 3 - U.S. Representative,186949,Over Votes,,,0
+Wahkiakum County,3,Congressional District 3 - U.S. Representative,186949,Under Votes,,,73
+Walla Walla County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,0
+Walla Walla County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),6051
+Walla Walla County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),6045
+Walla Walla County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,14
+Walla Walla County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,0
+Walla Walla County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,204
+Whatcom County,2,Congressional District 2 - U.S. Representative,186948,Ballots Cast,,,116140
+Whatcom County,2,Congressional District 2 - U.S. Representative,186948,Rick Larsen,1601890,(Prefers Democratic Party),75245
+Whatcom County,2,Congressional District 2 - U.S. Representative,186948,Edwin H. Feller,1601891,(Prefers Republican Party),38246
+Whatcom County,2,Congressional District 2 - U.S. Representative,186948,Write-in,9910,,595
+Whatcom County,2,Congressional District 2 - U.S. Representative,186948,Over Votes,,,157
+Whatcom County,2,Congressional District 2 - U.S. Representative,186948,Under Votes,,,1897
+Whitman County,5,Congressional District 5 - U.S. Representative,186951,Ballots Cast,,,10990
+Whitman County,5,Congressional District 5 - U.S. Representative,186951,Michael Baumgartner,1601897,(Prefers Republican Party),4689
+Whitman County,5,Congressional District 5 - U.S. Representative,186951,Carmela Conroy,1601896,(Prefers Democratic Party),6158
+Whitman County,5,Congressional District 5 - U.S. Representative,186951,Write-in,9910,,31
+Whitman County,5,Congressional District 5 - U.S. Representative,186951,Over Votes,,,0
+Whitman County,5,Congressional District 5 - U.S. Representative,186951,Under Votes,,,112
+Yakima County,4,Congressional District 4 - U.S. Representative,186950,Ballots Cast,,,62078
+Yakima County,4,Congressional District 4 - U.S. Representative,186950,Amanda McKinney,1601894,(Prefers Republican Party),29633
+Yakima County,4,Congressional District 4 - U.S. Representative,186950,John Duresky,1601895,(Prefers Democratic Party),30882
+Yakima County,4,Congressional District 4 - U.S. Representative,186950,Write-in,9910,,215
+Yakima County,4,Congressional District 4 - U.S. Representative,186950,Over Votes,,,6
+Yakima County,4,Congressional District 4 - U.S. Representative,186950,Under Votes,,,1342

@@ -1,0 +1,254 @@
+{
+  "last_probe": "2026-12-22T22:40:14Z",
+  "last_result": {
+    "probe_id": "ems-house-numbers",
+    "found": true,
+    "blocked": false,
+    "official": false,
+    "fingerprint": "225c6ee10748171e",
+    "version": "62029",
+    "timestamp": null,
+    "detail": "version 62029; US House total 1283746",
+    "url": "https://ctemspublic.tgstg.net/ng-app/data/election/108/62029/stateVotes_Electiondata.json"
+  },
+  "probes": [
+    {
+      "at": "2026-11-27T04:40:10Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "76abb5349fee6c98",
+      "detail": "version 57038; US House total 1283744"
+    },
+    {
+      "at": "2026-11-28T04:40:15Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "76abb5349fee6c98",
+      "detail": "version 57267; US House total 1283744"
+    },
+    {
+      "at": "2026-11-29T04:40:11Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "76abb5349fee6c98",
+      "detail": "version 57465; US House total 1283744"
+    },
+    {
+      "at": "2026-11-30T04:40:13Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "76abb5349fee6c98",
+      "detail": "version 57683; US House total 1283744"
+    },
+    {
+      "at": "2026-12-01T04:40:10Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "76abb5349fee6c98",
+      "detail": "version 57871; US House total 1283744"
+    },
+    {
+      "at": "2026-12-02T04:40:14Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 58079; US House total 1283746"
+    },
+    {
+      "at": "2026-12-03T04:40:10Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 58260; US House total 1283746"
+    },
+    {
+      "at": "2026-12-04T04:40:14Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 58409; US House total 1283746"
+    },
+    {
+      "at": "2026-12-05T04:40:14Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 58562; US House total 1283746"
+    },
+    {
+      "at": "2026-12-06T04:40:10Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 58773; US House total 1283746"
+    },
+    {
+      "at": "2026-12-07T04:56:14Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 58949; US House total 1283746"
+    },
+    {
+      "at": "2026-12-08T04:42:48Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 59139; US House total 1283746"
+    },
+    {
+      "at": "2026-12-09T04:43:26Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 59332; US House total 1283746"
+    },
+    {
+      "at": "2026-12-10T04:40:14Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 59524; US House total 1283746"
+    },
+    {
+      "at": "2026-12-11T04:45:04Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 59716; US House total 1283746"
+    },
+    {
+      "at": "2026-12-12T04:51:30Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 59942; US House total 1283746"
+    },
+    {
+      "at": "2026-12-13T04:40:14Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 60178; US House total 1283746"
+    },
+    {
+      "at": "2026-12-14T05:13:28Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 60397; US House total 1283746"
+    },
+    {
+      "at": "2026-12-15T10:40:11Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 60629; US House total 1283746"
+    },
+    {
+      "at": "2026-12-16T10:40:08Z",
+      "probe_id": "electionhistory-2026-general-posted",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-17T16:40:14Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 61075; US House total 1283746"
+    },
+    {
+      "at": "2026-12-18T16:40:10Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 61260; US House total 1283746"
+    },
+    {
+      "at": "2026-12-19T18:08:11Z",
+      "probe_id": "electionhistory-2026-general-posted",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-20T22:54:00Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 61648; US House total 1283746"
+    },
+    {
+      "at": "2026-12-21T22:40:15Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 61820; US House total 1283746"
+    },
+    {
+      "at": "2026-12-22T22:40:14Z",
+      "probe_id": "ems-house-numbers",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "225c6ee10748171e",
+      "detail": "version 62029; US House total 1283746"
+    }
+  ],
+  "built_fingerprint": "225c6ee10748171e",
+  "built_at": "2026-12-02T04:56:13Z",
+  "built_level": "unofficial",
+  "baseline_adopted": "2026-11-27T04:40:10Z"
+}

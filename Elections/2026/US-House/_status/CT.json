@@ -1,0 +1,50 @@
+{
+  "state": "CT",
+  "status": "collected",
+  "precinct_level_available": true,
+  "official": false,
+  "source_name": "Connecticut Secretary of the State, Elections Management System public reporting (election night reporting) -- Reports tab statewide export, all towns x all polling places x Congressional 1-5, election id 108 (11/03/2026 November 2026 State Election)",
+  "source_url": "https://ctemspublic.tgstg.net/Default.aspx",
+  "source_version": "58079",
+  "source_timestamp": null,
+  "format": "CSV from the ENR Report tab: POST JSON to Default.aspx/GetDownloadValues (townID, pollingplaces, Congressional, fileType), then GET Default.aspx returns the file (content-disposition November2026StateElection.csv). Same endpoint also serves Detail XLS/TXT/XML. Underlying town-level JSON feeds live at /ng-app/data/election/108/<version>/*.json",
+  "retrieved": "2026-12-02T04:40:14Z",
+  "refreshed": "2026-12-02T04:56:13Z",
+  "n_precincts": 770,
+  "n_counties": 8,
+  "n_districts": 5,
+  "n_rows": 2943,
+  "total_votes": 1283746,
+  "validation": "polling-place rows sum to the SOTS stateVotes district totals and every candidate line exactly (5/5 CDs), and every town x CD cell equals townVotes, all from one data version",
+  "county_level_share": 0.0,
+  "expected_precinct_date": null,
+  "revisit_after": "2026-11-30",
+  "county_site_fallback": false,
+  "notes": "[2026-12-02] Pipeline rebuild: probe ems-house-numbers found unofficial (version 58079; US House total 1283746). | [2026-11-26] Re-pulled 2026-11-26 from the EMS (data version 52930 -> 56974); still unofficial: all 169 towns marked '( *Unofficial Results )' and the official canvass (CGS 9-315: last Wednesday of the month, 2026-11-25) is not yet published. Total 1,284,149 -> 1,283,744 (-405): North Canaan now reports (+1,244, CD5; it was all-zero on 11/07), Hebron CD2 -1,837 (a correction), Brooklyn -200, Wallingford +228 and 16 smaller town changes; 774 of 774 polling places now carry US House rows (770 distinct labels). CT_fetch.py rewritten to be self-contained and re-runnable (re-derives election id and data version, fetches the feeds and the statewide report itself, serial per-polling-place pulls for the collision groups), and CT_build.py now asserts reconciliation before writing. | GEOGRAPHY: sub-town VOTING DISTRICT / polling place, not just town. Connecticut reports by TOWN (169 towns) in its public summary views, but the ENR Reports tab exports results per town-polling place, which is Connecticut's voting district -- 774 statewide, 771 carrying US House rows, 768 distinct after summing identically-labeled units (see below). This IS a genuine precinct-level file, finer than town. `precinct` is the source's own full polling place label verbatim from the ENR lookup, 'Town-<voting district>-<polling place name>' (some towns use 'Town-<district>-<place number>-<name>'); `precinct_id` is the SOTS numeric polling place id. COUNTY FIPS CHOICE: legacy 8-county FIPS 09001 Fairfield, 09003 Hartford, 09005 Litchfield, 09007 Middlesex, 09009 New Haven, 09011 New London, 09013 Tolland, 09015 Windham. Reasons: (1) the state's own ENR lookup data carries exactly these 8 counties and assigns every one of the 169 towns to one of them, and SCHEMA.md requires the county name as the state prints it; (2) continuity with historical election data. Verified against Census codes2020 national_county2020.txt and st09_ct_cou2020.txt (all 8 present, class H4), and the town-to-county crosswalk was verified town by town against Census st09_ct_cousub2020.txt: 169/169 towns agree, 0 mismatches. The post-2022 Council of Governments planning-region county-equivalents (verified in the 2024 Census Gazetteer) are 09110 Capitol, 09120 Greater Bridgeport, 09130 Lower Connecticut River Valley, 09140 Naugatuck Valley, 09150 Northeastern Connecticut, 09160 Northwest Hills, 09170 South Central Connecticut, 09180 Southeastern Connecticut, 09190 Western Connecticut; they are NOT used here, but a town-to-planning-region crosswalk can be rebuilt from Census county subdivision files if needed. UNOFFICIAL: every town in the ENR carries '( *Unofficial Results )'. Statewide reporting shows 774 of 774 precincts and 169 of 169 towns in, turnout 57.36%. The official Statement of Vote (by town and voting district) is not published yet; SOTS certified the 2024 general on 2024-11-27 under CGS 9-315 and 9-319 and published the Statement of Vote afterward, so expect the 2026 official canvass in late November 2026 -- revisit then. NOT REPORTED: North Canaan (1 polling place, Town Hall - McCarthy Room) has all-zero US House results in the SOTS data and therefore no rows here; its congressional votes are missing from the state's own published totals too, so the file still reconciles. 168 of 169 towns have US House rows. Two further polling places carry no US House rows (Litchfield-3-Litchfield Town Hall, Windsor Locks-1-Mario Gatti Town Hall); both are stale/unused units. 12 precincts total 0 US House votes. NO UNDERVOTES/OVERVOTES: the CT ENR publishes no undervote or overvote counts at any geography, so none are in this file. CROSS-ENDORSEMENT: Connecticut lists a cross-endorsed candidate once per party line; each line is a separate row (Austin REP + IND in CD2, Hayes DEM + WFP in CD5). Do not double count -- sum the lines per candidate. The ENR also publishes a candidateGrouping feed with the combined totals. DUPLICATE SOURCE LABELS: three polling-place pairs share an identical full source label and were summed per SCHEMA rule 'joins are not always 1:1' (Marlborough-1-Marlborough Town Hall = 3553+4011, Southington-7-Thalberg School = 3022+4003, Windsor Locks-2-Windsor Locks High School = 778+2896); in each pair one member is an empty stale unit, so the sum adds only zeros. Those rows carry a '+'-joined precinct_id. NON-PLACE REPORTING UNITS: three units are not places -- Groton-1-Early Voting/ ABS/ SDR, Rocky Hill-4-Town Hall Council Chambers Central Counting for Absentee Ballots, New Haven-10-Wilbur Cross High School - Federal -- totaling 1,509 votes, 0.12% of the statewide House vote. They are kept with the source's own labels and NOT allocated. Otherwise Connecticut folds absentee and early votes into the voting district, so county_level_share is 0. SPLIT TOWNS: 5 towns straddle two congressional districts (Glastonbury 1/2, Middletown 1/3, Shelton 3/4, Torrington 1/5, Waterbury 3/5); the polling-place geography resolves them. NO MODE SPLITS: the export gives no mode detail, so no _bymode sidecar. TRAP FOR NEXT TIME: the statewide export is reachable only through the Reports tab of the AngularJS ENR app (ng-app/controller/ReportController.js), not from any link on portal.ct.gov; the public JSON data layer stops at town level. The ENR report generator is NOT concurrency-safe -- 8 parallel sessions made it return header-only CSVs for 337 of 774 per-polling-place requests, which silently loses ~42% of the vote. One statewide request is reliable; per-polling-place requests must be serial and verified. The export identifies a polling place by NAME ONLY, and 55 name groups in 36 towns cover 119 polling places that share a name within their town (Killingly 'Bd Of Ed Central Office - Cafeteria' x4, Litchfield 'Litchfield Town Hall' x4, Hamden 'West Woods School' x3 ...); those 119 were fetched individually and each group's sum verified against the statewide export before use, so no row was assigned by row order. One name needed 1:1 elimination inside its town: the export prints 'American Legion Hall' for Middletown-8-American Legion Hall, Post  75 - District 8.",
+  "history": [
+    {
+      "refreshed": "2026-11-26T22:09:41Z",
+      "by": "manual",
+      "status": "collected",
+      "official": false,
+      "source_version": "EMS election 108, data version 56974 (56976 at end of pull; US House feeds identical)",
+      "source_timestamp": null,
+      "retrieved": "2026-11-26T21:56:34Z",
+      "n_rows": 2943,
+      "total_votes": 1283744,
+      "note": "Re-pulled 2026-11-26 from the EMS (data version 52930 -> 56974); still unofficial: all 169 towns marked '( *Unofficial Results )' and the official canvass (CGS 9-315: last Wednesday of the month, 2026-11-25) is not yet published. Total 1,284,149 -> 1,283,744 (-405): North Canaan now reports (+1,244, CD5; it was all-zero on 11/07), Hebron CD2 -1,837 (a correction), Brooklyn -200, Wallingford +228 and 16 smaller town changes; 774 of 774 polling places now carry US House rows (770 distinct labels). CT_fetch.py rewritten to be self-contained and re-runnable (re-derives election id and data version, fetches the feeds and the statewide report itself, serial per-polling-place pulls for the collision groups), and CT_build.py now asserts reconciliation before writing."
+    },
+    {
+      "refreshed": "2026-12-02T04:56:13Z",
+      "by": "pipeline",
+      "status": "collected",
+      "official": false,
+      "source_version": "58079",
+      "source_timestamp": null,
+      "retrieved": "2026-12-02T04:40:14Z",
+      "n_rows": 2943,
+      "total_votes": 1283746,
+      "note": "Pipeline rebuild: probe ems-house-numbers found unofficial (version 58079; US House total 1283746)."
+    }
+  ]
+}

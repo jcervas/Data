@@ -1,0 +1,12 @@
+{
+  "state": "NY",
+  "current": "none",
+  "want": null,
+  "check_after": null,
+  "interval_hours": 168,
+  "access": "blocked",
+  "probes": [],
+  "run": [],
+  "notes": "county_sites_only: the State Board publishes county-level results only; election-district results live with the 58 local boards (heterogeneous PDF/CSV). Nothing statewide is expected, so nothing is probed. elections.ny.gov is behind a Cloudflare challenge.",
+  "status_args": {}
+}

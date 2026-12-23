@@ -6,3 +6,19 @@
 .DS_Store
 Census/2010/blocks/PA/DECENNIALPL2010.P1_data_with_overlays_2021-08-12T135041.csv
 .DS_Store
+
+# Raw source downloads: kept on disk, not in Git (files already tracked stay tracked)
+Elections/2026/US-House/_raw/
+Elections/2026/precinct-boundaries/RDH/
+Elections/2026/precinct-boundaries/*/raw/
+Elections/2026/rdh/
+Elections/PA-2026-precinct-sources/snapshots/
+
+# Over GitHub's 100 MB file limit
+Elections/2026/precinct-boundaries/CA/CA_precincts_2026-06-02.gpkg
+
+# Python bytecode
+__pycache__/
+
+# Local login for OK_fetch.py
+Elections/2026/US-House/.ok_login.json

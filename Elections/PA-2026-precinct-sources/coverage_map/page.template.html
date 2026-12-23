@@ -1,0 +1,402 @@
+<title>PA Precinct Coverage</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a cartographic plate — map holds the width, a rail of county detail
+   and a focus queue sits beside it, stacking under the map on a phone. */
+:root{
+  --paper:#f4f5f3; --plate:#fffffe; --ink:#16191c; --ink-2:#4a5257; --ink-3:#7c868c;
+  --rule:#d7dbd6; --rule-2:#e7eae6;
+  --both:#1d6d62; --res:#5a84a8; --geo:#c4873a; --none:#c9cfc8; --void:#e4e8e2;
+  --rstand:#86bdb2; --gstand:#e6c497;
+  --accent:#1d6d62; --warn:#a8553a;
+  --sans:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#101315; --plate:#171b1e; --ink:#e8ebe8; --ink-2:#a3adb2; --ink-3:#6e7a80;
+  --rule:#2a3034; --rule-2:#21272a;
+  --both:#4fbfae; --res:#7fa9cf; --geo:#d9a05b; --none:#343c41; --void:#22282c;
+  --rstand:#2c7268; --gstand:#7f6136;
+  --accent:#4fbfae; --warn:#d98a6a; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#101315; --plate:#171b1e; --ink:#e8ebe8; --ink-2:#a3adb2; --ink-3:#6e7a80;
+  --rule:#2a3034; --rule-2:#21272a;
+  --both:#4fbfae; --res:#7fa9cf; --geo:#d9a05b; --none:#343c41; --void:#22282c;
+  --rstand:#2c7268; --gstand:#7f6136;
+  --accent:#4fbfae; --warn:#d98a6a; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);
+  font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:28px 56px}
+h1{font-size:clamp(23px,3.4vw,33px);font-weight:600;letter-spacing:-.02em;
+  margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--ink-2);margin:0;max-width:66ch}
+.sub b{color:var(--ink);font-weight:600}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-3);margin:0 0 10px}
+
+.tiles{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule);
+  grid-template-columns:repeat(auto-fit,minmax(142px,1fr));margin:24px 0 0}
+.tile{background:var(--plate);padding:13px 15px 14px}
+/* Five tiles in a two-up grid leave the last one beside a hole; let it span. */
+@media (max-width:620px){.tiles .tile:last-child{grid-column:1/-1}}
+.tile .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--ink-3)}
+.tile .v{font-size:25px;font-weight:600;letter-spacing:-.02em;
+  font-variant-numeric:tabular-nums;margin-top:3px}
+.tile .n{font-size:12px;color:var(--ink-2);margin-top:1px}
+
+.board{display:grid;gap:20px;margin-top:26px;
+  grid-template-columns:minmax(0,1.62fr) minmax(0,1fr)}
+@media (max-width:860px){.board{grid-template-columns:minmax(0,1fr)}}
+
+.plate{background:var(--plate);border:1px solid var(--rule);min-width:0}
+.plate-hd{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:baseline;
+  justify-content:space-between;padding:12px 15px;border-bottom:1px solid var(--rule-2)}
+.plate-hd h2{font-size:13px;font-weight:600;margin:0;letter-spacing:.01em}
+.toggles{display:flex;gap:6px;flex-wrap:wrap}
+button.t{font-family:var(--mono);font-size:11px;letter-spacing:.04em;
+  background:transparent;color:var(--ink-2);border:1px solid var(--rule);
+  padding:4px 9px;cursor:pointer;border-radius:2px}
+button.t:hover{color:var(--ink);border-color:var(--ink-3)}
+button.t[aria-pressed="true"]{background:var(--ink);color:var(--plate);
+  border-color:var(--ink)}
+button.t:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);
+  outline-offset:2px}
+
+#map{display:block;width:100%;height:auto;background:var(--plate)}
+/* Strokes are set in device pixels, not viewBox units: the map scales from
+   1000 units down to whatever width it gets, which took a 0.45-unit precinct
+   line below one pixel and made it vanish. */
+#map path.cty{stroke:var(--plate);stroke-width:1;vector-effect:non-scaling-stroke;
+  cursor:pointer}
+#map path.cty.sel{stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
+#map path.prec{fill:none;stroke:var(--plate);stroke-width:.75;opacity:.6;
+  vector-effect:non-scaling-stroke;pointer-events:none;transition:opacity .25s}
+#map.noprec path.prec{opacity:0}
+/* Cells, for a county whose precincts cannot be drawn: municipal boundaries
+   split as far as the evidence allows. Marked so the unit reads as a stand-in
+   at a glance: an exact cell (a precinct that is a whole municipality) is
+   drawn like a precinct, a provisional one dotted, and one holding several
+   precincts dashed. */
+#map path.cell{fill:none;stroke:var(--plate);stroke-width:.9;opacity:.75;
+  vector-effect:non-scaling-stroke;pointer-events:none;transition:opacity .25s}
+#map path.cell.provisional{stroke-dasharray:.6 1.6;stroke-linecap:round}
+#map path.cell.aggregate{stroke-dasharray:2.5 2}
+#map.noprec path.cell{opacity:0}
+#map text.lbl{font-family:var(--mono);font-size:8.5px;fill:var(--ink-3);
+  pointer-events:none}
+
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;padding:11px 15px;
+  border-top:1px solid var(--rule-2);font-size:12px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:11px;height:11px;border:1px solid rgba(0,0,0,.18);flex:0 0 auto}
+
+.rail{display:flex;flex-direction:column;gap:20px;min-width:0}
+.detail{padding:15px}
+.detail .nm{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.detail .fips{font-family:var(--mono);font-size:11px;color:var(--ink-3)}
+.badge{display:inline-block;font-family:var(--mono);font-size:10.5px;
+  letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;
+  border:1px solid currentColor;border-radius:2px;margin-top:9px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;margin:14px 0 0;
+  font-size:13.5px}
+dt{color:var(--ink-3);font-family:var(--mono);font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;padding-top:2px}
+dd{margin:0;font-variant-numeric:tabular-nums;min-width:0;overflow-wrap:anywhere}
+.note{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--rule-2);
+  font-size:13px;color:var(--ink-2)}
+.note a{color:var(--accent)}
+
+.queue{max-height:420px;overflow-y:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{position:sticky;top:0;background:var(--plate);text-align:left;
+  font-family:var(--mono);font-size:10px;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--ink-3);font-weight:500;
+  padding:9px 15px;border-bottom:1px solid var(--rule)}
+td{padding:7px 15px;border-bottom:1px solid var(--rule-2);vertical-align:top}
+tbody tr{cursor:pointer}
+tbody tr:hover td{background:var(--rule-2)}
+tbody tr.sel td{background:var(--rule-2);box-shadow:inset 2px 0 0 var(--accent)}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.why{color:var(--ink-2);font-size:12px}
+tr:last-child td{border-bottom:0}
+
+#tip{position:fixed;pointer-events:none;z-index:20;background:var(--ink);
+  color:var(--paper);font-size:12px;padding:5px 9px;border-radius:2px;
+  opacity:0;transition:opacity .12s;max-width:230px}
+#tip b{font-weight:600}
+#tip .m{font-family:var(--mono);font-size:10.5px;opacity:.8;display:block}
+.foot{margin-top:30px;padding-top:16px;border-top:1px solid var(--rule);
+  font-size:12.5px;color:var(--ink-3);max-width:78ch}
+.foot code{font-family:var(--mono);font-size:11.5px;color:var(--ink-2)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <p class="eyebrow">Shapiro v. Garrity &middot; November 3, 2026 &middot; built __BUILT__</p>
+  <h1>Where we have Pennsylvania precincts</h1>
+  <p class="sub">Pennsylvania publishes nothing below the county, so precinct returns have to be
+  collected county by county. <b>__NRES__ of 67</b> counties are fetching, covering <b>__SHARE__</b>
+  of the statewide governor vote &mdash; but only <b>__NGEO__</b> come with precinct boundaries. Click
+  a county for its source and what blocks it.</p>
+
+  <div class="tiles">
+    <div class="tile"><div class="k">Counties fetching</div><div class="v">__NRES__</div>
+      <div class="n">of 67</div></div>
+    <div class="tile"><div class="k">Precincts</div><div class="v">__NPREC__</div>
+      <div class="n">with results</div></div>
+    <div class="tile"><div class="k">Governor votes</div><div class="v">__VOTES__</div>
+      <div class="n">__SHARE__ of __STATE__</div></div>
+    <div class="tile"><div class="k">With boundaries</div><div class="v">__NGEO__</div>
+      <div class="n">__NPOLY__ polygons</div></div>
+    <div class="tile"><div class="k">Still to find</div><div class="v">__NLEFT__</div>
+      <div class="n">counties, no results</div></div>
+  </div>
+
+  <div class="board">
+    <div class="plate">
+      <div class="plate-hd">
+        <h2>Coverage by county</h2>
+        <div class="toggles">
+          <button class="t" id="tPrec" aria-pressed="true">Precinct lines</button>
+          <button class="t" id="tPop" aria-pressed="false">Size by population</button>
+          <button class="t" id="tLbl" aria-pressed="false">Names</button>
+        </div>
+      </div>
+      <svg id="map" role="img" aria-label="Pennsylvania counties shaded by precinct-data coverage"></svg>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--both)"></i> Results + boundaries</span>
+        <span><i class="sw" style="background:var(--rstand)"></i> Results + stand-in boundaries</span>
+        <span><i class="sw" style="background:var(--res)"></i> Results only</span>
+        <span><i class="sw" style="background:var(--geo)"></i> Boundaries only</span>
+        <span><i class="sw" style="background:var(--gstand)"></i> Stand-in boundaries only</span>
+        <span><i class="sw" style="background:var(--none)"></i> Nothing yet</span>
+      </div>
+    </div>
+
+    <div class="rail">
+      <div class="plate detail" id="detail"></div>
+      <div class="plate">
+        <div class="plate-hd"><h2>Where to focus</h2>
+          <span style="font-family:var(--mono);font-size:11px;color:var(--ink-3)">
+            largest uncovered first</span></div>
+        <div class="queue"><table>
+          <thead><tr><th>County</th><th class="num">Pop. 2020</th><th>Blocker</th></tr></thead>
+          <tbody id="queue"></tbody>
+        </table></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="foot">County outlines are the 2020 Census cartographic boundaries. Precinct boundaries are
+  whatever each county publishes &mdash; Clarity's generalized display polygons for nine counties,
+  the county GIS office's own layers elsewhere &mdash; thinned from __RAWMB__&nbsp;MB
+  to __OUTMB__&nbsp;MB for this page, so treat them as a picture of the precincts and join to the county's
+  own shapefile for analysis. Rebuild with <code>python3 build_coverage_map.py</code>.</p>
+</div>
+<div id="tip" aria-hidden="true"></div>
+
+<script>
+const COV = /*__COV__*/{};
+const CTY = /*__CTY__*/[];
+const LAT0 = 40.9, K = Math.cos(LAT0 * Math.PI / 180);
+const W = 1000, PAD = 8;
+
+let bb = [Infinity, Infinity, -Infinity, -Infinity];
+for (const c of CTY) for (const poly of c.p) for (const ring of poly)
+  for (const [lon, lat] of ring) {
+    const x = lon * K, y = -lat;
+    if (x < bb[0]) bb[0] = x; if (y < bb[1]) bb[1] = y;
+    if (x > bb[2]) bb[2] = x; if (y > bb[3]) bb[3] = y;
+  }
+const S = (W - PAD * 2) / (bb[2] - bb[0]);
+const H = Math.round((bb[3] - bb[1]) * S + PAD * 2);
+const px = ([lon, lat]) => [
+  ((lon * K - bb[0]) * S + PAD).toFixed(1),
+  ((-lat - bb[1]) * S + PAD).toFixed(1)];
+const d = polys => polys.map(poly => poly.map(ring =>
+  "M" + ring.map(p => px(p).join(" ")).join("L") + "Z").join("")).join("");
+
+const svg = document.getElementById("map");
+svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+const NS = "http://www.w3.org/2000/svg";
+const el = (t, a) => { const n = document.createElementNS(NS, t);
+  for (const k in a) n.setAttribute(k, a[k]); return n; };
+
+/* Stand-in boundaries (municipal lines split as far as the evidence allows,
+   build_muni_cells.py) get their own tiers, a paler tint of the real ones,
+   so a county drawn from stand-ins never reads as having its precinct map. */
+const tierOf = c => c.r && c.g ? "both" : c.r && c.s ? "rstand" : c.r ? "res"
+  : c.g ? "geo" : c.s ? "gstand" : "none";
+const covTier = c => tierOf({ r: c.results, g: c.geo,
+  s: c.cells && !c.geo });
+const TIER = { both: "Results + boundaries",
+  rstand: "Results + stand-in boundaries", res: "Results, no boundaries",
+  geo: "Boundaries, no results", gstand: "Stand-in boundaries, no results",
+  none: "Nothing yet" };
+/* The stand-in tints are too pale to read as text, so a badge for one is
+   lettered in its parent tier's color and given a dashed border instead. */
+const INK = { rstand: "both", gstand: "geo" };
+const fmt = n => (n || 0).toLocaleString("en-US");
+
+const pops = CTY.map(c => c.pop || 0).filter(Boolean);
+const maxPop = Math.max(...pops);
+let byPop = false, selected = null;
+
+const gCty = el("g", {}), gPrec = el("g", {}), gCell = el("g", {}),
+      gLbl = el("g", {});
+svg.append(gCty, gPrec, gCell, gLbl);
+
+const paths = {};
+for (const c of CTY) {
+  const tier = tierOf(c);
+  const p = el("path", { class: "cty", d: d(c.p), fill: `var(--${tier})`,
+    tabindex: "0", role: "button",
+    "aria-label": `${c.n} County — ${TIER[tier]}` });
+  p.dataset.name = c.n;
+  paths[c.n] = p;
+  gCty.append(p);
+  const lbl = el("text", { class: "lbl", "text-anchor": "middle" });
+  let sx = 0, sy = 0, n = 0;
+  for (const poly of c.p) for (const [lon, lat] of poly[0]) {
+    const [x, y] = px([lon, lat]); sx += +x; sy += +y; n++;
+  }
+  lbl.setAttribute("x", (sx / n).toFixed(1));
+  lbl.setAttribute("y", (sy / n + 3).toFixed(1));
+  lbl.textContent = c.n;
+  gLbl.append(lbl);
+}
+gLbl.style.display = "none";
+
+function applyOpacity() {
+  for (const c of CTY) {
+    const o = byPop && c.pop
+      ? (0.3 + 0.7 * Math.sqrt(c.pop / maxPop)).toFixed(3) : 1;
+    paths[c.n].setAttribute("fill-opacity", o);
+  }
+}
+applyOpacity();
+
+/* Boundaries are texture, not targets: one stroke-only path per county keeps
+   3,080 polygons cheap and leaves the county as the thing you click. */
+fetch("pa_precincts.json").then(r => r.json()).then(sets => {
+  for (const county in sets) {
+    const polys = sets[county].flatMap(f => f.p);
+    gPrec.append(el("path", { class: "prec", d: d(polys) }));
+  }
+}).catch(() => {});
+
+/* Stand-in cells: all of Washington, which has no precinct map, and the few
+   precincts other counties' maps do not join. Exact, provisional and
+   aggregate each get their own path, styled above. */
+fetch("pa_cells.json").then(r => r.json()).then(sets => {
+  for (const county in sets) {
+    for (const k of ["exact", "provisional", "aggregate"]) {
+      const polys = sets[county].filter(f => f.k === k).flatMap(f => f.p);
+      if (polys.length)
+        gCell.append(el("path", { class: `cell ${k}`, d: d(polys) }));
+    }
+  }
+}).catch(() => {});
+
+const detail = document.getElementById("detail");
+function show(name) {
+  for (const k in paths) paths[k].classList.toggle("sel", k === name);
+  for (const tr of document.querySelectorAll("#queue tr"))
+    tr.classList.toggle("sel", tr.dataset.name === name);
+  selected = name;
+  const c = COV[name];
+  if (!c) { detail.innerHTML =
+    `<div class="nm">Pick a county</div><p class="note" style="border:0;margin-top:8px">
+     Click any county on the map, or a row in the focus queue.</p>`; return; }
+  const tier = covTier(c);
+  const rows = [];
+  rows.push(["System", c.vendor.replace(/_/g, " ")]);
+  if (c.results) {
+    rows.push(["Precincts", fmt(c.precincts)]);
+    rows.push(["Governor votes", fmt(c.votes)]);
+    rows.push(["Vote split", c.split === "none" ? "total only, no split" : c.split]);
+  }
+  const fills = c.cells ? ` (+ ${c.cells.cells} stand-in cell${c.cells.cells > 1 ? "s" : ""} `
+    + `for ${c.cells.exact + c.cells.provisional + c.cells.aggregate} precinct(s) the map does not join)` : "";
+  rows.push(["Boundaries", c.geo ? "yes" + fills
+    : c.cells ? `stand-in cells, no precinct map: ${c.cells.exact} precincts exact `
+      + `(whole municipality), ${c.cells.provisional} provisional (2020 districts), `
+      + `${c.cells.aggregate} only within a larger cell`
+      + (c.results ? "" : "; names from the county's latest precinct file, no 2026 votes yet")
+    : "none yet"]);
+  if (c.label) rows.push(["Published as", c.label]);
+  detail.innerHTML =
+    `<div class="nm">${name} County</div>
+     <div class="fips">FIPS ${c.fips}</div>
+     <span class="badge" style="color:var(--${INK[tier] || tier})${INK[tier] ? ';border-style:dashed' : ''}">${TIER[tier]}</span>
+     <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
+     ${c.note ? `<p class="note">${c.note}</p>` : ""}`;
+}
+
+for (const name in paths) {
+  const p = paths[name];
+  p.addEventListener("click", () => show(name));
+  p.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(name); } });
+  p.addEventListener("focus", () => show(name));
+  p.addEventListener("pointerenter", e => {
+    const c = COV[name] || {};
+    const tier = covTier(c);
+    tip.innerHTML = `<b>${name}</b><span class="m">${TIER[tier]}` +
+      (c.results ? ` · ${fmt(c.precincts)} precincts` : "") + `</span>`;
+    tip.style.opacity = 1; move(e);
+  });
+  p.addEventListener("pointermove", move);
+  p.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+}
+const tip = document.getElementById("tip");
+function move(e) {
+  const r = tip.getBoundingClientRect();
+  tip.style.left = Math.min(e.clientX + 12, innerWidth - r.width - 8) + "px";
+  tip.style.top = Math.max(e.clientY - r.height - 10, 8) + "px";
+}
+
+const byName = Object.fromEntries(CTY.map(c => [c.n, c]));
+const queue = Object.entries(COV)
+  .filter(([, c]) => !c.results)
+  .map(([n, c]) => ({ n, pop: (byName[n] || {}).pop || 0, c }))
+  .sort((a, b) => b.pop - a.pop);
+document.getElementById("queue").innerHTML = queue.map(({ n, pop, c }) => {
+  const why = c.geo ? "boundaries here, results not published"
+    : c.cells ? "stand-in boundaries here, results not published"
+    : (c.note || "not yet classified");
+  return `<tr data-name="${n}"><td>${n}</td><td class="num">${fmt(pop)}</td>
+    <td class="why">${why}</td></tr>`;
+}).join("");
+for (const tr of document.querySelectorAll("#queue tr"))
+  tr.addEventListener("click", () => show(tr.dataset.name));
+
+const tPrec = document.getElementById("tPrec");
+tPrec.addEventListener("click", () => {
+  const on = tPrec.getAttribute("aria-pressed") === "true";
+  tPrec.setAttribute("aria-pressed", String(!on));
+  svg.classList.toggle("noprec", on);
+});
+const tPop = document.getElementById("tPop");
+tPop.addEventListener("click", () => {
+  byPop = !byPop;
+  tPop.setAttribute("aria-pressed", String(byPop));
+  applyOpacity();
+});
+const tLbl = document.getElementById("tLbl");
+tLbl.addEventListener("click", () => {
+  const on = tLbl.getAttribute("aria-pressed") === "true";
+  tLbl.setAttribute("aria-pressed", String(!on));
+  gLbl.style.display = on ? "none" : "";
+});
+
+show(queue.length ? queue[0].n : "Allegheny");
+</script>

@@ -1,0 +1,26 @@
+{
+  "state": "NM",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-24",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "live-page-official-label",
+      "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "text/html"},
+      "contains": "(?<![Uu]n)Official Results",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "NM_fetch.py", "_raw/NM", "--promote"],
+    ["python3", "-I", "NM_build.py", "_raw/NM", "NM_2026_house_precinct.csv"]
+  ],
+  "status_args": {
+    "validation": "precinct rows (masked cells recovered by exact computation) equal the published official district totals and every category=CTY county subtotal (asserted by NM_build.py)"
+  },
+  "notes": "Certified. The state canvassing board met on the third Tuesday after the election, Section 1-13-15 NMSA 1978 = 2026-11-24 (county canvass reports under 1-13-13 by 11/13 and 11/16); the live page has been headed 'Official Results', last updated 11/24/2026 2:58 PM MT, since then. Build from the LIVE feed (GetMapData, no eid): it is cell-identical to the archive pull of eid 2917, which is defective as a precinct file (35 blank PrecinctName values, 7 Lincoln precincts listed twice in CD 1). The URL probe is a body hash of a ViewState page and would fire every run, which is why want is null; re-run the two steps by hand only if the SoS announces an amended canvass or recount."
+}

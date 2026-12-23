@@ -1,0 +1,55 @@
+{
+  "state": "TX",
+  "current": "unofficial",
+  "want": null,
+  "check_after": "2026-12-03",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "tx-poller-manifests",
+      "argv": [
+        "python3",
+        "-I",
+        "_pipeline/probes/TX.py"
+      ],
+      "means": "posted"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "TX_fetch.py",
+      "--raw",
+      "_raw/TX",
+      "--from-poller",
+      "~/tx-2026-enr"
+    ],
+    [
+      "python3",
+      "-I",
+      "TX_build.py",
+      "--clarity",
+      "_raw/TX/clarity",
+      "--manifest",
+      "_raw/TX/clarity_manifest.csv",
+      "--harris-dir",
+      "_raw/TX/harris_pv",
+      "--harris-summary",
+      "_raw/TX/harris_nov2026_resultsbyballot.json",
+      "--out",
+      "TX_2026_house_precinct.csv",
+      "--bymode",
+      "TX_2026_house_precinct_bymode.csv",
+      "--report",
+      "_raw/TX/build_report.json"
+    ]
+  ],
+  "status_args": {
+    "status": "partial",
+    "validation": "every candidate's precinct sum equals that county's own published county total (Clarity Choice/@totalVotes; Harris contest tv); no statewide precinct control exists for TX"
+  },
+  "notes": "Texas publishes NO statewide precinct file, ever; the expected final state product (the state canvass) is county/district level, not precinct level, so 'certified' is never reachable here and want stays 'posted' (more counties). Coverage is 28 of 254 counties. County canvasses are complete: Tex. Elec. Code 67.003 puts the local canvass between the 3rd and 14th day after election day (Nov 6-17, 2026). Each county's precinct-by-precinct report to the SoS is due within 30 days (67.017, by Dec 3, 2026), hence check_after. The state canvass falls between the 18th and 33rd day after election day, Nov 21-Dec 7, 2026 (Tex. Elec. Code 67.012(a)(2) and 1.006; SoS Election Advisory 2026-28, https://www.sos.state.tx.us/elections/laws/advisory2026-28.shtml). The probe makes no network request: it fingerprints the separate ~/tx-2026-enr poller's manifests (LaunchAgent com.jcervas.tx2026enr, read only, never modified), and the run imports the poller's verified downloads (TX_fetch.py --from-poller) instead of re-polling Clarity; Harris JSON is pulled live from appfiles.harrisvotes.com. TX_fetch.py --discover (eid band scan) is disabled. Hood CD25 still prints votes=N/A and stays excluded; Montague (eid 127481), Clay, Comal and Guadalupe are not in the poller's downloads.",
+  "last_rebuilt": "2026-12-03T04:41:00Z"
+}

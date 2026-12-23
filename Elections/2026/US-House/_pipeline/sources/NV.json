@@ -1,0 +1,22 @@
+{
+  "state": "NV",
+  "current": "none",
+  "want": "posted",
+  "check_after": "2026-11-27",
+  "interval_hours": 168,
+  "access": "blocked",
+  "probes": [
+    {
+      "id": "nv-silverstate-root",
+      "url": "https://silverstateelection.nv.gov/",
+      "method": "HEAD",
+      "expect": {
+        "status": 200
+      },
+      "means": "posted"
+    }
+  ],
+  "run": [],
+  "notes": "Nevada's state results feed is county-level only (no precinct object in its schema); precinct detail lives with the counties (Clark, Washoe statements of vote). The state host is behind Imperva. Weekly HEAD only; a precinct product would need a county-level phase.",
+  "status_args": {}
+}

@@ -1,0 +1,63 @@
+county,site,elections_url,results_url,results_label,note
+Adams,https://www.adamscountypa.gov/,https://www.adamscountypa.gov/departments/electionsandvoterregistration,https://www.adamscountypa.gov/departments/electionsandvoterregistration/electionresults,View Elections Results,
+Armstrong,https://www.co.armstrong.pa.us/,https://www.co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m,https://www.co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/election-results-m-evr/election-results-unofficial-depart-m,Election Results - Unofficial,
+Bedford,https://www.bedfordcountypa.org/,https://www.bedfordcountypa.org/departments/elections/index.php,https://www.bedfordcountypa.org/departments/elections/departments/elections/election_results.php,Election Results,
+Berks,https://www.berkscounty.org/,,,,HTTP 403 (blocks scripted clients)
+Blair,https://www.blaircounty.org/,,,,"site found, no elections link on the homepage"
+Bradford,https://www.bradfordcountypa.gov/,https://www.bradfordcountypa.gov/AlertCenter.aspx,https://www.bradfordcountypa.gov/AlertCenter.aspx,Election Results,
+Bucks,https://www.buckscounty.gov/,https://www.buckscounty.gov/1252/Board-of-Elections,https://www.buckscounty.gov/1206/Official-Election-Results,Election Results,
+Butler,https://www.butlercountypa.gov/,https://www.butlercountypa.gov/160/Bureau-of-Elections,https://www.butlercountypa.gov/812/Current-Election-Returns,Current Election Returns,
+Cameron,https://www.cameroncountypa.org/,,,,"site found, no elections link on the homepage"
+Carbon,https://www.carboncountypa.gov/,https://www.carboncountypa.gov/government/boards_authorities___commissions_/election_board.php,https://www.carboncountypa.gov/services/elections_voter_registration/results/index.php,Results,
+Centre,https://www.centrecountypa.gov/,https://www.centrecountypa.gov/238/Elections-Voter-Registration,https://www.centrecountypa.gov/3520/Pre-Canvassing-Vote-by-Mail-Ballot-Proce,Pre-Canvassing / Vote-by-Mail Ballot Processing Room,
+Chester,https://www.chesco.org/,https://www.chesco.org/156/Voter-Services,https://www.chesco.org/DocumentCenter/View/77867,November 22,"www.chesco.org redirects off-domain to www.chesco.org -- lapsed name, not followed"
+Clarion,https://www.co.clarion.pa.us/,https://www.co.clarion.pa.us/government/departments/elections__voter_registration/index.php,https://www.co.clarion.pa.us/government/departments/elections__voter_registration/government/departments/elections__voter_registration/archived_election_results.php,Archived Election Results,
+Clearfield,https://www.clearfieldcountypa.gov/,https://www.clearfieldcountypa.gov/197/Election-Voter-Registration,https://www.clearfieldcountypa.gov/DocumentCenter/View/1005/Pre-Canvasing-PDF,Pre-Canvassing Notice (PDF),
+Clinton,https://www.clintoncountypa.gov/,,,,HTTP 403 (blocks scripted clients)
+Columbia,https://www.columbiapa.org/,https://www.columbiapa.org/voter/index.php,https://www.columbiapa.org/voter/2026/1132026.pdf,2026 General Election Unofficial Results,"site corrected 2026-11-13: ww17.columbiacounty.org, recorded here until now, is a PARKED domain -- an openresty ad page whose only real content is a 'Do Not Sell My Personal Information' link. Wayback shows columbiacounty.org was a 1990s chamber-of-commerce site and never the county government. The county is columbiapa.org and elections live at /voter/. The elections and results URLs in this row were already right; only the site column was wrong"
+Crawford,https://crawfordcountypa.net/,https://crawfordcountypa.net/government/crawford-county-voter-services/,https://crawfordcountypa.net/government/election-results/,Election Results,
+Cumberland,https://www.cumberlandcountypa.gov/,https://www.cumberlandcountypa.gov/66/Elections,https://www.cumberlandcountypa.gov/3135/Election-Results,Election Results,
+Dauphin,https://www.dauphincounty.gov/,https://www.dauphincounty.gov/government/support-services/registration-elections,https://elections.dauphincounty.gov/,Election Results,
+Delaware,https://www.delcopa.gov/,https://www.delcopa.gov/vote/boe,https://www.delcopa.gov/vote/results,Election Results,
+Elk,http://www.co.elk.pa.us/,,,,"site found, no elections link on the homepage"
+Forest,https://www.co.forest.pa.us/,https://www.co.forest.pa.us/departments/elections_and_voter_regisration.php,https://www.co.forest.pa.us/departments/docs/general2.xlsx,Election results,
+Franklin,https://www.franklincountypa.gov/,https://www.franklincountypa.gov/departments/elections-voter-registration/,https://lfweb.franklincountypa.gov/Election%20Results/PrecinctDetail.pdf,Precinct Results,
+Fulton,https://www.co.fulton.pa.us/,https://www.co.fulton.pa.us/elections.php,https://www.co.fulton.pa.us/files/live-folders/elections-public-notices/2025-09-09 Election Board Agenda.pdf,2025-09-09 Election Board Agenda (PDF),
+Greene,https://www.greenecountypa.gov/,https://www.greenecountypa.gov/Board-Election-Board,http://www.co.greene.pa.us\elections,Election Results,
+Huntingdon,https://www.huntingdoncountypa.gov/,https://www.huntingdoncountypa.gov/departments/elections,,,hosts resolved but none answered
+Indiana,https://www.indianacountypa.gov/,https://www.indianacountypa.gov/departments/voting-and-elections/,https://www.indianacountypa.gov/wp-content/uploads/INDIANA-COUNTY-POLLING-PLACES-2026-1.pdf,Indiana County Polling Places,
+Jefferson,https://www.jeffersoncountypa.gov/,https://www.jeffersoncountypa.gov/departments/commissioners/election-info/,https://www.jeffersoncountypa.gov/departments/commissioners/election-info/election-results/,Election Results,
+Juniata,https://www.juniatacountypa.gov/,https://www.juniatacountypa.gov/238/Latest-Election-Results,https://www.juniatacountypa.gov/DocumentCenter/View/571/2026-General-Election-Unofficial-Precinct-results-PDF,2026 General Election Unofficial Precinct results (PDF),
+Lackawanna,https://www.lackawannacounty.org/,https://www.lackawannacounty.org/government/departments/elections/index.php,https://www.lackawannacounty.org/government/departments/elections/government/elected_officials/sheriff/sheriff_sales.php,Search Sheriffs Sales/Results,
+Lancaster,https://www.lancastercountypa.gov/,https://www.lancastercountypa.gov/164/Voter-Registration-Board-of-Elections,https://www.lancastercountypa.gov/1022/Current-Election-Results,,
+Lawrence,https://www.lawrencecountypa.gov/,https://www.lawrencecountypa.gov/departments/voter-elections,https://www.lawrencecountypa.gov/departments/voter-elections/election-results,Election Results,
+Lebanon,https://www.lebanoncountypa.gov/,https://www.lebanoncountypa.gov/departments/voter-registration,https://www.lebanoncountypa.gov/departments/voter-registration/election-results,Election Results,
+Lehigh,https://lehighcountypa.gov/,,,,"site found, no elections link on the homepage"
+Luzerne,https://www.luzernecounty.org/,https://www.luzernecounty.org/396/Elections,https://www.luzernecounty.org/404/Election-Results-Archive,Election Results Archive,
+Lycoming,https://lycomingcountypa.gov/,https://lycomingcountypa.gov/government/departments/voter_services/index.php,https://lycomingcountypa.gov/Documents/Government/Departments/Voter Services/ElectionResults.pdf,Election Results,
+McKean,https://www.mckeancountypa.gov/,https://www.mckeancountypa.gov/departments/voter_registration___elections/index.php,https://gismaps.mckeancountypa.org/portal/apps/webappviewer/index.html?id=13a73720a3874314bbd58c753094b7bc,Unofficial Election Results Viewer,
+Mercer,https://www.mercercountypa.gov/,https://www.mercercountypa.gov/election/default.htm,https://www.mercercountypa.gov/election/Election.Results/2026/GENERAL/Precinct.pdf,GENERAL ELECTION RESULTS BY PRECINCT (UNOFFICIAL),
+Mifflin,https://www.mifflincounty.org/,https://www.mifflincountypa.gov/voter-registration-elections,,,"site found, no elections link on the homepage"
+Monroe,https://www.monroecountypa.gov/,https://www.monroecountypa.gov/departments/elections,https://agencies2.monroecountypa.gov/ElectionResults,Election Results (opens in a new window),
+Montgomery,https://www.montgomerycountypa.gov/,https://www.montgomerycountypa.gov/departments/voter-services,https://www.montgomerycountypa.gov/departments/voter-services/election-results,Election Results,
+Montour,,,,,hosts resolved but none answered
+Northampton,,,,,hosts resolved but none answered
+Northumberland,https://northumberlandcountypa.gov/,https://northumberlandcountypa.gov/board-of-elections/,https://northumberlandcountypa.gov/prior-results/,Prior Results,
+Perry,https://www.perrycounty.org/,,,,"site found, no elections link on the homepage"
+Philadelphia,https://vote.phila.gov/,https://vote.phila.gov/working-the-polls/become-a-poll-worker/,https://vote.phila.gov/resources-data/election-result/,Current Election Results,
+Pike,https://www.pikecountypa.com/,,,,"site found, no elections link on the homepage"
+Potter,https://www.pottercountypa.gov/,https://www.pottercountypa.gov/government/election_board.php,https://www.pottercountypa.gov/departments/prior_election_results/index.php,Prior Election Results,
+Schuylkill,https://www.schuylkillcountypa.gov/,https://schuylkillcountypa.gov/departments/election_bureau/election_results.php,https://schuylkillcountypa.gov/Document_Center/Departments/Election Bureau/2025/Primary/Official Precinct Results.pdf?t=202605111613420,Official Precinct Winners,
+Snyder,,,,,hosts resolved but none answered
+Somerset,https://www.co.somerset.pa.us/,http://www.co.somerset.pa.us/department.asp?deptnum=90,http://www.co.somerset.pa.us/pages/Courts/courtcalendar2026.asp,2026 Court Calendar,
+Sullivan,https://www.sullivancountypa.gov/,https://www.sullivancountypa.gov/offices/election-bureau,https://www.sullivancountypa.gov/s/UNOFFICIAL-Bernice-Results-General-2026.pdf,BERNICE PRECINCT,
+Susquehanna,https://www.susqco.com/,https://www.susqco.com/departments/voter-registration,https://www.susqco.com/departments/voter-registration/election-results,Election Results,no candidate hostname resolved
+Tioga,https://www.tiogacountypa.us/,https://www.tiogacountypa.us/departments/voter-registration/election-results,https://www.tiogacountypa.us/departments/voter-registration/election-results,Election Results,
+Union,https://www.unionco.org/,,,,"site found, no elections link on the homepage"
+Venango,https://www.venangocountypa.gov/,https://www.venangocountypa.gov/departments/voters_elections/index.php,https://www.venangocountypa.gov/departments/voters_elections/departments/voters_elections/election_results_archive.php,Election Results Archive,
+Warren,https://www.warrencountypa.gov/,,,,"site found, no elections link on the homepage"
+Washington,https://www.washingtoncounty.org/,,,,"site found, no elections link on the homepage"
+Wayne,https://www.waynecountypa.gov/,,,,"site found, no elections link on the homepage"
+Westmoreland,https://www.westmorelandcountypa.gov/,,,,HTTP 403 (blocks scripted clients)
+Wyoming,https://wyomingcountypa.gov/,https://wyomingcountypa.gov/elections/,https://wyomingcountypa.gov/elections/results/,Elections – Results,
+York,https://www.yorkcountypa.gov/,https://yorkcountypa.gov/503/Elections-Voter-Registration,https://yorkcountypa.gov/963/Election-Results,Election Results,

@@ -1,0 +1,526 @@
+[
+ {
+  "county": "Atlantic",
+  "eid": "127487",
+  "ver": "385042",
+  "n_contests": 65,
+  "house_contests": [
+   "House of Representatives 2nd Cong"
+  ],
+  "house_precincts_total": 145,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "bytes": 62729,
+    "content_type": "application/zip",
+    "members": [
+     "detail.xml"
+    ]
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "bytes": 51113,
+    "content_type": "application/zip"
+   }
+  },
+  "detail_house_contest": "House of Representatives 2nd Cong",
+  "detail_n_precincts": 145,
+  "detail_precinct_sample": [
+   "Absecon W1 D1",
+   "Absecon W1 D2",
+   "Absecon W1 D3",
+   "Absecon W2 D1",
+   "Absecon W2 D2",
+   "Absecon W2 D3",
+   "Atlantic City W1 D1",
+   "Atlantic City W1 D2",
+   "Atlantic City W1 D3",
+   "Atlantic City W1 D4",
+   "Atlantic City W2 D1",
+   "Atlantic City W2 D2"
+  ],
+  "vote_types": [
+   "Early Voting",
+   "Election Day",
+   "Provisional",
+   "Vote by Mail",
+   "regVotersCounty"
+  ]
+ },
+ {
+  "county": "Burlington",
+  "eid": "127582",
+  "ver": "386001",
+  "n_contests": 135,
+  "house_contests": [
+   "Member of Congress - 1st Congressional District",
+   "Member of Congress - 3rd Congressional District"
+  ],
+  "house_precincts_total": 28,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "bytes": 2255378,
+    "content_type": "application/zip",
+    "members": [
+     "detail.xml"
+    ]
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "bytes": 375300,
+    "content_type": "application/zip"
+   }
+  },
+  "detail_house_contest": "Member of Congress - 1st Congressional District",
+  "detail_n_precincts": 30,
+  "detail_precinct_sample": [
+   "Maple Shade Township Election District 1",
+   "Maple Shade Township Election District 2",
+   "Maple Shade Township Election District 3",
+   "Maple Shade Township Election District 4",
+   "Maple Shade Township Election District 5",
+   "Maple Shade Township Election District 6",
+   "Maple Shade Township Election District 7",
+   "Maple Shade Township Election District 8",
+   "Maple Shade Township Election District 9",
+   "Maple Shade Township Election District 10",
+   "Maple Shade Township Election District 11",
+   "Maple Shade Township Election District 12"
+  ],
+  "vote_types": [
+   "Early Voting",
+   "Election Day ICP",
+   "Mail-In",
+   "Overvotes",
+   "Provisional",
+   "Undervotes"
+  ]
+ },
+ {
+  "county": "Cape_May",
+  "eid": "127585",
+  "ver": "384905",
+  "n_contests": 38,
+  "house_contests": [
+   "Member of the House of Representatives"
+  ],
+  "house_precincts_total": 127,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "bytes": 57844,
+    "content_type": "application/zip",
+    "members": [
+     "detail.xml"
+    ]
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "bytes": 42036,
+    "content_type": "application/zip"
+   }
+  },
+  "detail_house_contest": "Member of the House of Representatives",
+  "detail_n_precincts": 129,
+  "detail_precinct_sample": [
+   "Avalon District 1",
+   "Avalon District 2",
+   "Avalon District 3",
+   "Cape May District 1",
+   "Cape May District 2",
+   "Cape May District 3",
+   "Cape May District 4",
+   "Cape May District 5",
+   "Cape May Point District 1",
+   "Dennis Township District 1",
+   "Dennis Township District 2",
+   "Dennis Township District 3"
+  ],
+  "vote_types": [
+   "Early Voting",
+   "Election Day",
+   "Emergency",
+   "Mail-in",
+   "Provisional",
+   "State/Federal",
+   "regVotersCounty"
+  ]
+ },
+ {
+  "county": "Cumberland",
+  "eid": "127562",
+  "ver": "385873",
+  "n_contests": 43,
+  "house_contests": [
+   "United States House of Representatives"
+  ],
+  "house_precincts_total": 92,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   }
+  }
+ },
+ {
+  "county": "Essex",
+  "eid": "127486",
+  "ver": "385950",
+  "n_contests": 55,
+  "house_contests": [
+   "Member of the House of Representatives (8th Congressional District)",
+   "Member of the House of Representatives (10th Congressional District)",
+   "Member of the House of Representatives (11th Congressional District)"
+  ],
+  "house_precincts_total": 56,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "bytes": 313653,
+    "content_type": "application/zip",
+    "members": [
+     "detail.xml"
+    ]
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "bytes": 176562,
+    "content_type": "application/zip"
+   }
+  },
+  "detail_house_contest": "Member of the House of Representatives (8th Congressional District)",
+  "detail_n_precincts": 57,
+  "detail_precinct_sample": [
+   "Newark N-1",
+   "Newark N-2",
+   "Newark N-3",
+   "Newark N-4",
+   "Newark N-5",
+   "Newark N-6",
+   "Newark N-7",
+   "Newark N-8",
+   "Newark N-9",
+   "Newark N-10",
+   "Newark N-11",
+   "Newark N-12"
+  ],
+  "vote_types": [
+   "Early Voting",
+   "Election Day",
+   "Emergency Votes",
+   "Federal Votes",
+   "Mail-In",
+   "Overvotes",
+   "Provisional",
+   "Undervotes"
+  ]
+ },
+ {
+  "county": "Gloucester",
+  "eid": "127298",
+  "ver": "385861",
+  "n_contests": 78,
+  "house_contests": [
+   "HOUSE OF REPRESENTATIVES - CD 1",
+   "HOUSE OF REPRESENTATIVES - CD 2"
+  ],
+  "house_precincts_total": 170,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   }
+  }
+ },
+ {
+  "county": "Hudson",
+  "eid": "127495",
+  "ver": "385633",
+  "n_contests": 39,
+  "house_contests": [
+   "Member of the House of Representatives- 8th Congressional",
+   "Member of the House of Representatives- 9th Congressional",
+   "Member of the House of Representatives- 10th Congressional"
+  ],
+  "house_precincts_total": 326,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "bytes": 194611,
+    "content_type": "application/zip",
+    "members": [
+     "detail.xml"
+    ]
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "bytes": 117523,
+    "content_type": "application/zip"
+   }
+  },
+  "detail_house_contest": "For Member of the House of Representatives 8th Congressi",
+  "detail_n_precincts": 326,
+  "detail_precinct_sample": [
+   "Bayonne Ward 1 District 1",
+   "Bayonne Ward 1 District 2",
+   "Bayonne Ward 1 District 3",
+   "Bayonne Ward 1 District 4",
+   "Bayonne Ward 1 District 5",
+   "Bayonne Ward 1 District 6",
+   "Bayonne Ward 1 District 7",
+   "Bayonne Ward 1 District 8",
+   "Bayonne Ward 1 District 9",
+   "Bayonne Ward 1 District 10",
+   "Bayonne Ward 1 District 11",
+   "Bayonne Ward 1 District 12"
+  ],
+  "vote_types": [
+   "Early Voting",
+   "Election Day",
+   "Mail-In",
+   "Overseas",
+   "Provisional",
+   "regVotersCounty"
+  ]
+ },
+ {
+  "county": "Mercer",
+  "eid": "127554",
+  "ver": "385756",
+  "n_contests": 38,
+  "house_contests": [
+   "U.S. House of Representatives - 3rd Congressional District",
+   "U.S. House of Representatives - 12th Congressional District"
+  ],
+  "house_precincts_total": 115,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "bytes": 80790,
+    "content_type": "application/zip",
+    "members": [
+     "detail.xml"
+    ]
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "bytes": 33650,
+    "content_type": "application/zip"
+   }
+  },
+  "detail_house_contest": "U.S. House of Representatives - 3rd Congressional District",
+  "detail_n_precincts": 121,
+  "detail_precinct_sample": [
+   "East Windsor 1",
+   "East Windsor 2",
+   "East Windsor 3",
+   "East Windsor 4",
+   "East Windsor 5",
+   "East Windsor 6",
+   "East Windsor 7",
+   "East Windsor 8",
+   "East Windsor 9",
+   "East Windsor 10",
+   "East Windsor 11",
+   "East Windsor 12"
+  ],
+  "vote_types": [
+   "Early Voting",
+   "Election Day",
+   "Federal",
+   "Mail-In",
+   "Overvotes",
+   "Provisional",
+   "Undervotes"
+  ]
+ },
+ {
+  "county": "Middlesex",
+  "eid": "127580",
+  "ver": "386004",
+  "n_contests": 65,
+  "house_contests": [
+   "House of Representatives CD6",
+   "House of Representatives CD12"
+  ],
+  "house_precincts_total": 375,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   }
+  }
+ },
+ {
+  "county": "Monmouth",
+  "eid": "127586",
+  "ver": "386042",
+  "n_contests": 148,
+  "house_contests": [
+   "US House of Representatives 3rd Congressional District",
+   "US House of Representatives 4th Congressional District",
+   "US House of Representatives 6th Congressional District"
+  ],
+  "house_precincts_total": 124,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   }
+  }
+ },
+ {
+  "county": "Morris",
+  "eid": "127576",
+  "ver": "385735",
+  "n_contests": 106,
+  "house_contests": [
+   "HOUSE OF REPRESENTATIVES 7TH CONGRESSIONAL",
+   "HOUSE OF REPRESENTATIVES 11TH CONGRESSIONAL"
+  ],
+  "house_precincts_total": 93,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   }
+  }
+ },
+ {
+  "county": "Ocean",
+  "eid": "127556",
+  "ver": "385980",
+  "n_contests": 93,
+  "house_contests": [
+   "HOUSE OF REPRESENTATIVES 2ND CONGRESSIONAL DISTRICT",
+   "HOUSE OF REPRESENTATIVES 4TH CONGRESSIONAL DISTRICT"
+  ],
+  "house_precincts_total": 79,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "bytes": 177506,
+    "content_type": "application/zip",
+    "members": [
+     "detail.xml"
+    ]
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "bytes": 130538,
+    "content_type": "application/zip"
+   }
+  },
+  "detail_house_contest": null,
+  "detail_n_precincts": 0,
+  "detail_precinct_sample": [],
+  "vote_types": [
+   "Early Voting",
+   "Election Day",
+   "Emergency",
+   "Mail-in",
+   "Overseas",
+   "Provisional",
+   "regVotersCounty"
+  ]
+ },
+ {
+  "county": "Union",
+  "eid": "127567",
+  "ver": "385982",
+  "n_contests": 72,
+  "house_contests": [
+   "Member of House of Representatives 7th Congressional District",
+   "Member of House of Representatives 8th Congressional District",
+   "Member of House of Representatives 10th Congressional District",
+   "Member of House of Representatives 12th Congressional District"
+  ],
+  "house_precincts_total": 181,
+  "house_precincts_rptd": null,
+  "reports": {
+   "detailxml.zip": {
+    "bytes": 224095,
+    "content_type": "application/zip",
+    "members": [
+     "detail.xml"
+    ]
+   },
+   "detailxls.zip": {
+    "error": "HTTPError:HTTP Error 404: Not Found"
+   },
+   "detailtxt.zip": {
+    "bytes": 160392,
+    "content_type": "application/zip"
+   }
+  },
+  "detail_house_contest": "Member of House of Representatives 7th Congressional District",
+  "detail_n_precincts": 182,
+  "detail_precinct_sample": [
+   "Berkeley Heights District 1",
+   "Berkeley Heights District 2",
+   "Berkeley Heights District 3",
+   "Berkeley Heights District 4",
+   "Berkeley Heights District 5",
+   "Berkeley Heights District 6",
+   "Berkeley Heights District 7",
+   "Berkeley Heights District 8",
+   "Berkeley Heights District 9",
+   "Berkeley Heights District 10",
+   "Berkeley Heights District 11",
+   "Clark Ward 1 District 1"
+  ],
+  "vote_types": [
+   "Early Voting",
+   "Election Day Machines",
+   "Overseas",
+   "Provisionals",
+   "Vote by Mail",
+   "regVotersCounty"
+  ]
+ }
+]

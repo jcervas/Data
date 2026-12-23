@@ -1,0 +1,43 @@
+{
+  "last_probe": "2026-12-22T04:40:06Z",
+  "last_result": {
+    "probe_id": "swdb-g26-state-index",
+    "found": false,
+    "blocked": false,
+    "official": null,
+    "fingerprint": null,
+    "version": null,
+    "timestamp": null,
+    "detail": "HTTP 404 HTTP 404",
+    "url": "https://statewidedatabase.org/pub/data/G26/state/"
+  },
+  "probes": [
+    {
+      "at": "2026-11-26T21:41:49Z",
+      "probe_id": "swdb-g26-state-index",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP 404 HTTP 404"
+    },
+    {
+      "at": "2026-12-15T04:40:06Z",
+      "probe_id": "swdb-g26-state-index",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP 404 HTTP 404"
+    },
+    {
+      "at": "2026-12-22T04:40:06Z",
+      "probe_id": "swdb-g26-state-index",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP 404 HTTP 404"
+    }
+  ]
+}

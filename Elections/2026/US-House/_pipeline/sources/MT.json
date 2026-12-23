@@ -1,0 +1,36 @@
+{
+  "state": "MT",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-30",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "enr-last-updated",
+      "argv": [
+        "python3",
+        "-I",
+        "_pipeline/probes/MT.py"
+      ],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "MT_fetch.py"
+    ],
+    [
+      "python3",
+      "-I",
+      "MT_build.py"
+    ]
+  ],
+  "status_args": {
+    "validation": "precinct rows equal the portal's contest-page totals candidate for candidate in both CDs and the service's category=CTY call in every county x candidate cell (asserted by MT_build.py)"
+  },
+  "notes": "Holds the 11/20/2026 9:40:17 AM MT unofficial update (488,303 House votes). The board of state canvassers meets 'within 27 days after the election' (MCA 13-15-502), i.e. on or before 2026-11-30; county canvasses were due within 14 days (MCA 13-15-401, by 11/17). The probe fingerprints the portal's 'Results last updated' stamp (the page body carries a fresh ViewState each request, so a body hash is useless) and reports official only if the header carries an Official/Certified/Canvass marker. If the state canvass lands only as a PDF on sosmt.gov (which 403s scripted clients) and the portal never relabels, the probe will keep seeing unofficial: a human should then decide whether the final portal stamp after 11/30 is the canvassed count. GetMapDataArchive?electionID= on the same service reaches archived elections once 2026 is rolled off.",
+  "last_rebuilt": "2026-11-30T04:40:37Z"
+}

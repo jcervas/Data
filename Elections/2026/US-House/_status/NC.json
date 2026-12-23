@@ -1,0 +1,50 @@
+{
+  "state": "NC",
+  "status": "collected",
+  "precinct_level_available": true,
+  "official": true,
+  "source_name": "NCSBE election-night precinct results (results_pct), 11/03/2026 general",
+  "source_url": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip",
+  "source_version": "\"ff16b0684e1d427a5f9d1137ee8d2067\"",
+  "source_timestamp": "2026-11-30T14:03:04Z",
+  "format": "TSV in zip, 15 cols, CRLF, NUL as empty-field marker; has 'Choice Party' and 'Real Precinct'",
+  "retrieved": "2026-11-30T22:40:15Z",
+  "refreshed": "2026-11-30T22:40:27Z",
+  "n_precincts": 2842,
+  "n_counties": 100,
+  "n_districts": 14,
+  "n_rows": 8465,
+  "total_votes": 4209521,
+  "validation": "precinct rows summed by district equal the NCSBE ENR results_0.txt district totals exactly for all 14 CDs, write-ins included, asserted in NC_build.py",
+  "county_level_share": 0.278,
+  "expected_precinct_date": null,
+  "revisit_after": "2026-11-24",
+  "county_site_fallback": false,
+  "notes": "[2026-11-30] Pipeline rebuild: probe results-pct-republished found certified (HTTP 200 application/x-zip-compressed). | [2026-11-26] NOT REBUILT, the CSV still holds the 11/6 import. On 11/26 the ENR (state canvass import 'November 24, 2026 10:14 am', 4,209,521 US House votes) and results_pct_20261103.zip (Last-Modified 2026-11-14 00:05 GMT, county-canvass vintage, 4,209,524) disagree in 8 of 14 CDs by 1-17 votes (CD1 +16, CD8 -17, CD10 +8, CD9 -4, CD5 +2, CD11 -2, CD7 +1, CD13 -1; pct minus ENR), so NC_build.py refuses to write; NCSBE has not republished results_pct since the state canvass. STATEWIDE_PRECINCT_SORT.txt is not posted yet (41 keys under ENRS/2026_11_03/, no results_precinct_sort/); when it is, county_level_share should fall from 0.278 toward 0, but NC_build.py does not parse it yet. Snapshot kept at _raw/NC/pull_20261126T215044Z/. | Source is the statewide election-night file, last modified 2026-11-06 22:05Z; NCSBE's own stamp inside the ENR data layer reads 'imported November 6, 2026 5:01 pm'. Unofficial. All 2,626 statewide precincts report (100.00% per NCSBE county.txt), and the 2,626 Real Precinct = Y units in this file match that count exactly. Filtered to Contest Name ~ '^US HOUSE OF REPRESENTATIVES DISTRICT (\\d+)$' (Contest Type S); the file's 120 'NC HOUSE OF REPRESENTATIVES DISTRICT nnn' state-legislative contests are excluded. votes = the file's 'Total Votes' column, which equals Election Day + Early Voting + Absentee by Mail + Provisional in every row (checked, 0 exceptions). COUNTY-LEVEL ROWS: 216 reporting units in 34 of 100 counties carry Real Precinct = N (or blank) and hold 1,165,225 of 4,190,906 votes = 27.80%. Kept verbatim per SCHEMA rule 3 with precinct_id = NA and no allocation. CAUTION for the next phase: validate.py's name-regex heuristic reports only 6.72% for NC because most NC counties label early-voting sites with abbreviations the regex cannot see ('EVWD', 'EV BOE', 'MA EV', 'PROVI', 'TRANS', 'SPARE', 'ABSEN', 96 such labels). The authoritative flag is the source's 'Real Precinct' column, which is what the 0.278 figure above uses; do not re-derive NC's share from precinct names. SPLIT PRECINCTS: 26 Real Precinct = Y units appear under two different CDs (e.g. 37025 '12-13' in CD 6 and CD 8; 12 counties span more than one CD). These are genuine source rows, not duplicates - key any join on county_fips x precinct x district, never on precinct alone. WRITE-INS: 177 rows, 530 votes, all in Wake County / CD 2, published with a NUL party field; mapped to party WRITEIN, party_raw NA, candidate 'Write-In (Miscellaneous)' verbatim. NCSBE's published CD 2 total includes them, so the reconciliation above is write-ins-inclusive. Party map: DEM->DEM, REP->REP, LIB->LIB, GRE->GRN, NUL->WRITEIN; no other party strings occur. No undervote or overvote rows exist in this file - NCSBE does not publish them in results_pct, so none are emitted (SCHEMA rule 2 is satisfied vacuously, not by dropping). 74 reporting units total 0 votes (mostly PROVISIONAL / TRANSFER / SPARE pseudo-precincts); these are real published zeros, not a parse failure. Candidate names are rendered 'Last, First Middle' from a hand-checked map of the 38 distinct Choice strings plus the write-in label; the source publishes only a single display string ('First Last'), so the map is in the build script, not inferred at run time. county_fips and county casing come from the Census 2020 national county file (national_county2020.txt), not from an alphabetical index - verified 100/100 NC counties, including McDowell = 37111 and New Hanover = 37129. SIDECAR: NC_2026_house_precinct_bymode.csv written (15,271 rows), using the file's own four mode columns labeled ELECTION DAY / EARLY / ABSENTEE / PROVISIONAL. Its votes sum to the main file exactly per precinct x candidate; rows for a mode with 0 votes are omitted. Statewide mode totals: EARLY 2,711,219, ELECTION DAY 1,372,310, ABSENTEE 107,251, PROVISIONAL 126 - these match NCSBE's own ovc/evc/avc/pvc fields in results_0.txt (note NCSBE's 'ovc' is one-stop = early voting and 'evc' is election day, the reverse of what the abbreviations suggest). STILL TO COME: the fuller post-canvass 'precinct sort' file, which reassigns early/absentee/provisional ballots to each voter's home precinct and would eliminate the 27.80% county-level residue, is not published yet. The S3 prefix ENRS/2026_11_03/ has no results_precinct_sort/ key as of retrieval (bucket listed; only absentee, provisional, polling_place, voter_stats, history_stats and results_pct are there). County canvass is 11:00 AM on the tenth day after the election, 2026-11-13, and the State Board canvass is 11:00 AM on the Tuesday three weeks after election day, 2026-11-24 (N.C.G.S. 163-182.5(b) and (c), https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-182.5.html). In 2024 the equivalent STATEWIDE_PRECINCT_SORT.txt was not dated until 2024-12-03, about a week after that cycle's state canvass, so expect the 2026 file in early December 2026. SCRIPTS: NC_fetch.py re-pulls all four raw inputs and re-probes for the precinct-sort file; NC_build.py reparses them into the CSV. Both take the election date / paths as arguments and hard-code nothing about 2026. Re-run with: python3 -I NC_fetch.py 2026-11-03, then the NC_build.py command that fetch prints. NC_build.py asserts three invariants BEFORE opening any output file and exits 1 writing nothing if any fails: (1) district sums equal the published totals read from enr_results_0.txt in the snapshot, write-ins included, for all 14 CDs; (2) county_fips x precinct x district is unique AND some precinct appears under more than one district; (3) the pooling share comes from the Real Precinct column, printed every run next to what the name regex would have said. Verified: tampering with one district total in a copy of enr_results_0.txt makes it exit 1 with 'CD7 mine=320,680 published=321,680 diff=-1,000' and write nothing. RAW LAYOUT: each pull lands in its own _raw/NC/pull_<UTC stamp>/ holding the five verified files plus s3_listing.txt and a manifest.json of URLs, byte counts, sha256s, Last-Modified, NCSBE's import stamp, precincts reporting, and the published district totals, so the 11/13 county-canvass and 11/24 state-canvass pulls can be diffed against this one rather than overwriting it (diff -r pull_<earlier> pull_<later>). The current snapshot is pull_20261107T225744Z; results_pct_20261103.txt in it is the zip member verbatim, NULs intact, because a snapshot must hold the bytes the source served. REPRODUCTION CHECKED: a clean NC_fetch.py followed by NC_build.py with the retrieved stamp 2026-11-07T21:41:00Z (NC_build.py's optional 5th argument; it defaults to now) reproduces both NC_2026_house_precinct.csv and NC_2026_house_precinct_bymode.csv byte-for-byte. python3 -I validate.py NC is clean under its precinct_id-whitespace error check as well.",
+  "history": [
+    {
+      "refreshed": "2026-11-26T21:53:04Z",
+      "by": "manual",
+      "status": "collected",
+      "official": false,
+      "source_version": "UNCHANGED CSV: results_pct_20261103.zip Last-Modified 2026-11-06 22:05Z, ENR import 'November 6, 2026 5:01 pm'",
+      "source_timestamp": "2026-11-06T22:01:00Z",
+      "retrieved": "2026-11-07T21:41:00Z",
+      "n_rows": 8288,
+      "total_votes": 4190906,
+      "note": "NOT REBUILT, the CSV still holds the 11/6 import. On 11/26 the ENR (state canvass import 'November 24, 2026 10:14 am', 4,209,521 US House votes) and results_pct_20261103.zip (Last-Modified 2026-11-14 00:05 GMT, county-canvass vintage, 4,209,524) disagree in 8 of 14 CDs by 1-17 votes (CD1 +16, CD8 -17, CD10 +8, CD9 -4, CD5 +2, CD11 -2, CD7 +1, CD13 -1; pct minus ENR), so NC_build.py refuses to write; NCSBE has not republished results_pct since the state canvass. STATEWIDE_PRECINCT_SORT.txt is not posted yet (41 keys under ENRS/2026_11_03/, no results_precinct_sort/); when it is, county_level_share should fall from 0.278 toward 0, but NC_build.py does not parse it yet. Snapshot kept at _raw/NC/pull_20261126T215044Z/."
+    },
+    {
+      "refreshed": "2026-11-30T22:40:27Z",
+      "by": "pipeline",
+      "status": "collected",
+      "official": true,
+      "source_version": "\"ff16b0684e1d427a5f9d1137ee8d2067\"",
+      "source_timestamp": "2026-11-30T14:03:04Z",
+      "retrieved": "2026-11-30T22:40:15Z",
+      "n_rows": 8465,
+      "total_votes": 4209521,
+      "note": "Pipeline rebuild: probe results-pct-republished found certified (HTTP 200 application/x-zip-compressed)."
+    }
+  ]
+}

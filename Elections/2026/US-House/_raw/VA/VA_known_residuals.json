@@ -1,0 +1,107 @@
+{
+  "_what": "Declared, source-side residuals between VA_2026_house_precinct.csv and the Virginia ENR's own published district totals, as of the 2026-11-07 election-night pull. Read by VA_build.py, which fails if a district's residual is undeclared, changes sign, or grows.",
+  "_why": "In these localities the ENR's own precinct detail carries post-election and late-absentee votes that its own locality roll-up does not yet include. Re-fetching the affected locality endpoints reproduced the discrepancy exactly, so it is in the source, not in the pull. The precinct measurements were kept as published and nothing was adjusted to fit; the consequence is that the file sits slightly ABOVE the published district totals.",
+  "_sign_convention": "allowed_excess = how many votes the file may exceed the published district total by. A district absent from `districts` must reconcile exactly.",
+  "_retire_when": "Certified precinct files (historical.elections.virginia.gov, after State Board certification 2026-12-07) should close this. A re-run that reports 0 for a declared district is the signal to delete its entry.",
+  "as_of": "2026-11-07T21:50:00Z",
+  "total_allowed_excess": 138,
+  "districts": {
+    "2": {
+      "allowed_excess": 23
+    },
+    "3": {
+      "allowed_excess": 2
+    },
+    "5": {
+      "allowed_excess": 85
+    },
+    "6": {
+      "allowed_excess": 28
+    }
+  },
+  "localities": [
+    {
+      "county": "ACCOMACK COUNTY",
+      "county_fips": "51001",
+      "district": 2,
+      "excess_votes": 23,
+      "by_mode": {
+        "MAILED ABSENTEE": 2,
+        "POST-ELECTION": 21
+      },
+      "explanation": "ENR precinct detail exceeds the ENR locality roll-up for these count groups"
+    },
+    {
+      "county": "NEWPORT NEWS CITY",
+      "county_fips": "51700",
+      "district": 3,
+      "excess_votes": 2,
+      "by_mode": {
+        "POST-ELECTION": 2
+      },
+      "explanation": "ENR precinct detail exceeds the ENR locality roll-up for these count groups"
+    },
+    {
+      "county": "CAMPBELL COUNTY",
+      "county_fips": "51031",
+      "district": 5,
+      "excess_votes": 14,
+      "by_mode": {
+        "EARLY VOTING": 9,
+        "MAILED ABSENTEE": 5
+      },
+      "explanation": "ENR precinct detail exceeds the ENR locality roll-up for these count groups"
+    },
+    {
+      "county": "GOOCHLAND COUNTY",
+      "county_fips": "51075",
+      "district": 5,
+      "excess_votes": 59,
+      "by_mode": {
+        "POST-ELECTION": 59
+      },
+      "explanation": "ENR precinct detail exceeds the ENR locality roll-up for these count groups"
+    },
+    {
+      "county": "HALIFAX COUNTY",
+      "county_fips": "51083",
+      "district": 5,
+      "excess_votes": 12,
+      "by_mode": {
+        "EARLY VOTING": 1,
+        "POST-ELECTION": 11
+      },
+      "explanation": "ENR precinct detail exceeds the ENR locality roll-up for these count groups"
+    },
+    {
+      "county": "ROCKBRIDGE COUNTY",
+      "county_fips": "51163",
+      "district": 6,
+      "excess_votes": 2,
+      "by_mode": {
+        "MAILED ABSENTEE": 2
+      },
+      "explanation": "ENR precinct detail exceeds the ENR locality roll-up for these count groups"
+    },
+    {
+      "county": "SHENANDOAH COUNTY",
+      "county_fips": "51171",
+      "district": 6,
+      "excess_votes": 1,
+      "by_mode": {
+        "MAILED ABSENTEE": 1
+      },
+      "explanation": "ENR precinct detail exceeds the ENR locality roll-up for these count groups"
+    },
+    {
+      "county": "STAUNTON CITY",
+      "county_fips": "51790",
+      "district": 6,
+      "excess_votes": 25,
+      "by_mode": {
+        "POST-ELECTION": 25
+      },
+      "explanation": "ENR precinct detail exceeds the ENR locality roll-up for these count groups"
+    }
+  ]
+}

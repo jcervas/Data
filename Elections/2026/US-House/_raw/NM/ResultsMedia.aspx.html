@@ -1,0 +1,647 @@
+
+
+<!DOCTYPE html>
+<html>
+<head><title>
+	New Mexico Secretary of State
+</title><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /><meta content="text/html; charset=windows-1252" http-equiv="Content-Type" /><meta name="viewport" content="width=device-width, initial-scale=1.0 minimum-scale=0.25, maximum-scale=10.0, user-scalable=yes" /><link href="/Styles/styles.css?v=261014.1238" rel="stylesheet" />
+<link href="/Styles/stylesmobile.css?v=261014.1238" rel="stylesheet" />
+<link href="/Styles/sidemenu.css?v=261014.1238" rel="stylesheet" />
+<link href="/Styles/font_PT_Sans.css?v=261014.1238" rel="stylesheet" />
+<link href="/Styles/jquery-ui.css?v=261014.1238" rel="stylesheet" />
+<link href="/Scripts/animated-horizontal-charts/jqbar.css?v=261014.1238" rel="stylesheet" />
+<link href="/Maps/static/css/0_7_7_leaflet.css?v=261014.1238" rel="stylesheet" />
+<link href="/Maps/static/css/sd-maps.css?v=261014.1238" rel="stylesheet" />
+<link href="/Maps/static/js/Leaflet.Zoom/L.Control.ZoomMin.css?v=261014.1238" rel="stylesheet" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" type="text/javascript" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="/Scripts/Chart.min.js?v=261014.1238"></script>
+<script src="/Scripts/utils.js?v=261014.1238"></script>
+<script src="/Scripts/sticky.js?v=261014.1238"></script>
+<script src="/Scripts/jquery/jquery-ui.js?v=261014.1238"></script>
+<script src="/Scripts/HeaderTurnoutChart.js?v=261014.1238"></script>
+<script src="/Scripts/imageMapResizer.min.js?v=261014.1238"></script>
+
+    <!--Google Analytics (empty unless GoogleAnalyticsId is set) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RVJ0F9FXW8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', "G-RVJ0F9FXW8");
+</script>
+
+    <!--Azure Application Insights (empty unless AppInsightsConnectionString is set) -->
+    <script src="https://js.monitor.azure.com/scripts/b/ai.3.gbl.min.js" crossorigin="anonymous"></script>
+<script>(function () {
+  if (!window.Microsoft || !Microsoft.ApplicationInsights) return;
+  var scrub = function (u) { return typeof u === 'string' ? u.replace(/([?&])enr-pass=[^&#]*&?/gi, '$1').replace(/[?&]$/, '') : u; };
+  var synthetic = /HeadlessChrome/i.test(navigator.userAgent) || /[?&]loadtest=1/i.test(location.search);
+  var navEntry = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+  var ai = new Microsoft.ApplicationInsights.ApplicationInsights({ config: { connectionString: "InstrumentationKey=608bbcd8-f9c8-fd87-aa11-3c339ac990ec;EndpointSuffix=applicationinsights.us;IngestionEndpoint=https://usgovvirginia-1.in.applicationinsights.azure.us/;LiveEndpoint=https://usgovvirginia.livediagnostics.monitor.azure.us/;AADAudience=https://monitor.azure.us/;ApplicationId=d8b2b602-6c03-4e23-a180-89d2abe2fe4c" } });
+  ai.loadAppInsights();
+  ai.addTelemetryInitializer(function (item) {
+    var d = item.baseData || {};
+    ['uri', 'refUri', 'target', 'name'].forEach(function (k) { d[k] = scrub(d[k]); });
+    item.tags = item.tags || {};
+    item.tags['ai.application.ver'] = "261014.1238";
+    if (synthetic) { item.tags['ai.operation.syntheticSource'] = 'LoadTest'; item.data = item.data || {}; item.data.synthetic = 'LoadTest'; }
+  });
+  ai.trackPageView({ name: "ResultsMedia", uri: scrub(location.href), refUri: scrub(document.referrer),
+    properties: { page:"ResultsMedia", election:"current", navigation: navEntry ? navEntry.type : 'navigate' } });
+})();</script>
+
+
+        <script type="text/javascript">
+            var serviceUrl = "//api.reciteme.com/asset/js?key=";
+            var serviceKey = "877900304251a536f7337c7313e88abb6e2ff276";
+            var options = {};  // Options can be added as needed
+            options["Storage"] = { "Cookie": { "cookiesDomain": ".state.nm.us" } };
+            var autoLoad = false;
+            var enableFragment = "#reciteEnable";
+
+            var loaded = [], frag = !1;
+            window.location.hash === enableFragment && (frag = !0);
+            function loadScript(c, b) {
+                var a = document.createElement("script"); a.type = "text/javascript";
+                a.readyState ? a.onreadystatechange = function () {
+                    if ("loaded" == a.readyState || "complete" == a.readyState) a.onreadystatechange = null, void 0 != b && b()
+                } : void 0 != b && (a.onload = function () { b() }); a.src = c; document.getElementsByTagName("head")[0].appendChild(a)
+            } function _rc(c) {
+                c += "=";
+                for (var b = document.cookie.split(";"), a = 0; a < b.length; a++) {
+                    for (var d = b[a]; " " == d.charAt(0);)d = d.substring(1, d.length);
+                    if (0 == d.indexOf(c)) return d.substring(c.length, d.length)
+                }
+                return null
+            } function loadService(c) {
+                for (var b = serviceUrl + serviceKey, a = 0; a < loaded.length; a++)if (loaded[a] == b) return;
+                loaded.push(b);
+                loadScript(serviceUrl + serviceKey, function () {
+                    "function" === typeof _reciteLoaded && _reciteLoaded();
+                    "function" == typeof c && c(); Recite.load(options);
+                    Recite.Event.subscribe("Recite:load", function () { Recite.enable() })
+                })
+            }
+            "true" == _rc("Recite.Persist") && loadService();
+            if (autoLoad && "false" != _rc("Recite.Persist") || frag) document.addEventListener ? document.addEventListener("DOMContentLoaded", function (c) { loadService() }) : loadService();
+        </script>
+	<script type="text/javascript">
+        jQuery(".reciteme").click(function (i, e) {
+            loadService();
+            return false;
+        });
+
+    </script>
+
+    <script>
+        var ServiceRoot = 'https://nmresultswebservice.azurewebsites.us/';
+        var Maps = {};
+        var Bound = {};
+        var mapBuilt = [];
+
+        window.onload = function () {
+            var WatchList = getCookie("NMTracked");
+            //var temp = document.cookie;
+            if (WatchList) {
+                var checked = WatchList.split("_");
+                for (var i = 0; i < checked.length; i++) {
+                    var checkbox = document.getElementById("chk-" + checked[i]);
+                    if (checkbox !== null)
+                        checkbox.checked = true;
+                };
+            }
+            ClearSearch();
+            ClearSearchSide();
+            this.countdown();
+        };
+
+        $(document).click(function (event) {
+            if (!$(event.target).closest('#menudiv').length && !$(event.target).closest('#menuToggle').length) {
+                if ($('#menudiv').css("visibility") == 'visible') {
+                    $('#menudiv').css('visibility', 'hidden');
+                }
+            }
+        });
+
+        $(document).click(function (event) {
+            if (!$(event.target).closest('.search-icon-wrapper').length) {
+                if (document.getElementById('header-search-box').style.visibility == 'visible') {
+                    document.getElementById('header-search-box').style.visibility = 'hidden';
+                }
+                $('.search-icon-wrapper').removeClass('search-icon-wrapper-hover');
+                $('.search-icon').removeClass('search-icon-hover');
+            }
+        });
+
+        $(document).click(function (event) {
+            if (!$(event.target).closest('.mtc-icon-position').length) {
+                if (document.getElementById('header-share-box').style.visibility == 'visible') {
+                    document.getElementById('header-share-box').style.visibility = 'hidden';
+                }
+                $('.mtc-icon-position').removeClass('mtc-icon-position-hover');
+                $('.share-icon').removeClass('share-icon-hover');
+            }
+        });
+    </script>
+    <script>
+        //try using on mouse out to auto close the header menu?
+        (function ($) {
+            $(document).ready(OpenMenu);
+        }(jQuery));
+        //@ sourceURL=pen.js
+        jQuery.fn.visibilityToggle = function () {
+            return this.css('visibility', function (i, visibility) {
+                return (visibility == 'visible') ? 'hidden' : 'visible';
+            });
+        };
+        function OpenMenu() {
+            $('#menuToggle').click(function (e) {
+                //$('#menudiv').visibilityToggle();
+                if ($('#menudiv').css("visibility") == 'hidden') {
+                    $('#menudiv').css('visibility', 'visible');
+                }
+                e.preventDefault();
+            });
+            $('#menuclose').click(function (e) {
+                $('#menudiv').visibilityToggle();
+                if ($('#menudiv').css("visibility") == 'visible') {
+                    $('#menudiv').css('visibility', 'hidden');
+                }
+                e.preventDefault();
+            });
+        }
+    </script>
+    <script type="text/javascript">
+        //$(document).ready(function () {
+        //    document.ontouchmove = function (e) {
+        //        e.preventDefault();
+        //    }
+        //});
+        $('body').on({
+            'touchmove': function (e) {
+                stick();
+            }
+        });
+        $('txtQuickSearch').on({
+            'focus': function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                window.scrollTo(0, 0); //the second 0 marks the Y scroll pos. Setting this to i.e. 100 will push the screen up by 100px. 
+            }
+        });
+        $('txtQuickSearchSide').on({
+            'focus': function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                window.scrollTo(0, 0); //the second 0 marks the Y scroll pos. Setting this to i.e. 100 will push the screen up by 100px. 
+            }
+        });
+    </script>
+    
+    
+</head>
+<body onclick="">    
+    <form method="post" action="./ResultsMedia.aspx" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQ0o7zt3HIvYZUkpsWO_G1K5dTLNo3X-0I5ffcJjuuT2wKspAuhkWbXeBOneglbOw2&amp;t=639256397480000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=uHIkleVeDJf4xS50Krz-yGqepr__PHIj3TraJ6I32lHESm-k85iIxV6uqi9moKLDQecodlMk4avjl85et2WiRU1ffBBH-iMp3QNrOOxRYPKEKYWuKZ0bg2h9rZILgUWD2WWE2cwtEKuLTHAuwmmOzHEMmNx3jK6jNqjWoqmkjxQ1&amp;t=ffffffffa1bf0f7b" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=Jw6tUGWnA15YEa3ai3FadPPAfkcmEc3tcrmj6MBexTyTR23u6Cs-dq7RO9mRog2-rQzqo5JR5lXFT_47Yh1IssF3ldXPi-uyJXkj_1I7RqwIYDYArLCzfgUwg92-QDIMVZ4rkCspaDSQyea079O_dk1LdC-LAhqROLMNXevb3ZM1&amp;t=ffffffffa1bf0f7b" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=g4rhDtzzVaY7-Y7wWkhDRfvUBzA2tiWROlN4EJtSTY7avkG2aFDZzXSenYP8QX9VsmTRBPYjTtjXRLI25FxbfEg-ddQA5Zyumm6ZJKJgVeFuYWEoprq1MBBHU5G4kjthscOnw1USOgMzIiXDzQ97oITkybrqOpubWCwesMobMQs1&amp;t=ffffffffa1bf0f7b" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="3EE3D65D" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="uNT842E0YCZ7wWkiCQXDdFKf++iwL8ooe6niYDfdzubf4Z058NrKGS7CE6MDwNQqZZBPLrXAGjebvNjTpM7N93pdkK6MmvSA50ZPpgQixRtqdWbymg+jQRRv+dPx77K7hguXwxsbmr5PsE9MYTjteUH1demZFRXD7C6Hh+eCNEdb8Ee/aZlRzMfl+c04hytSEVEaJgcMjvf9RXefQDCT56VXAckQwNOWvHAodBcRQTCfGxlHuW1+cRkZjYZ/Fq1MzZW5YtPe65aYapuy0ESYOYIKjBEYTzCakgbjdbozLX1W4wCefCsqDZqoVuJD6FvJ" />
+</div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'form1', ['tctl00$UpdatePanel1','UpdatePanel1'], ['ctl00$Timer1','Timer1'], [], 90, 'ctl00');
+//]]>
+</script>
+   
+        <div>
+            <span id="Timer1" style="visibility:hidden;display:none;"></span>
+        </div>
+        <div id="UpdatePanel1">
+	
+                <input type="hidden" name="ctl00$hidElectionType" id="hidElectionType" value="General" />
+                <input type="hidden" name="ctl00$hidElectionDate" id="hidElectionDate" value="11/3/2026" />
+                <input type="hidden" name="ctl00$hidPrecinctsReported" id="hidPrecinctsReported" value="2204" />
+                <input type="hidden" name="ctl00$hidPrecinctsPartial" id="hidPrecinctsPartial" value="0" />
+                <input type="hidden" name="ctl00$hidPrecinctsNotReported" id="hidPrecinctsNotReported" value="0" />
+                <input type="hidden" name="ctl00$hidVoterTurnout" id="hidVoterTurnout" value="731209" />
+                <input type="hidden" name="ctl00$hidVoterTotal" id="hidVoterTotal" value="738509" />
+                <div id="fader">
+                    <h1>Preparing Export...</h1>
+                </div>
+                <div class="outside-wrapper">
+                    <div id="sticky-anchor"></div>
+                    <div id="sticky" class="top-bluebar">
+                        <!--Menu button here-->
+                        <a href="#" id="menuToggle" title="show menu"><span><em>Menu</em></span></a>
+                        <div>
+                            
+                            
+                        </div>
+                        <div class="refresh-location">
+                            
+                            <span id="lblRefresh">Auto Update: </span>
+                            <label id="myLabel" for="myLabel">
+                                5:00</label>
+                        </div>
+                        <div class=" search-icon-wrapper" onclick="MagClick()">
+                            <div class="search-icon" title="Search"></div>
+                            <div id="header-search-box" class=" search-container">
+                                <div class="search-box-wrapper">
+                                    <!--Search box here -->
+                                    <input name="ctl00$txtQuickSearch" type="text" id="txtQuickSearch" class="textboxSmallTransparent" title="Search for Contest or Candidate" placeholder="Search..." />
+                                    
+                                    <input type="button" name="ctl00$btnSearch" value="Search" onclick="javascript:__doPostBack(&#39;ctl00$btnSearch&#39;,&#39;&#39;)" id="btnSearch" class="search-button" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class=" mtc-icon-position" onclick="ShareClick()">
+                            <div class="share-icon " title="Share"></div>
+                            <div id="header-share-box" class=" share-container">
+                                <div class="share-header">SHARE ON</div>
+                                <div class="share-icon-wrapper">
+                                    <div class="share-buttons">
+                                        <!-- Facebook --><a href="http://www.facebook.com/sharer.php?u=http://nmresults.azurewebsites.net/ResultsMedia.aspx" onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=600,width=600');return false;"><img title="Share on Facebook" alt="Facebook" src="/Images/facebook.png" /></a><!-- Twitter --><a href="https://twitter.com/share?url=http://nmresults.azurewebsites.net/ResultsMedia.aspx&text=New Mexico Contests&hashtags=nmpol" onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=600,width=600');return false;"><img title="Share on Twitter" src="/Images/twitter.png" alt="Twitter"/></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="top-header-box2">
+                            
+    <h2>
+        <a id="NavLinks_lnkTracked" href="MyTrackedContests.aspx">My Tracked Contests</a>
+    </h2>
+    <h2>
+        <a id="NavLinks_lnkHome" href="Default.aspx">Home</a>
+    </h2>
+
+                        </div>
+                    </div>
+                    <!--End Top Blue Bar-->
+                    <div class="top-header">
+                        <div id="pnlHeader" class="section group">
+		
+                            <div class="col desktop" style="padding: 3px 0 0 8px;">
+                                <img src="/Images/sos-logo.jpg" style="width: 78px; height: 78px;" title="New Mexico State Seal" alt="New Mexico State Seal" />
+                            </div>
+                            <div class="col mobile" style="padding: 6px 0 0 8px;">
+                                <img src="/Images/sos-logo.jpg" style="width: 59px; height: 59px;" title="New Mexico State Seal" alt="New Mexico State Seal" />
+                            </div>
+                            <div class="col top-header-box1">
+                                <h2>
+                                    <a id="lnkSOSName" href="Default.aspx" target="_blank"></a>
+                                </h2>
+                                <h1>
+                                    <a id="lnkStateSOS" href="Default.aspx" target="_blank">New Mexico Secretary of State</a>
+                                </h1>
+                            </div>
+                            <!--End top-header-box1-->
+                            <!--End top-header-box2-->
+                            <input type="image" class="reciteme" src="Images/Accessibility_Options_button.jpg" onclick="loadService(); return false;" style="float: right; margin: 15px;">
+                        
+	</div>
+                        <!--End Section Group-->
+                    </div>
+                    <!--End Top Header-->
+
+                    <div class="header-box-wrapper">
+                        <div class="section group">
+                            <a id="lnkDateHeader" class="col header-box1 header-box1-alt" href="Default.aspx?"><h1>Unofficial Results</h1><h2>GENERAL 2026<br />November 3, 2026</h2>
+                                <div class="last-updated">
+                                    <span>Results last updated:</span><span>11/6/2026 9:55 AM MT</span>
+                                </div>
+                            </a>
+                            <!--End Header Box 1-->
+                            <div class="col header-box2">
+                                <div class="header-box-content-top">
+                                    <h1>
+                                        <a id="lnkVoterTurnout" class="button" href="VoterTurnoutDetails.aspx?map=TURN">Statewide Voter Turnout</a>
+                                    </h1>
+                                </div>
+                                <!--End header-box2-content-top-->
+                                <div class="header-box-content-bottom">
+                                    
+                                    <div class="animate-position desktop">
+                                        <div style="height: 150px"><canvas id="voter-turnout-canvas"></canvas><div class="dough-percent"><span class="int">49</span><span class="dec">.75%</span></div></div>
+                                    </div>
+                                    <!--End Animate Position-->
+                                    <div class="animate-position mobile" style="margin-top: -6px;">
+                                        <div><canvas id="voter-turnout-mobile-canvas"></canvas><div class="dough-percent"><span class="int">49</span><span class="dec">.75%</span></div></div>
+                                    </div>
+                                    <!--End Animate Position-->
+                                </div>
+                                <!--End header-box-content-bottom-->
+                                <div class="header-box-content-reg">
+                                    <h2><span class="header-ballot-text">Ballots Cast</span><span class="header-ballot-number">731,209</span><br /><span class="header-voter-text">Eligible Voters</span><span class="header-voter-number">1,469,718</span></h2>
+                                </div>
+                            </div>
+                            <!--End Header Box 2-->
+                            <div class="col header-box3">
+                                <div class="header-box-content-top">
+                                    <h1>
+                                        <a id="lnkPrecinctsReporting" class="button" href="VoterTurnoutDetails.aspx?map=PREC">Precincts Fully Reported</a>
+                                    </h1>
+                                </div>
+                                <!--End header-box2-content-top-->
+                                <div class="header-box-content-bottom">
+                                    
+                                    <div class="animate-position desktop">
+                                        <div style="height: 150px"><canvas id="precinct-reported-canvas"></canvas><div class="dough-percent"><span class="int">100</span><span class="dec">%</span></div></div>
+                                    </div>
+                                    <!--End Animate Position-->
+                                    <div class="animate-position mobile">
+                                        <div><canvas id="precinct-reported-mobile-canvas"></canvas><div class="dough-percent"><span class="int">100</span><span class="dec">%</span></div></div>
+                                    </div>
+                                    <!--End Animate Position-->
+                                </div>
+                                <!--End header-box-content-bottom-->
+                                <div class="header-box-content-reg header-box-content-prec">
+                                    <h2><div class='colordisc-yellow'></div><span class="header-total-text">Partially</span><span class="header-partial-number">0</span></br><span class="header-total-text">Fully</span> <span class="header-total-number">2204</span></br><div></div><span Class="header-Partial-text">Total</span><span Class="header-totalprecincts-text">2204</span></h2>
+                                </div>
+                            </div>
+                            <div id="chartjs-tooltip"></div>
+                            <!--End Header Box 3-->
+                        </div>
+                        <!--End Section Group-->
+                        
+                    </div>
+                    <!--End Header Box Wrapper-->
+                    
+                    
+                    
+                    <!--Main Content-->
+                    
+    <div id="pnlResultsHeader" class="wrapper-results-header">
+		
+        <div class="legislative-header-wrapper">
+            <span id="MainContent_lblHeaderText">Media/Results Export</span>
+        </div>
+    
+	</div>
+    <div id="MainContent_pnlDisclaimer" class="wrapper-inside">
+		
+        <span id="MainContent_lblDisclaimer" class="disclaimer">Download Election Results in a format suitable for reading in a Spreadsheet Program (CSV)</span>
+        <br />
+        <span id="MainContent_lblDisclaimer2" class="disclaimer">Export files are comma delimited with quote qualifiers</span>
+    
+	</div>
+    <div class="wrapper-inside" style="padding: 1px 0 10px 0;">
+        <div id="MainContent_pnlCountyList" class="county-export-list">
+		<ul class="media-list"><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=STATE&amp;map=CTY">All Results</a></div><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=FED&amp;map=CTY">Federal</a></div><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=SW&amp;map=CTY">Statewide Offices & Questions</a></div><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=LGX&amp;map=CTY">Legislative</a></div><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=JDX&amp;map=CTY">District Judges</a></div><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=ECX&amp;map=CTY">Public Education Commission</a></div><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=JMC&amp;map=CTY">Metropolitan Court Judges - Bernalillo</a></div><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=MGX&amp;map=CTY">Magistrate Judges</a></div><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=CTY&amp;map=CTY">Offices and Questions by County</a></div><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=MUX&amp;map=CTY">Municipal Offices and Questions</a></div><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=CLX&amp;map=CTY">College District Questions</a></div><div class="county-export-listitem"><a href="/resultsCSV.aspx?text=All&amp;type=SWX&amp;map=CTY">Soil & Water Conservation District Questions</a></div></ul>
+	</div>
+    </div>
+
+                    <div class="bottom-graybar">
+                        <span id="lblBuildStamp" title="Deployed 261014.1238 (Mountain Time, YYMMDD.HHMM)" class="build-stamp">261014.1238</span>
+                    </div>
+                   
+                </div>
+                
+                <!--End Bottom Bluebar-->
+                
+                <!--End Outside Wrapper-->
+                
+                <div id="menudiv" style="visibility: hidden;" class="side-menu">
+                    <a href="#" id="menuclose" title="close menu"><span>close</span></a>
+                    <div class="nav-header-links">
+                        <span>
+                            <a id="lnkSideMenuHome" class="nav-home-link" href="Default.aspx">Home</a></span>
+                        <span>|</span>
+                        <span>
+                            <a id="lnkSideMenuTracked" class="nav-tracked-link" href="MyTrackedContests.aspx">My Tracked Contests</a></span>
+                    </div>
+                    <!--put the search box here with full functionality-->
+                    <div class="quick-search-side">
+                        <input name="ctl00$txtQuickSearchSide" type="text" id="txtQuickSearchSide" class="textboxSmallGray" title="Search for Contest or Candidate" placeholder="Search" />
+                        <button class="close-icon-side" type="reset" onclick="ClearSearchSide()"></button>
+                    </div>
+                    <h1>Election Results</h1>
+                    <a href="/resultsSW.aspx?type=FED&map=CTY">Federal</a><a href="/resultsSW.aspx?type=SW&map=CTY">Statewide Offices & Questions</a><a href="/resultsSW.aspx?type=LGX&map=CTY">Legislative</a><a href="/resultsSW.aspx?type=JDX&map=CTY">District Judges</a><a href="/resultsSW.aspx?type=ECX&map=CTY">Public Education Commission</a><a href="/resultsSW.aspx?type=JMC&map=CTY">Metropolitan Court Judges - Bernalillo</a><a href="/resultsSW.aspx?type=MGX&map=CTY">Magistrate Judges</a><a href="/resultsList.aspx?type=cty&map=CTY">Offices and Questions by County</a><a href="/resultsSW.aspx?type=MUX&map=CTY">Municipal Offices and Questions</a><a href="/resultsSW.aspx?type=CLX&map=CTY">College District Questions</a><a href="/resultsSW.aspx?type=SWX&map=CTY">Soil & Water Conservation District Questions</a>
+                    
+                    
+                    <h1>Election Resources</h1>
+                    <a id="lnkSideElectionTerm" href="resultsElectionTerminology.aspx">Election Terminology (FAQ)</a>
+                    <a id="lnkSideMedia" href="ResultsMedia.aspx">Media/Results Exports</a>
+                    <a id="lnkSideUpdated" href="resultsCountyLastUpdated.aspx">View Last Date/Time County Updated</a>
+                    <a id="lnkSideRecounts" href="ResultsSW.aspx?type=RECOUNT">Possible Recounts</a>
+                    <a id="lnkSideVoterTurnout" href="VoterTurnoutDetails.aspx">Voter Turnout</a>
+                </div>
+            
+</div>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+Sys.Application.add_init(function() {
+    $create(Sys.UI._Timer, {"enabled":true,"interval":300000,"uniqueID":"ctl00$Timer1"}, null, null, $get("Timer1"));
+});
+//]]>
+</script>
+</form>
+    <script>
+        (function ($) {
+            $(document).ready(function () {
+                $('#menuToggle').click(function (e) {
+                    var $parent = $(this).parent('nav');
+                    $parent.toggleClass('open');
+                    var navState = $parent.hasClass('open') ? 'hide' : 'show';
+                    $(this).attr('title', navState + ' navigation');
+                    setTimeout(function () {
+                        console.log('timeout set');
+                        $('#menuToggle > span').toggleClass('navClosed').toggleClass('navOpen');
+                    }, 200);
+                    e.preventDefault();
+                });
+            });
+        }(jQuery));
+        //@ sourceURL=pen.js
+    </script>
+    <script type="text/javascript">
+        // how many minutes
+        var mins = 5;
+
+        // how many seconds (don't change this)
+        var secs = mins * 60;
+
+        function setEvents() {
+        }
+
+        if (document.all) {
+            document.onkeydown = function () {
+            }
+        }
+
+
+        function countdown() {
+            myTimeout = setTimeout('Decrement()', 1000);
+        }
+        function Decrement() {
+            if (document.getElementById) {
+
+                if (secs >= 0) {
+                    minutestext = document.getElementById("myLabel");
+
+                    minutes = getminutes();
+                    seconds = getseconds();
+
+                    seconds = ((seconds < 10) ? "0" + seconds : seconds);
+
+                    //seconds = document.getElementById("seconds");
+                    // if less than a minute remaining
+                    minutestext.textContent = minutes + ':' + seconds;
+                    minutestext.innerText = minutes + ':' + seconds;
+
+                    secs--;
+                    myTimeout = setTimeout('Decrement()', 1000);
+                }
+            }
+        }
+        function getminutes() {
+            // minutes is seconds divided by 60, rounded down
+            mins = Math.floor(secs / 60);
+            return mins;
+        }
+        function getseconds() {
+            // take mins remaining (as seconds) away from total seconds remaining
+            return secs - Math.round(mins * 60);
+        }
+        function restart() {
+            mins = 5;
+            secs = mins * 60;
+            clearTimeout(myTimeout);
+            countdown();
+            location.reload();
+            //HeaderTurnoutChats();
+            //OpenMenu();
+
+            //var type = getUrlVars()["type"];
+            //if (type == "CTYALL" || type == "CTY") {
+            //    CountyTurnoutCharts();
+            //}
+            //if (typeof SWCandBars === 'function') {
+            //    SWCandBars();
+            //}
+            //if (typeof TurnoutCharts === 'function') {
+            //    TurnoutCharts();
+            //}
+
+            //if (typeof built !== 'undefined') {
+            //    built = [];
+            //}
+
+            //if (typeof PrecinctsBuilt !== 'undefined') {
+            //    PrecinctsBuilt = [];
+            //}
+        }
+
+
+        //        $(document).ready(function () {
+        //            $("a[rel=SWMaps]").fancybox({
+        //                'width': '95%',
+        //                'height': '95%',
+        //                'autoScale': false,
+        //                'transitionIn': 'none',
+        //                'transitionOut': 'none',
+        //                'type': 'iframe'
+        //            });
+        //        });
+
+    </script>
+    <!--Quick search auto complete code-->
+    <script>
+        function ClearSearch() {
+            document.getElementById("txtQuickSearch").value = "";
+        }
+        function ClearSearchSide() {
+            document.getElementById("txtQuickSearchSide").value = "";
+        }
+        $(document).ready(function () {
+            var results;
+            var electionType = document.getElementById("hidElectionType").value;
+            var eid = getUrlVars()["eid"];
+            var mode = getUrlVars()["enr-pass"];
+
+            if (eid !== undefined && !isNaN(eid) && eid != "") {
+                results = getValues(ServiceRoot + "NMResultsAjax.svc/GetCandidates?ElectionType=" + electionType + "&ElectionID=" + eid);
+                eid = "&eid=" + eid;
+                mode = "";
+            } else {
+                results = getValues(ServiceRoot + "NMResultsAjax.svc/GetCandidates?ElectionType=" + electionType + "&ElectionID=0");
+                eid = "";
+                if (mode !== undefined && mode !== "") {
+                    mode = "&enr-pass=" + mode;
+                } else {
+                    mode = "";
+                }
+            }
+
+            var objListTest = results;
+
+            $("#txtQuickSearch").autocomplete({
+                appendTo: '#header-search-box',
+                source: objListTest,
+                focus: function (event, ui) {
+                    $("#txtQuickSearch").val(ui.item.desc + ' - ' + ui.item.name);
+                    return false;
+                },
+                select: function (event, ui) {
+                    $("#txtQuickSearch").val(ui.item.desc + ' - ' + ui.item.name);
+                    window.location.assign("SearchResults.aspx?ID=" + ui.item.ID + eid + mode);
+                    return false;
+                }
+            })
+                .data("ui-autocomplete")._renderItem = function (ul, item) {
+                    return $("<li>")
+                        .append("<a href='SearchResults.aspx?ID=" + item.ID + eid + mode + "'><span class='" + item.Party + "'>" + item.name + "</span><br><span class='search-description'>" + item.desc + "</span></a>")
+                        .appendTo(ul);
+                };
+            $("#txtQuickSearchSide").autocomplete({
+                source: objListTest,
+                focus: function (event, ui) {
+                    $("#txtQuickSearchSide").val(ui.item.desc + ' - ' + ui.item.name);
+                    return false;
+                },
+                select: function (event, ui) {
+                    $("#txtQuickSearchSide").val(ui.item.desc + ' - ' + ui.item.name);
+                    window.location.assign("SearchResults.aspx?ID=" + ui.itemID + eid + mode);
+                    return false;
+                }
+            })
+                .data("ui-autocomplete")._renderItem = function (ul, item) {
+                    return $("<li>")
+                        .append("<a href='SearchResults.aspx?ID=" + item.ID + eid + mode + "'><span class='" + item.Party + "'>" + item.name + "</span><br><span class='search-description'>" + item.desc + "</span></a>")
+                        .appendTo(ul);
+                };
+        });
+    </script>
+    
+</body>
+</html>

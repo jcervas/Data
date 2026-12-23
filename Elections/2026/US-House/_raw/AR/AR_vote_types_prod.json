@@ -1,0 +1,31 @@
+{
+  "state": "AR",
+  "election_id": "11b07106-031e-4d7c-911a-d01fb473d6dd",
+  "retrieved": "2026-11-26T21:48:49Z",
+  "_what": "The production VoteTypeIDs in the US House contests and their statewide sums. Recorded so AR_2026_house_precinct_bymode.csv can be built straight from the snapshot the moment the names are known, with no re-derivation.",
+  "_why_no_sidecar_yet": "The feed gives a clean per-precinct, per-candidate split across these GUIDs, but naming the buckets needs Election/GetElectionInfo on enr-results-api.totalresults.com, which was IIS 503 on every path on 2026-11-07. The AR vote-type set on this vendor is consistently {Election Day, Early Voting, Absentee, Provisional Vote}, but mapping four labels onto these three GUIDs by relative size would be a GUESS, and this collection is measurements only. So no sidecar until prod answers.",
+  "_do_not_use_dev": "enr-dev-results-api.totalresults.com answers 200 and its PartyID GUIDs match prod byte for byte, but it REGENERATES VoteType GUIDs per election and its AR elections are simulations with fabricated counts. Its names map onto nothing here. Not a shortcut.",
+  "names_source": "prod",
+  "vote_types": [
+    {
+      "vote_type_id": "d58daa89-d7d6-4a9c-8b01-3fe57b2e14b7",
+      "us_house_votes_statewide": 595273,
+      "share_of_us_house_vote": 0.67709,
+      "description": "Early Voting"
+    },
+    {
+      "vote_type_id": "5bc379df-1ba9-467b-b332-de83d2be5b41",
+      "us_house_votes_statewide": 273538,
+      "share_of_us_house_vote": 0.31113,
+      "description": "Election Day"
+    },
+    {
+      "vote_type_id": "3998ba83-6287-4edd-a0ba-da27ce914447",
+      "us_house_votes_statewide": 10355,
+      "share_of_us_house_vote": 0.01178,
+      "description": "Absentee"
+    }
+  ],
+  "us_house_total": 879166,
+  "sidecar_ready": true
+}

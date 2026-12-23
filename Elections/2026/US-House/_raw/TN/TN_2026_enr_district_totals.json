@@ -1,0 +1,284 @@
+{
+  "source_url": "https://elections.tn.gov/district/congressional",
+  "source_name": "TN SoS Election Night Reporting Dashboard - Results By District (Congressional)",
+  "status_label": "Final Unofficial Results",
+  "retrieved": "2026-11-07T21:49:33Z",
+  "note": "COUNTY-LEVEL/DISTRICT-LEVEL ONLY. Captured for later reconciliation of the precinct file. Not a substitute for precinct results.",
+  "districts": {
+    "1": {
+      "candidates": [
+        {
+          "name": "Diana Harshbarger",
+          "party": "Republican",
+          "votes": 141117
+        },
+        {
+          "name": "Kristi Burke",
+          "party": "Democratic",
+          "votes": 61682
+        },
+        {
+          "name": "Joshua Ray Ashburn",
+          "party": "Independent",
+          "votes": 2102
+        },
+        {
+          "name": "Billy Cody",
+          "party": "Independent",
+          "votes": 1398
+        },
+        {
+          "name": "Chris Campbell",
+          "party": "Independent",
+          "votes": 1296
+        },
+        {
+          "name": "Richard G. Baker",
+          "party": "Independent",
+          "votes": 1219
+        },
+        {
+          "name": "Tyler Brice Mitchell McClain",
+          "party": "Independent",
+          "votes": 541
+        }
+      ],
+      "total_votes": 209355
+    },
+    "2": {
+      "candidates": [
+        {
+          "name": "Tim Burchett",
+          "party": "Republican",
+          "votes": 144892
+        },
+        {
+          "name": "Michaela Barnett",
+          "party": "Democratic",
+          "votes": 103311
+        },
+        {
+          "name": "Bruce Fine",
+          "party": "Independent",
+          "votes": 1827
+        },
+        {
+          "name": "Adam Heimerman",
+          "party": "Independent",
+          "votes": 950
+        }
+      ],
+      "total_votes": 250980
+    },
+    "3": {
+      "candidates": [
+        {
+          "name": "Chuck Fleischmann",
+          "party": "Republican",
+          "votes": 136110
+        },
+        {
+          "name": "Anna Golladay",
+          "party": "Democratic",
+          "votes": 95051
+        },
+        {
+          "name": "Dean Arnold",
+          "party": "Independent",
+          "votes": 2136
+        },
+        {
+          "name": "Rodney Joe King",
+          "party": "Independent",
+          "votes": 1207
+        },
+        {
+          "name": "Jean Howard-Hill",
+          "party": "Independent",
+          "votes": 923
+        },
+        {
+          "name": "Donnie Lynn Ownby",
+          "party": "Independent",
+          "votes": 527
+        },
+        {
+          "name": "Edward John Roland",
+          "party": "Independent",
+          "votes": 404
+        }
+      ],
+      "total_votes": 236358
+    },
+    "4": {
+      "candidates": [
+        {
+          "name": "Victoria Broderick",
+          "party": "Democratic",
+          "votes": 95585
+        },
+        {
+          "name": "Scott DesJarlais",
+          "party": "Republican",
+          "votes": 95305
+        },
+        {
+          "name": "Jacob Kristopher Anders",
+          "party": "Independent",
+          "votes": 2833
+        },
+        {
+          "name": "Clay Faircloth",
+          "party": "Independent",
+          "votes": 1853
+        }
+      ],
+      "total_votes": 195576
+    },
+    "5": {
+      "candidates": [
+        {
+          "name": "Charlie Hatcher",
+          "party": "Republican",
+          "votes": 110408
+        },
+        {
+          "name": "Chaz Molder",
+          "party": "Democratic",
+          "votes": 99841
+        },
+        {
+          "name": "James A. Johnson",
+          "party": "Independent",
+          "votes": 2641
+        },
+        {
+          "name": "Micheal (Me-Haul) O'Leary",
+          "party": "Independent",
+          "votes": 815
+        }
+      ],
+      "total_votes": 213705
+    },
+    "6": {
+      "candidates": [
+        {
+          "name": "Johnny Garrett",
+          "party": "Republican",
+          "votes": 120950
+        },
+        {
+          "name": "Mike Croley",
+          "party": "Democratic",
+          "votes": 113177
+        },
+        {
+          "name": "Christopher B. Monday",
+          "party": "Independent",
+          "votes": 2707
+        },
+        {
+          "name": "Angus Purdy",
+          "party": "Independent",
+          "votes": 1390
+        }
+      ],
+      "total_votes": 238224
+    },
+    "7": {
+      "candidates": [
+        {
+          "name": "Matt Van Epps",
+          "party": "Republican",
+          "votes": 121100
+        },
+        {
+          "name": "Darden Copeland",
+          "party": "Democratic",
+          "votes": 115867
+        },
+        {
+          "name": "Andrew J. Koontz",
+          "party": "Independent",
+          "votes": 2603
+        },
+        {
+          "name": "Lowell Reynolds",
+          "party": "Independent",
+          "votes": 1316
+        }
+      ],
+      "total_votes": 240886
+    },
+    "8": {
+      "candidates": [
+        {
+          "name": "David Kustoff",
+          "party": "Republican",
+          "votes": 114045
+        },
+        {
+          "name": "Heidi Kuhn",
+          "party": "Democratic",
+          "votes": 102406
+        },
+        {
+          "name": "Pamela Jeanine \"P.\" Moses",
+          "party": "Independent",
+          "votes": 1035
+        },
+        {
+          "name": "Horace Taylor",
+          "party": "Independent",
+          "votes": 861
+        },
+        {
+          "name": "Adam D. Austill",
+          "party": "Independent",
+          "votes": 854
+        },
+        {
+          "name": "Wendell \"Wells\" Blankenship",
+          "party": "Independent",
+          "votes": 714
+        },
+        {
+          "name": "Antonio Futch",
+          "party": "Independent",
+          "votes": 506
+        },
+        {
+          "name": "Henry J. Ward, III",
+          "party": "Independent",
+          "votes": 485
+        }
+      ],
+      "total_votes": 220906
+    },
+    "9": {
+      "candidates": [
+        {
+          "name": "Brent Taylor",
+          "party": "Republican",
+          "votes": 111968
+        },
+        {
+          "name": "Justin J. Pearson",
+          "party": "Democratic",
+          "votes": 109429
+        },
+        {
+          "name": "Dennis Clark",
+          "party": "Independent",
+          "votes": 2413
+        },
+        {
+          "name": "Michelle Davis Head",
+          "party": "Independent",
+          "votes": 1804
+        }
+      ],
+      "total_votes": 225614
+    }
+  }
+}
