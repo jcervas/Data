@@ -1,0 +1,38 @@
+{
+  "state": "NE",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-30",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "cg-page-official-label",
+      "url": "https://electionresults.nebraska.gov/resultsSW.aspx?type=CG&map=DIST",
+      "method": "GET",
+      "expect": {
+        "status": 200,
+        "content_type": "text/html"
+      },
+      "contains": "(?<![Uu]n)Official Results",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "NE_fetch.py"
+    ],
+    [
+      "python3",
+      "-I",
+      "NE_build.py"
+    ]
+  ],
+  "status_args": {
+    "validation": "precinct rows sum to resultsCSV.aspx's published district totals for every CD x candidate, and every county sheet equals its own TOTALS row (asserted by NE_build.py before writing)"
+  },
+  "notes": "Holds the 11/26 unofficial republish (765,404 House votes) of the per-race 'Precinct Level' XLSX postback; the XLSX route is kept over the countyelectionresults.nebraska.gov county PDFs, which are county-level summaries. The Board of State Canvassers meets 'on the fourth Monday after each statewide primary and general election', Neb. Rev. Stat. 32-1037 = 2026-11-30 (in 2024 it certified on the fourth Monday, 12/2/2024). The probe matches the page header 'Official Results' but not 'Unofficial Results' (the body carries a fresh ViewState each request, so only the regex decides; the site prints no last-updated stamp). If the canvass lands without the header changing, check the workbook's first line ('2026 Unofficial General Election Results') by hand.",
+  "last_rebuilt": "2026-12-02T04:56:37Z"
+}

@@ -58,6 +58,7 @@ to build rather than silently emit zeros for withheld numbers.
 """
 
 import argparse
+import collections
 import csv
 import json
 import os
@@ -413,6 +414,7 @@ def main():
 
         # ---- materialize rows
         rows = []
+        mrows = []   # (index into rows, VoteTypeID, votes) for the bymode sidecar
         for guid, cd in contests:
             c = CONTESTS[guid]
             for cfips, L in (c.get("Locations") or {}).items():
@@ -436,6 +438,8 @@ def main():
                         if abbr != party:
                             raise Failed(f"party disagreement for {name!r}: PartyID "
                                          f"says {party}, name prefix says {abbr}")
+                        for vt in (ch.get("Votes") or []):
+                            mrows.append((len(rows), vt.get("VoteTypeID"), int(vt.get("Votes") or 0)))
                         rows.append({
                             "state": "AR", "state_fips": "05",
                             "county": cname, "county_fips": cfips,
@@ -468,7 +472,50 @@ def main():
         print("--dry-run: not writing")
         return 0
 
+    # ---- optional bymode sidecar (SCHEMA: only when the source gives the
+    # split for free, and its votes must sum to the main file exactly). The
+    # VoteType NAMES come only from the PROD GetElectionInfo dictionary that
+    # AR_fetch.py saves (names_source == "prod"); never from dev, never by size.
+    side = None
+    vt_path = os.path.join(os.path.dirname(totals_path), "AR_vote_types_prod.json")
+    MODE = {"Election Day": "ELECTION DAY", "Early Voting": "EARLY",
+            "Absentee": "ABSENTEE", "Provisional Vote": "PROVISIONAL",
+            "Provisional": "PROVISIONAL"}
+    if os.path.exists(vt_path):
+        vt = json.load(open(vt_path))
+        names = {v["vote_type_id"]: v.get("description") for v in vt.get("vote_types", [])}
+        if vt.get("names_source") == "prod" and vt.get("sidecar_ready"):
+            unknown = {g for _i, g, _v in mrows if g not in names or names[g] not in MODE}
+            if unknown:
+                print(f"bymode sidecar NOT written: unnamed/unmapped VoteTypeIDs {unknown}")
+            else:
+                side = []
+                for i, g, v in mrows:
+                    r = dict(rows[i]); r["votes"] = v; r["mode"] = MODE[names[g]]
+                    side.append(r)
+                tot = collections.Counter()
+                for r in side:
+                    tot[(r["county_fips"], r["precinct_id"], r["district"], r["candidate"])] += r["votes"]
+                main_tot = {(r["county_fips"], r["precinct_id"], r["district"], r["candidate"]): r["votes"] for r in rows}
+                bad = [k for k in main_tot if tot.get(k, 0) != main_tot[k]]
+                if bad or sum(tot.values()) != sum(main_tot.values()):
+                    print(f"BUILD REFUSED: bymode rows do not sum to the main file ({len(bad)} cells)")
+                    return 1
+                print(f"bymode sidecar: {len(side)} rows, modes "
+                      f"{sorted(set(r['mode'] for r in side))}, sums equal the main file in all {len(main_tot)} cells")
+
     rows.sort(key=lambda r: (r["county_fips"], r["precinct"], r["district"], r["candidate"]))
+    if side is not None:
+        side.sort(key=lambda r: (r["county_fips"], r["precinct"], r["district"], r["candidate"], r["mode"]))
+        sout = args.out.replace("_house_precinct.csv", "_house_precinct_bymode.csv")
+        if sout == args.out:
+            sout = args.out + ".bymode.csv"
+        with open(sout + ".part", "w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, fieldnames=COLS + ["mode"], lineterminator="\n")
+            w.writeheader()
+            w.writerows(side)
+        os.replace(sout + ".part", sout)
+        print(f"wrote {sout}")
     tmp = args.out + ".part"
     with open(tmp, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=COLS, lineterminator="\n")

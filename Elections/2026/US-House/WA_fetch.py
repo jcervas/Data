@@ -96,6 +96,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -142,11 +143,13 @@ def log(msg):
 def get(url, timeout, want_json=False):
     """One serial GET.  Returns (bytes, content_type)."""
     req = urllib.request.Request(url, headers=HEADERS)
+    time.sleep(1.1)          # serial, >= 1 s between requests (2026-11-26)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             body = resp.read()
             ctype = resp.headers.get("Content-Type", "")
             code = resp.status
+        log(f"  HTTP {code} {len(body):,} bytes first {body[:2]!r}  {url[-80:]}")
     except urllib.error.HTTPError as exc:
         raise FetchError(f"{url} -> HTTP {exc.code}") from exc
     except Exception as exc:
@@ -169,6 +172,7 @@ def get(url, timeout, want_json=False):
 def head_status(url, timeout):
     """Status code only, for the path-rule assertion.  Never raises."""
     req = urllib.request.Request(url, headers=HEADERS, method="GET")
+    time.sleep(1.1)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             return resp.status
@@ -555,7 +559,15 @@ def main():
                     help="skip extracting the reconciliation-target CSVs")
     ap.add_argument("--no-census", action="store_true",
                     help="skip fetching the Census county FIPS file")
+    ap.add_argument("--new-dir", action="store_true",
+                    help="write into a fresh _raw/WA/<YYYY-MM-DDTHHMMSSZ>/ so "
+                         "no earlier snapshot is overwritten; WA_build.py "
+                         "--latest reads the newest")
     args = ap.parse_args()
+    if args.new_dir:
+        args.raw_dir = os.path.join(here, "_raw", "WA", dt.datetime.now(
+            dt.timezone.utc).strftime("%Y-%m-%dT%H%M%SZ"))
+        os.makedirs(args.raw_dir, exist_ok=False)
 
     raw = args.raw_dir
     os.makedirs(raw, exist_ok=True)

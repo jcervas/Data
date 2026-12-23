@@ -68,7 +68,8 @@ import subprocess
 import sys
 
 STATE, STATE_FIPS = "HI", "15"
-RETRIEVED = "2026-11-07T22:04:00Z"
+RETRIEVED = None   # set in main() from the newest pull in HI_fetch_manifest.json
+                   # (was the literal "2026-11-07T22:04:00Z" until 2026-11-26)
 U_MEDIA = "https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt"
 U_PREC = "https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf"
 
@@ -297,6 +298,11 @@ def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__.strip().split("\n\n")[1])
     indir, out_csv = sys.argv[1], sys.argv[2]
+    global RETRIEVED
+    man = json.load(open(os.path.join(indir, "HI_fetch_manifest.json")))
+    RETRIEVED = man["pulls"][-1]["retrieved"]
+    if not re.match(r"^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$", RETRIEVED or ""):
+        sys.exit(f"manifest's last pull has no usable 'retrieved': {RETRIEVED!r}")
     out_bymode = (sys.argv[3] if len(sys.argv) > 3
                   else re.sub(r"\.csv$", "_bymode.csv", out_csv))
     for n in ("media.txt", "summary.txt", "precinct.pdf"):

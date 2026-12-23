@@ -3,7 +3,30 @@
 
     python3 -I TX_fetch.py --raw _raw/TX
     python3 -I TX_fetch.py --raw _raw/TX --only Comal,Clay,Guadalupe,Montague
-    python3 -I TX_fetch.py --raw _raw/TX --discover          # resolve blank eids
+    python3 -I TX_fetch.py --raw _raw/TX --from-poller ~/tx-2026-enr
+
+CHANGES OF NOVEMBER 26, 2026
+----------------------------
+* ``--discover`` IS DISABLED. It probed every eid in a 400-id band per county;
+  an October 30 burst of exactly that kind got this machine's IP WAF-blocked on
+  results.enr.clarityelections.com for ~30 minutes. Election ids are read
+  from a county's own site / elections.json or from discovered_eids.json,
+  never scanned.
+* Every Clarity request goes through _pipeline/probes/clarity_common.py:
+  strictly serial, >= 1.6 s apart, 405 backed off 30 / 120 / 120 s as a
+  throttle, and a 403 aborts the run (exit 3) -- never retried around.
+* ``--from-poller DIR`` imports the county detail.xml files the separate
+  ~/tx-2026-enr poller (LaunchAgent com.jcervas.tx2026enr) already downloaded,
+  taking each county's newest ``ok`` row across DIR/manifests/manifest-*.csv,
+  verifying it exactly as a live pull is verified, and snapshotting it. That
+  pipeline is READ ONLY from here: nothing in DIR is written, moved or
+  reconfigured. Counties it lacks can still be pulled live with --only.
+* Before a working copy in <raw>/clarity/ is replaced, the copy it replaces
+  is snapshotted too if no snapshot of those bytes exists (the November 7
+  baseline was only ever a working copy).
+* Every run writes <raw>/clarity_manifest.csv (poller-manifest columns, one
+  row per county with the exact detailxml.zip URL and version behind the
+  working copy), which TX_build.py --manifest reads.
 
 WHY THIS IS A COUNTY HARVEST AND NOTHING ELSE
 ---------------------------------------------
@@ -73,6 +96,10 @@ import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                "_pipeline", "probes"))
+import clarity_common as cc  # noqa: E402
+
 CLARITY = "https://results.enr.clarityelections.com/TX"
 HARRIS = "https://appfiles.harrisvotes.com/harrisvotes/prd/Data/1126"
 SOS_INDEX = ("https://results.texas-election.com/static/data/"
@@ -98,6 +125,12 @@ class Failure(Exception):
     """The response was served but is not the thing we asked for."""
 
 
+class Suppressed(Failure):
+    """Every US House contest is present but carries no numeric candidate vote
+    (the Hood pattern). A measured exclusion, reported as SUPPRESSED rather
+    than FAILED so a known suppression does not fail every run."""
+
+
 def stamp():
     return dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
@@ -114,6 +147,14 @@ def raw_get(url, timeout=90):
     Raises Refused on a throttle code so the caller can retry it later, and
     Failure on anything that came back but is not usable.
     """
+    if "clarityelections.com" in url:
+        # 403 raises cc.ClarityBlocked straight through (stop everything);
+        # 405 is backed off inside cc.get and raises ClarityThrottled.
+        status, ctype, body = cc.get(url, timeout)
+        if status == 200:
+            return body, ctype
+        raise Failure(f"HTTP {status}")
+    time.sleep(1.0)
     req = urllib.request.Request(url, headers={
         "User-Agent": UA, "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9"})
     try:
@@ -220,13 +261,19 @@ def numeric_candidate_votes(contest):
 
 
 def verify_clarity(body, county, want_contests, want_districts, log):
-    """Unpack, parse and prove the thing we wanted is in there. -> xml bytes."""
-    try:
-        zf = zipfile.ZipFile(io.BytesIO(body))
-        name = next(n for n in zf.namelist() if n.lower().endswith("detail.xml"))
-        xml = zf.read(name)
-    except Exception as e:
-        raise Failure(f"not a readable detailxml.zip ({type(e).__name__}: {e})")
+    """Unpack, parse and prove the thing we wanted is in there. -> xml bytes.
+    `body` is the zip as served, or (from the poller) the XML already inflated."""
+    if body[:2] != b"PK" and body.lstrip(b"\xef\xbb\xbf \t\r\n")[:1] == b"<":
+        xml = body
+    else:
+        try:
+            zf = zipfile.ZipFile(io.BytesIO(body))
+            name = next(n for n in zf.namelist()
+                        if n.lower().endswith("detail.xml"))
+            xml = zf.read(name)
+        except Exception as e:
+            raise Failure(f"not a readable detailxml.zip "
+                          f"({type(e).__name__}: {e})")
     try:
         root = ET.fromstring(xml)
     except ET.ParseError as e:
@@ -249,7 +296,7 @@ def verify_clarity(body, county, want_contests, want_districts, log):
     for cd, contest in sorted(found.items()):
         (reporting if numeric_candidate_votes(contest) else silent).append(cd)
     if not reporting:
-        raise Failure(f"every US House contest present but no contest has a "
+        raise Suppressed(f"every US House contest present but no contest has a "
                       f"single numeric per-precinct candidate vote "
                       f"(districts {sorted(found)}) -- the Hood pattern")
     if silent:
@@ -458,6 +505,7 @@ def pull_clarity(raw, t, state, runstamp, tries, log, check_only=False):
                            f"-- re-run without --check-only to take it")
     snap = snapshot(raw, runstamp, f"{slug}_detail.xml", xml)
     work = os.path.join(raw, "clarity", f"{slug}_detail.xml")
+    keep_previous(raw, work, prev)
     os.makedirs(os.path.dirname(work), exist_ok=True)
     tmp = work + ".part"
     with open(tmp, "wb") as fh:
@@ -469,6 +517,130 @@ def pull_clarity(raw, t, state, runstamp, tries, log, check_only=False):
     return dict(status="CHANGED" if prev else "NEW", ver=ver, url=url, sha256=h,
                 districts=found, bytes=len(xml), snapshot=snap,
                 detail="version bumped" if bumped else "content changed")
+
+
+def keep_previous(raw, work, prev):
+    """Snapshot the working copy about to be replaced, unless a snapshot of it
+    already exists. The November 7 baseline lived only as a working copy."""
+    if not os.path.exists(work):
+        return
+    tag = prev.get("snapshot") or "20261107T125700Z-poller"
+    name = os.path.basename(work)
+    dst = os.path.join(raw, "snapshots", tag, name + ".gz")
+    if not os.path.exists(dst):
+        with open(work, "rb") as fh:
+            snapshot(raw, tag, name, fh.read())
+
+
+def newest_poller_rows(poller):
+    """{slug: (manifest row, manifest name)} -- each county's newest row with
+    county_status ok and a detailxml.zip URL whose file exists in DIR/files."""
+    best = {}
+    mdir = os.path.join(poller, "manifests")
+    for fn in sorted(f for f in os.listdir(mdir)
+                     if f.startswith("manifest-") and f.endswith(".csv")):
+        with open(os.path.join(mdir, fn), newline="", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if r.get("county_status") != "ok" or \
+                        "detailxml.zip" not in r.get("url", ""):
+                    continue
+                slug = r["url"].split("/TX/")[1].split("/")[0]
+                best[slug] = (r, fn)        # later manifests overwrite earlier
+    return best
+
+
+def import_poller(raw, t, state, runstamp, rows, log, check_only=False):
+    """Take a county from the poller's own download instead of re-polling."""
+    slug = t["clarity_slug"] or t["county"].replace(" ", "_")
+    if slug not in rows:
+        return dict(status="NOT_IN_POLLER",
+                    detail="the poller holds no verified download")
+    r, mname = rows[slug]
+    path = r["path"]
+    if not os.path.exists(path):
+        raise Failure(f"poller manifest {mname} names {path}, which is gone")
+    with open(path, "rb") as fh:
+        body = fh.read()
+    if r.get("sha256") and not sha(body).startswith(r["sha256"][:10]):
+        # the poller overwrote the file after writing that manifest row
+        raise Failure(f"{path} no longer matches {mname}'s sha256 "
+                      f"{r['sha256'][:10]}; re-run after the poller settles")
+    url = r["url"]
+    m = re.search(r"/TX/[^/]+/(\d+)/(\d+)/reports/", url)
+    eid, ver = m.group(1), m.group(2)
+    if t["eid"] and t["eid"] != eid:
+        raise Failure(f"poller eid {eid} != county_targets eid {t['eid']}")
+    want_n = int(t["expected_house_contests"] or 0)
+    want_cd = [int(x) for x in (t["known_districts"] or "").split()]
+    xml, found, reporting, silent = verify_clarity(
+        body, t["county"], want_n, want_cd, log)
+    prev = state.get("clarity", {}).get(t["county"], {})
+    h = sha(xml)
+    mtime = os.path.getmtime(path)
+    if h == prev.get("sha256"):
+        return dict(status="UNCHANGED", ver=ver, url=url, sha256=h,
+                    districts=found, bytes=len(xml),
+                    detail=f"same bytes as {prev.get('snapshot') or 'baseline'}")
+    if check_only:
+        return dict(status="WOULD_CHANGE", ver=ver, url=url, sha256=h,
+                    districts=found, bytes=len(xml),
+                    detail=f"poller {mname} differs from the recorded bytes")
+    work = os.path.join(raw, "clarity", f"{slug}_detail.xml")
+    keep_previous(raw, work, prev)
+    snap = snapshot(raw, runstamp, f"{slug}_detail.xml", xml)
+    tmp = work + ".part"
+    with open(tmp, "wb") as fh:
+        fh.write(xml)
+    os.replace(tmp, work)
+    # TX_build.py stamps `retrieved` from the file's mtime: keep the poller's
+    # download time, which is when the bytes were actually retrieved.
+    os.utime(work, (mtime, mtime))
+    state.setdefault("clarity", {})[t["county"]] = dict(
+        ver=ver, sha256=h, bytes=len(xml), retrieved=iso(mtime),
+        snapshot=runstamp, url=url, districts=found, silent_districts=silent,
+        source=f"poller {mname}")
+    return dict(status="CHANGED", ver=ver, url=url, sha256=h, districts=found,
+                bytes=len(xml), snapshot=snap,
+                detail=f"imported from poller {mname} (ver {ver})")
+
+
+def write_clarity_manifest(raw, targets, state, log):
+    """<raw>/clarity_manifest.csv for TX_build.py --manifest: the URL behind
+    every working copy. Counties whose state carries no URL (the untouched
+    November 7 baseline) fall back to the manifest that baseline came from."""
+    base = {}
+    old = os.path.join(raw, "manifest-20261106-1200.csv")
+    if os.path.exists(old):
+        with open(old, newline="", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if "detailxml.zip" in r["url"]:
+                    base[r["county"]] = r
+    cols = ["county", "fips", "path_kind", "county_status", "label", "url",
+            "status", "bytes", "path", "sha256"]
+    out = []
+    for t in targets:
+        if t["kind"] != "clarity":
+            continue
+        slug = t["clarity_slug"] or t["county"].replace(" ", "_")
+        if not os.path.exists(os.path.join(raw, "clarity",
+                                           f"{slug}_detail.xml")):
+            continue
+        st = state.get("clarity", {}).get(t["county"], {})
+        url = st.get("url") or base.get(t["county"], {}).get("url")
+        if not url:
+            raise Failure(f"no URL on record for {t['county']}'s working copy")
+        out.append(dict(county=t["county"], fips=t["county_fips"],
+                        path_kind="clarity", county_status="ok",
+                        label="detail.xml", url=url, status="200",
+                        bytes=st.get("bytes", ""),
+                        path=os.path.join("clarity", f"{slug}_detail.xml"),
+                        sha256=st.get("sha256", "")))
+    with open(os.path.join(raw, "clarity_manifest.csv"), "w", newline="",
+              encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=cols, lineterminator="\n")
+        w.writeheader()
+        w.writerows(out)
+    log(f"  wrote clarity_manifest.csv ({len(out)} counties)")
 
 
 def pull_harris(raw, t, state, runstamp, tries, log, check_only=False):
@@ -515,7 +687,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--raw", required=True, help="the _raw/TX directory")
     ap.add_argument("--only", default="", help="comma-separated county names")
-    ap.add_argument("--discover", action="store_true")
+    ap.add_argument("--discover", action="store_true",
+                    help="DISABLED (an eid band scan got the IP WAF-blocked)")
+    ap.add_argument("--from-poller", default="",
+                    help="import Clarity counties from this ~/tx-2026-enr "
+                         "poller directory (read only) instead of polling")
     ap.add_argument("--check-only", action="store_true",
                     help="re-read versions, download, sniff and verify "
                          "everything, but write no working copy and no "
@@ -525,6 +701,11 @@ def main():
     ap.add_argument("--pause", type=float, default=1.0,
                     help="seconds between counties; this is a serial fetch")
     a = ap.parse_args()
+    if a.discover:
+        sys.exit("--discover is disabled (2026-11-26): it scans Clarity "
+                 "election ids, which got this machine WAF-blocked on Oct 30. "
+                 "Read a county's eid from its own site or elections.json and "
+                 "put it in discovered_eids.json instead.")
     raw = os.path.abspath(a.raw)
     runstamp = stamp()
     lines = []
@@ -563,6 +744,11 @@ def main():
                     t["eid"] = eid
 
     want = {c.strip().lower() for c in a.only.split(",") if c.strip()}
+    poller_rows = newest_poller_rows(os.path.expanduser(a.from_poller)) \
+        if a.from_poller else None
+    if poller_rows is not None:
+        log(f"  importing from poller {a.from_poller}: verified downloads for "
+            f"{len(poller_rows)} Clarity counties (read only)")
     results = []
     for t in targets:
         if want and t["county"].lower() not in want:
@@ -572,20 +758,27 @@ def main():
             if t["kind"] == "harris":
                 r = pull_harris(raw, t, state, runstamp, a.tries, log,
                                 a.check_only)
+            elif poller_rows is not None:
+                r = import_poller(raw, t, state, runstamp, poller_rows, log,
+                                  a.check_only)
             else:
                 r = pull_clarity(raw, t, state, runstamp, a.tries, log,
                                  a.check_only)
         except Refused as e:
             r = dict(status="REFUSED", detail=str(e))
+        except Suppressed as e:
+            r = dict(status="SUPPRESSED", detail=str(e))
         except Failure as e:
             r = dict(status="FAILED", detail=str(e))
         r["county"], r["county_fips"] = t["county"], t["county_fips"]
         results.append(r)
         log(f"    -> {r['status']}: {r.get('detail', '')}")
-        time.sleep(a.pause)
+        if poller_rows is None:
+            time.sleep(a.pause)
 
     if not a.check_only:
         json.dump(state, open(spath, "w"), indent=1, sort_keys=True)
+        write_clarity_manifest(raw, targets, state, log)
     elif not os.path.exists(spath):
         json.dump(state, open(spath, "w"), indent=1, sort_keys=True)
     ldir = os.path.join(raw, "fetch_log")
@@ -623,4 +816,7 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except (cc.ClarityBlocked, cc.ClarityThrottled) as e:
+        cc.die_blocked(e, "TX")

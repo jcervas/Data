@@ -1,0 +1,27 @@
+{
+  "state": "TN",
+  "current": "none",
+  "want": "certified",
+  "check_after": "2026-11-27",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "tn-all-by-precinct-xlsx",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103AllbyPrecinct.xlsx",
+      "method": "HEAD",
+      "expect": {
+        "status": 200
+      },
+      "first_bytes": "PK",
+      "absent_status": [
+        403,
+        404
+      ],
+      "means": "certified"
+    }
+  ],
+  "run": [],
+  "notes": "Tennessee posts 'Results by Precinct Spreadsheet' (statewide XLSX, sheet SOFFICEL) after certification; the 2024 file used this same S3 pattern. S3 answers 403 AccessDenied for a key that does not exist yet, so 403 here means not posted, not blocked. sos.tn.gov itself refuses scripted clients and is not probed. No TN fetch/build yet.",
+  "status_args": {}
+}

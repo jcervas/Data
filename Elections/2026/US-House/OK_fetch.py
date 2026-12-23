@@ -37,6 +37,7 @@ import os
 import shutil
 import sys
 import urllib.error
+import time
 import urllib.request
 import zipfile
 
@@ -135,6 +136,7 @@ class FetchError(RuntimeError):
 
 
 def _open(req, timeout=300):
+    time.sleep(1.0)                     # serial, >= 1 s between requests
     try:
         return urllib.request.urlopen(req, timeout=timeout)
     except urllib.error.HTTPError as e:

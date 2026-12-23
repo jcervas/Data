@@ -55,7 +55,23 @@ Writes _raw/CO/all_json/<County>.{ALL,summary,vt}.json,
                                              undervotes/overvotes)
        _raw/CO/national_county2020.txt      (Census county FIPS, authoritative)
 
-Run:  python3 -I CO_fetch.py [--raw DIR]
+SNAPSHOTS (November 26, 2026). Each run writes a NEW directory
+_raw/CO/snapshots/<YYYYmmddTHHMMSSZ>/ with the layout above and, only when the
+whole walk succeeded, points _raw/CO/LATEST at it. Earlier snapshots are never
+overwritten; the November 7 pull is the flat layout directly under _raw/CO/.
+
+CLARITY POLITENESS. Every Clarity request goes through
+_pipeline/probes/clarity_common.py: strictly serial, >= 1.6 s apart, 405 is
+backed off (30 s / 120 s / 120 s) and treated as a throttle, and a 403 aborts
+the whole run with exit code 3 -- it is never retried or worked around. Never
+scan or enumerate election ids; they come from the SoS page and
+participatingcounties only.
+
+The manifest also records the statewide site's own results banner
+(electionsettings.json 'header', e.g. "Unofficial Results"), which is what
+--official in status_update.py should follow.
+
+Run:  python3 -I CO_fetch.py [--raw DIR]      (DIR defaults to _raw/CO)
 """
 import datetime
 import gzip
@@ -71,6 +87,8 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "_pipeline", "probes"))
+import clarity_common as cc  # noqa: E402
 SOS_PAGE = "https://www.coloradosos.gov/pubs/elections/resultsData.html"
 CLARITY = "https://results.enr.clarityelections.com"
 FIPS_URL = ("https://www2.census.gov/geo/docs/reference/codes2020/"
@@ -79,12 +97,15 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 CD = re.compile(r"^Representative to the 1\d\dth United States Congress"
                 r" - District (\d+)$")
-PAUSE = 0.4          # be polite; serial by design, not for rate limiting
 
 
 def get(url, timeout=90):
-    """Serial GET. Returns (status, content_type, body). Transparently gunzips
-    (CloudFront sometimes returns gzip for these paths unasked)."""
+    """Serial GET. Clarity URLs go through clarity_common (rate limit, 405
+    backoff, 403 abort); anything else is a plain GET with a 1 s pause.
+    Returns (status, content_type, body). Transparently gunzips."""
+    if "clarityelections.com" in url:
+        return cc.get(url, timeout)
+    time.sleep(1.0)
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -146,14 +167,22 @@ def unzip_one(body, want_suffix=".xml"):
 
 
 def main():
-    raw = os.path.join(HERE, "_raw", "CO")
+    try:
+        return _main()
+    except (cc.ClarityBlocked, cc.ClarityThrottled) as e:
+        cc.die_blocked(e, "CO")
+
+
+def _main():
+    top = os.path.join(HERE, "_raw", "CO")
     if "--raw" in sys.argv:
-        raw = os.path.abspath(sys.argv[sys.argv.index("--raw") + 1])
+        top = os.path.abspath(sys.argv[sys.argv.index("--raw") + 1])
+    now = datetime.datetime.now(datetime.timezone.utc)
+    retrieved = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    raw = os.path.join(top, "snapshots", now.strftime("%Y%m%dT%H%M%SZ"))
     alldir = os.path.join(raw, "all_json")
     os.makedirs(alldir, exist_ok=True)
-    retrieved = datetime.datetime.now(datetime.timezone.utc) \
-        .strftime("%Y-%m-%dT%H:%M:%SZ")
-    print(f"retrieved stamp: {retrieved}\nraw dir: {raw}")
+    print(f"retrieved stamp: {retrieved}\nsnapshot dir: {raw}")
 
     # ---- 1. election id and statewide version, both re-read ----------------
     eid = discover_election_id()
@@ -223,13 +252,21 @@ def main():
     with open(os.path.join(sdir, "electionsettings.json"), "wb") as fh:
         fh.write(body)
     es = json.loads(body)
-    counties = es["settings"]["electiondetails"]["participatingcounties"]
+    ed = es["settings"]["electiondetails"]
+    if ed.get("electiondate") != "11/3/2026" or \
+            str(ed.get("electionid")) != str(eid):
+        sys.exit(f"election {eid} is {ed.get('internalname')!r} dated "
+                 f"{ed.get('electiondate')!r}, not the 11/3/2026 general")
+    official, banner = cc.header_status(es)
+    print(f"site banner: {banner!r} -> official={official}")
+    counties = ed["participatingcounties"]
     print(f"{len(counties)} participating counties listed")
 
     # ---- 5. serial per-county walk ----------------------------------------
     manifest = {"retrieved": retrieved, "election_id": eid,
                 "statewide_ver": sver, "statewide_timestamp": stamp,
-                "sos_page": SOS_PAGE,
+                "sos_page": SOS_PAGE, "site_banner": banner,
+                "site_official": official,
                 "district_totals_file": os.path.basename(tfile),
                 "counties": []}
     failures = []
@@ -295,7 +332,6 @@ def main():
               f"{rec['summary_first_byte']!r} vt={rec['vt_status']}/"
               f"{rec['vt_first_byte']!r} "
               f"detail={'yes' if rec['detailxml_url'] else 'no'}")
-        time.sleep(PAUSE)
 
     mpath = os.path.join(raw, "CO_fetch_manifest.json")
     with open(mpath, "w", encoding="utf-8") as fh:
@@ -311,8 +347,13 @@ def main():
         for f in failures:
             print("  !", f)
         return 1
-    print("\nall counties fetched cleanly; now run:\n"
-          f"  python3 -I CO_build.py {raw} CO_2026_house_precinct.csv")
+    with open(os.path.join(raw, "clarity_request_log.json"), "w") as fh:
+        json.dump(cc.LOG, fh, indent=0)
+    with open(os.path.join(top, "LATEST"), "w") as fh:
+        fh.write(os.path.relpath(raw, top) + "\n")
+    print("\nall counties fetched cleanly; LATEST -> "
+          f"{os.path.relpath(raw, top)}; now run:\n"
+          f"  python3 -I CO_build.py {top} CO_2026_house_precinct.csv")
     return 0
 
 

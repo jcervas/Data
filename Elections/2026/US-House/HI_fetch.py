@@ -45,6 +45,7 @@ import shutil
 import sys
 import urllib.error
 import urllib.parse
+import time
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -112,7 +113,8 @@ class CI(dict):
 
 
 def get(url, method="GET"):
-    """Serial, plain stdlib. Returns (status, headers, body)."""
+    """Serial, plain stdlib, >= 1 s between requests. Returns (status, headers, body)."""
+    time.sleep(1.0)
     req = urllib.request.Request(url, headers=HEADERS, method=method)
     try:
         with urllib.request.urlopen(req, timeout=120) as resp:

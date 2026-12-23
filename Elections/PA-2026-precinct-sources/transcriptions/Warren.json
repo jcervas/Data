@@ -1,0 +1,54 @@
+{
+ "county": "Warren",
+ "source": "https://www.warrencountypa.gov/DocumentCenter/View/4048/Precinct-Level-Results-2026-General-Election",
+ "what": "The county's OFFICIAL per-precinct Dominion 'Election Summary Report' for 11/3/2026, printed 11/19/2026 3:19:27 PM and scanned on a RICOH IM 6000: 99 image-only pages, three per precinct, 33 precincts, the governor table at the top of each precinct's first page (pages 1, 4, ..., 97). Election Day / Mail-In / Provisional / Total columns, with the governor write-ins (seven named, plus Unresolved) listed separately; the printed Total Votes includes them.",
+ "how": "Read by eye on 2026-11-26 from 200 dpi renders of each governor table. OCR was tried first and rejected: tesseract dropped cells and put numbers in the wrong columns.",
+ "checks": "Three, all exact. (1) Across: every candidate's Election Day + Mail-In + Provisional equals the Total printed in its row (99 rows). (2) Down: in every precinct, each method's candidates plus write-ins equal the printed Total Votes (99 columns), kept in printed_total_votes_*. (3) County: the 33 precincts sum to the county's own official county-wide report (View/4047, 11/19/2026 3:11:13 PM) and to the Department of State's Warren figures in every candidate and method: Shapiro 3,748 / 1,621 / 21, Garrity 7,545 / 678 / 8, Krawchuk 210 / 27 / 0, write-ins 6 / 1 / 0, each named write-in in the precinct where it was read.",
+ "methods": {
+  "eday": "Election Day",
+  "mail": "Mail",
+  "prov": "Provisional"
+ },
+ "county_totals": {
+  "shapiro_eday": 3748,
+  "shapiro_mail": 1621,
+  "shapiro_prov": 21,
+  "garrity_eday": 7545,
+  "garrity_mail": 678,
+  "garrity_prov": 8,
+  "krawchuk_eday": 210,
+  "krawchuk_mail": 27,
+  "krawchuk_prov": 0,
+  "gov_wi_eday": 6,
+  "gov_wi_mail": 1,
+  "gov_wi_prov": 0
+ },
+ "contests": {
+  "gov": {
+   "contest": "GOVERNOR AND LIEUTENANT GOVERNOR",
+   "choices": [
+    [
+     "shapiro",
+     "Josh Shapiro",
+     "DEM"
+    ],
+    [
+     "garrity",
+     "Stacy Garrity",
+     "REP"
+    ],
+    [
+     "krawchuk",
+     "Ken Krawchuk",
+     "LIB"
+    ],
+    [
+     "gov_wi",
+     "Write-in",
+     ""
+    ]
+   ]
+  }
+ },
+ "results_label": "Precinct-Level-Results-2026-General-Election"
+}

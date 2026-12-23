@@ -164,7 +164,10 @@ def read_precinct_rows(xlsx):
                 "ballot_name": str(row[4]).strip(),
                 "choice_id": "" if row[5] is None else str(row[5]).strip(),
                 "party_raw": praw,
-                "votes": int(row[7]),
+                # None = a BLANK cell. Since the 2026-11-25 certified-canvass
+                # publish the workbook blanks every choice of a precinct with
+                # under ~10 ballots (Ballots Cast stays). Never coerce to 0.
+                "votes": None if row[7] is None else int(row[7]),
             }
     log(f"party strings needing whitespace strip: {stripped}")
 
@@ -216,6 +219,53 @@ def read_published(county_totals, district_totals):
     return by_choice, by_pair, by_district
 
 
+def redaction_verdict(pair, rows, by_choice):
+    """'redacted' if the pair's whole shortfall is PROVEN to be blank cells.
+
+    Measured on the 2026-11-25 publish (isOfficialResults true): 86 precincts
+    with 1-8 ballots cast print a blank for EVERY choice (candidates,
+    write-in, over, under) while Ballots Cast is published. The proof, all
+    exact, per county x district:
+      * published Ballots Cast == sum of precinct Ballots Cast;
+      * no published choice is exceeded, and no choice is short where the
+        pair has no blank cells for it;
+      * the shortfall summed over ALL choices (Over/Under included) equals
+        the Ballots Cast of the wholly blank precincts, i.e. the blanks hold
+        exactly those ballots and nothing else is missing.
+    Anything else stays 'partial'. The bulk export-<id>.json prints the same
+    cells as 0, which is why it is not used.
+    """
+    county, d = pair
+    bc = sum(r["votes"] for r in rows if r["ballot_name"] == BALLOTS_CAST)
+    if by_choice.get((county, d, BALLOTS_CAST, "")) != bc:
+        return "partial"
+    got, blanks = collections.Counter(), collections.Counter()
+    prec = collections.defaultdict(lambda: [0, 0, 0])   # bc, present, blank
+    for r in rows:
+        k = (r["ballot_name"], r["choice_id"])
+        if r["ballot_name"] == BALLOTS_CAST:
+            prec[r["precinct"]][0] = r["votes"]
+            continue
+        if r["votes"] is None:
+            blanks[k] += 1
+            prec[r["precinct"]][2] += 1
+        else:
+            got[k] += r["votes"]
+            prec[r["precinct"]][1] += r["votes"]
+    short_all = 0
+    for (c, dd, bn, ch), pub in by_choice.items():
+        if (c, dd) != pair or bn == BALLOTS_CAST:
+            continue
+        sh = pub - got[(bn, ch)]
+        if sh < 0 or (sh > 0 and not blanks[(bn, ch)]):
+            return "partial"
+        short_all += sh
+    if any(v[2] and v[1] for v in prec.values()):
+        return "partial"                 # a precinct only partly blank
+    blank_bc = sum(v[0] for v in prec.values() if v[2])
+    return "redacted" if short_all == blank_bc and blank_bc > 0 else "partial"
+
+
 def classify(units, by_choice, by_pair):
     """Measure every county x district pair against its published control."""
     pair_rows = collections.defaultdict(list)
@@ -224,9 +274,15 @@ def classify(units, by_choice, by_pair):
 
     verdict = {}
     for pair, rows in pair_rows.items():
+        for r in rows:
+            if r["ballot_name"] == BALLOTS_CAST and r["votes"] is None:
+                raise BuildError(f"{pair} {r['precinct']!r}: Ballots Cast is "
+                                 "blank; redaction is only provable when it "
+                                 "is published")
         got = sum(r["votes"] for r in rows
-                  if r["ballot_name"] not in (BALLOTS_CAST, "Over Votes",
-                                              "Under Votes"))
+                  if r["votes"] is not None
+                  and r["ballot_name"] not in (BALLOTS_CAST, "Over Votes",
+                                               "Under Votes"))
         pub = by_pair.get(pair)
         if pub is None:
             raise BuildError(
@@ -241,6 +297,8 @@ def classify(units, by_choice, by_pair):
             state = "unpopulated"
         else:
             state = "partial"
+        if state == "partial":
+            state = redaction_verdict(pair, rows, by_choice)
         verdict[pair] = {"state": state, "got": got, "pub": pub,
                          "short": pub - got}
 
@@ -323,7 +381,18 @@ def main():
                     help="override the provenance file's resolved blob URL "
                          "(for reproducing an earlier build only -- never to "
                          "drive a download)")
+    ap.add_argument("--latest", action="store_true",
+                    help="read the newest dated pull under _raw/WA "
+                         "(WA_fetch.py --new-dir)")
     args = ap.parse_args()
+    if args.latest:
+        base = os.path.join(here, "_raw", "WA")
+        ds = sorted(d for d in os.listdir(base)
+                    if re.match(r"^\d{4}-\d{2}-\d{2}", d) and os.path.exists(
+                        os.path.join(base, d, "WA_fetch_provenance.json")))
+        if not ds:
+            raise BuildError("--latest: no dated pull under _raw/WA")
+        args.raw_dir = os.path.join(base, ds[-1])
 
     raw = args.raw_dir
     xlsx = os.path.join(raw, "WA_2026G_Summary_and_Precinct_Results.xlsx")
@@ -402,6 +471,7 @@ def main():
 
     # build
     zero_units = 0
+    redacted_units = []
     out = []
     for k in order:
         county, district, precinct = k
@@ -410,14 +480,19 @@ def main():
         rows = units[k]
         if all(r["votes"] == 0 for r in rows):
             zero_units += 1
+        if any(r["votes"] is None for r in rows):
+            if verdict[(county, district)]["state"] != "redacted":
+                raise BuildError(f"{k}: blank cells in a pair whose shortfall "
+                                 "is not proven to be redaction; refusing")
+            redacted_units.append(k)
         cname = county[: -len(" County")]
         if cname not in fips:
             raise BuildError(f"county {county!r} not in the Census FIPS file")
         cf = fips[cname]
         for r in rows:
             bn = r["ballot_name"]
-            if bn == BALLOTS_CAST:
-                continue
+            if bn == BALLOTS_CAST or r["votes"] is None:
+                continue                 # a blank is not a measurement
             if bn == "Under Votes":
                 cand, party, praw = "Undervotes", "UNDER", "NA"
             elif bn == "Over Votes":
@@ -495,6 +570,9 @@ def main():
         f"counties {len({r['county_fips'] for r in out})}  "
         f"districts {len({r['district'] for r in out})}")
     log(f"  reporting units kept with 0 ballots cast: {zero_units}")
+    log(f"  small precincts blanked by the state (no rows written, their "
+        f"ballots proven to be the whole shortfall of their county x "
+        f"district): {len(redacted_units)}")
     log(f"  county x district pairs reconciling exactly: {n_recon} of "
         f"{len(verdict)}")
     return 0

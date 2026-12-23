@@ -479,9 +479,24 @@ def main():
                          "file, 12 in the sidecar, no vote counts); that "
                          "output fails validate.py, which treats a whitespace "
                          "join key as a hard error")
+    ap.add_argument("--latest", action="store_true",
+                    help="read the newest dated pull under _raw/VA "
+                         "(VA_fetch.py --new-dir); --retrieved then defaults "
+                         "to that pull's fetch_manifest.json")
     a = ap.parse_args()
+    if a.latest:
+        base = os.path.join(HERE, "_raw", "VA")
+        ds = sorted(d for d in os.listdir(base)
+                    if re.match(r"^\d{4}-\d{2}-\d{2}", d) and os.path.exists(
+                        os.path.join(base, d, "api", "state_data.json")))
+        if not ds:
+            sys.exit("--latest: no dated pull under _raw/VA")
+        a.raw = os.path.join(base, ds[-1])
+    man = os.path.join(a.raw, "fetch_manifest.json")
+    if a.retrieved == RETRIEVED and os.path.exists(man):
+        a.retrieved = json.load(open(man, encoding="utf-8"))["retrieved"]
 
-    print(f"reading {a.raw}")
+    print(f"reading {a.raw}  (retrieved {a.retrieved})")
     (mainv, bymodev, meta, stats, pooled_labels, negative_gaps,
      precinct_units) = build(a.raw, a.retrieved, a.strip_precinct_ids)
 

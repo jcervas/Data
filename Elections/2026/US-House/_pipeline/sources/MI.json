@@ -1,0 +1,22 @@
+{
+  "state": "MI",
+  "current": "none",
+  "want": "certified",
+  "check_after": "2026-11-27",
+  "interval_hours": 168,
+  "access": "blocked",
+  "probes": [
+    {
+      "id": "mvic-precinct-zip",
+      "url": "https://mvic.sos.state.mi.us/VoteHistory/GetPrecinctResultsFile?electionId=707",
+      "method": "HEAD",
+      "expect": {
+        "status": 200
+      },
+      "means": "certified"
+    }
+  ],
+  "run": [],
+  "notes": "MVIC (Michigan Bureau of Elections) serves a statewide precinct ZIP after the Board of State Canvassers certifies (late November). The host sits behind a Cloudflare JS challenge for scripted clients, so this is one HEAD a week to notice if that changes; it is never worked around. Precinct boundaries are separately available (see ../precinct-boundaries).",
+  "status_args": {}
+}

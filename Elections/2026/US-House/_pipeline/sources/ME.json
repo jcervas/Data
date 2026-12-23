@@ -1,0 +1,27 @@
+{
+  "state": "ME",
+  "current": "unofficial",
+  "want": "certified",
+  "check_after": "2026-12-01",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "cd2-final-workbook-linked",
+      "url": "https://www.maine.gov/sos/elections-voting/election-results-data",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "html"},
+      "contains": "Congress%20District%202[^\"]*FINAL[^\"]*\\.xlsx",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "ME_fetch.py"],
+    ["python3", "-I", "ME_build.py"]
+  ],
+  "status_args": {
+    "validation": "municipality rows sum to each workbook's own district total row exactly (every column); every county subtotal row matches; CD2 = first-choice (round 1) tallies",
+    "source_url": "https://www.maine.gov/sos/elections-voting/election-results-data"
+  },
+  "notes": "Holds CD1 'Rep to Congress District 1 - FINAL.xlsx' and the CD2 'CG2 First Choice Votes' workbook (Rep to Congress District 2.xlsx, modified 2026-11-23, not labeled FINAL). 21-A M.R.S. s722: the SoS tabulates and certifies to the Governor within 20 days of the election (2026-11-23, passed). In 2024 the corrected FINAL workbooks were stamped 2024-12-05/06, so a FINAL-labeled CD2 file may appear in early December; check_after 2026-12-01. The probe looks for an xlsx href containing 'Congress District 2' and 'FINAL'. ME_build.py's CD2 parser reads the link text 'CG2 First Choice Votes'; if the FINAL file is linked under a different label, ME_fetch.py's WANT table needs the new text (it fails loudly if the link is missing). Do not substitute the RCV summary or CVR files: they are not municipality first-choice tallies."
+}

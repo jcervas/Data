@@ -1,0 +1,250 @@
+{
+  "last_probe": "2026-12-23T04:57:43Z",
+  "last_result": {
+    "probe_id": "ev-precinct-flag-and-spreadsheets",
+    "found": false,
+    "blocked": false,
+    "official": true,
+    "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+    "version": "623883c2-e367-463d-a901-4bc5d83515d3",
+    "timestamp": "2026-12-07T17:13:52Z",
+    "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29",
+    "url": "https://electionresults.utah.gov/cdn/results/Utah/export-General11032026.json"
+  },
+  "probes": [
+    {
+      "at": "2026-11-27T04:40:26Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "7c7502e4-62fe-45b2-8062-cd35ce310316|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-11-28T04:55:24Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "7c7502e4-62fe-45b2-8062-cd35ce310316|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-11-29T10:40:06Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "7c7502e4-62fe-45b2-8062-cd35ce310316|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-11-30T10:40:07Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "7c7502e4-62fe-45b2-8062-cd35ce310316|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-01T10:40:08Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "5e893dd2-5a05-4951-bd6c-3791169ff65a|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-02T10:40:10Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "5e893dd2-5a05-4951-bd6c-3791169ff65a|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-03T10:41:49Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "5e893dd2-5a05-4951-bd6c-3791169ff65a|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-04T10:40:43Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "5e893dd2-5a05-4951-bd6c-3791169ff65a|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-05T10:40:52Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "5e893dd2-5a05-4951-bd6c-3791169ff65a|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-06T10:40:48Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "5e893dd2-5a05-4951-bd6c-3791169ff65a|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-07T16:40:50Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "5e893dd2-5a05-4951-bd6c-3791169ff65a|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-08T16:40:49Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-09T16:40:53Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-10T16:41:01Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-11T16:40:21Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-12T16:40:21Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-13T16:52:42Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-14T16:40:22Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-15T16:44:08Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-16T16:41:20Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-17T16:40:52Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-18T16:40:47Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-19T21:11:10Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "probe exit 1: uest.py\", line 1391, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n  File \"/Users/cervas/anaconda3/lib/python3.10/urllib/request.py\", line 1351, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n"
+    },
+    {
+      "at": "2026-12-20T23:11:13Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-22T04:40:43Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    },
+    {
+      "at": "2026-12-23T04:57:43Z",
+      "probe_id": "ev-precinct-flag-and-spreadsheets",
+      "found": false,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "623883c2-e367-463d-a901-4bc5d83515d3|False|2",
+      "detail": "election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsheet precinct reports 2 of 29"
+    }
+  ]
+}

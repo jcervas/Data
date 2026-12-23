@@ -18,6 +18,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 COLS = [
     "state", "status", "precinct_level_available", "n_precincts", "n_counties",
     "n_districts", "n_rows", "total_votes", "county_level_share", "official",
+    "source_version", "source_timestamp", "refreshed",
+    "pipeline_want", "pipeline_check_after", "pipeline_access",
     "expected_precinct_date", "revisit_after", "county_site_fallback",
     "has_fetch_script", "has_build_script", "has_csv", "has_bymode",
     "source_name", "format", "source_url",
@@ -30,6 +32,7 @@ ORDER = {
     "no_precinct_yet": 1,
     "county_sites_only": 2,
     "no_precinct_ever": 3,
+    "blocked": 1,
 }
 
 
@@ -58,11 +61,19 @@ def main():
         })
         for k in ("precinct_level_available", "n_precincts", "n_counties",
                   "n_districts", "n_rows", "total_votes", "county_level_share",
-                  "official", "expected_precinct_date", "revisit_after",
+                  "official", "source_version", "source_timestamp", "refreshed",
+                  "expected_precinct_date", "revisit_after",
                   "county_site_fallback", "source_name", "format",
                   "source_url"):
             v = d.get(k)
             row[k] = "" if v is None else v
+        reg = os.path.join(HERE, "_pipeline", "sources", f"{st}.json")
+        if os.path.exists(reg):
+            e = json.load(open(reg))
+            row["pipeline_want"] = e.get("want") or ""
+            row["pipeline_check_after"] = e.get("check_after") or ""
+            row["pipeline_access"] = ("disabled" if e.get("enabled") is False
+                                      else e.get("access", "ok"))
         rows.append(row)
 
     rows.sort(key=lambda r: (ORDER.get(r["status"], 9),
@@ -78,8 +89,8 @@ def main():
     shown = [r for r in rows
              if not due_only or r["status"] != "collected"]
     print(f"{'ST':<4}{'status':<18}{'prec':>7}{'cty':>5}{'cd':>4}"
-          f"{'votes':>12}  {'expected':<12}{'revisit':<12} scripts")
-    print("-" * 94)
+          f"{'votes':>12}  {'official':<9}{'refreshed':<11}{'waiting for':<22} scripts")
+    print("-" * 104)
     for r in shown:
         sc = ("F" if r["has_fetch_script"] else "-") + \
              ("B" if r["has_build_script"] else "-")
@@ -87,8 +98,8 @@ def main():
         votes = f"{int(votes):,}" if str(votes).isdigit() else ""
         print(f"{r['state']:<4}{r['status']:<18}{str(r['n_precincts']):>7}"
               f"{str(r['n_counties']):>5}{str(r['n_districts']):>4}"
-              f"{votes:>12}  {str(r['expected_precinct_date'])[:10]:<12}"
-              f"{str(r['revisit_after'])[:10]:<12} {sc}")
+              f"{votes:>12}  {str(r['official']):<9}{str(r['refreshed'])[:10]:<11}"
+              f"{(str(r['pipeline_want'] or '-') + ' ' + str(r['pipeline_check_after'] or '')).strip()[:21]:<22} {sc}")
 
     by = {}
     for r in rows:

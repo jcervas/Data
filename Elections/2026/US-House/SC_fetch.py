@@ -117,6 +117,14 @@ post-certification pull diffs cleanly against this one):
 and refreshes _raw/SC/LATEST with the snapshot's directory name, which
 SC_build.py reads when it is given no explicit snapshot.
 
+CLARITY POLITENESS (November 26, 2026). Every Clarity request now goes
+through _pipeline/probes/clarity_common.py: strictly serial, >= 1.6 s apart,
+405 backed off 30 / 120 / 120 s and reported as a throttle, and HTTP 403 aborts
+the run with exit code 3 (no retry, no header changes -- an October 30 burst
+got this machine WAF-blocked for ~30 minutes). Never scan election ids. The
+manifest records the statewide site's own banner (electionsettings 'header')
+as site_banner / site_official.
+
 Run:  python3 -I SC_fetch.py [--raw DIR] [--keep-going]
 """
 import datetime
@@ -134,6 +142,8 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "_pipeline", "probes"))
+import clarity_common as cc  # noqa: E402
 SEC_PAGE = "https://scvotes.gov/elections-statistics/election-results/"
 CLARITY = "https://results.enr.clarityelections.com"
 FIPS_URL = ("https://www2.census.gov/geo/docs/reference/codes2020/"
@@ -154,13 +164,13 @@ DEAD_ENDS = [f"{CLARITY}/SC/elections.json",
              f"{CLARITY}/SC/Abbeville/elections.json",
              "https://enr-scvotes.org/"]
 
-PAUSE = 0.8          # be polite; serial by design, not for rate limiting
+PAUSE = 0.0          # Clarity spacing is enforced in clarity_common.get
 # Clarity throttles a run of back-to-back requests with HTTP 405 (yes, 405) and
 # an empty body -- not 429. Left unhandled that reads as "this election id does
 # not exist" and the script declares SC unpublished, which is the exact wrong
 # conclusion. Retried with backoff, and a persistent 405 is reported as a
 # throttle, never as absence.
-RETRY_STATUS = {403, 405, 408, 429, 500, 502, 503, 504}
+RETRY_STATUS = {408, 429, 500, 502, 503, 504}   # never 403 (a WAF block)
 RETRIES = 5
 BACKOFF = 6.0        # seconds, times the attempt number
 
@@ -175,6 +185,9 @@ def get(url, timeout=90, retries=RETRIES):
     Gunzips on the MAGIC BYTES, not on Content-Encoding: Clarity gzips its
     JSON regardless of Accept-Encoding, and does not always say so (rule 3).
     """
+    if "clarityelections.com" in url:
+        return cc.get(url, timeout)
+    time.sleep(1.0)
     status = ctype = None
     for attempt in range(1, retries + 1):
         req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -427,6 +440,9 @@ def main():
         time.sleep(PAUSE)
         if name == "electionsettings.json":
             es = obj
+            site_official, site_banner = cc.header_status(obj)
+            print(f"site banner {site_banner!r} -> official={site_official}")
+            man["site_banner"], man["site_official"] = site_banner, site_official
 
     # ---- step 2: the 46 county drill-downs, READ not assumed ---------------
     try:
@@ -635,4 +651,7 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except (cc.ClarityBlocked, cc.ClarityThrottled) as e:
+        cc.die_blocked(e, "SC")

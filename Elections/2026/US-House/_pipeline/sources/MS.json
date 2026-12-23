@@ -1,0 +1,22 @@
+{
+  "state": "MS",
+  "current": "none",
+  "want": "posted",
+  "check_after": "2026-11-27",
+  "interval_hours": 168,
+  "access": "blocked",
+  "probes": [
+    {
+      "id": "ms-2026-general-page",
+      "url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_general.aspx",
+      "method": "HEAD",
+      "expect": {
+        "status": 200
+      },
+      "means": "posted"
+    }
+  ],
+  "run": [],
+  "notes": "Mississippi's only precinct product is 82 scanned county recapitulation PDFs with no text layer (raster, rotated): OCR work, not a machine-readable source. The SoS site is behind a Cloudflare challenge. Weekly HEAD only.",
+  "status_args": {}
+}

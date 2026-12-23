@@ -4,20 +4,20 @@
   "round": 1,
   "round_note": "first-choice / round 1 only; Alaska's RCV tabulation runs on the 15th day after election day (2026-11-18 for 26GENR)",
   "source": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf",
-  "report_generated": "11/4/2026 1:09:44 PM",
-  "official": false,
+  "report_generated": "11/23/2026 10:54:32 AM",
+  "official": true,
   "precincts_reported": [
-    400,
+    401,
     401
   ],
-  "times_cast": 215906,
+  "times_cast": 290483,
   "registered_voters": 605433,
   "candidates": {
-    "Begich, Nick": 105647,
-    "Hafner, Eric": 15550,
-    "Hill, Bill": 86023,
-    "McDermott, James C. \"Jim\"": 5789,
-    "Write-in": 345
+    "Begich, Nick": 136402,
+    "Hafner, Eric": 22734,
+    "Hill, Bill": 119899,
+    "McDermott, James C. \"Jim\"": 7544,
+    "Write-in": 439
   },
   "parties": {
     "Begich, Nick": "REP",
@@ -26,5 +26,5 @@
     "McDermott, James C. \"Jim\"": "LIB",
     "Write-in": "NA"
   },
-  "total_votes": 213354
+  "total_votes": 287018
 }

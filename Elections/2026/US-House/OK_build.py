@@ -29,7 +29,33 @@ import csv
 import os
 import sys
 
-RETRIEVED = "2026-11-07T21:54:25Z"
+RETRIEVED = None   # set in main() from the newest snapshot manifest whose
+                   # extract is byte-identical to the canonical one (was the
+                   # literal "2026-11-07T21:54:25Z" until 2026-11-26)
+
+
+def retrieved_from_snapshots(raw, ed):
+    """Earliest snapshot whose precinct CSV member equals the canonical extract:
+    the time these exact numbers were first retrieved."""
+    import hashlib, json, re, zipfile
+    canon = os.path.join(raw, "extract", f"{ed}_PrecinctResults.csv")
+    want = hashlib.sha256(open(canon, "rb").read()).hexdigest()
+    snaps = os.path.join(raw, "snapshots")
+    for d in sorted(os.listdir(snaps)):
+        if not d.startswith(ed + "_"):
+            continue
+        z = os.path.join(snaps, d, f"{ed}_PrecinctResults_csv.zip")
+        m = os.path.join(snaps, d, "manifest.json")
+        if not (os.path.exists(z) and os.path.exists(m)):
+            continue
+        with zipfile.ZipFile(z) as zf:
+            got = hashlib.sha256(zf.read(f"{ed}_PrecinctResults.csv")).hexdigest()
+        if got == want:
+            st = json.load(open(m))["retrieved_utc"]
+            g = re.match(r"^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z$", st)
+            return "%s-%s-%sT%s:%s:%sZ" % g.groups()
+    sys.exit("no snapshot under _raw/OK/snapshots/ matches the canonical extract; "
+             "re-run OK_fetch.py")
 
 # ---------------------------------------------------------------------------
 # COUNTY CODE -> FIPS.  Derived in code, never baked in as a table.
@@ -203,6 +229,8 @@ def main():
         sys.exit(__doc__)
     raw, out = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2])
     ed = sys.argv[3] if len(sys.argv) > 3 else "20261103"
+    global RETRIEVED
+    RETRIEVED = retrieved_from_snapshots(raw, ed)
     prec_path = os.path.join(raw, "extract", f"{ed}_PrecinctResults.csv")
     county_path = os.path.join(raw, "extract", f"{ed}_CountyResults.csv")
     state_path = os.path.join(raw, f"{ed}_StateResults.csv")

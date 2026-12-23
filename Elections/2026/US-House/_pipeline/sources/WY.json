@@ -1,0 +1,26 @@
+{
+  "state": "WY",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-10",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "certified-zip",
+      "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Results.zip",
+      "method": "HEAD",
+      "expect": {"status": 200, "content_type": "zip"},
+      "first_bytes": "PK",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "WY_fetch.py", "--adopt"],
+    ["python3", "-I", "WY_build.py", "--source", "excel", "--no-cross-check"]
+  ],
+  "status_args": {
+    "validation": "precinct rows equal each county sheet's Total row, and the 23 county totals equal the certified summaries workbook's county rows and Total row, asserted in WY_build.py"
+  },
+  "notes": "Certified: the State Canvassing Board certified on 2026-11-10 (W.S. 22-16-118; SoS 2026 Election Calendar), and 2026_Wyoming_General_Results.zip ('OFFICIAL' workbooks) is what the CSV is built from as of 2026-11-26. Nothing more is expected. --no-cross-check is deliberate: the Excel-vs-PDF check was run once (23 cells differ by +1/+2, canvass adjustments) and the certified Excel is authoritative; the PDF-derived file is kept at _raw/WY/superseded/. CAVEAT for an amended canvass: WY_fetch.py --adopt never overwrites _raw/WY/excel/, so a republished zip lands only in the new snapshot (_raw/WY/snapshots/<stamp>/excel/) and must be copied over by hand before rebuilding. Trap: a literal '.' cell means NOT PUBLISHED and refuses the build (none in the 2026 workbook); some precinct labels are stored as Excel dates and are rendered from their own mm\\-dd / m\\-d display format."
+}

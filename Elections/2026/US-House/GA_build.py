@@ -20,6 +20,10 @@ Usage:
       [--residuals _raw/GA/known_residuals.json] \
       [--retrieved 2026-11-07T21:50:53Z] [--source-url URL]
 
+  <export.json> may be the directory _raw/GA/, meaning the newest stamped
+  export-*_<YYYYMMDDTHHMMSSZ>.json there; --retrieved then defaults to that
+  stamp.
+
 This script FAILS rather than writing a file that does not reconcile. It
 asserts, before writing anything:
 
@@ -100,6 +104,11 @@ PARTY = {"Rep": "REP", "Dem": "DEM", "Lib": "LIB", "Grn": "GRN",
 MODE = {"Election Day": "ELECTION DAY", "Advance Voting": "EARLY",
         "Absentee by Mail": "ABSENTEE", "Provisional": "PROVISIONAL"}
 UNSPLIT = "NOT REPORTED BY MODE"
+# The certified 2026-11-20 republish spells 4 county records "REP" where every
+# other record (and the statewide one) says "Rep". Case is the only difference,
+# so party strings are compared and mapped case-insensitively; party_raw keeps
+# whatever the county printed.
+PARTY_CI = {k.lower(): v for k, v in PARTY.items()}
 
 # party / incumbency markers the SoS prints inside the ballot name
 NAME_SUFFIX = re.compile(r"\s*\((?:I|Rep|Dem|Lib|Grn|Ind|Con|Ref|NP|WI)\)\s*$",
@@ -264,16 +273,16 @@ def build(export, fips, source_url, retrieved):
                 if not raw_party:
                     raw_party = sw
                     party_filled += 1
-                elif sw and raw_party != sw:
+                elif sw and raw_party.lower() != sw.lower():
                     raise SystemExit(
                         f"{cname} reports party {raw_party!r} for "
                         f"{bo['name']!r} in {bi['id']} but the statewide "
                         f"record says {sw!r}; resolving blanks from the "
                         f"statewide record is no longer safe.")
-                if raw_party not in PARTY:
+                if raw_party.lower() not in PARTY_CI:
                     raise SystemExit(f"unmapped party {raw_party!r} "
                                      f"({cname}, {bi['id']}, {bo['name']!r})")
-                party = PARTY[raw_party]
+                party = PARTY_CI[raw_party.lower()]
 
                 for p in (bo.get("precinctResults") or []):
                     if p.get("isVirtual"):
@@ -461,6 +470,21 @@ def main():
                          "defaults to the export's own createdAt")
     ap.add_argument("--source-url", default=DEFAULT_SOURCE)
     a = ap.parse_args()
+
+    if os.path.isdir(a.export):
+        # A directory means "the newest stamped pull GA_fetch.py left there"
+        # (GA_fetch.py stamps every pull so no snapshot is ever overwritten).
+        # The retrieved column then defaults to that pull's own stamp.
+        stamped = sorted(
+            (m.group(1), f) for f in os.listdir(a.export)
+            for m in [re.match(r"^export-.*_(\d{8}T\d{6}Z)\.json$", f)] if m)
+        if not stamped:
+            raise SystemExit(f"no stamped export-*_<UTC>.json in {a.export}")
+        st, fname = stamped[-1]
+        a.export = os.path.join(a.export, fname)
+        if not a.retrieved:
+            a.retrieved = (f"{st[0:4]}-{st[4:6]}-{st[6:8]}T{st[9:11]}:"
+                           f"{st[11:13]}:{st[13:15]}Z")
 
     export = json.load(open(a.export, encoding="utf-8"))
     fips = load_fips(a.census_fips)

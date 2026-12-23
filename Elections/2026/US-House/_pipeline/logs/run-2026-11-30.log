@@ -1,0 +1,361 @@
+2026-11-30T04:40:05Z  run start: 50 state(s), python 3.10.9, pid 40013
+2026-11-30T04:40:05Z  AK: skip (nothing more expected)
+2026-11-30T04:40:05Z  AL: skip (not before 2026-12-08)
+2026-11-30T04:40:05Z  AR: skip (nothing more expected)
+2026-11-30T04:40:05Z  AZ: skip (nothing more expected)
+2026-11-30T04:40:05Z  CA: skip (not before 2026-12-15)
+2026-11-30T04:40:06Z  CO: probe sos-certified-precinct-xlsx: found=False blocked=True official=None blocked: HTTP 200
+2026-11-30T04:40:06Z  CO: ATTENTION: probe sos-certified-precinct-xlsx was refused (blocked: HTTP 200); recorded as blocked, not worked around
+2026-11-30T04:40:06Z  CO: => blocked
+2026-11-30T04:40:09Z  CT: probe electionhistory-2026-general-posted: found=False blocked=False official=None 200 but /2026 Nov 0?3/ not on page
+2026-11-30T04:40:13Z  CT: probe ems-house-numbers: found=True blocked=False official=False version 57683; US House total 1283744
+2026-11-30T04:40:13Z  CT: => unchanged
+2026-11-30T04:40:13Z  DE: skip (nothing more expected)
+2026-11-30T04:40:13Z  FL: skip (disabled: dos.fl.gov refused the web-fetch tool but answered a plain curl on 11/26; treated as a borderline block until the user clears automated checks)
+2026-11-30T04:40:13Z  GA: skip (nothing more expected)
+2026-11-30T04:40:13Z  HI: skip (nothing more expected)
+2026-11-30T04:40:13Z  IA: skip (not before 2026-12-01)
+2026-11-30T04:40:13Z  ID: skip (nothing more expected)
+2026-11-30T04:40:13Z  IL: skip (not before 2026-12-04)
+2026-11-30T04:40:13Z  IN: skip (probed 6.0 h ago (interval 24 h))
+2026-11-30T04:40:13Z  KS: skip (not before 2026-12-02)
+2026-11-30T04:40:13Z  KY: skip (probed 6.0 h ago (interval 24 h))
+2026-11-30T04:40:13Z  LA: skip (nothing more expected)
+2026-11-30T04:40:13Z  MA: skip (nothing more expected)
+2026-11-30T04:40:13Z  MD: skip (not before 2026-12-03)
+2026-11-30T04:40:13Z  ME: skip (not before 2026-12-01)
+2026-11-30T04:40:13Z  MI: skip (probed 72.0 h ago (interval 168 h))
+2026-11-30T04:40:13Z  MN: skip (nothing more expected)
+2026-11-30T04:40:13Z  MO: skip (not before 2026-12-08)
+2026-11-30T04:40:13Z  MS: skip (probed 72.0 h ago (interval 168 h))
+2026-11-30T04:40:16Z  MT: probe enr-last-updated: found=True blocked=False official=False House contests present; no official marker
+2026-11-30T04:40:16Z  MT: certified source found (fingerprint 11/20/2026 9:40:17 AM MT); rebuilding
+2026-11-30T04:40:16Z  MT: run step 1/2: python3 -I MT_fetch.py
+2026-11-30T04:40:37Z  MT: step 1 exit 0 in 20s
+      stdout: snapshot -> /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/MT/20261130T0440Z
+        200     61025 first='\r' rows= https://electionresults.mt.gov/ResultsSW.aspx?type=FED&map=CTY
+        portal: Results last updated: 11/20/2026 9:40:17 AM MT
+        race ids: {1: '450000000004067', 2: '450000000004068'}
+        200     36381 first='\r' rows= https://electionresults.mt.gov/SearchResults.aspx?ID=593
+        200     38048 first='\r' rows= https://electionresults.mt.gov/SearchResults.aspx?ID=594
+        200     37933 first='\r' rows= https://electionresults.mt.gov/SearchResults.aspx?ID=595
+        200    657370 first='{' rows=1038 https://esersws.mt.gov/ResultsAjax.svc/GetMapData?type=FED&category=PREC&raceID=450000000004067&osn=0&county=0&party=0
+        200     29980 first='{' rows=48 https://esersws.mt.gov/ResultsAjax.svc/GetMapData?type=FED&category=CTY&raceID=450000000004067&osn=0&county=0&party=0
+        200    978256 first='{' rows=1532 https://esersws.mt.gov/ResultsAjax.svc/GetMapData?type=FED&category=PREC&raceID=450000000004068&osn=0&county=0&party=0
+        200    103174 first='{' rows=164 https://esersws.mt.gov/ResultsAjax.svc/GetMapData?type=FED&category=CTY&raceID=450000000004068&osn=0&county=0&party=0
+        200     18685 first='{' rows=56 https://esersws.mt.gov/ResultsAjax.svc/GetVoterTurnoutData
+      done: /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/MT/20261130T0440Z
+2026-11-30T04:40:37Z  MT: run step 2/2: python3 -I MT_build.py
+2026-11-30T04:40:37Z  MT: step 2 exit 0 in 0s
+      stdout: raw /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/MT/20261130T0440Z (portal last updated 11/20/2026 9:40:17 AM MT)
+        CD1 contest page SearchResults_593.html: fully 346/346, partially 0/346, total 267707
+        CD1: 346 precincts, 267707 votes == contest page; 48 county x candidate cells == category=CTY
+        CD2 contest page SearchResults_594.html: fully 382/383, partially 1/383, total 220596
+        CD2: 383 precincts, 220596 votes == contest page; 164 county x candidate cells == category=CTY
+      wrote /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/MT_2026_house_precinct.csv
+        rows        2570
+        precincts   728
+        counties    56
+        districts   ['1', '2']
+        total votes 488303
+2026-11-30T04:40:37Z  MT: status_update exit 0: MT: status=collected official=False rows=2570 votes=488303 version='last updated 11/20/2026 9:40:17 AM MT'
+2026-11-30T04:40:37Z  MT: => rebuilt (certified)
+2026-11-30T04:40:37Z  NC: skip (probed 6.0 h ago (interval 24 h))
+2026-11-30T04:40:37Z  ND: skip (nothing more expected)
+2026-11-30T04:40:38Z  NE: probe cg-page-official-label: found=False blocked=False official=None 200 but /(?<![Uu]n)Official Results/ not on page
+2026-11-30T04:40:38Z  NE: => nothing new
+2026-11-30T04:40:38Z  NH: skip (not before 2026-12-01)
+2026-11-30T04:40:38Z  NJ: skip (not before 2026-12-04)
+2026-11-30T04:40:38Z  NM: skip (nothing more expected)
+2026-11-30T04:40:38Z  NV: skip (probed 72.0 h ago (interval 168 h))
+2026-11-30T04:40:38Z  NY: skip (nothing more expected)
+2026-11-30T04:40:38Z  OH: skip (not before 2026-12-02)
+2026-11-30T04:40:38Z  OK: skip (nothing more expected)
+2026-11-30T04:40:45Z  OR: probe live-feed-stamp-and-archive-zip: found=True blocked=False official=False live feed 11/29/2026 | 8:30 PM PT; 2026 General precinct ZIP not yet in ESNF/18/1
+2026-11-30T04:40:45Z  OR: unofficial source found (fingerprint 11/29/2026 | 8:30 PM PT); rebuilding
+2026-11-30T04:40:45Z  OR: run step 1/2: python3 -I OR_fetch.py
+2026-11-30T04:41:13Z  OR: step 1 exit 0 in 28s
+      stderr: iting control totals and the county crosswalk
+        county id map: 36 counties; alphabetical by SoS id? False (expected False - join on NAME)
+        district totals: 20 candidate-district rows, statewide 1,963,478
+      
+      [archive] polling container ESNF/18/1
+        ESNF/18/1 listing: HTTP 200 text/html 19988 bytes
+        22 records in the container
+        2026 General precinct ZIP: NOT YET PUBLISHED
+            most recent sibling: '2022 General Election Precinct Level Results by County' (record 16286393)
+            most recent sibling: '2022 Primary Election Precinct Level Results by County' (record 16272832)
+            most recent sibling: '2026 Primary Election Precinct Level Results by County' (record 16272789)
+            most recent sibling: '2020 Primary Election Precinct Level Results by County' (record 7879434)
+        Expected on/after 2026-11-30 (ORS 254.545(3), 27th-day abstract
+        deadline); be ready to retry through 2026-12-10 (ORS 254.555(1),
+        37th-day canvass). Siblings run ~117-171 MB, so expect ~120-180 MB.
+        If it has not appeared by 2026-12-10, check the 'Precinct Data' block
+        on https://sos.oregon.gov/elections/Pages/electionhistory.aspx -- its '2024 precinct data' link is a records
+        SEARCH rather than a container link, so the newest year is sometimes
+        filed outside ESNF/18/1.
+      
+      done. snapshot 20261130T044045Z; api/ refreshed.
+        reporting counties: ['Gilliam', 'Harney', 'Hood River', 'Jackson', 'Multnomah']
+        2026 General ZIP present: False
+        next: python3 -I OR_build.py _raw/OR/api OR_2026_house_precinct.csv
+2026-11-30T04:41:13Z  OR: run step 2/2: python3 -I OR_build.py _raw/OR/api OR_2026_house_precinct.csv
+2026-11-30T04:41:13Z  OR: step 2 exit 0 in 0s
+      stderr: =     14 OK
+        Hood River: 3 candidate-district pairs, csv 11,400 vs published 11,400  OK
+            CD3 cand 300060177 csv=  3,192 published=  3,192 OK
+            CD3 cand 300060178 csv=  8,167 published=  8,167 OK
+            CD3 cand      9901 csv=     41 published=     41 OK
+        Jackson: 3 candidate-district pairs, csv 102,832 vs published 102,832  OK
+            CD2 cand 300060172 csv= 51,340 published= 51,340 OK
+            CD2 cand 300060173 csv= 51,400 published= 51,400 OK
+            CD2 cand      9901 csv=     92 published=     92 OK
+        Multnomah: 10 candidate-district pairs, csv 368,245 vs published 368,245  OK
+            CD1 cand 300024797 csv= 77,236 published= 77,236 OK
+            CD1 cand 300060170 csv=  8,410 published=  8,410 OK
+            CD1 cand      9901 csv=    135 published=    135 OK
+            CD3 cand 300060177 csv= 43,699 published= 43,699 OK
+            CD3 cand 300060178 csv=211,719 published=211,719 OK
+            CD3 cand      9901 csv=    560 published=    560 OK
+            CD5 cand 300046872 csv= 21,656 published= 21,656 OK
+            CD5 cand 300060182 csv=  3,906 published=  3,906 OK
+            CD5 cand 300060183 csv=    906 published=    906 OK
+            CD5 cand      9901 csv=     18 published=     18 OK
+      
+        all 22 candidate-district pairs in 5 reporting county/counties reconcile EXACTLY
+        COVERAGE (not a failure): 487,135 of 1,963,478 published statewide US House votes = 24.81% at precinct level; county_level_share 0.7519
+      
+      wrote OR_2026_house_precinct.csv: 554 rows, 179 precincts, 5 county/counties, 4 districts, 487,135 votes
+2026-11-30T04:41:14Z  OR: status_update exit 0: OR: status=partial official=False rows=554 votes=487135 version='last updated 11/29/2026 | 8:30 PM PT'
+2026-11-30T04:41:14Z  OR: => rebuilt (unofficial)
+2026-11-30T04:41:14Z  PA: skip (probed 6.0 h ago (interval 24 h))
+2026-11-30T04:41:14Z  RI: skip (nothing more expected)
+2026-11-30T04:41:14Z  SC: skip (nothing more expected)
+2026-11-30T04:41:14Z  SD: probe home-page-official-label: found=False blocked=False official=None 200 but /(?<![Uu]n)Official Results/ not on page
+2026-11-30T04:41:14Z  SD: => nothing new
+2026-11-30T04:41:14Z  TN: skip (probed 6.0 h ago (interval 24 h))
+2026-11-30T04:41:14Z  TX: skip (not before 2026-12-03)
+2026-11-30T04:41:14Z  UT: skip (probed 18.0 h ago (interval 24 h))
+2026-11-30T04:41:14Z  VA: skip (not before 2026-12-07)
+2026-11-30T04:41:14Z  VT: skip (nothing more expected)
+2026-11-30T04:41:14Z  WA: skip (not before 2026-12-03)
+2026-11-30T04:41:14Z  WI: skip (not before 2026-12-01)
+2026-11-30T04:41:14Z  WV: skip (not before 2026-12-04)
+2026-11-30T04:41:14Z  WY: skip (nothing more expected)
+2026-11-30T04:41:14Z  run end: CO blocked, CT unchanged, MT rebuilt (certified), NE nothing new, OR rebuilt (unofficial), SD nothing new
+2026-11-30T10:40:05Z  run start: 50 state(s), python 3.10.9, pid 70645
+2026-11-30T10:40:05Z  AK: skip (nothing more expected)
+2026-11-30T10:40:05Z  AL: skip (not before 2026-12-08)
+2026-11-30T10:40:05Z  AR: skip (nothing more expected)
+2026-11-30T10:40:05Z  AZ: skip (nothing more expected)
+2026-11-30T10:40:05Z  CA: skip (not before 2026-12-15)
+2026-11-30T10:40:05Z  CO: skip (probed 6.0 h ago (interval 24 h))
+2026-11-30T10:40:05Z  CT: skip (probed 6.0 h ago (interval 24 h))
+2026-11-30T10:40:05Z  DE: skip (nothing more expected)
+2026-11-30T10:40:05Z  FL: skip (disabled: dos.fl.gov refused the web-fetch tool but answered a plain curl on 11/26; treated as a borderline block until the user clears automated checks)
+2026-11-30T10:40:05Z  GA: skip (nothing more expected)
+2026-11-30T10:40:05Z  HI: skip (nothing more expected)
+2026-11-30T10:40:05Z  IA: skip (not before 2026-12-01)
+2026-11-30T10:40:05Z  ID: skip (nothing more expected)
+2026-11-30T10:40:05Z  IL: skip (not before 2026-12-04)
+2026-11-30T10:40:05Z  IN: skip (probed 12.0 h ago (interval 24 h))
+2026-11-30T10:40:05Z  KS: skip (not before 2026-12-02)
+2026-11-30T10:40:05Z  KY: skip (probed 12.0 h ago (interval 24 h))
+2026-11-30T10:40:05Z  LA: skip (nothing more expected)
+2026-11-30T10:40:05Z  MA: skip (nothing more expected)
+2026-11-30T10:40:05Z  MD: skip (not before 2026-12-03)
+2026-11-30T10:40:05Z  ME: skip (not before 2026-12-01)
+2026-11-30T10:40:05Z  MI: skip (probed 78.0 h ago (interval 168 h))
+2026-11-30T10:40:05Z  MN: skip (nothing more expected)
+2026-11-30T10:40:05Z  MO: skip (not before 2026-12-08)
+2026-11-30T10:40:05Z  MS: skip (probed 78.0 h ago (interval 168 h))
+2026-11-30T10:40:05Z  MT: skip (nothing more expected)
+2026-11-30T10:40:05Z  NC: skip (probed 12.0 h ago (interval 24 h))
+2026-11-30T10:40:05Z  ND: skip (nothing more expected)
+2026-11-30T10:40:05Z  NE: skip (probed 6.0 h ago (interval 24 h))
+2026-11-30T10:40:05Z  NH: skip (not before 2026-12-01)
+2026-11-30T10:40:05Z  NJ: skip (not before 2026-12-04)
+2026-11-30T10:40:05Z  NM: skip (nothing more expected)
+2026-11-30T10:40:05Z  NV: skip (probed 78.0 h ago (interval 168 h))
+2026-11-30T10:40:05Z  NY: skip (nothing more expected)
+2026-11-30T10:40:05Z  OH: skip (not before 2026-12-02)
+2026-11-30T10:40:05Z  OK: skip (nothing more expected)
+2026-11-30T10:40:05Z  OR: skip (probed 6.0 h ago (interval 24 h))
+2026-11-30T10:40:05Z  PA: skip (probed 12.0 h ago (interval 24 h))
+2026-11-30T10:40:05Z  RI: skip (nothing more expected)
+2026-11-30T10:40:05Z  SC: skip (nothing more expected)
+2026-11-30T10:40:05Z  SD: skip (probed 6.0 h ago (interval 24 h))
+2026-11-30T10:40:05Z  TN: skip (probed 12.0 h ago (interval 24 h))
+2026-11-30T10:40:05Z  TX: skip (not before 2026-12-03)
+2026-11-30T10:40:07Z  UT: probe ev-precinct-flag-and-spreadsheets: found=False blocked=False official=False election ids on 2026-11-03: ['General11032026']; isOfficialResults=False includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadsh
+2026-11-30T10:40:07Z  UT: => nothing new
+2026-11-30T10:40:07Z  VA: skip (not before 2026-12-07)
+2026-11-30T10:40:07Z  VT: skip (nothing more expected)
+2026-11-30T10:40:07Z  WA: skip (not before 2026-12-03)
+2026-11-30T10:40:07Z  WI: skip (not before 2026-12-01)
+2026-11-30T10:40:07Z  WV: skip (not before 2026-12-04)
+2026-11-30T10:40:07Z  WY: skip (nothing more expected)
+2026-11-30T10:40:07Z  run end: UT nothing new
+2026-11-30T16:40:05Z  run start: 50 state(s), python 3.10.9, pid 4154
+2026-11-30T16:40:05Z  AK: skip (nothing more expected)
+2026-11-30T16:40:05Z  AL: skip (not before 2026-12-08)
+2026-11-30T16:40:05Z  AR: skip (nothing more expected)
+2026-11-30T16:40:05Z  AZ: skip (nothing more expected)
+2026-11-30T16:40:05Z  CA: skip (not before 2026-12-15)
+2026-11-30T16:40:05Z  CO: skip (probed 12.0 h ago (interval 24 h))
+2026-11-30T16:40:05Z  CT: skip (probed 12.0 h ago (interval 24 h))
+2026-11-30T16:40:05Z  DE: skip (nothing more expected)
+2026-11-30T16:40:05Z  FL: skip (disabled: dos.fl.gov refused the web-fetch tool but answered a plain curl on 11/26; treated as a borderline block until the user clears automated checks)
+2026-11-30T16:40:05Z  GA: skip (nothing more expected)
+2026-11-30T16:40:05Z  HI: skip (nothing more expected)
+2026-11-30T16:40:05Z  IA: skip (not before 2026-12-01)
+2026-11-30T16:40:05Z  ID: skip (nothing more expected)
+2026-11-30T16:40:05Z  IL: skip (not before 2026-12-04)
+2026-11-30T16:40:05Z  IN: skip (probed 18.0 h ago (interval 24 h))
+2026-11-30T16:40:05Z  KS: skip (not before 2026-12-02)
+2026-11-30T16:40:05Z  KY: skip (probed 18.0 h ago (interval 24 h))
+2026-11-30T16:40:05Z  LA: skip (nothing more expected)
+2026-11-30T16:40:05Z  MA: skip (nothing more expected)
+2026-11-30T16:40:05Z  MD: skip (not before 2026-12-03)
+2026-11-30T16:40:05Z  ME: skip (not before 2026-12-01)
+2026-11-30T16:40:05Z  MI: skip (probed 84.0 h ago (interval 168 h))
+2026-11-30T16:40:05Z  MN: skip (nothing more expected)
+2026-11-30T16:40:05Z  MO: skip (not before 2026-12-08)
+2026-11-30T16:40:05Z  MS: skip (probed 84.0 h ago (interval 168 h))
+2026-11-30T16:40:05Z  MT: skip (nothing more expected)
+2026-11-30T16:40:05Z  NC: skip (probed 18.0 h ago (interval 24 h))
+2026-11-30T16:40:05Z  ND: skip (nothing more expected)
+2026-11-30T16:40:05Z  NE: skip (probed 12.0 h ago (interval 24 h))
+2026-11-30T16:40:05Z  NH: skip (not before 2026-12-01)
+2026-11-30T16:40:05Z  NJ: skip (not before 2026-12-04)
+2026-11-30T16:40:05Z  NM: skip (nothing more expected)
+2026-11-30T16:40:05Z  NV: skip (probed 84.0 h ago (interval 168 h))
+2026-11-30T16:40:05Z  NY: skip (nothing more expected)
+2026-11-30T16:40:05Z  OH: skip (not before 2026-12-02)
+2026-11-30T16:40:05Z  OK: skip (nothing more expected)
+2026-11-30T16:40:05Z  OR: skip (probed 12.0 h ago (interval 24 h))
+2026-11-30T16:40:05Z  PA: skip (probed 18.0 h ago (interval 24 h))
+2026-11-30T16:40:05Z  RI: skip (nothing more expected)
+2026-11-30T16:40:05Z  SC: skip (nothing more expected)
+2026-11-30T16:40:05Z  SD: skip (probed 12.0 h ago (interval 24 h))
+2026-11-30T16:40:05Z  TN: skip (probed 18.0 h ago (interval 24 h))
+2026-11-30T16:40:05Z  TX: skip (not before 2026-12-03)
+2026-11-30T16:40:05Z  UT: skip (probed 6.0 h ago (interval 24 h))
+2026-11-30T16:40:05Z  VA: skip (not before 2026-12-07)
+2026-11-30T16:40:05Z  VT: skip (nothing more expected)
+2026-11-30T16:40:05Z  WA: skip (not before 2026-12-03)
+2026-11-30T16:40:05Z  WI: skip (not before 2026-12-01)
+2026-11-30T16:40:05Z  WV: skip (not before 2026-12-04)
+2026-11-30T16:40:05Z  WY: skip (nothing more expected)
+2026-11-30T16:40:05Z  run end: nothing due
+2026-11-30T22:40:05Z  run start: 50 state(s), python 3.10.9, pid 42630
+2026-11-30T22:40:05Z  AK: skip (nothing more expected)
+2026-11-30T22:40:05Z  AL: skip (not before 2026-12-08)
+2026-11-30T22:40:05Z  AR: skip (nothing more expected)
+2026-11-30T22:40:05Z  AZ: skip (nothing more expected)
+2026-11-30T22:40:05Z  CA: skip (not before 2026-12-15)
+2026-11-30T22:40:05Z  CO: skip (probed 18.0 h ago (interval 24 h))
+2026-11-30T22:40:05Z  CT: skip (probed 18.0 h ago (interval 24 h))
+2026-11-30T22:40:05Z  DE: skip (nothing more expected)
+2026-11-30T22:40:05Z  FL: skip (disabled: dos.fl.gov refused the web-fetch tool but answered a plain curl on 11/26; treated as a borderline block until the user clears automated checks)
+2026-11-30T22:40:05Z  GA: skip (nothing more expected)
+2026-11-30T22:40:05Z  HI: skip (nothing more expected)
+2026-11-30T22:40:05Z  IA: skip (not before 2026-12-01)
+2026-11-30T22:40:05Z  ID: skip (nothing more expected)
+2026-11-30T22:40:05Z  IL: skip (not before 2026-12-04)
+2026-11-30T22:40:05Z  IN: probe enr-settings-certified: found=False blocked=False official=None 200 but /"Certified"\s*:\s*"T"/ not on page
+2026-11-30T22:40:05Z  IN: => nothing new
+2026-11-30T22:40:05Z  KS: skip (not before 2026-12-02)
+2026-11-30T22:40:09Z  KY: probe certified-county-csvs: found=False blocked=False official=False 118 of 120 posted; missing BREATHITT, ROWAN
+2026-11-30T22:40:09Z  KY: => nothing new
+2026-11-30T22:40:09Z  LA: skip (nothing more expected)
+2026-11-30T22:40:09Z  MA: skip (nothing more expected)
+2026-11-30T22:40:09Z  MD: skip (not before 2026-12-03)
+2026-11-30T22:40:09Z  ME: skip (not before 2026-12-01)
+2026-11-30T22:40:09Z  MI: skip (probed 90.0 h ago (interval 168 h))
+2026-11-30T22:40:09Z  MN: skip (nothing more expected)
+2026-11-30T22:40:09Z  MO: skip (not before 2026-12-08)
+2026-11-30T22:40:09Z  MS: skip (probed 90.0 h ago (interval 168 h))
+2026-11-30T22:40:09Z  MT: skip (nothing more expected)
+2026-11-30T22:40:12Z  NC: probe precinct-sort-statewide: found=False blocked=False official=None HTTP 404 HTTP 404
+2026-11-30T22:40:15Z  NC: probe results-pct-republished: found=True blocked=False official=True HTTP 200 application/x-zip-compressed
+2026-11-30T22:40:15Z  NC: certified source found (fingerprint etag:"ff16b0684e1d427a5f9d1137ee8d2067"); rebuilding
+2026-11-30T22:40:15Z  NC: run step 1/2: python3 -I NC_fetch.py 2026-11-03
+2026-11-30T22:40:24Z  NC: step 1 exit 0 in 9s
+      stdout: a week after that cycle's state canvass. Re-run this script after 2026-11-24.
+            Until it exists, 27.80% of NC's US House vote stays pooled at county level and must NOT be allocated.
+      
+      OK -- 5 files verified in /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_20261130T224015Z
+      ENR published US House total: 4,209,521
+      precinct-sort file present:   False
+      
+      Diff this pull against the previous one with:
+        diff -r /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_<earlier> /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_20261130T224015Z
+      
+      Rebuild the CSV from this snapshot with:
+        python3 -I /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/NC_build.py \
+            /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_20261130T224015Z/results_pct_20261103.txt \
+            /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_20261130T224015Z/national_county2020.txt \
+            /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/_raw/NC/pull_20261130T224015Z/enr_results_0.txt \
+            <outdir>
+2026-11-30T22:40:24Z  NC: run step 2/2: python3 -I NC_build.py --latest
+2026-11-30T22:40:27Z  NC: step 2 exit 0 in 3s
+      stdout: cated)
+          a precinct-NAME regex would report 0.0687 instead -- 4.1x too low. Use the column, not the name.
+      
+      [2] join key county_fips x precinct x district is unique: True
+          26 real precincts appear under >1 district -- keying on precinct ALONE would silently drop rows
+            37025 '12-13' -> CDs ['6', '8']
+            37037 '75' -> CDs ['4', '9']
+            37051 'CC14' -> CDs ['7', '9']
+      
+      [1] reconciliation vs published district totals (enr_results_0.txt), write-ins included (535 write-in votes)
+          CD  precinct_sum  published  diff
+           1       314,114    314,114      0
+           2       328,256    328,256      0
+           3       239,614    239,614      0
+           4       359,571    359,571      0
+           5       286,786    286,786      0
+           6       274,810    274,810      0
+           7       322,265    322,265      0
+           8       293,268    293,268      0
+           9       272,656    272,656      0
+          10       295,373    295,373      0
+          11       343,507    343,507      0
+          12       271,792    271,792      0
+          13       318,236    318,236      0
+          14       289,273    289,273      0
+          statewide     4,209,521  4,209,521      0
+      
+      wrote /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/NC_2026_house_precinct.csv
+      wrote /Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/US-House/NC_2026_house_precinct_bymode.csv  (sums to the main file exactly)
+      
+      RECONCILED: all 14 CDs, 4,209,521 votes
+2026-11-30T22:40:27Z  NC: status_update exit 0: NC: status=collected official=True rows=8465 votes=4209521 version='"ff16b0684e1d427a5f9d1137ee8d2067"'
+2026-11-30T22:40:27Z  NC: => rebuilt (certified)
+2026-11-30T22:40:27Z  ND: skip (nothing more expected)
+2026-11-30T22:40:27Z  NE: skip (probed 18.0 h ago (interval 24 h))
+2026-11-30T22:40:27Z  NH: skip (not before 2026-12-01)
+2026-11-30T22:40:27Z  NJ: skip (not before 2026-12-04)
+2026-11-30T22:40:27Z  NM: skip (nothing more expected)
+2026-11-30T22:40:27Z  NV: skip (probed 90.0 h ago (interval 168 h))
+2026-11-30T22:40:27Z  NY: skip (nothing more expected)
+2026-11-30T22:40:27Z  OH: skip (not before 2026-12-02)
+2026-11-30T22:40:27Z  OK: skip (nothing more expected)
+2026-11-30T22:40:27Z  OR: skip (probed 18.0 h ago (interval 24 h))
+2026-11-30T22:40:28Z  PA: probe pa-dos-election-data: found=False blocked=False official=None 200 but /electionreturns_2026_general|2026 General Election Returns Precinct/ not on page
+2026-11-30T22:40:29Z  PA: => nothing new
+2026-11-30T22:40:29Z  RI: skip (nothing more expected)
+2026-11-30T22:40:29Z  SC: skip (nothing more expected)
+2026-11-30T22:40:29Z  SD: skip (probed 18.0 h ago (interval 24 h))
+2026-11-30T22:40:31Z  TN: probe tn-all-by-precinct-xlsx: found=False blocked=False official=None HTTP 403 (this host's way of saying not posted)
+2026-11-30T22:40:31Z  TN: => nothing new
+2026-11-30T22:40:31Z  TX: skip (not before 2026-12-03)
+2026-11-30T22:40:31Z  UT: skip (probed 12.0 h ago (interval 24 h))
+2026-11-30T22:40:31Z  VA: skip (not before 2026-12-07)
+2026-11-30T22:40:31Z  VT: skip (nothing more expected)
+2026-11-30T22:40:31Z  WA: skip (not before 2026-12-03)
+2026-11-30T22:40:31Z  WI: skip (not before 2026-12-01)
+2026-11-30T22:40:31Z  WV: skip (not before 2026-12-04)
+2026-11-30T22:40:31Z  WY: skip (nothing more expected)
+2026-11-30T22:40:31Z  run end: IN nothing new, KY nothing new, NC rebuilt (certified), PA nothing new, TN nothing new

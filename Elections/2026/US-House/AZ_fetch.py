@@ -166,6 +166,10 @@ def _guard_url(url):
     return url
 
 
+class BlockedError(RuntimeError):
+    """403 / Cloudflare challenge: stop for that host (never work around)."""
+
+
 def fetch(url, tries=4, timeout=300, accept='application/json', referer=None):
     """GET with retries.  Returns raw bytes.  Serial by construction."""
     _guard_url(url)
@@ -175,14 +179,31 @@ def fetch(url, tries=4, timeout=300, accept='application/json', referer=None):
         headers['Referer'] = referer
     last = None
     for attempt in range(tries):
+        time.sleep(1.1)      # serial, >= 1 s between requests (2026-11-26)
         try:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 body = resp.read()
+                code = resp.status
+                cfm = resp.headers.get('Cf-Mitigated')
+            print(f'    HTTP {code} {len(body):,}B first {body[:1]!r} '
+                  f'{url[-70:]}')
+            if cfm or b'Just a moment' in body[:2048]:
+                raise BlockedError(f'{url}: Cloudflare challenge (HTTP {code})')
             # Content, not status: a 200 with an empty body is a failure.
             if not body.strip():
                 raise ValueError('empty body')
             return body
+        except BlockedError:
+            raise
+        except urllib.error.HTTPError as exc:
+            # A 403 / challenge is recorded, never retried or worked around.
+            if exc.code in (403, 429) or exc.headers.get('Cf-Mitigated'):
+                raise BlockedError(f'{url}: HTTP {exc.code} '
+                                   f'(Cf-Mitigated={exc.headers.get("Cf-Mitigated")})')
+            last = exc
+            if attempt < tries - 1:
+                time.sleep(2.0 * (attempt + 1))
         except Exception as exc:                        # noqa: BLE001
             last = exc
             if attempt < tries - 1:
@@ -798,7 +819,14 @@ def main():
                     help='skip Pima over/undervote CSV')
     ap.add_argument('--no-overunder', action='store_true',
                     help='skip both county over/undervote files')
+    ap.add_argument('--new-dir', action='store_true',
+                    help='write into a fresh _raw/AZ/<YYYY-MM-DDTHHMMSSZ>/ so '
+                         'no earlier snapshot is overwritten')
     args = ap.parse_args()
+    if args.new_dir:
+        args.raw_dir = os.path.join(here, '_raw', 'AZ', time.strftime(
+            '%Y-%m-%dT%H%M%SZ', time.gmtime()))
+        os.makedirs(args.raw_dir, exist_ok=False)
 
     raw_dir = os.path.abspath(args.raw_dir)
     os.makedirs(raw_dir, exist_ok=True)

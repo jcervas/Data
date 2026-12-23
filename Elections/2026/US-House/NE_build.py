@@ -14,8 +14,17 @@ Polk (CD1/CD3) and Sarpy (CD1/CD2) are split, no precinct carries votes in two
 districts, so the zero-filled complements are dropped by the rule in
 `drop_out_of_district`. No other row is dropped and no number is altered.
 
-Run:  python3 -I NE_build.py
+Run:  python3 -I NE_build.py [stamp]
+      stamp defaults to _raw/NE/LATEST (written by NE_fetch.py), else 20261107.
+      Reads NE_CG_CD0{1,2,3}_precinct_<stamp>.xlsx, NE_CG_district_totals_<stamp>.csv
+      and (if present) NE_meta_<stamp>.json for the retrieved time.
+
+Reconciliation is asserted BEFORE anything is written (changed 2026-11-26; the
+Nov 7 version wrote the CSV first and then reported a mismatch): every county
+sheet's precinct rows must equal that sheet's own TOTALS row, and the district
+x candidate sums must equal resultsCSV.aspx's published district totals.
 """
+import json
 import csv
 import os
 import re
@@ -29,7 +38,8 @@ OUT = os.path.join(HERE, "NE_2026_house_precinct.csv")
 CENSUS = os.path.join(RAW, "national_county2020_NE.txt")
 
 SOURCE_URL = "https://electionresults.nebraska.gov/resultsSW.aspx?type=CG&map=DIST"
-RETRIEVED = "2026-11-07T21:59:00Z"
+RETRIEVED = "2026-11-07T21:59:00Z"   # the Nov 7 pull; newer pulls read NE_meta_<stamp>.json
+STAMP = "20261107"
 STATE, STATE_FIPS = "NE", "31"
 
 # party_raw -> normalized, read off the state's own PartyCode column in
@@ -56,7 +66,7 @@ def county_fips():
 
 def candidate_and_party():
     """(raw xlsx candidate string) -> (Last, First Middle; party_raw) per district."""
-    path = os.path.join(RAW, "NE_CG_district_totals_20261107.csv")
+    path = os.path.join(RAW, f"NE_CG_district_totals_{STAMP}.csv")
     out = {}
     with open(path, newline="", encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
@@ -79,12 +89,22 @@ def read_workbook(path, district):
         assert header[1] == "Precinct", (sheet, header)
         assert f"District {district:02d}" in (header[0] or ""), (sheet, header[0])
         cands = [c for c in header[2:] if c is not None]
+        sums, totals = [0] * len(cands), None
         for row in grid[7:]:
             precinct = row[1]
-            if precinct in (None, "", "TOTALS"):
+            if precinct == "TOTALS":
+                totals = [int(v or 0) for v in row[2:2 + len(cands)]]
+                continue
+            if precinct in (None, ""):
                 continue
             votes = [int(v or 0) for v in row[2:2 + len(cands)]]
+            sums = [a + b for a, b in zip(sums, votes)]
             rows.append((sheet, str(precinct), list(zip(cands, votes))))
+        if totals is None:
+            raise SystemExit(f"{os.path.basename(path)} sheet {sheet!r}: no TOTALS row")
+        if totals != sums:
+            raise SystemExit(f"{os.path.basename(path)} sheet {sheet!r}: precinct sums {sums} "
+                             f"!= the sheet's own TOTALS row {totals}; refusing to write")
     wb.close()
     return rows
 
@@ -117,10 +137,20 @@ def drop_out_of_district(all_rows):
 
 
 def main():
+    global STAMP, RETRIEVED
+    if len(sys.argv) > 1:
+        STAMP = sys.argv[1]
+    elif os.path.exists(os.path.join(RAW, "LATEST")):
+        STAMP = open(os.path.join(RAW, "LATEST")).read().strip()
+    mp = os.path.join(RAW, f"NE_meta_{STAMP}.json")
+    if os.path.exists(mp):
+        m = json.load(open(mp))
+        RETRIEVED = m["retrieved"]
+        print(f"stamp {STAMP}: page {m.get('page_label')!r}, retrieved {RETRIEVED}", file=sys.stderr)
     fips = county_fips()
     meta = candidate_and_party()
     all_rows = {
-        d: read_workbook(os.path.join(RAW, f"NE_CG_CD0{d}_precinct_20261107.xlsx"), d)
+        d: read_workbook(os.path.join(RAW, f"NE_CG_CD0{d}_precinct_{STAMP}.xlsx"), d)
         for d in (1, 2, 3)
     }
     kept, dropped = drop_out_of_district(all_rows)
@@ -150,16 +180,9 @@ def main():
                     "retrieved": RETRIEVED,
                 })
 
-    cols = list(out[0].keys())
-    with open(OUT, "w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=cols, lineterminator="\n")
-        w.writeheader()
-        w.writerows(out)
-    print(f"wrote {len(out)} rows to {OUT}", file=sys.stderr)
-
     # reconcile against the state's own published district totals
     published = {}
-    with open(os.path.join(RAW, "NE_CG_district_totals_20261107.csv"),
+    with open(os.path.join(RAW, f"NE_CG_district_totals_{STAMP}.csv"),
               newline="", encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
             d = int(r["AreaNum"].split()[-1])
@@ -180,7 +203,17 @@ def main():
         p = sum(v for k, v in published.items() if k[0] == d)
         print(f"  CD{d} TOTAL built {b} published {p} diff {b - p}")
     print("RECONCILES" if ok else "MISMATCH")
-    return 0 if ok else 1
+    if not ok:
+        print(f"refusing to write {OUT}; the previous CSV is untouched", file=sys.stderr)
+        return 1
+    cols = list(out[0].keys())
+    with open(OUT + ".part", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=cols, lineterminator="\n")
+        w.writeheader()
+        w.writerows(out)
+    os.replace(OUT + ".part", OUT)
+    print(f"wrote {len(out)} rows to {OUT}", file=sys.stderr)
+    return 0
 
 
 if __name__ == "__main__":

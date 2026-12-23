@@ -1,0 +1,23 @@
+{
+  "state": "RI",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-25",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "ev-data-publish-version",
+      "argv": ["python3", "-I", "_pipeline/probes/RI.py"],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "RI_fetch.py", "--new-dir"],
+    ["python3", "-I", "RI_build.py", "latest", ".", "_raw/RI/st44_ri_cousub2020.txt"]
+  ],
+  "status_args": {
+    "validation": "precinct rows equal the statewide-scope summaryResults exactly for every district x candidate; bymode sums to the main file"
+  },
+  "notes": "Official. The Board of Elections' feed at electionresults.ri.gov flipped to isOfficialResults true in the 2026-11-25T15:49:28Z publish (no statute date was verified for this record; the flag is the source's own word). Nothing more is expected. The bulk export named by mediaExportPath (RhodeIsland/export-2026StatewideGeneralElection.json, also on app.enhancedvoting.com) carries empty precinctResults, so the build walks the locality ballot items (42 payloads, about 1 minute serial). elections.ri.gov 403s every client and is never requested."
+}

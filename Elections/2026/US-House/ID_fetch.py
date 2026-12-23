@@ -42,6 +42,7 @@ import shutil
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 HOST = "https://results.voteidaho.gov"
@@ -80,7 +81,8 @@ HEADERS = {
     "Accept": "application/json,text/html;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
 }
-PAUSE = 0.25  # serial, polite
+PAUSE = 1.1  # serial, >= 1 s between requests to the same host (2026-11-26)
+PRECINCT_EXCEL = "Summary and Precinct Results Excel"
 
 
 class Fail(Exception):
@@ -119,8 +121,7 @@ def get(url, *, want_json=True, method="GET", allow_redirect=True, timeout=180):
     except Exception as e:                       # DNS, TLS, timeout
         return (0, f"error: {type(e).__name__}: {e}", None, url)
     finally:
-        if want_json:
-            time.sleep(PAUSE)
+        time.sleep(PAUSE)
 
 
 def jget(url):
@@ -366,6 +367,15 @@ def fetch_locality(short, eid, jur, outdir, manifest):
     published total.  ID_build.py does that from these files.
     """
     locdir = os.path.join(outdir, "locality")
+    # Never overwrite an earlier walk (fixed 2026-11-26: before this, a re-run
+    # rewrote locality/*.json in place). The previous walk is moved aside
+    # whole, so ID_build.py always reads one consistent walk from locality/.
+    if os.path.isdir(locdir) and os.listdir(locdir):
+        kept = os.path.join(outdir, "snapshots", eid,
+                            f"locality.superseded.{stamp()}")
+        os.makedirs(os.path.dirname(kept), exist_ok=True)
+        shutil.move(locdir, kept)
+        print(f"  previous locality walk moved to {os.path.relpath(kept, outdir)}")
     os.makedirs(locdir, exist_ok=True)
     kids = jur.get("childLocalities") or []
     if len(kids) != N_COUNTIES:
@@ -443,6 +453,51 @@ def probe_official(outdir, manifest):
     else:
         print("  none available yet (all four 404'd on 2026-11-07 as well)")
     return rows
+
+
+# ------------------------------------- the official precinct workbook (11/23)
+def fetch_precinct_excel(data, outdir, manifest):
+    """Download the "Summary and Precinct Results Excel" report.
+
+    Its blobName carries a GUID that ROTATES, and a superseded GUID keeps
+    serving the old bytes with HTTP 200 (SCHEMA.md, WA/VA), so it is re-read
+    from this run's /data payload every time and never from an earlier run.
+    URL shape: /cdn/results/<jurisdiction.id>/<blobName> (the id is required).
+    Saved stamped under official/ so nothing is overwritten; ID_build.py
+    --source excel reads the newest one.
+    """
+    el = data.get("election") or {}
+    jid = (data.get("jurisdiction") or {}).get("id")
+    reps = [r for c in (el.get("publicReportCategories") or [])
+            for r in (c.get("reports") or [])
+            if (r.get("reportName") or "") == PRECINCT_EXCEL]
+    if not reps:
+        print(f"  no {PRECINCT_EXCEL!r} report listed in /data")
+        manifest["precinct_excel"] = None
+        return None
+    if len(reps) > 1:
+        raise Fail(f"{len(reps)} reports named {PRECINCT_EXCEL!r}: "
+                   f"{[r.get('blobName') for r in reps]}")
+    blob = reps[0]["blobName"]
+    url = f"{HOST}/cdn/results/{jid}/" + urllib.parse.quote(blob)
+    st, ct, body, _ = get(url, want_json=False, timeout=300)
+    n = len(body or b"")
+    first = (body or b"")[:2]
+    print(f"  {blob}: HTTP {st}, {n:,} bytes, {ct}, first bytes {first!r}")
+    if st != 200 or first != b"PK":
+        raise Fail(f"{url} -> HTTP {st}, first bytes {first!r}: not an xlsx")
+    offdir = os.path.join(outdir, "official")
+    os.makedirs(offdir, exist_ok=True)
+    dest = os.path.join(offdir, f"{stamp()}.{blob}")
+    with open(dest, "wb") as fh:
+        fh.write(body)
+    manifest["precinct_excel"] = {
+        "report_name": PRECINCT_EXCEL, "blob_name": blob, "url": url,
+        "saved": os.path.relpath(dest, outdir), "sha256": sha(body),
+        "bytes": n, "isOfficialResults": el.get("isOfficialResults"),
+        "asOf": el.get("asOf"), "publishVersionId": el.get("publishVersionId")}
+    print(f"    -> saved {os.path.relpath(dest, outdir)}")
+    return dest
 
 
 # ----------------------------------------------------------------- snapshotting
@@ -556,6 +611,16 @@ def main():
     data = jget(f"{API}/elections/{short}/{eid}/data")
     place(json.dumps(data, separators=(",", ":")).encode(), outdir,
           f"api_elections_{short}_{eid}_data.json", eid, manifest)
+
+    el = data.get("election") or {}
+    manifest["isOfficialResults"] = el.get("isOfficialResults")
+    manifest["asOf"] = el.get("asOf")
+    manifest["publishVersionId"] = el.get("publishVersionId")
+    print(f"  isOfficialResults={el.get('isOfficialResults')} asOf={el.get('asOf')} "
+          f"publishVersionId={el.get('publishVersionId')}")
+
+    print("\n4b. official precinct workbook (blobName re-read from /data)")
+    fetch_precinct_excel(data, outdir, manifest)
 
     print("\n5. bulk export (conventional CDN path, probed unconditionally)")
     exp, raw, export_url = fetch_export(short, eid, outdir, manifest)

@@ -1,0 +1,24 @@
+{
+  "state": "GA",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-20",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "ev-data-publish-version",
+      "argv": ["python3", "-I", "_pipeline/probes/GA.py"],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "GA_fetch.py"],
+    ["python3", "-I", "GA_build.py", "_raw/GA/", "_raw/GA/census_st13_ga_cou.txt",
+     "GA_2026_house_precinct.csv", "GA_2026_house_precinct_bymode.csv"]
+  ],
+  "status_args": {
+    "validation": "precinct rows equal the SoS district totals exactly except the declared Fulton residuals in _raw/GA/known_residuals.json (CD5 -2, CD6 -1)"
+  },
+  "notes": "Certified. The SoS certifies by 5:00 PM on the 17th day after the election (O.C.G.A. 21-2-499(b)), November 20, 2026; the export republished in place with isOfficialResults true, asOf 2026-11-20T15:50:56Z, same publicElectionId and no sibling id dated 2026-11-03 (checked 2026-11-26). Nothing more is expected unless a recount or amended canvass lands; the probe's fingerprint is publishVersionId, and it lists every election id on 11/3 so a new same-date id is visible. GA_fetch.py stamps every pull and GA_build.py _raw/GA/ builds from the newest."
+}

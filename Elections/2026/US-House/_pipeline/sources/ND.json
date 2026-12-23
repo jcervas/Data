@@ -1,0 +1,23 @@
+{
+  "state": "ND",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-20",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "resultsnd-election-info",
+      "argv": ["python3", "-I", "_pipeline/probes/AR.py", "north-dakota", "https://api.resultsnd.sos.nd.gov"],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "ND_fetch.py"],
+    ["python3", "-I", "ND_build.py", "--latest"]
+  ],
+  "status_args": {
+    "validation": "precinct rows sum to the official statewide contest total per candidate and to all 53 county totals; the per-county GetSingleContestResults channel agrees exactly (asserted by ND_fetch.py and ND_build.py)"
+  },
+  "notes": "Certified: election 348 on resultsnd.sos.nd.gov reports isOfficial=true, versionID v1304, lastUpdated 2026-11-26T21:20:51Z, and FullDataFile.json still carries the full 358-precinct layer (the survey's 'county and legislative district only' describes the SPA view, not the data). County auditors certify by the 13th day (N.D.C.C. 16.1-15-17 / 16.1-15-25, 2026-11-16); the State Canvassing Board meets not later than the 17th day after the election (N.D.C.C. 16.1-15-35) = 2026-11-20. Nothing more is expected; the probe is the shared Tally probe pointed at ND's own API host. ND_fetch.py makes 53 extra per-county control requests (1.1 s apart, ~80 s)."
+}

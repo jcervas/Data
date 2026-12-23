@@ -1,0 +1,180 @@
+2026-12-16T04:40:46Z  run start: 50 state(s), python 3.10.9, pid 19286
+2026-12-16T04:40:46Z  AK: skip (nothing more expected)
+2026-12-16T04:40:46Z  AL: skip (nothing more expected)
+2026-12-16T04:40:46Z  AR: skip (nothing more expected)
+2026-12-16T04:40:46Z  AZ: skip (nothing more expected)
+2026-12-16T04:40:46Z  CA: skip (probed 24.0 h ago (interval 168 h))
+2026-12-16T04:40:46Z  CO: probe sos-certified-precinct-xlsx: found=False blocked=False official=None HTTP None curl exit 6: curl: (6) Could not resolve host: www.coloradosos.gov
+2026-12-16T04:40:59Z  CO: probe clarity-statewide-banner: found=False blocked=False official=False current_ver.txt: None "URLError(gaierror(8, 'nodename nor servname provided, or not known'))" ''
+2026-12-16T04:40:59Z  CO: => nothing new
+2026-12-16T04:40:59Z  CT: skip (probed 18.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  DE: skip (nothing more expected)
+2026-12-16T04:40:59Z  FL: skip (disabled: dos.fl.gov refused the web-fetch tool but answered a plain curl on 11/26; treated as a borderline block until the user clears automated checks)
+2026-12-16T04:40:59Z  GA: skip (nothing more expected)
+2026-12-16T04:40:59Z  HI: skip (nothing more expected)
+2026-12-16T04:40:59Z  IA: skip (nothing more expected)
+2026-12-16T04:40:59Z  ID: skip (nothing more expected)
+2026-12-16T04:40:59Z  IL: skip (probed 18.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  IN: skip (probed 18.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  KS: skip (probed 12.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  KY: skip (probed 18.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  LA: skip (nothing more expected)
+2026-12-16T04:40:59Z  MA: skip (nothing more expected)
+2026-12-16T04:40:59Z  MD: skip (probed 18.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  ME: skip (probed 12.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  MI: skip (probed 119.8 h ago (interval 168 h))
+2026-12-16T04:40:59Z  MN: skip (nothing more expected)
+2026-12-16T04:40:59Z  MO: skip (probed 18.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  MS: skip (probed 119.8 h ago (interval 168 h))
+2026-12-16T04:40:59Z  MT: skip (nothing more expected)
+2026-12-16T04:40:59Z  NC: skip (nothing more expected)
+2026-12-16T04:40:59Z  ND: skip (nothing more expected)
+2026-12-16T04:40:59Z  NE: skip (nothing more expected)
+2026-12-16T04:40:59Z  NH: skip (nothing more expected)
+2026-12-16T04:40:59Z  NJ: skip (probed 47.5 h ago (interval 48 h))
+2026-12-16T04:40:59Z  NM: skip (nothing more expected)
+2026-12-16T04:40:59Z  NV: skip (probed 119.8 h ago (interval 168 h))
+2026-12-16T04:40:59Z  NY: skip (nothing more expected)
+2026-12-16T04:40:59Z  OH: skip (probed 125.9 h ago (interval 168 h))
+2026-12-16T04:40:59Z  OK: skip (nothing more expected)
+2026-12-16T04:40:59Z  OR: skip (probed 12.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  PA: skip (probed 12.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  RI: skip (nothing more expected)
+2026-12-16T04:40:59Z  SC: skip (nothing more expected)
+2026-12-16T04:40:59Z  SD: skip (probed 12.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  TN: skip (probed 12.0 h ago (interval 24 h))
+2026-12-16T04:40:59Z  TX: skip (nothing more expected)
+2026-12-16T04:40:59Z  UT: skip (probed 11.9 h ago (interval 24 h))
+2026-12-16T04:40:59Z  VA: skip (nothing more expected)
+2026-12-16T04:40:59Z  VT: skip (nothing more expected)
+2026-12-16T04:40:59Z  WA: skip (nothing more expected)
+2026-12-16T04:40:59Z  WI: skip (probed 24.0 h ago (interval 168 h))
+2026-12-16T04:40:59Z  WV: skip (nothing more expected)
+2026-12-16T04:40:59Z  WY: skip (nothing more expected)
+2026-12-16T04:40:59Z  run end: CO nothing new
+2026-12-16T10:40:05Z  run start: 50 state(s), python 3.10.9, pid 20051
+2026-12-16T10:40:05Z  AK: skip (nothing more expected)
+2026-12-16T10:40:05Z  AL: skip (nothing more expected)
+2026-12-16T10:40:05Z  AR: skip (nothing more expected)
+2026-12-16T10:40:05Z  AZ: skip (nothing more expected)
+2026-12-16T10:40:05Z  CA: skip (probed 30.0 h ago (interval 168 h))
+2026-12-16T10:40:05Z  CO: skip (probed 6.0 h ago (interval 24 h))
+2026-12-16T10:40:05Z  CT: probe electionhistory-2026-general-posted: found=False blocked=False official=None HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known
+2026-12-16T10:40:08Z  CT: probe ems-house-numbers: found=False blocked=False official=None probe exit 1: uest.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "/Users/cervas/anaconda3/lib/python3.10/urllib
+2026-12-16T10:40:08Z  CT: => nothing new
+2026-12-16T10:40:08Z  DE: skip (nothing more expected)
+2026-12-16T10:40:08Z  FL: skip (disabled: dos.fl.gov refused the web-fetch tool but answered a plain curl on 11/26; treated as a borderline block until the user clears automated checks)
+2026-12-16T10:40:08Z  GA: skip (nothing more expected)
+2026-12-16T10:40:08Z  HI: skip (nothing more expected)
+2026-12-16T10:40:08Z  IA: skip (nothing more expected)
+2026-12-16T10:40:08Z  ID: skip (nothing more expected)
+2026-12-16T10:40:11Z  IL: probe isbe-vote-totals-list: found=False blocked=False official=None HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known
+2026-12-16T10:40:11Z  IL: => nothing new
+2026-12-16T10:40:15Z  IN: probe enr-settings-certified: found=False blocked=False official=None HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known
+2026-12-16T10:40:15Z  IN: => nothing new
+2026-12-16T10:40:15Z  KS: skip (probed 17.9 h ago (interval 24 h))
+2026-12-16T10:40:18Z  KY: probe certified-county-csvs: found=False blocked=False official=None probe exit 1: uest.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "/Users/cervas/anaconda3/lib/python3.10/urllib
+2026-12-16T10:40:18Z  KY: => probe error
+2026-12-16T10:40:18Z  LA: skip (nothing more expected)
+2026-12-16T10:40:18Z  MA: skip (nothing more expected)
+2026-12-16T10:40:21Z  MD: probe md-2026-election-data: found=False blocked=False official=None HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known
+2026-12-16T10:40:21Z  MD: => nothing new
+2026-12-16T10:40:21Z  ME: skip (probed 17.9 h ago (interval 24 h))
+2026-12-16T10:40:21Z  MI: skip (probed 125.8 h ago (interval 168 h))
+2026-12-16T10:40:21Z  MN: skip (nothing more expected)
+2026-12-16T10:40:24Z  MO: probe tally-mo-pilot-election-info: found=False blocked=False official=None probe exit 1: uest.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "/Users/cervas/anaconda3/lib/python3.10/urllib
+2026-12-16T10:40:24Z  MO: => probe error
+2026-12-16T10:40:24Z  MS: skip (probed 125.8 h ago (interval 168 h))
+2026-12-16T10:40:24Z  MT: skip (nothing more expected)
+2026-12-16T10:40:24Z  NC: skip (nothing more expected)
+2026-12-16T10:40:24Z  ND: skip (nothing more expected)
+2026-12-16T10:40:25Z  NE: skip (nothing more expected)
+2026-12-16T10:40:25Z  NH: skip (nothing more expected)
+2026-12-16T10:40:27Z  NJ: probe state-election-night-county-directory: found=False blocked=False official=None HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known
+2026-12-16T10:40:27Z  NJ: => nothing new
+2026-12-16T10:40:27Z  NM: skip (nothing more expected)
+2026-12-16T10:40:27Z  NV: skip (probed 125.8 h ago (interval 168 h))
+2026-12-16T10:40:27Z  NY: skip (nothing more expected)
+2026-12-16T10:40:27Z  OH: skip (probed 131.9 h ago (interval 168 h))
+2026-12-16T10:40:27Z  OK: skip (nothing more expected)
+2026-12-16T10:40:27Z  OR: skip (probed 17.9 h ago (interval 24 h))
+2026-12-16T10:40:27Z  PA: skip (probed 17.9 h ago (interval 24 h))
+2026-12-16T10:40:27Z  RI: skip (nothing more expected)
+2026-12-16T10:40:27Z  SC: skip (nothing more expected)
+2026-12-16T10:40:27Z  SD: skip (probed 17.9 h ago (interval 24 h))
+2026-12-16T10:40:27Z  TN: skip (probed 17.9 h ago (interval 24 h))
+2026-12-16T10:40:27Z  TX: skip (nothing more expected)
+2026-12-16T10:40:27Z  UT: skip (probed 17.9 h ago (interval 24 h))
+2026-12-16T10:40:27Z  VA: skip (nothing more expected)
+2026-12-16T10:40:27Z  VT: skip (nothing more expected)
+2026-12-16T10:40:27Z  WA: skip (nothing more expected)
+2026-12-16T10:40:27Z  WI: skip (probed 30.0 h ago (interval 168 h))
+2026-12-16T10:40:27Z  WV: skip (nothing more expected)
+2026-12-16T10:40:27Z  WY: skip (nothing more expected)
+2026-12-16T10:40:27Z  run end: CT nothing new, IL nothing new, IN nothing new, KY probe error, MD nothing new, MO probe error, NJ nothing new
+2026-12-16T16:40:53Z  run start: 50 state(s), python 3.10.9, pid 24343
+2026-12-16T16:40:53Z  AK: skip (nothing more expected)
+2026-12-16T16:40:53Z  AL: skip (nothing more expected)
+2026-12-16T16:40:53Z  AR: skip (nothing more expected)
+2026-12-16T16:40:53Z  AZ: skip (nothing more expected)
+2026-12-16T16:40:53Z  CA: skip (probed 36.0 h ago (interval 168 h))
+2026-12-16T16:40:53Z  CO: skip (probed 12.0 h ago (interval 24 h))
+2026-12-16T16:40:53Z  CT: skip (probed 6.0 h ago (interval 24 h))
+2026-12-16T16:40:53Z  DE: skip (nothing more expected)
+2026-12-16T16:40:53Z  FL: skip (disabled: dos.fl.gov refused the web-fetch tool but answered a plain curl on 11/26; treated as a borderline block until the user clears automated checks)
+2026-12-16T16:40:53Z  GA: skip (nothing more expected)
+2026-12-16T16:40:53Z  HI: skip (nothing more expected)
+2026-12-16T16:40:53Z  IA: skip (nothing more expected)
+2026-12-16T16:40:53Z  ID: skip (nothing more expected)
+2026-12-16T16:40:53Z  IL: skip (probed 6.0 h ago (interval 24 h))
+2026-12-16T16:40:53Z  IN: skip (probed 6.0 h ago (interval 24 h))
+2026-12-16T16:40:54Z  KS: probe ks-results-page: found=True blocked=False official=True HTTP 200 text/html
+2026-12-16T16:40:54Z  KS: => certified found, but no run steps registered
+2026-12-16T16:40:54Z  KY: skip (probed 6.0 h ago (interval 24 h))
+2026-12-16T16:40:54Z  LA: skip (nothing more expected)
+2026-12-16T16:40:54Z  MA: skip (nothing more expected)
+2026-12-16T16:40:54Z  MD: skip (probed 6.0 h ago (interval 24 h))
+2026-12-16T16:40:57Z  ME: probe cd2-final-workbook-linked: found=False blocked=True official=None blocked: HTTP 403
+2026-12-16T16:40:57Z  ME: => blocked
+2026-12-16T16:40:57Z  MI: skip (probed 131.8 h ago (interval 168 h))
+2026-12-16T16:40:57Z  MN: skip (nothing more expected)
+2026-12-16T16:40:57Z  MO: skip (probed 6.0 h ago (interval 24 h))
+2026-12-16T16:40:57Z  MS: skip (probed 131.8 h ago (interval 168 h))
+2026-12-16T16:40:57Z  MT: skip (nothing more expected)
+2026-12-16T16:40:57Z  NC: skip (nothing more expected)
+2026-12-16T16:40:57Z  ND: skip (nothing more expected)
+2026-12-16T16:40:57Z  NE: skip (nothing more expected)
+2026-12-16T16:40:57Z  NH: skip (nothing more expected)
+2026-12-16T16:40:57Z  NJ: skip (probed 6.0 h ago (interval 48 h))
+2026-12-16T16:40:57Z  NM: skip (nothing more expected)
+2026-12-16T16:40:57Z  NV: skip (probed 131.8 h ago (interval 168 h))
+2026-12-16T16:40:57Z  NY: skip (nothing more expected)
+2026-12-16T16:40:57Z  OH: skip (probed 137.9 h ago (interval 168 h))
+2026-12-16T16:40:57Z  OK: skip (nothing more expected)
+2026-12-16T16:41:01Z  OR: probe live-feed-stamp-and-archive-zip: found=False blocked=False official=False results host HTTP 404; no stamp or not the 11/3/2026 election
+2026-12-16T16:41:01Z  OR: => nothing new
+2026-12-16T16:41:05Z  PA: probe pa-dos-election-data: found=False blocked=False official=None 200 but /electionreturns_2026_general|2026 General Election Returns Precinct/ not on page
+2026-12-16T16:41:05Z  PA: => nothing new
+2026-12-16T16:41:05Z  RI: skip (nothing more expected)
+2026-12-16T16:41:05Z  SC: skip (nothing more expected)
+2026-12-16T16:41:07Z  SD: probe home-page-official-label: found=False blocked=False official=None 200 but /(?<![Uu]n)Official Results/ not on page
+2026-12-16T16:41:07Z  SD: => nothing new
+2026-12-16T16:41:10Z  TN: probe tn-all-by-precinct-xlsx: found=False blocked=False official=None HTTP 403 (this host's way of saying not posted)
+2026-12-16T16:41:10Z  TN: => nothing new
+2026-12-16T16:41:10Z  TX: skip (nothing more expected)
+2026-12-16T16:41:20Z  UT: probe ev-precinct-flag-and-spreadsheets: found=False blocked=False official=True election ids on 2026-11-03: ['General11032026']; isOfficialResults=True includePrecinctResults=False mediaExportPath=Utah/export-General11032026.json; spreadshe
+2026-12-16T16:41:20Z  UT: => nothing new
+2026-12-16T16:41:20Z  VA: skip (nothing more expected)
+2026-12-16T16:41:20Z  VT: skip (nothing more expected)
+2026-12-16T16:41:20Z  WA: skip (nothing more expected)
+2026-12-16T16:41:20Z  WI: skip (probed 36.0 h ago (interval 168 h))
+2026-12-16T16:41:20Z  WV: skip (nothing more expected)
+2026-12-16T16:41:20Z  WY: skip (nothing more expected)
+2026-12-16T16:41:20Z  run end: KS certified found, but no run steps registered, ME blocked, OR nothing new, PA nothing new, SD nothing new, TN nothing new, UT nothing new
+2026-12-16T22:40:05Z  stale lock (18.0 h); taking it

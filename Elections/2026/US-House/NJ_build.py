@@ -233,6 +233,11 @@ def main():
     if "--out" in sys.argv:
         out = os.path.abspath(sys.argv[sys.argv.index("--out") + 1])
     show = "--report" in sys.argv
+    # _raw/NJ/LATEST -> snapshots/<stamp> (NJ_fetch.py since 2026-11-26); the
+    # November 7 pull is the flat layout with no LATEST and still builds.
+    if os.path.exists(os.path.join(raw, "LATEST")):
+        raw = os.path.join(raw, open(os.path.join(raw, "LATEST")).read().strip())
+        print(f"raw set: {raw}")
 
     man_path = os.path.join(raw, "NJ_fetch_manifest.json")
     if not os.path.exists(man_path):

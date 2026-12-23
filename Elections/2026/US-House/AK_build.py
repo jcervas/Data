@@ -38,7 +38,8 @@ import re
 import subprocess
 import sys
 
-RETRIEVED = "2026-11-07T22:10:00Z"
+# `retrieved` comes from _raw/AK/manifest.json (written by AK_fetch.py), so a re-fetch
+# re-stamps the file.  (It was a literal "2026-11-07T22:10:00Z" until 2026-11-26.)
 SRC_CSV = ("https://www.elections.alaska.gov/enr/26GENR/results/"
            "GA_ENR_Precinct_State_of_Alaska.csv")
 SRC_PDF = "https://www.elections.alaska.gov/enr/26GENR/results/HD%s.pdf"
@@ -130,7 +131,11 @@ def parse_writeins(pdf_dir, csv_by, key2name):
     Layout facts that cost time once: the US House table runs across TWO pages (page A
     carries Begich + Hafner, page B carries Hill, McDermott, Write-in, Total Votes) and
     in the big rural districts (36, 37, 39) it runs across FOUR -- a second A/B pair for
-    the rest of the precincts.  So walk forward from the "U.S. Representative" heading
+    the rest of the precincts.  THE CERTIFIED SOVC (11/23/2026) CHANGED LAYOUT: the
+    whole table, Begich through Total Votes, is ONE wide page, so the heading page
+    itself carries "Hill, Bill".  Both layouts are handled: the right-anchored
+    patterns read the last three count/percent pairs (Hill, McDermott, Write-in) plus
+    Total Votes in either.  So walk forward from the "U.S. Representative" heading
     to the "Governor / Lieutenant Governor" heading and take every page in between that
     carries "Hill, Bill".  Long precinct names WRAP, putting "No. 1" or "Absentee" on
     its own line, so rows are keyed off the leading NN-NNN code (or the District N /
@@ -151,7 +156,15 @@ def parse_writeins(pdf_dir, csv_by, key2name):
         stop = next((j for j in range(idx[0] + 1, len(pages))
                      if re.search(r"^\s*Governor / Lieutenant Governor\s*$",
                                   pages[j], re.M)), len(pages))
-        cont = [pages[j] for j in range(idx[0] + 1, stop) if "Hill, Bill" in pages[j]]
+        # range starts AT the heading page: in the certified one-page layout it is
+        # the page carrying Hill; in the election-night two-page layout it is not
+        if "Hill, Bill" in pages[idx[0]]:
+            # one-page layout: overflow pages (HD36/37/39) repeat NO column header,
+            # so take every page up to the next contest; each row is still checked
+            # against the CSV's Hill/McDermott and the PDF's own Total Votes below
+            cont = pages[idx[0]:stop]
+        else:
+            cont = [pages[j] for j in range(idx[0], stop) if "Hill, Bill" in pages[j]]
         if not cont:
             die("%s: no US House continuation page carrying 'Hill, Bill'" % pdf)
         for line in "\n".join(cont).split("\n"):
@@ -194,9 +207,16 @@ def parse_writeins(pdf_dir, csv_by, key2name):
 
 # --------------------------------------------------------------------- build
 def main():
+    global RETRIEVED
     here = os.path.dirname(os.path.abspath(__file__))
     raw = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "_raw", "AK")
     out = sys.argv[2] if len(sys.argv) > 2 else here
+
+    man = json.load(open(os.path.join(raw, "manifest.json")))
+    m = re.match(r"^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z$", man["retrieved_utc"])
+    if not m:
+        die("manifest.json retrieved_utc %r is not YYYYMMDDTHHMMSSZ" % man["retrieved_utc"])
+    RETRIEVED = "%s-%s-%sT%s:%s:%sZ" % m.groups()
 
     # ---- crosswalk ------------------------------------------------------
     area = {}

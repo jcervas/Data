@@ -229,7 +229,7 @@ def layer1(download=True, year=2026, outdir=None):
         shown = (os.path.relpath(out, HERE)
                  if os.path.abspath(out).startswith(HERE) else out)
         print(f"  {folder:<14} {len(body):>9,} bytes -> {shown}")
-        time.sleep(0.4)
+        time.sleep(1.0)              # serial, >= 1 s between requests
     n_got_counties = sum(
         1 for k in posted if k.upper() != "STATEWIDE"
         and os.path.exists(os.path.join(outdir,

@@ -1,0 +1,28 @@
+{
+  "state": "LA",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-26",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "election-dates-official",
+      "url": "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=ElectionDates.htm",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "json"},
+      "first_bytes": "{",
+      "contains": "\"PKElectionID\"\\s*:\\s*\"344\"[^}]*\"ResultsOfficial\"\\s*:\\s*\"1\"",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "LA_fetch.py", "2026-11-03"],
+    ["python3", "-I", "LA_build.py", "_raw/LA/20261103", "LA_2026_house_precinct.csv"]
+  ],
+  "status_args": {
+    "validation": "all 6 CDs match both Votes_Multiparish.htm and the ByParish export candidate by candidate, asserted in LA_build.py",
+    "county_level_share": 0.3619
+  },
+  "notes": "The November 3 election is official: ElectionDates.htm carries ResultsOfficial=1 for PKElectionID 344 (checked 2026-11-26). Nothing more is expected for it. RUNOFF IS A SEPARATE ELECTION: CD5 (Patricia \"Pat\" Moore vs \"Gabe\" Firment) and CD6 (Chauna Banks vs Blake Miguez) go to the December 12, 2026 runoff, listed on the portal as PKElectionID 345 (ResultsOfficial=0 on 11/26). It has its own date folder (20261212) and its own race ids, and must be built into its own file, never merged into LA_2026_house_precinct.csv: python3 -I LA_fetch.py 2026-12-12 && python3 -I LA_build.py _raw/LA/20261212 LA_2026_house_runoff_precinct.csv. That runoff file is outside this registry entry's run steps on purpose (validate.py and status_update.py know only the one CSV per state); add a separate entry or a schema decision before automating it. Earliest useful check for the runoff is election night, 2026-12-12."
+}

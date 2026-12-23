@@ -2,38 +2,38 @@
 <!--Election result snapshot imported from Tabulation System
 -->
 <ElectionResult>
-  <Timestamp>11/3/2026 9:46:12 PM CST</Timestamp>
+  <Timestamp>11/16/2026 11:06:04 AM CST</Timestamp>
   <ElectionName>2026 November 3 General Election</ElectionName>
   <ElectionDate>11/3/2026</ElectionDate>
   <Region>Rockwall</Region>
-  <VoterTurnout totalVoters="92000" ballotsCast="53920" voterTurnout="58.61">
+  <VoterTurnout totalVoters="92000" ballotsCast="54013" voterTurnout="58.71">
     <Precincts>
-      <Precinct name="1" totalVoters="0" ballotsCast="3037" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="1A" totalVoters="0" ballotsCast="1743" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="1B" totalVoters="0" ballotsCast="2876" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="1C" totalVoters="0" ballotsCast="2805" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="1D" totalVoters="0" ballotsCast="578" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="1E" totalVoters="0" ballotsCast="3258" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="2" totalVoters="0" ballotsCast="2554" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="2A" totalVoters="0" ballotsCast="2350" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="2B" totalVoters="0" ballotsCast="1171" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="1" totalVoters="0" ballotsCast="3040" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="1A" totalVoters="0" ballotsCast="1747" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="1B" totalVoters="0" ballotsCast="2881" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="1C" totalVoters="0" ballotsCast="2811" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="1D" totalVoters="0" ballotsCast="580" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="1E" totalVoters="0" ballotsCast="3262" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="2" totalVoters="0" ballotsCast="2556" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="2A" totalVoters="0" ballotsCast="2355" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="2B" totalVoters="0" ballotsCast="1172" voterTurnout="0.00" percentReporting="4" />
       <Precinct name="2C" totalVoters="0" ballotsCast="1138" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="2D" totalVoters="0" ballotsCast="1424" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="2E" totalVoters="0" ballotsCast="1468" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="2F" totalVoters="0" ballotsCast="598" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="3" totalVoters="0" ballotsCast="1689" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="3A" totalVoters="0" ballotsCast="2706" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="3B" totalVoters="0" ballotsCast="2624" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="3C" totalVoters="0" ballotsCast="2579" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="3D" totalVoters="0" ballotsCast="1077" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="3E" totalVoters="0" ballotsCast="2290" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="3F" totalVoters="0" ballotsCast="2600" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="2D" totalVoters="0" ballotsCast="1428" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="2E" totalVoters="0" ballotsCast="1471" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="2F" totalVoters="0" ballotsCast="600" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="3" totalVoters="0" ballotsCast="1696" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="3A" totalVoters="0" ballotsCast="2707" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="3B" totalVoters="0" ballotsCast="2626" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="3C" totalVoters="0" ballotsCast="2581" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="3D" totalVoters="0" ballotsCast="1079" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="3E" totalVoters="0" ballotsCast="2298" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="3F" totalVoters="0" ballotsCast="2601" voterTurnout="0.00" percentReporting="4" />
       <Precinct name="4" totalVoters="0" ballotsCast="1715" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="4A" totalVoters="0" ballotsCast="2355" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="4B" totalVoters="0" ballotsCast="2159" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="4C" totalVoters="0" ballotsCast="2697" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="4D" totalVoters="0" ballotsCast="2384" voterTurnout="0.00" percentReporting="4" />
-      <Precinct name="4E" totalVoters="0" ballotsCast="1709" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="4A" totalVoters="0" ballotsCast="2361" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="4B" totalVoters="0" ballotsCast="2163" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="4C" totalVoters="0" ballotsCast="2712" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="4D" totalVoters="0" ballotsCast="2386" voterTurnout="0.00" percentReporting="4" />
+      <Precinct name="4E" totalVoters="0" ballotsCast="1711" voterTurnout="0.00" percentReporting="4" />
       <Precinct name="4F" totalVoters="0" ballotsCast="336" voterTurnout="0.00" percentReporting="4" />
     </Precincts>
   </VoterTurnout>
@@ -68,7 +68,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Ken Paxton" party="REP" totalVotes="32300">
+    <Choice key="001" text="REP Ken Paxton" party="REP" totalVotes="32354">
       <VoteType name="EARLY VOTING" votes="25218">
         <Precinct name="1" votes="1487" />
         <Precinct name="1A" votes="713" />
@@ -127,37 +127,37 @@
         <Precinct name="4E" votes="221" />
         <Precinct name="4F" votes="42" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="811">
-        <Precinct name="1" votes="52" />
-        <Precinct name="1A" votes="23" />
-        <Precinct name="1B" votes="36" />
-        <Precinct name="1C" votes="50" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="58" />
-        <Precinct name="2" votes="70" />
-        <Precinct name="2A" votes="53" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="865">
+        <Precinct name="1" votes="55" />
+        <Precinct name="1A" votes="24" />
+        <Precinct name="1B" votes="39" />
+        <Precinct name="1C" votes="55" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="60" />
+        <Precinct name="2" votes="71" />
+        <Precinct name="2A" votes="55" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="14" />
-        <Precinct name="2E" votes="12" />
-        <Precinct name="2F" votes="13" />
-        <Precinct name="3" votes="16" />
+        <Precinct name="2E" votes="13" />
+        <Precinct name="2F" votes="15" />
+        <Precinct name="3" votes="22" />
         <Precinct name="3A" votes="41" />
-        <Precinct name="3B" votes="43" />
-        <Precinct name="3C" votes="37" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="36" />
-        <Precinct name="3F" votes="47" />
+        <Precinct name="3B" votes="44" />
+        <Precinct name="3C" votes="39" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="42" />
+        <Precinct name="3F" votes="48" />
         <Precinct name="4" votes="25" />
-        <Precinct name="4A" votes="16" />
+        <Precinct name="4A" votes="21" />
         <Precinct name="4B" votes="13" />
-        <Precinct name="4C" votes="44" />
+        <Precinct name="4C" votes="52" />
         <Precinct name="4D" votes="23" />
-        <Precinct name="4E" votes="18" />
+        <Precinct name="4E" votes="19" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM James Talarico" party="DEM" totalVotes="20283">
+    <Choice key="002" text="DEM James Talarico" party="DEM" totalVotes="20319">
       <VoteType name="EARLY VOTING" votes="16175">
         <Precinct name="1" votes="872" />
         <Precinct name="1A" votes="655" />
@@ -216,37 +216,37 @@
         <Precinct name="4E" votes="165" />
         <Precinct name="4F" votes="15" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="659">
+      <VoteType name="BALLOT BY MAIL" votes="695">
         <Precinct name="1" votes="40" />
-        <Precinct name="1A" votes="22" />
-        <Precinct name="1B" votes="32" />
+        <Precinct name="1A" votes="25" />
+        <Precinct name="1B" votes="34" />
         <Precinct name="1C" votes="26" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="43" />
-        <Precinct name="2" votes="57" />
-        <Precinct name="2A" votes="33" />
+        <Precinct name="1E" votes="45" />
+        <Precinct name="2" votes="58" />
+        <Precinct name="2A" votes="36" />
         <Precinct name="2B" votes="11" />
         <Precinct name="2C" votes="8" />
-        <Precinct name="2D" votes="19" />
-        <Precinct name="2E" votes="22" />
+        <Precinct name="2D" votes="22" />
+        <Precinct name="2E" votes="24" />
         <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="24" />
-        <Precinct name="3A" votes="28" />
-        <Precinct name="3B" votes="29" />
+        <Precinct name="3" votes="25" />
+        <Precinct name="3A" votes="29" />
+        <Precinct name="3B" votes="30" />
         <Precinct name="3C" votes="28" />
-        <Precinct name="3D" votes="5" />
-        <Precinct name="3E" votes="27" />
+        <Precinct name="3D" votes="6" />
+        <Precinct name="3E" votes="29" />
         <Precinct name="3F" votes="19" />
         <Precinct name="4" votes="18" />
-        <Precinct name="4A" votes="20" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="39" />
-        <Precinct name="4D" votes="36" />
-        <Precinct name="4E" votes="20" />
+        <Precinct name="4A" votes="21" />
+        <Precinct name="4B" votes="26" />
+        <Precinct name="4C" votes="45" />
+        <Precinct name="4D" votes="38" />
+        <Precinct name="4E" votes="21" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Ted Brown" party="LIB" totalVotes="922">
+    <Choice key="003" text="LIB Ted Brown" party="LIB" totalVotes="925">
       <VoteType name="EARLY VOTING" votes="596">
         <Precinct name="1" votes="32" />
         <Precinct name="1A" votes="24" />
@@ -305,18 +305,18 @@
         <Precinct name="4E" votes="12" />
         <Precinct name="4F" votes="0" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="31">
+      <VoteType name="BALLOT BY MAIL" votes="34">
         <Precinct name="1" votes="1" />
         <Precinct name="1A" votes="4" />
         <Precinct name="1B" votes="0" />
-        <Precinct name="1C" votes="7" />
+        <Precinct name="1C" votes="8" />
         <Precinct name="1D" votes="0" />
         <Precinct name="1E" votes="3" />
         <Precinct name="2" votes="4" />
         <Precinct name="2A" votes="0" />
         <Precinct name="2B" votes="0" />
         <Precinct name="2C" votes="0" />
-        <Precinct name="2D" votes="1" />
+        <Precinct name="2D" votes="2" />
         <Precinct name="2E" votes="0" />
         <Precinct name="2F" votes="1" />
         <Precinct name="3" votes="0" />
@@ -329,7 +329,7 @@
         <Precinct name="4" votes="2" />
         <Precinct name="4A" votes="0" />
         <Precinct name="4B" votes="1" />
-        <Precinct name="4C" votes="1" />
+        <Precinct name="4C" votes="2" />
         <Precinct name="4D" votes="1" />
         <Precinct name="4E" votes="0" />
         <Precinct name="4F" votes="1" />
@@ -455,7 +455,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Jace Yarbrough" party="REP" totalVotes="34533">
+    <Choice key="001" text="REP Jace Yarbrough" party="REP" totalVotes="34590">
       <VoteType name="EARLY VOTING" votes="26803">
         <Precinct name="1" votes="1580" />
         <Precinct name="1A" votes="772" />
@@ -514,37 +514,37 @@
         <Precinct name="4E" votes="243" />
         <Precinct name="4F" votes="44" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="783">
-        <Precinct name="1" votes="54" />
-        <Precinct name="1A" votes="27" />
-        <Precinct name="1B" votes="37" />
-        <Precinct name="1C" votes="52" />
-        <Precinct name="1D" votes="8" />
-        <Precinct name="1E" votes="59" />
-        <Precinct name="2" votes="65" />
-        <Precinct name="2A" votes="53" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="840">
+        <Precinct name="1" votes="57" />
+        <Precinct name="1A" votes="28" />
+        <Precinct name="1B" votes="40" />
+        <Precinct name="1C" votes="58" />
+        <Precinct name="1D" votes="10" />
+        <Precinct name="1E" votes="61" />
+        <Precinct name="2" votes="66" />
+        <Precinct name="2A" votes="55" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="10" />
         <Precinct name="2D" votes="12" />
-        <Precinct name="2E" votes="14" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="16" />
+        <Precinct name="2E" votes="15" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="22" />
         <Precinct name="3A" votes="36" />
-        <Precinct name="3B" votes="38" />
-        <Precinct name="3C" votes="32" />
-        <Precinct name="3D" votes="18" />
-        <Precinct name="3E" votes="30" />
-        <Precinct name="3F" votes="46" />
+        <Precinct name="3B" votes="39" />
+        <Precinct name="3C" votes="34" />
+        <Precinct name="3D" votes="19" />
+        <Precinct name="3E" votes="36" />
+        <Precinct name="3F" votes="47" />
         <Precinct name="4" votes="24" />
-        <Precinct name="4A" votes="18" />
-        <Precinct name="4B" votes="13" />
-        <Precinct name="4C" votes="39" />
+        <Precinct name="4A" votes="23" />
+        <Precinct name="4B" votes="14" />
+        <Precinct name="4C" votes="48" />
         <Precinct name="4D" votes="23" />
-        <Precinct name="4E" votes="15" />
+        <Precinct name="4E" votes="16" />
         <Precinct name="4F" votes="3" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Dan Barrios" party="DEM" totalVotes="18892">
+    <Choice key="002" text="DEM Dan Barrios" party="DEM" totalVotes="18928">
       <VoteType name="EARLY VOTING" votes="15257">
         <Precinct name="1" votes="808" />
         <Precinct name="1A" votes="618" />
@@ -603,33 +603,33 @@
         <Precinct name="4E" votes="150" />
         <Precinct name="4F" votes="13" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="538">
+      <VoteType name="BALLOT BY MAIL" votes="574">
         <Precinct name="1" votes="36" />
-        <Precinct name="1A" votes="19" />
-        <Precinct name="1B" votes="29" />
+        <Precinct name="1A" votes="22" />
+        <Precinct name="1B" votes="31" />
         <Precinct name="1C" votes="21" />
         <Precinct name="1D" votes="11" />
-        <Precinct name="1E" votes="32" />
-        <Precinct name="2" votes="43" />
-        <Precinct name="2A" votes="27" />
+        <Precinct name="1E" votes="34" />
+        <Precinct name="2" votes="44" />
+        <Precinct name="2A" votes="30" />
         <Precinct name="2B" votes="8" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="18" />
+        <Precinct name="2D" votes="19" />
+        <Precinct name="2E" votes="20" />
         <Precinct name="2F" votes="13" />
-        <Precinct name="3" votes="21" />
-        <Precinct name="3A" votes="25" />
-        <Precinct name="3B" votes="19" />
+        <Precinct name="3" votes="22" />
+        <Precinct name="3A" votes="26" />
+        <Precinct name="3B" votes="20" />
         <Precinct name="3C" votes="21" />
-        <Precinct name="3D" votes="4" />
-        <Precinct name="3E" votes="21" />
+        <Precinct name="3D" votes="5" />
+        <Precinct name="3E" votes="23" />
         <Precinct name="3F" votes="15" />
         <Precinct name="4" votes="14" />
-        <Precinct name="4A" votes="14" />
-        <Precinct name="4B" votes="18" />
-        <Precinct name="4C" votes="35" />
-        <Precinct name="4D" votes="34" />
-        <Precinct name="4E" votes="16" />
+        <Precinct name="4A" votes="15" />
+        <Precinct name="4B" votes="21" />
+        <Precinct name="4C" votes="41" />
+        <Precinct name="4D" votes="36" />
+        <Precinct name="4E" votes="17" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -664,7 +664,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Greg Abbott" party="REP" totalVotes="33515">
+    <Choice key="001" text="REP Greg Abbott" party="REP" totalVotes="33569">
       <VoteType name="EARLY VOTING" votes="25969">
         <Precinct name="1" votes="1525" />
         <Precinct name="1A" votes="748" />
@@ -723,37 +723,37 @@
         <Precinct name="4E" votes="232" />
         <Precinct name="4F" votes="40" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="892">
-        <Precinct name="1" votes="56" />
-        <Precinct name="1A" votes="28" />
-        <Precinct name="1B" votes="42" />
-        <Precinct name="1C" votes="59" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="63" />
-        <Precinct name="2" votes="77" />
-        <Precinct name="2A" votes="55" />
-        <Precinct name="2B" votes="26" />
+      <VoteType name="BALLOT BY MAIL" votes="946">
+        <Precinct name="1" votes="59" />
+        <Precinct name="1A" votes="29" />
+        <Precinct name="1B" votes="45" />
+        <Precinct name="1C" votes="64" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="65" />
+        <Precinct name="2" votes="78" />
+        <Precinct name="2A" votes="57" />
+        <Precinct name="2B" votes="27" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="16" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="17" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="24" />
         <Precinct name="3A" votes="46" />
-        <Precinct name="3B" votes="45" />
-        <Precinct name="3C" votes="42" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="38" />
-        <Precinct name="3F" votes="51" />
+        <Precinct name="3B" votes="46" />
+        <Precinct name="3C" votes="44" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="44" />
+        <Precinct name="3F" votes="52" />
         <Precinct name="4" votes="28" />
-        <Precinct name="4A" votes="18" />
-        <Precinct name="4B" votes="15" />
-        <Precinct name="4C" votes="48" />
+        <Precinct name="4A" votes="23" />
+        <Precinct name="4B" votes="16" />
+        <Precinct name="4C" votes="56" />
         <Precinct name="4D" votes="24" />
-        <Precinct name="4E" votes="18" />
+        <Precinct name="4E" votes="19" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Gina Hinojosa" party="DEM" totalVotes="19309">
+    <Choice key="002" text="DEM Gina Hinojosa" party="DEM" totalVotes="19344">
       <VoteType name="EARLY VOTING" votes="15578">
         <Precinct name="1" votes="827" />
         <Precinct name="1A" votes="624" />
@@ -812,37 +812,37 @@
         <Precinct name="4E" votes="154" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="579">
+      <VoteType name="BALLOT BY MAIL" votes="614">
         <Precinct name="1" votes="30" />
-        <Precinct name="1A" votes="20" />
-        <Precinct name="1B" votes="28" />
+        <Precinct name="1A" votes="23" />
+        <Precinct name="1B" votes="30" />
         <Precinct name="1C" votes="22" />
         <Precinct name="1D" votes="12" />
-        <Precinct name="1E" votes="39" />
-        <Precinct name="2" votes="46" />
-        <Precinct name="2A" votes="31" />
+        <Precinct name="1E" votes="41" />
+        <Precinct name="2" votes="47" />
+        <Precinct name="2A" votes="33" />
         <Precinct name="2B" votes="9" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="17" />
-        <Precinct name="2E" votes="19" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="21" />
         <Precinct name="2F" votes="13" />
-        <Precinct name="3" votes="22" />
-        <Precinct name="3A" votes="23" />
-        <Precinct name="3B" votes="26" />
+        <Precinct name="3" votes="23" />
+        <Precinct name="3A" votes="24" />
+        <Precinct name="3B" votes="27" />
         <Precinct name="3C" votes="22" />
-        <Precinct name="3D" votes="5" />
-        <Precinct name="3E" votes="25" />
+        <Precinct name="3D" votes="6" />
+        <Precinct name="3E" votes="27" />
         <Precinct name="3F" votes="17" />
         <Precinct name="4" votes="16" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="21" />
-        <Precinct name="4C" votes="36" />
-        <Precinct name="4D" votes="35" />
-        <Precinct name="4E" votes="19" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="24" />
+        <Precinct name="4C" votes="43" />
+        <Precinct name="4D" votes="36" />
+        <Precinct name="4E" votes="20" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Pat Dixon" party="LIB" totalVotes="818">
+    <Choice key="003" text="LIB Pat Dixon" party="LIB" totalVotes="819">
       <VoteType name="EARLY VOTING" votes="545">
         <Precinct name="1" votes="37" />
         <Precinct name="1A" votes="20" />
@@ -901,11 +901,11 @@
         <Precinct name="4E" votes="13" />
         <Precinct name="4F" votes="2" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="18">
+      <VoteType name="BALLOT BY MAIL" votes="19">
         <Precinct name="1" votes="0" />
         <Precinct name="1A" votes="0" />
         <Precinct name="1B" votes="0" />
-        <Precinct name="1C" votes="1" />
+        <Precinct name="1C" votes="2" />
         <Precinct name="1D" votes="0" />
         <Precinct name="1E" votes="3" />
         <Precinct name="2" votes="4" />
@@ -931,7 +931,7 @@
         <Precinct name="4F" votes="0" />
       </VoteType>
     </Choice>
-    <Choice key="005" text="Write-in" totalVotes="73">
+    <Choice key="005" text="Write-in" totalVotes="74">
       <VoteType name="EARLY VOTING" votes="47">
         <Precinct name="1" votes="3" />
         <Precinct name="1A" votes="0" />
@@ -990,7 +990,7 @@
         <Precinct name="4E" votes="0" />
         <Precinct name="4F" votes="1" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="1">
+      <VoteType name="BALLOT BY MAIL" votes="2">
         <Precinct name="1" votes="0" />
         <Precinct name="1A" votes="1" />
         <Precinct name="1B" votes="0" />
@@ -1004,7 +1004,7 @@
         <Precinct name="2D" votes="0" />
         <Precinct name="2E" votes="0" />
         <Precinct name="2F" votes="0" />
-        <Precinct name="3" votes="0" />
+        <Precinct name="3" votes="1" />
         <Precinct name="3A" votes="0" />
         <Precinct name="3B" votes="0" />
         <Precinct name="3C" votes="0" />
@@ -1051,7 +1051,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Dan Patrick" party="REP" totalVotes="33498">
+    <Choice key="001" text="REP Dan Patrick" party="REP" totalVotes="33553">
       <VoteType name="EARLY VOTING" votes="26026">
         <Precinct name="1" votes="1547" />
         <Precinct name="1A" votes="748" />
@@ -1110,37 +1110,37 @@
         <Precinct name="4E" votes="225" />
         <Precinct name="4F" votes="41" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="879">
-        <Precinct name="1" votes="55" />
-        <Precinct name="1A" votes="27" />
-        <Precinct name="1B" votes="39" />
-        <Precinct name="1C" votes="56" />
-        <Precinct name="1D" votes="10" />
-        <Precinct name="1E" votes="62" />
-        <Precinct name="2" votes="73" />
-        <Precinct name="2A" votes="56" />
-        <Precinct name="2B" votes="24" />
+      <VoteType name="BALLOT BY MAIL" votes="934">
+        <Precinct name="1" votes="58" />
+        <Precinct name="1A" votes="28" />
+        <Precinct name="1B" votes="42" />
+        <Precinct name="1C" votes="61" />
+        <Precinct name="1D" votes="12" />
+        <Precinct name="1E" votes="64" />
+        <Precinct name="2" votes="74" />
+        <Precinct name="2A" votes="58" />
+        <Precinct name="2B" votes="25" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="14" />
-        <Precinct name="2E" votes="14" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="15" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="25" />
         <Precinct name="3A" votes="45" />
-        <Precinct name="3B" votes="46" />
-        <Precinct name="3C" votes="42" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="40" />
-        <Precinct name="3F" votes="51" />
+        <Precinct name="3B" votes="47" />
+        <Precinct name="3C" votes="44" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="46" />
+        <Precinct name="3F" votes="52" />
         <Precinct name="4" votes="28" />
-        <Precinct name="4A" votes="18" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="49" />
+        <Precinct name="4A" votes="23" />
+        <Precinct name="4B" votes="15" />
+        <Precinct name="4C" votes="57" />
         <Precinct name="4D" votes="25" />
-        <Precinct name="4E" votes="19" />
+        <Precinct name="4E" votes="20" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Vikki Goodwin" party="DEM" totalVotes="18724">
+    <Choice key="002" text="DEM Vikki Goodwin" party="DEM" totalVotes="18758">
       <VoteType name="EARLY VOTING" votes="15128">
         <Precinct name="1" votes="807" />
         <Precinct name="1A" votes="610" />
@@ -1199,37 +1199,37 @@
         <Precinct name="4E" votes="147" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="582">
+      <VoteType name="BALLOT BY MAIL" votes="616">
         <Precinct name="1" votes="31" />
-        <Precinct name="1A" votes="20" />
-        <Precinct name="1B" votes="31" />
-        <Precinct name="1C" votes="25" />
+        <Precinct name="1A" votes="23" />
+        <Precinct name="1B" votes="33" />
+        <Precinct name="1C" votes="26" />
         <Precinct name="1D" votes="12" />
-        <Precinct name="1E" votes="39" />
-        <Precinct name="2" votes="46" />
-        <Precinct name="2A" votes="31" />
+        <Precinct name="1E" votes="41" />
+        <Precinct name="2" votes="47" />
+        <Precinct name="2A" votes="32" />
         <Precinct name="2B" votes="10" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="17" />
-        <Precinct name="2E" votes="21" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="23" />
         <Precinct name="2F" votes="15" />
-        <Precinct name="3" votes="23" />
-        <Precinct name="3A" votes="24" />
-        <Precinct name="3B" votes="27" />
+        <Precinct name="3" votes="24" />
+        <Precinct name="3A" votes="25" />
+        <Precinct name="3B" votes="28" />
         <Precinct name="3C" votes="20" />
-        <Precinct name="3D" votes="5" />
-        <Precinct name="3E" votes="21" />
+        <Precinct name="3D" votes="6" />
+        <Precinct name="3E" votes="23" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="16" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="35" />
-        <Precinct name="4D" votes="33" />
-        <Precinct name="4E" votes="16" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="25" />
+        <Precinct name="4C" votes="41" />
+        <Precinct name="4D" votes="34" />
+        <Precinct name="4E" votes="17" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Anthony Cristo" party="LIB" totalVotes="960">
+    <Choice key="003" text="LIB Anthony Cristo" party="LIB" totalVotes="961">
       <VoteType name="EARLY VOTING" votes="639">
         <Precinct name="1" votes="32" />
         <Precinct name="1A" votes="22" />
@@ -1288,7 +1288,7 @@
         <Precinct name="4E" votes="17" />
         <Precinct name="4F" votes="1" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="17">
+      <VoteType name="BALLOT BY MAIL" votes="18">
         <Precinct name="1" votes="1" />
         <Precinct name="1A" votes="1" />
         <Precinct name="1B" votes="0" />
@@ -1296,7 +1296,7 @@
         <Precinct name="1D" votes="0" />
         <Precinct name="1E" votes="2" />
         <Precinct name="2" votes="4" />
-        <Precinct name="2A" votes="0" />
+        <Precinct name="2A" votes="1" />
         <Precinct name="2B" votes="0" />
         <Precinct name="2C" votes="0" />
         <Precinct name="2D" votes="1" />
@@ -1318,7 +1318,7 @@
         <Precinct name="4F" votes="0" />
       </VoteType>
     </Choice>
-    <Choice key="004" text="GRN Kevin McCormick" party="GRN" totalVotes="375">
+    <Choice key="004" text="GRN Kevin McCormick" party="GRN" totalVotes="376">
       <VoteType name="EARLY VOTING" votes="248">
         <Precinct name="1" votes="9" />
         <Precinct name="1A" votes="10" />
@@ -1377,7 +1377,7 @@
         <Precinct name="4E" votes="5" />
         <Precinct name="4F" votes="1" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="10">
+      <VoteType name="BALLOT BY MAIL" votes="11">
         <Precinct name="1" votes="0" />
         <Precinct name="1A" votes="1" />
         <Precinct name="1B" votes="0" />
@@ -1401,7 +1401,7 @@
         <Precinct name="4" votes="0" />
         <Precinct name="4A" votes="0" />
         <Precinct name="4B" votes="0" />
-        <Precinct name="4C" votes="1" />
+        <Precinct name="4C" votes="2" />
         <Precinct name="4D" votes="2" />
         <Precinct name="4E" votes="3" />
         <Precinct name="4F" votes="0" />
@@ -1527,7 +1527,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Mayes Middleton" party="REP" totalVotes="33841">
+    <Choice key="001" text="REP Mayes Middleton" party="REP" totalVotes="33897">
       <VoteType name="EARLY VOTING" votes="26252">
         <Precinct name="1" votes="1554" />
         <Precinct name="1A" votes="748" />
@@ -1586,37 +1586,37 @@
         <Precinct name="4E" votes="230" />
         <Precinct name="4F" votes="41" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="878">
-        <Precinct name="1" votes="55" />
-        <Precinct name="1A" votes="27" />
-        <Precinct name="1B" votes="38" />
-        <Precinct name="1C" votes="58" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="61" />
-        <Precinct name="2" votes="73" />
-        <Precinct name="2A" votes="56" />
-        <Precinct name="2B" votes="28" />
+      <VoteType name="BALLOT BY MAIL" votes="934">
+        <Precinct name="1" votes="58" />
+        <Precinct name="1A" votes="28" />
+        <Precinct name="1B" votes="41" />
+        <Precinct name="1C" votes="63" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="63" />
+        <Precinct name="2" votes="74" />
+        <Precinct name="2A" votes="58" />
+        <Precinct name="2B" votes="29" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="14" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="15" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="25" />
         <Precinct name="3A" votes="44" />
-        <Precinct name="3B" votes="46" />
-        <Precinct name="3C" votes="41" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="39" />
-        <Precinct name="3F" votes="50" />
+        <Precinct name="3B" votes="47" />
+        <Precinct name="3C" votes="43" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="45" />
+        <Precinct name="3F" votes="51" />
         <Precinct name="4" votes="27" />
-        <Precinct name="4A" votes="19" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="48" />
+        <Precinct name="4A" votes="24" />
+        <Precinct name="4B" votes="15" />
+        <Precinct name="4C" votes="57" />
         <Precinct name="4D" votes="24" />
-        <Precinct name="4E" votes="19" />
+        <Precinct name="4E" votes="20" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Nathan Johnson" party="DEM" totalVotes="18876">
+    <Choice key="002" text="DEM Nathan Johnson" party="DEM" totalVotes="18909">
       <VoteType name="EARLY VOTING" votes="15228">
         <Precinct name="1" votes="809" />
         <Precinct name="1A" votes="625" />
@@ -1675,37 +1675,37 @@
         <Precinct name="4E" votes="149" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="598">
+      <VoteType name="BALLOT BY MAIL" votes="631">
         <Precinct name="1" votes="31" />
-        <Precinct name="1A" votes="21" />
-        <Precinct name="1B" votes="31" />
+        <Precinct name="1A" votes="24" />
+        <Precinct name="1B" votes="33" />
         <Precinct name="1C" votes="23" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="39" />
-        <Precinct name="2" votes="50" />
-        <Precinct name="2A" votes="29" />
+        <Precinct name="1E" votes="41" />
+        <Precinct name="2" votes="51" />
+        <Precinct name="2A" votes="31" />
         <Precinct name="2B" votes="9" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="21" />
+        <Precinct name="2D" votes="22" />
+        <Precinct name="2E" votes="23" />
         <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="22" />
-        <Precinct name="3A" votes="26" />
-        <Precinct name="3B" votes="26" />
+        <Precinct name="3" votes="23" />
+        <Precinct name="3A" votes="27" />
+        <Precinct name="3B" votes="27" />
         <Precinct name="3C" votes="22" />
-        <Precinct name="3D" votes="4" />
-        <Precinct name="3E" votes="24" />
+        <Precinct name="3D" votes="5" />
+        <Precinct name="3E" votes="26" />
         <Precinct name="3F" votes="17" />
         <Precinct name="4" votes="17" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="38" />
-        <Precinct name="4D" votes="35" />
-        <Precinct name="4E" votes="18" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="24" />
+        <Precinct name="4C" votes="44" />
+        <Precinct name="4D" votes="36" />
+        <Precinct name="4E" votes="19" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Tom Oxford" party="LIB" totalVotes="865">
+    <Choice key="003" text="LIB Tom Oxford" party="LIB" totalVotes="867">
       <VoteType name="EARLY VOTING" votes="576">
         <Precinct name="1" votes="27" />
         <Precinct name="1A" votes="16" />
@@ -1764,11 +1764,11 @@
         <Precinct name="4E" votes="15" />
         <Precinct name="4F" votes="1" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="13">
+      <VoteType name="BALLOT BY MAIL" votes="15">
         <Precinct name="1" votes="0" />
         <Precinct name="1A" votes="1" />
         <Precinct name="1B" votes="1" />
-        <Precinct name="1C" votes="0" />
+        <Precinct name="1C" votes="1" />
         <Precinct name="1D" votes="0" />
         <Precinct name="1E" votes="2" />
         <Precinct name="2" votes="2" />
@@ -1787,7 +1787,7 @@
         <Precinct name="3F" votes="0" />
         <Precinct name="4" votes="1" />
         <Precinct name="4A" votes="0" />
-        <Precinct name="4B" votes="0" />
+        <Precinct name="4B" votes="1" />
         <Precinct name="4C" votes="0" />
         <Precinct name="4D" votes="1" />
         <Precinct name="4E" votes="1" />
@@ -1825,7 +1825,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Don Huffines" party="REP" totalVotes="33757">
+    <Choice key="001" text="REP Don Huffines" party="REP" totalVotes="33813">
       <VoteType name="EARLY VOTING" votes="26187">
         <Precinct name="1" votes="1557" />
         <Precinct name="1A" votes="744" />
@@ -1884,37 +1884,37 @@
         <Precinct name="4E" votes="227" />
         <Precinct name="4F" votes="42" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="875">
-        <Precinct name="1" votes="57" />
-        <Precinct name="1A" votes="25" />
-        <Precinct name="1B" votes="37" />
-        <Precinct name="1C" votes="55" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="62" />
-        <Precinct name="2" votes="71" />
-        <Precinct name="2A" votes="56" />
-        <Precinct name="2B" votes="27" />
+      <VoteType name="BALLOT BY MAIL" votes="931">
+        <Precinct name="1" votes="60" />
+        <Precinct name="1A" votes="26" />
+        <Precinct name="1B" votes="40" />
+        <Precinct name="1C" votes="60" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="64" />
+        <Precinct name="2" votes="72" />
+        <Precinct name="2A" votes="58" />
+        <Precinct name="2B" votes="28" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="14" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="15" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="25" />
         <Precinct name="3A" votes="44" />
-        <Precinct name="3B" votes="46" />
-        <Precinct name="3C" votes="39" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="39" />
-        <Precinct name="3F" votes="50" />
+        <Precinct name="3B" votes="47" />
+        <Precinct name="3C" votes="41" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="45" />
+        <Precinct name="3F" votes="51" />
         <Precinct name="4" votes="27" />
-        <Precinct name="4A" votes="19" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="51" />
+        <Precinct name="4A" votes="24" />
+        <Precinct name="4B" votes="15" />
+        <Precinct name="4C" votes="60" />
         <Precinct name="4D" votes="26" />
-        <Precinct name="4E" votes="19" />
+        <Precinct name="4E" votes="20" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Sarah Eckhardt" party="DEM" totalVotes="18554">
+    <Choice key="002" text="DEM Sarah Eckhardt" party="DEM" totalVotes="18587">
       <VoteType name="EARLY VOTING" votes="15012">
         <Precinct name="1" votes="788" />
         <Precinct name="1A" votes="610" />
@@ -1973,37 +1973,37 @@
         <Precinct name="4E" votes="140" />
         <Precinct name="4F" votes="13" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="594">
+      <VoteType name="BALLOT BY MAIL" votes="627">
         <Precinct name="1" votes="30" />
-        <Precinct name="1A" votes="23" />
-        <Precinct name="1B" votes="33" />
+        <Precinct name="1A" votes="26" />
+        <Precinct name="1B" votes="35" />
         <Precinct name="1C" votes="23" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="38" />
-        <Precinct name="2" votes="50" />
-        <Precinct name="2A" votes="30" />
+        <Precinct name="1E" votes="40" />
+        <Precinct name="2" votes="51" />
+        <Precinct name="2A" votes="32" />
         <Precinct name="2B" votes="8" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="21" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="23" />
         <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="22" />
-        <Precinct name="3A" votes="26" />
-        <Precinct name="3B" votes="26" />
+        <Precinct name="3" votes="23" />
+        <Precinct name="3A" votes="27" />
+        <Precinct name="3B" votes="27" />
         <Precinct name="3C" votes="25" />
-        <Precinct name="3D" votes="5" />
-        <Precinct name="3E" votes="23" />
+        <Precinct name="3D" votes="6" />
+        <Precinct name="3E" votes="25" />
         <Precinct name="3F" votes="18" />
         <Precinct name="4" votes="16" />
-        <Precinct name="4A" votes="16" />
-        <Precinct name="4B" votes="21" />
-        <Precinct name="4C" votes="34" />
-        <Precinct name="4D" votes="33" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="17" />
+        <Precinct name="4B" votes="24" />
+        <Precinct name="4C" votes="40" />
+        <Precinct name="4D" votes="34" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB V. Alonzo Echavarria-Garza" party="LIB" totalVotes="908">
+    <Choice key="003" text="LIB V. Alonzo Echavarria-Garza" party="LIB" totalVotes="910">
       <VoteType name="EARLY VOTING" votes="599">
         <Precinct name="1" votes="25" />
         <Precinct name="1A" votes="28" />
@@ -2062,18 +2062,18 @@
         <Precinct name="4E" votes="22" />
         <Precinct name="4F" votes="1" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="8">
+      <VoteType name="BALLOT BY MAIL" votes="10">
         <Precinct name="1" votes="0" />
         <Precinct name="1A" votes="0" />
         <Precinct name="1B" votes="0" />
-        <Precinct name="1C" votes="0" />
+        <Precinct name="1C" votes="1" />
         <Precinct name="1D" votes="0" />
         <Precinct name="1E" votes="0" />
         <Precinct name="2" votes="1" />
         <Precinct name="2A" votes="0" />
         <Precinct name="2B" votes="1" />
         <Precinct name="2C" votes="0" />
-        <Precinct name="2D" votes="0" />
+        <Precinct name="2D" votes="1" />
         <Precinct name="2E" votes="0" />
         <Precinct name="2F" votes="0" />
         <Precinct name="3" votes="1" />
@@ -2212,7 +2212,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Dawn Buckingham" party="REP" totalVotes="34348">
+    <Choice key="001" text="REP Dawn Buckingham" party="REP" totalVotes="34405">
       <VoteType name="EARLY VOTING" votes="26688">
         <Precinct name="1" votes="1585" />
         <Precinct name="1A" votes="761" />
@@ -2271,37 +2271,37 @@
         <Precinct name="4E" votes="236" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="903">
-        <Precinct name="1" votes="57" />
-        <Precinct name="1A" votes="28" />
-        <Precinct name="1B" votes="41" />
-        <Precinct name="1C" votes="59" />
-        <Precinct name="1D" votes="10" />
-        <Precinct name="1E" votes="64" />
-        <Precinct name="2" votes="77" />
-        <Precinct name="2A" votes="59" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="960">
+        <Precinct name="1" votes="60" />
+        <Precinct name="1A" votes="29" />
+        <Precinct name="1B" votes="44" />
+        <Precinct name="1C" votes="65" />
+        <Precinct name="1D" votes="12" />
+        <Precinct name="1E" votes="66" />
+        <Precinct name="2" votes="78" />
+        <Precinct name="2A" votes="61" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="16" />
-        <Precinct name="2E" votes="14" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="15" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="25" />
         <Precinct name="3A" votes="42" />
-        <Precinct name="3B" votes="45" />
-        <Precinct name="3C" votes="43" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="43" />
-        <Precinct name="3F" votes="49" />
+        <Precinct name="3B" votes="46" />
+        <Precinct name="3C" votes="45" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="48" />
+        <Precinct name="3F" votes="50" />
         <Precinct name="4" votes="30" />
-        <Precinct name="4A" votes="19" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="50" />
+        <Precinct name="4A" votes="24" />
+        <Precinct name="4B" votes="16" />
+        <Precinct name="4C" votes="59" />
         <Precinct name="4D" votes="25" />
-        <Precinct name="4E" votes="20" />
+        <Precinct name="4E" votes="21" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Benjamin Flores" party="DEM" totalVotes="18159">
+    <Choice key="002" text="DEM Benjamin Flores" party="DEM" totalVotes="18192">
       <VoteType name="EARLY VOTING" votes="14672">
         <Precinct name="1" votes="764" />
         <Precinct name="1A" votes="609" />
@@ -2360,37 +2360,37 @@
         <Precinct name="4E" votes="145" />
         <Precinct name="4F" votes="13" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="553">
+      <VoteType name="BALLOT BY MAIL" votes="586">
         <Precinct name="1" votes="27" />
-        <Precinct name="1A" votes="20" />
-        <Precinct name="1B" votes="28" />
+        <Precinct name="1A" votes="23" />
+        <Precinct name="1B" votes="30" />
         <Precinct name="1C" votes="21" />
         <Precinct name="1D" votes="12" />
-        <Precinct name="1E" votes="35" />
-        <Precinct name="2" votes="42" />
-        <Precinct name="2A" votes="27" />
+        <Precinct name="1E" votes="37" />
+        <Precinct name="2" votes="43" />
+        <Precinct name="2A" votes="29" />
         <Precinct name="2B" votes="9" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="20" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="22" />
         <Precinct name="2F" votes="14" />
-        <Precinct name="3" votes="21" />
-        <Precinct name="3A" votes="25" />
-        <Precinct name="3B" votes="26" />
+        <Precinct name="3" votes="22" />
+        <Precinct name="3A" votes="26" />
+        <Precinct name="3B" votes="27" />
         <Precinct name="3C" votes="20" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="18" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="21" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="15" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="35" />
-        <Precinct name="4D" votes="35" />
-        <Precinct name="4E" votes="18" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="24" />
+        <Precinct name="4C" votes="41" />
+        <Precinct name="4D" votes="36" />
+        <Precinct name="4E" votes="19" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Neill Snider" party="LIB" totalVotes="843">
+    <Choice key="003" text="LIB Neill Snider" party="LIB" totalVotes="844">
       <VoteType name="EARLY VOTING" votes="552">
         <Precinct name="1" votes="26" />
         <Precinct name="1A" votes="15" />
@@ -2449,7 +2449,7 @@
         <Precinct name="4E" votes="14" />
         <Precinct name="4F" votes="1" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="6">
+      <VoteType name="BALLOT BY MAIL" votes="7">
         <Precinct name="1" votes="0" />
         <Precinct name="1A" votes="0" />
         <Precinct name="1B" votes="1" />
@@ -2460,7 +2460,7 @@
         <Precinct name="2A" votes="0" />
         <Precinct name="2B" votes="0" />
         <Precinct name="2C" votes="0" />
-        <Precinct name="2D" votes="0" />
+        <Precinct name="2D" votes="1" />
         <Precinct name="2E" votes="0" />
         <Precinct name="2F" votes="0" />
         <Precinct name="3" votes="0" />
@@ -2510,7 +2510,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Nate Sheets" party="REP" totalVotes="34240">
+    <Choice key="001" text="REP Nate Sheets" party="REP" totalVotes="34296">
       <VoteType name="EARLY VOTING" votes="26605">
         <Precinct name="1" votes="1574" />
         <Precinct name="1A" votes="757" />
@@ -2569,37 +2569,37 @@
         <Precinct name="4E" votes="235" />
         <Precinct name="4F" votes="41" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="895">
-        <Precinct name="1" votes="56" />
-        <Precinct name="1A" votes="27" />
-        <Precinct name="1B" votes="43" />
-        <Precinct name="1C" votes="56" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="64" />
-        <Precinct name="2" votes="77" />
-        <Precinct name="2A" votes="58" />
-        <Precinct name="2B" votes="27" />
+      <VoteType name="BALLOT BY MAIL" votes="951">
+        <Precinct name="1" votes="59" />
+        <Precinct name="1A" votes="28" />
+        <Precinct name="1B" votes="46" />
+        <Precinct name="1C" votes="62" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="66" />
+        <Precinct name="2" votes="78" />
+        <Precinct name="2A" votes="59" />
+        <Precinct name="2B" votes="28" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="18" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="25" />
         <Precinct name="3A" votes="42" />
-        <Precinct name="3B" votes="45" />
-        <Precinct name="3C" votes="43" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="37" />
-        <Precinct name="3F" votes="50" />
+        <Precinct name="3B" votes="46" />
+        <Precinct name="3C" votes="44" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="43" />
+        <Precinct name="3F" votes="51" />
         <Precinct name="4" votes="28" />
-        <Precinct name="4A" votes="19" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="49" />
+        <Precinct name="4A" votes="24" />
+        <Precinct name="4B" votes="16" />
+        <Precinct name="4C" votes="58" />
         <Precinct name="4D" votes="24" />
-        <Precinct name="4E" votes="22" />
+        <Precinct name="4E" votes="23" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Clayton Tucker" party="DEM" totalVotes="18151">
+    <Choice key="002" text="DEM Clayton Tucker" party="DEM" totalVotes="18184">
       <VoteType name="EARLY VOTING" votes="14665">
         <Precinct name="1" votes="776" />
         <Precinct name="1A" votes="611" />
@@ -2658,33 +2658,33 @@
         <Precinct name="4E" votes="142" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="565">
+      <VoteType name="BALLOT BY MAIL" votes="598">
         <Precinct name="1" votes="29" />
-        <Precinct name="1A" votes="22" />
-        <Precinct name="1B" votes="26" />
+        <Precinct name="1A" votes="25" />
+        <Precinct name="1B" votes="28" />
         <Precinct name="1C" votes="26" />
         <Precinct name="1D" votes="12" />
-        <Precinct name="1E" votes="35" />
-        <Precinct name="2" votes="44" />
-        <Precinct name="2A" votes="28" />
+        <Precinct name="1E" votes="37" />
+        <Precinct name="2" votes="45" />
+        <Precinct name="2A" votes="30" />
         <Precinct name="2B" votes="9" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="15" />
+        <Precinct name="2D" votes="22" />
+        <Precinct name="2E" votes="17" />
         <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="22" />
-        <Precinct name="3A" votes="26" />
-        <Precinct name="3B" votes="26" />
+        <Precinct name="3" votes="23" />
+        <Precinct name="3A" votes="27" />
+        <Precinct name="3B" votes="27" />
         <Precinct name="3C" votes="20" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="22" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="24" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="15" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="37" />
-        <Precinct name="4D" votes="35" />
-        <Precinct name="4E" votes="15" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="24" />
+        <Precinct name="4C" votes="43" />
+        <Precinct name="4D" votes="36" />
+        <Precinct name="4E" votes="16" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -2808,7 +2808,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Bo French" party="REP" totalVotes="33486">
+    <Choice key="001" text="REP Bo French" party="REP" totalVotes="33541">
       <VoteType name="EARLY VOTING" votes="25965">
         <Precinct name="1" votes="1526" />
         <Precinct name="1A" votes="740" />
@@ -2867,37 +2867,37 @@
         <Precinct name="4E" votes="239" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="851">
-        <Precinct name="1" votes="52" />
-        <Precinct name="1A" votes="26" />
-        <Precinct name="1B" votes="36" />
-        <Precinct name="1C" votes="54" />
-        <Precinct name="1D" votes="8" />
-        <Precinct name="1E" votes="61" />
-        <Precinct name="2" votes="70" />
-        <Precinct name="2A" votes="54" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="906">
+        <Precinct name="1" votes="55" />
+        <Precinct name="1A" votes="27" />
+        <Precinct name="1B" votes="39" />
+        <Precinct name="1C" votes="60" />
+        <Precinct name="1D" votes="10" />
+        <Precinct name="1E" votes="63" />
+        <Precinct name="2" votes="71" />
+        <Precinct name="2A" votes="55" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="15" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="16" />
+        <Precinct name="2E" votes="16" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="22" />
         <Precinct name="3A" votes="42" />
-        <Precinct name="3B" votes="44" />
-        <Precinct name="3C" votes="39" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="37" />
-        <Precinct name="3F" votes="51" />
+        <Precinct name="3B" votes="45" />
+        <Precinct name="3C" votes="40" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="43" />
+        <Precinct name="3F" votes="52" />
         <Precinct name="4" votes="27" />
-        <Precinct name="4A" votes="19" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="48" />
+        <Precinct name="4A" votes="24" />
+        <Precinct name="4B" votes="15" />
+        <Precinct name="4C" votes="57" />
         <Precinct name="4D" votes="24" />
-        <Precinct name="4E" votes="21" />
+        <Precinct name="4E" votes="22" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Jon Rosenthal" party="DEM" totalVotes="18776">
+    <Choice key="002" text="DEM Jon Rosenthal" party="DEM" totalVotes="18809">
       <VoteType name="EARLY VOTING" votes="15206">
         <Precinct name="1" votes="814" />
         <Precinct name="1A" votes="616" />
@@ -2956,37 +2956,37 @@
         <Precinct name="4E" votes="141" />
         <Precinct name="4F" votes="13" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="599">
+      <VoteType name="BALLOT BY MAIL" votes="632">
         <Precinct name="1" votes="30" />
-        <Precinct name="1A" votes="22" />
-        <Precinct name="1B" votes="32" />
+        <Precinct name="1A" votes="25" />
+        <Precinct name="1B" votes="34" />
         <Precinct name="1C" votes="26" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="39" />
-        <Precinct name="2" votes="52" />
-        <Precinct name="2A" votes="29" />
+        <Precinct name="1E" votes="41" />
+        <Precinct name="2" votes="53" />
+        <Precinct name="2A" votes="31" />
         <Precinct name="2B" votes="9" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="20" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="22" />
         <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="24" />
-        <Precinct name="3A" votes="25" />
-        <Precinct name="3B" votes="27" />
+        <Precinct name="3" votes="25" />
+        <Precinct name="3A" votes="26" />
+        <Precinct name="3B" votes="28" />
         <Precinct name="3C" votes="23" />
-        <Precinct name="3D" votes="4" />
-        <Precinct name="3E" votes="24" />
+        <Precinct name="3D" votes="5" />
+        <Precinct name="3E" votes="26" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="15" />
-        <Precinct name="4A" votes="16" />
-        <Precinct name="4B" votes="21" />
-        <Precinct name="4C" votes="37" />
-        <Precinct name="4D" votes="36" />
-        <Precinct name="4E" votes="16" />
+        <Precinct name="4A" votes="17" />
+        <Precinct name="4B" votes="24" />
+        <Precinct name="4C" votes="43" />
+        <Precinct name="4D" votes="37" />
+        <Precinct name="4E" votes="17" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Arthur DiBianca" party="LIB" totalVotes="1001">
+    <Choice key="003" text="LIB Arthur DiBianca" party="LIB" totalVotes="1002">
       <VoteType name="EARLY VOTING" votes="657">
         <Precinct name="1" votes="32" />
         <Precinct name="1A" votes="29" />
@@ -3045,7 +3045,7 @@
         <Precinct name="4E" votes="15" />
         <Precinct name="4F" votes="1" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="21">
+      <VoteType name="BALLOT BY MAIL" votes="22">
         <Precinct name="1" votes="1" />
         <Precinct name="1A" votes="1" />
         <Precinct name="1B" votes="2" />
@@ -3056,7 +3056,7 @@
         <Precinct name="2A" votes="1" />
         <Precinct name="2B" votes="2" />
         <Precinct name="2C" votes="0" />
-        <Precinct name="2D" votes="0" />
+        <Precinct name="2D" votes="1" />
         <Precinct name="2E" votes="0" />
         <Precinct name="2F" votes="0" />
         <Precinct name="3" votes="1" />
@@ -3106,7 +3106,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Jimmy Blacklock" party="REP" totalVotes="34696">
+    <Choice key="001" text="REP Jimmy Blacklock" party="REP" totalVotes="34753">
       <VoteType name="EARLY VOTING" votes="26909">
         <Precinct name="1" votes="1588" />
         <Precinct name="1A" votes="777" />
@@ -3165,37 +3165,37 @@
         <Precinct name="4E" votes="242" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="886">
-        <Precinct name="1" votes="59" />
-        <Precinct name="1A" votes="26" />
-        <Precinct name="1B" votes="40" />
-        <Precinct name="1C" votes="58" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="66" />
-        <Precinct name="2" votes="75" />
-        <Precinct name="2A" votes="57" />
-        <Precinct name="2B" votes="26" />
+      <VoteType name="BALLOT BY MAIL" votes="943">
+        <Precinct name="1" votes="62" />
+        <Precinct name="1A" votes="27" />
+        <Precinct name="1B" votes="43" />
+        <Precinct name="1C" votes="64" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="68" />
+        <Precinct name="2" votes="76" />
+        <Precinct name="2A" votes="59" />
+        <Precinct name="2B" votes="27" />
         <Precinct name="2C" votes="10" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="14" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="18" />
+        <Precinct name="2E" votes="15" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="24" />
         <Precinct name="3A" votes="41" />
-        <Precinct name="3B" votes="45" />
-        <Precinct name="3C" votes="40" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="39" />
-        <Precinct name="3F" votes="50" />
+        <Precinct name="3B" votes="46" />
+        <Precinct name="3C" votes="42" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="45" />
+        <Precinct name="3F" votes="51" />
         <Precinct name="4" votes="28" />
-        <Precinct name="4A" votes="19" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="50" />
+        <Precinct name="4A" votes="24" />
+        <Precinct name="4B" votes="15" />
+        <Precinct name="4C" votes="59" />
         <Precinct name="4D" votes="25" />
-        <Precinct name="4E" votes="19" />
+        <Precinct name="4E" votes="20" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Maggie Ellis" party="DEM" totalVotes="18736">
+    <Choice key="002" text="DEM Maggie Ellis" party="DEM" totalVotes="18770">
       <VoteType name="EARLY VOTING" votes="15068">
         <Precinct name="1" votes="793" />
         <Precinct name="1A" votes="614" />
@@ -3254,33 +3254,33 @@
         <Precinct name="4E" votes="151" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="568">
+      <VoteType name="BALLOT BY MAIL" votes="602">
         <Precinct name="1" votes="26" />
-        <Precinct name="1A" votes="21" />
-        <Precinct name="1B" votes="30" />
+        <Precinct name="1A" votes="24" />
+        <Precinct name="1B" votes="32" />
         <Precinct name="1C" votes="22" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="33" />
-        <Precinct name="2" votes="47" />
-        <Precinct name="2A" votes="27" />
+        <Precinct name="1E" votes="35" />
+        <Precinct name="2" votes="48" />
+        <Precinct name="2A" votes="29" />
         <Precinct name="2B" votes="11" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="21" />
+        <Precinct name="2D" votes="22" />
+        <Precinct name="2E" votes="23" />
         <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="22" />
-        <Precinct name="3A" votes="25" />
-        <Precinct name="3B" votes="26" />
+        <Precinct name="3" votes="23" />
+        <Precinct name="3A" votes="26" />
+        <Precinct name="3B" votes="27" />
         <Precinct name="3C" votes="20" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="21" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="23" />
         <Precinct name="3F" votes="15" />
         <Precinct name="4" votes="17" />
-        <Precinct name="4A" votes="16" />
-        <Precinct name="4B" votes="21" />
-        <Precinct name="4C" votes="36" />
-        <Precinct name="4D" votes="34" />
-        <Precinct name="4E" votes="18" />
+        <Precinct name="4A" votes="17" />
+        <Precinct name="4B" votes="24" />
+        <Precinct name="4C" votes="42" />
+        <Precinct name="4D" votes="35" />
+        <Precinct name="4E" votes="19" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -3315,7 +3315,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP James P. Sullivan" party="REP" totalVotes="34692">
+    <Choice key="001" text="REP James P. Sullivan" party="REP" totalVotes="34747">
       <VoteType name="EARLY VOTING" votes="26856">
         <Precinct name="1" votes="1582" />
         <Precinct name="1A" votes="769" />
@@ -3374,37 +3374,37 @@
         <Precinct name="4E" votes="243" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="893">
-        <Precinct name="1" votes="57" />
-        <Precinct name="1A" votes="28" />
-        <Precinct name="1B" votes="38" />
-        <Precinct name="1C" votes="60" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="62" />
-        <Precinct name="2" votes="72" />
-        <Precinct name="2A" votes="55" />
-        <Precinct name="2B" votes="27" />
+      <VoteType name="BALLOT BY MAIL" votes="948">
+        <Precinct name="1" votes="60" />
+        <Precinct name="1A" votes="29" />
+        <Precinct name="1B" votes="41" />
+        <Precinct name="1C" votes="66" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="64" />
+        <Precinct name="2" votes="73" />
+        <Precinct name="2A" votes="56" />
+        <Precinct name="2B" votes="28" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="16" />
-        <Precinct name="2E" votes="18" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="19" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="24" />
         <Precinct name="3A" votes="43" />
-        <Precinct name="3B" votes="45" />
-        <Precinct name="3C" votes="41" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="40" />
-        <Precinct name="3F" votes="51" />
+        <Precinct name="3B" votes="46" />
+        <Precinct name="3C" votes="43" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="46" />
+        <Precinct name="3F" votes="52" />
         <Precinct name="4" votes="28" />
-        <Precinct name="4A" votes="19" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="50" />
+        <Precinct name="4A" votes="24" />
+        <Precinct name="4B" votes="15" />
+        <Precinct name="4C" votes="59" />
         <Precinct name="4D" votes="26" />
-        <Precinct name="4E" votes="21" />
+        <Precinct name="4E" votes="22" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Chari Kelly" party="DEM" totalVotes="18671">
+    <Choice key="002" text="DEM Chari Kelly" party="DEM" totalVotes="18706">
       <VoteType name="EARLY VOTING" votes="15048">
         <Precinct name="1" votes="790" />
         <Precinct name="1A" votes="618" />
@@ -3463,33 +3463,33 @@
         <Precinct name="4E" votes="151" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="582">
+      <VoteType name="BALLOT BY MAIL" votes="617">
         <Precinct name="1" votes="29" />
-        <Precinct name="1A" votes="20" />
-        <Precinct name="1B" votes="32" />
+        <Precinct name="1A" votes="23" />
+        <Precinct name="1B" votes="34" />
         <Precinct name="1C" votes="22" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="39" />
-        <Precinct name="2" votes="50" />
-        <Precinct name="2A" votes="29" />
+        <Precinct name="1E" votes="41" />
+        <Precinct name="2" votes="51" />
+        <Precinct name="2A" votes="31" />
         <Precinct name="2B" votes="9" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="17" />
+        <Precinct name="2D" votes="22" />
+        <Precinct name="2E" votes="19" />
         <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="23" />
-        <Precinct name="3A" votes="26" />
-        <Precinct name="3B" votes="26" />
+        <Precinct name="3" votes="25" />
+        <Precinct name="3A" votes="27" />
+        <Precinct name="3B" votes="27" />
         <Precinct name="3C" votes="21" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="22" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="24" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="16" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="36" />
-        <Precinct name="4D" votes="34" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="25" />
+        <Precinct name="4C" votes="42" />
+        <Precinct name="4D" votes="35" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -3524,7 +3524,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Kyle Hawkins" party="REP" totalVotes="34413">
+    <Choice key="001" text="REP Kyle Hawkins" party="REP" totalVotes="34466">
       <VoteType name="EARLY VOTING" votes="26685">
         <Precinct name="1" votes="1579" />
         <Precinct name="1A" votes="762" />
@@ -3583,37 +3583,37 @@
         <Precinct name="4E" votes="242" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="885">
-        <Precinct name="1" votes="55" />
-        <Precinct name="1A" votes="28" />
-        <Precinct name="1B" votes="38" />
-        <Precinct name="1C" votes="58" />
-        <Precinct name="1D" votes="10" />
-        <Precinct name="1E" votes="64" />
-        <Precinct name="2" votes="72" />
-        <Precinct name="2A" votes="58" />
-        <Precinct name="2B" votes="26" />
+      <VoteType name="BALLOT BY MAIL" votes="938">
+        <Precinct name="1" votes="58" />
+        <Precinct name="1A" votes="29" />
+        <Precinct name="1B" votes="41" />
+        <Precinct name="1C" votes="63" />
+        <Precinct name="1D" votes="12" />
+        <Precinct name="1E" votes="66" />
+        <Precinct name="2" votes="73" />
+        <Precinct name="2A" votes="59" />
+        <Precinct name="2B" votes="27" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="16" />
-        <Precinct name="2F" votes="17" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="17" />
+        <Precinct name="2F" votes="19" />
+        <Precinct name="3" votes="24" />
         <Precinct name="3A" votes="41" />
-        <Precinct name="3B" votes="45" />
-        <Precinct name="3C" votes="42" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="40" />
-        <Precinct name="3F" votes="50" />
+        <Precinct name="3B" votes="46" />
+        <Precinct name="3C" votes="44" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="46" />
+        <Precinct name="3F" votes="51" />
         <Precinct name="4" votes="27" />
-        <Precinct name="4A" votes="18" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="50" />
+        <Precinct name="4A" votes="22" />
+        <Precinct name="4B" votes="15" />
+        <Precinct name="4C" votes="59" />
         <Precinct name="4D" votes="24" />
-        <Precinct name="4E" votes="20" />
+        <Precinct name="4E" votes="21" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Kristen Hawkins" party="DEM" totalVotes="18926">
+    <Choice key="002" text="DEM Kristen Hawkins" party="DEM" totalVotes="18962">
       <VoteType name="EARLY VOTING" votes="15217">
         <Precinct name="1" votes="794" />
         <Precinct name="1A" votes="624" />
@@ -3672,33 +3672,33 @@
         <Precinct name="4E" votes="150" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="586">
+      <VoteType name="BALLOT BY MAIL" votes="622">
         <Precinct name="1" votes="30" />
-        <Precinct name="1A" votes="21" />
-        <Precinct name="1B" votes="32" />
-        <Precinct name="1C" votes="23" />
+        <Precinct name="1A" votes="24" />
+        <Precinct name="1B" votes="34" />
+        <Precinct name="1C" votes="24" />
         <Precinct name="1D" votes="12" />
-        <Precinct name="1E" votes="37" />
-        <Precinct name="2" votes="52" />
-        <Precinct name="2A" votes="28" />
+        <Precinct name="1E" votes="39" />
+        <Precinct name="2" votes="53" />
+        <Precinct name="2A" votes="30" />
         <Precinct name="2B" votes="10" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="19" />
-        <Precinct name="2E" votes="18" />
+        <Precinct name="2D" votes="23" />
+        <Precinct name="2E" votes="20" />
         <Precinct name="2F" votes="15" />
-        <Precinct name="3" votes="22" />
-        <Precinct name="3A" votes="27" />
-        <Precinct name="3B" votes="26" />
+        <Precinct name="3" votes="24" />
+        <Precinct name="3A" votes="28" />
+        <Precinct name="3B" votes="27" />
         <Precinct name="3C" votes="19" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="22" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="24" />
         <Precinct name="3F" votes="17" />
         <Precinct name="4" votes="18" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="36" />
-        <Precinct name="4D" votes="34" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="25" />
+        <Precinct name="4C" votes="42" />
+        <Precinct name="4D" votes="35" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -3733,7 +3733,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Brett Busby" party="REP" totalVotes="34763">
+    <Choice key="001" text="REP Brett Busby" party="REP" totalVotes="34818">
       <VoteType name="EARLY VOTING" votes="26974">
         <Precinct name="1" votes="1605" />
         <Precinct name="1A" votes="775" />
@@ -3792,37 +3792,37 @@
         <Precinct name="4E" votes="238" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="899">
-        <Precinct name="1" votes="57" />
-        <Precinct name="1A" votes="29" />
-        <Precinct name="1B" votes="39" />
-        <Precinct name="1C" votes="57" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="65" />
-        <Precinct name="2" votes="75" />
-        <Precinct name="2A" votes="60" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="954">
+        <Precinct name="1" votes="60" />
+        <Precinct name="1A" votes="30" />
+        <Precinct name="1B" votes="42" />
+        <Precinct name="1C" votes="62" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="67" />
+        <Precinct name="2" votes="76" />
+        <Precinct name="2A" votes="61" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="16" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="17" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="18" />
+        <Precinct name="2F" votes="19" />
+        <Precinct name="3" votes="25" />
         <Precinct name="3A" votes="42" />
-        <Precinct name="3B" votes="45" />
-        <Precinct name="3C" votes="42" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="40" />
-        <Precinct name="3F" votes="51" />
+        <Precinct name="3B" votes="46" />
+        <Precinct name="3C" votes="44" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="46" />
+        <Precinct name="3F" votes="52" />
         <Precinct name="4" votes="29" />
-        <Precinct name="4A" votes="18" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="50" />
+        <Precinct name="4A" votes="23" />
+        <Precinct name="4B" votes="15" />
+        <Precinct name="4C" votes="59" />
         <Precinct name="4D" votes="25" />
-        <Precinct name="4E" votes="21" />
+        <Precinct name="4E" votes="22" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Gisela D. Triana" party="DEM" totalVotes="18554">
+    <Choice key="002" text="DEM Gisela D. Triana" party="DEM" totalVotes="18588">
       <VoteType name="EARLY VOTING" votes="14914">
         <Precinct name="1" votes="770" />
         <Precinct name="1A" votes="612" />
@@ -3881,33 +3881,33 @@
         <Precinct name="4E" votes="152" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="573">
+      <VoteType name="BALLOT BY MAIL" votes="607">
         <Precinct name="1" votes="29" />
-        <Precinct name="1A" votes="20" />
-        <Precinct name="1B" votes="31" />
-        <Precinct name="1C" votes="22" />
+        <Precinct name="1A" votes="22" />
+        <Precinct name="1B" votes="33" />
+        <Precinct name="1C" votes="23" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="37" />
-        <Precinct name="2" votes="47" />
-        <Precinct name="2A" votes="25" />
+        <Precinct name="1E" votes="39" />
+        <Precinct name="2" votes="48" />
+        <Precinct name="2A" votes="27" />
         <Precinct name="2B" votes="10" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="18" />
+        <Precinct name="2D" votes="22" />
+        <Precinct name="2E" votes="20" />
         <Precinct name="2F" votes="14" />
-        <Precinct name="3" votes="23" />
-        <Precinct name="3A" votes="26" />
-        <Precinct name="3B" votes="26" />
+        <Precinct name="3" votes="24" />
+        <Precinct name="3A" votes="27" />
+        <Precinct name="3B" votes="27" />
         <Precinct name="3C" votes="20" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="22" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="24" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="16" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="36" />
-        <Precinct name="4D" votes="35" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="25" />
+        <Precinct name="4C" votes="42" />
+        <Precinct name="4D" votes="36" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="3" />
       </VoteType>
     </Choice>
@@ -3942,7 +3942,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Thomas Smith" party="REP" totalVotes="34502">
+    <Choice key="001" text="REP Thomas Smith" party="REP" totalVotes="34558">
       <VoteType name="EARLY VOTING" votes="26819">
         <Precinct name="1" votes="1599" />
         <Precinct name="1A" votes="764" />
@@ -4001,37 +4001,37 @@
         <Precinct name="4E" votes="237" />
         <Precinct name="4F" votes="42" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="889">
-        <Precinct name="1" votes="55" />
-        <Precinct name="1A" votes="29" />
-        <Precinct name="1B" votes="38" />
-        <Precinct name="1C" votes="58" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="63" />
-        <Precinct name="2" votes="73" />
-        <Precinct name="2A" votes="58" />
-        <Precinct name="2B" votes="28" />
+      <VoteType name="BALLOT BY MAIL" votes="945">
+        <Precinct name="1" votes="58" />
+        <Precinct name="1A" votes="30" />
+        <Precinct name="1B" votes="41" />
+        <Precinct name="1C" votes="63" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="65" />
+        <Precinct name="2" votes="74" />
+        <Precinct name="2A" votes="59" />
+        <Precinct name="2B" votes="29" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="14" />
-        <Precinct name="2E" votes="14" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="15" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="25" />
         <Precinct name="3A" votes="43" />
-        <Precinct name="3B" votes="45" />
-        <Precinct name="3C" votes="41" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="41" />
-        <Precinct name="3F" votes="51" />
+        <Precinct name="3B" votes="46" />
+        <Precinct name="3C" votes="43" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="47" />
+        <Precinct name="3F" votes="52" />
         <Precinct name="4" votes="28" />
-        <Precinct name="4A" votes="18" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="49" />
+        <Precinct name="4A" votes="23" />
+        <Precinct name="4B" votes="16" />
+        <Precinct name="4C" votes="58" />
         <Precinct name="4D" votes="26" />
-        <Precinct name="4E" votes="21" />
+        <Precinct name="4E" votes="22" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Okey Anyiam" party="DEM" totalVotes="17494">
+    <Choice key="002" text="DEM Okey Anyiam" party="DEM" totalVotes="17524">
       <VoteType name="EARLY VOTING" votes="14142">
         <Precinct name="1" votes="727" />
         <Precinct name="1A" votes="585" />
@@ -4090,37 +4090,37 @@
         <Precinct name="4E" votes="135" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="554">
+      <VoteType name="BALLOT BY MAIL" votes="584">
         <Precinct name="1" votes="28" />
-        <Precinct name="1A" votes="18" />
-        <Precinct name="1B" votes="32" />
+        <Precinct name="1A" votes="20" />
+        <Precinct name="1B" votes="34" />
         <Precinct name="1C" votes="22" />
         <Precinct name="1D" votes="11" />
-        <Precinct name="1E" votes="38" />
-        <Precinct name="2" votes="45" />
-        <Precinct name="2A" votes="27" />
+        <Precinct name="1E" votes="40" />
+        <Precinct name="2" votes="46" />
+        <Precinct name="2A" votes="28" />
         <Precinct name="2B" votes="9" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="21" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="23" />
         <Precinct name="2F" votes="14" />
-        <Precinct name="3" votes="22" />
-        <Precinct name="3A" votes="24" />
-        <Precinct name="3B" votes="25" />
+        <Precinct name="3" votes="23" />
+        <Precinct name="3A" votes="25" />
+        <Precinct name="3B" votes="26" />
         <Precinct name="3C" votes="17" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="18" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="20" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="15" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="37" />
-        <Precinct name="4D" votes="31" />
-        <Precinct name="4E" votes="15" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="24" />
+        <Precinct name="4C" votes="43" />
+        <Precinct name="4D" votes="32" />
+        <Precinct name="4E" votes="16" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Mark Ash" party="LIB" totalVotes="1276">
+    <Choice key="003" text="LIB Mark Ash" party="LIB" totalVotes="1280">
       <VoteType name="EARLY VOTING" votes="887">
         <Precinct name="1" votes="43" />
         <Precinct name="1A" votes="34" />
@@ -4179,18 +4179,18 @@
         <Precinct name="4E" votes="21" />
         <Precinct name="4F" votes="1" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="18">
+      <VoteType name="BALLOT BY MAIL" votes="22">
         <Precinct name="1" votes="1" />
-        <Precinct name="1A" votes="1" />
+        <Precinct name="1A" votes="2" />
         <Precinct name="1B" votes="0" />
-        <Precinct name="1C" votes="1" />
+        <Precinct name="1C" votes="2" />
         <Precinct name="1D" votes="2" />
         <Precinct name="1E" votes="1" />
         <Precinct name="2" votes="3" />
-        <Precinct name="2A" votes="1" />
+        <Precinct name="2A" votes="2" />
         <Precinct name="2B" votes="0" />
         <Precinct name="2C" votes="0" />
-        <Precinct name="2D" votes="1" />
+        <Precinct name="2D" votes="2" />
         <Precinct name="2E" votes="0" />
         <Precinct name="2F" votes="0" />
         <Precinct name="3" votes="0" />
@@ -4240,7 +4240,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Kevin Patrick Yeary" party="REP" totalVotes="34793">
+    <Choice key="001" text="REP Kevin Patrick Yeary" party="REP" totalVotes="34849">
       <VoteType name="EARLY VOTING" votes="26978">
         <Precinct name="1" votes="1603" />
         <Precinct name="1A" votes="770" />
@@ -4299,37 +4299,37 @@
         <Precinct name="4E" votes="240" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="893">
-        <Precinct name="1" votes="56" />
-        <Precinct name="1A" votes="27" />
-        <Precinct name="1B" votes="43" />
-        <Precinct name="1C" votes="60" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="66" />
-        <Precinct name="2" votes="72" />
-        <Precinct name="2A" votes="60" />
-        <Precinct name="2B" votes="27" />
+      <VoteType name="BALLOT BY MAIL" votes="949">
+        <Precinct name="1" votes="59" />
+        <Precinct name="1A" votes="28" />
+        <Precinct name="1B" votes="46" />
+        <Precinct name="1C" votes="65" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="68" />
+        <Precinct name="2" votes="73" />
+        <Precinct name="2A" votes="61" />
+        <Precinct name="2B" votes="28" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="16" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="17" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="25" />
         <Precinct name="3A" votes="42" />
-        <Precinct name="3B" votes="45" />
-        <Precinct name="3C" votes="40" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="39" />
-        <Precinct name="3F" votes="50" />
+        <Precinct name="3B" votes="46" />
+        <Precinct name="3C" votes="42" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="45" />
+        <Precinct name="3F" votes="51" />
         <Precinct name="4" votes="28" />
-        <Precinct name="4A" votes="18" />
-        <Precinct name="4B" votes="15" />
-        <Precinct name="4C" votes="49" />
+        <Precinct name="4A" votes="23" />
+        <Precinct name="4B" votes="17" />
+        <Precinct name="4C" votes="58" />
         <Precinct name="4D" votes="25" />
-        <Precinct name="4E" votes="19" />
+        <Precinct name="4E" votes="20" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Audra Riley" party="DEM" totalVotes="18473">
+    <Choice key="002" text="DEM Audra Riley" party="DEM" totalVotes="18507">
       <VoteType name="EARLY VOTING" votes="14884">
         <Precinct name="1" votes="770" />
         <Precinct name="1A" votes="610" />
@@ -4388,33 +4388,33 @@
         <Precinct name="4E" votes="151" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="557">
+      <VoteType name="BALLOT BY MAIL" votes="591">
         <Precinct name="1" votes="27" />
-        <Precinct name="1A" votes="21" />
-        <Precinct name="1B" votes="27" />
-        <Precinct name="1C" votes="21" />
+        <Precinct name="1A" votes="24" />
+        <Precinct name="1B" votes="29" />
+        <Precinct name="1C" votes="22" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="35" />
-        <Precinct name="2" votes="47" />
-        <Precinct name="2A" votes="25" />
+        <Precinct name="1E" votes="37" />
+        <Precinct name="2" votes="48" />
+        <Precinct name="2A" votes="27" />
         <Precinct name="2B" votes="9" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="18" />
+        <Precinct name="2D" votes="22" />
+        <Precinct name="2E" votes="20" />
         <Precinct name="2F" votes="15" />
-        <Precinct name="3" votes="21" />
-        <Precinct name="3A" votes="25" />
-        <Precinct name="3B" votes="24" />
+        <Precinct name="3" votes="22" />
+        <Precinct name="3A" votes="26" />
+        <Precinct name="3B" votes="25" />
         <Precinct name="3C" votes="20" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="20" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="22" />
         <Precinct name="3F" votes="17" />
         <Precinct name="4" votes="17" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="21" />
-        <Precinct name="4C" votes="36" />
-        <Precinct name="4D" votes="33" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="23" />
+        <Precinct name="4C" votes="42" />
+        <Precinct name="4D" votes="34" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="3" />
       </VoteType>
     </Choice>
@@ -4449,7 +4449,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP John Messinger" party="REP" totalVotes="34584">
+    <Choice key="001" text="REP John Messinger" party="REP" totalVotes="34640">
       <VoteType name="EARLY VOTING" votes="26815">
         <Precinct name="1" votes="1592" />
         <Precinct name="1A" votes="773" />
@@ -4508,37 +4508,37 @@
         <Precinct name="4E" votes="236" />
         <Precinct name="4F" votes="42" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="876">
-        <Precinct name="1" votes="56" />
-        <Precinct name="1A" votes="27" />
-        <Precinct name="1B" votes="38" />
-        <Precinct name="1C" votes="57" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="64" />
-        <Precinct name="2" votes="71" />
-        <Precinct name="2A" votes="56" />
-        <Precinct name="2B" votes="28" />
+      <VoteType name="BALLOT BY MAIL" votes="932">
+        <Precinct name="1" votes="59" />
+        <Precinct name="1A" votes="28" />
+        <Precinct name="1B" votes="41" />
+        <Precinct name="1C" votes="62" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="66" />
+        <Precinct name="2" votes="72" />
+        <Precinct name="2A" votes="57" />
+        <Precinct name="2B" votes="29" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="18" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="25" />
         <Precinct name="3A" votes="38" />
-        <Precinct name="3B" votes="44" />
-        <Precinct name="3C" votes="40" />
-        <Precinct name="3D" votes="21" />
-        <Precinct name="3E" votes="40" />
-        <Precinct name="3F" votes="50" />
+        <Precinct name="3B" votes="45" />
+        <Precinct name="3C" votes="42" />
+        <Precinct name="3D" votes="22" />
+        <Precinct name="3E" votes="46" />
+        <Precinct name="3F" votes="51" />
         <Precinct name="4" votes="26" />
-        <Precinct name="4A" votes="18" />
-        <Precinct name="4B" votes="15" />
-        <Precinct name="4C" votes="49" />
+        <Precinct name="4A" votes="23" />
+        <Precinct name="4B" votes="17" />
+        <Precinct name="4C" votes="58" />
         <Precinct name="4D" votes="25" />
-        <Precinct name="4E" votes="21" />
+        <Precinct name="4E" votes="22" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Holly Taylor" party="DEM" totalVotes="18651">
+    <Choice key="002" text="DEM Holly Taylor" party="DEM" totalVotes="18684">
       <VoteType name="EARLY VOTING" votes="15028">
         <Precinct name="1" votes="779" />
         <Precinct name="1A" votes="611" />
@@ -4597,33 +4597,33 @@
         <Precinct name="4E" votes="154" />
         <Precinct name="4F" votes="15" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="570">
+      <VoteType name="BALLOT BY MAIL" votes="603">
         <Precinct name="1" votes="30" />
-        <Precinct name="1A" votes="21" />
-        <Precinct name="1B" votes="32" />
-        <Precinct name="1C" votes="23" />
+        <Precinct name="1A" votes="24" />
+        <Precinct name="1B" votes="34" />
+        <Precinct name="1C" votes="24" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="36" />
-        <Precinct name="2" votes="47" />
-        <Precinct name="2A" votes="28" />
+        <Precinct name="1E" votes="38" />
+        <Precinct name="2" votes="48" />
+        <Precinct name="2A" votes="29" />
         <Precinct name="2B" votes="7" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="18" />
+        <Precinct name="2D" votes="22" />
+        <Precinct name="2E" votes="20" />
         <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="22" />
-        <Precinct name="3A" votes="26" />
-        <Precinct name="3B" votes="25" />
+        <Precinct name="3" votes="23" />
+        <Precinct name="3A" votes="27" />
+        <Precinct name="3B" votes="26" />
         <Precinct name="3C" votes="20" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="20" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="22" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="18" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="21" />
-        <Precinct name="4C" votes="35" />
-        <Precinct name="4D" votes="34" />
-        <Precinct name="4E" votes="15" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="23" />
+        <Precinct name="4C" votes="41" />
+        <Precinct name="4D" votes="35" />
+        <Precinct name="4E" votes="16" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -4658,7 +4658,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Kason Huddleston" party="REP" totalVotes="34209">
+    <Choice key="001" text="REP Kason Huddleston" party="REP" totalVotes="34265">
       <VoteType name="EARLY VOTING" votes="26581">
         <Precinct name="1" votes="1581" />
         <Precinct name="1A" votes="766" />
@@ -4717,37 +4717,37 @@
         <Precinct name="4E" votes="240" />
         <Precinct name="4F" votes="44" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="784">
-        <Precinct name="1" votes="52" />
-        <Precinct name="1A" votes="26" />
-        <Precinct name="1B" votes="37" />
-        <Precinct name="1C" votes="52" />
-        <Precinct name="1D" votes="7" />
-        <Precinct name="1E" votes="58" />
-        <Precinct name="2" votes="65" />
-        <Precinct name="2A" votes="52" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="840">
+        <Precinct name="1" votes="55" />
+        <Precinct name="1A" votes="27" />
+        <Precinct name="1B" votes="40" />
+        <Precinct name="1C" votes="58" />
+        <Precinct name="1D" votes="9" />
+        <Precinct name="1E" votes="60" />
+        <Precinct name="2" votes="66" />
+        <Precinct name="2A" votes="53" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="10" />
         <Precinct name="2D" votes="14" />
-        <Precinct name="2E" votes="16" />
-        <Precinct name="2F" votes="15" />
-        <Precinct name="3" votes="13" />
+        <Precinct name="2E" votes="17" />
+        <Precinct name="2F" votes="17" />
+        <Precinct name="3" votes="19" />
         <Precinct name="3A" votes="35" />
-        <Precinct name="3B" votes="39" />
-        <Precinct name="3C" votes="35" />
-        <Precinct name="3D" votes="20" />
-        <Precinct name="3E" votes="33" />
-        <Precinct name="3F" votes="45" />
+        <Precinct name="3B" votes="40" />
+        <Precinct name="3C" votes="37" />
+        <Precinct name="3D" votes="21" />
+        <Precinct name="3E" votes="39" />
+        <Precinct name="3F" votes="46" />
         <Precinct name="4" votes="22" />
-        <Precinct name="4A" votes="19" />
-        <Precinct name="4B" votes="10" />
-        <Precinct name="4C" votes="39" />
+        <Precinct name="4A" votes="24" />
+        <Precinct name="4B" votes="11" />
+        <Precinct name="4C" votes="48" />
         <Precinct name="4D" votes="20" />
-        <Precinct name="4E" votes="20" />
+        <Precinct name="4E" votes="21" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Ericka Ledferd" party="DEM" totalVotes="18908">
+    <Choice key="002" text="DEM Ericka Ledferd" party="DEM" totalVotes="18942">
       <VoteType name="EARLY VOTING" votes="15274">
         <Precinct name="1" votes="791" />
         <Precinct name="1A" votes="622" />
@@ -4806,33 +4806,33 @@
         <Precinct name="4E" votes="153" />
         <Precinct name="4F" votes="13" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="517">
+      <VoteType name="BALLOT BY MAIL" votes="551">
         <Precinct name="1" votes="29" />
-        <Precinct name="1A" votes="19" />
-        <Precinct name="1B" votes="29" />
+        <Precinct name="1A" votes="22" />
+        <Precinct name="1B" votes="31" />
         <Precinct name="1C" votes="22" />
         <Precinct name="1D" votes="7" />
-        <Precinct name="1E" votes="32" />
-        <Precinct name="2" votes="42" />
-        <Precinct name="2A" votes="29" />
+        <Precinct name="1E" votes="34" />
+        <Precinct name="2" votes="43" />
+        <Precinct name="2A" votes="31" />
         <Precinct name="2B" votes="6" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="17" />
-        <Precinct name="2E" votes="18" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="20" />
         <Precinct name="2F" votes="15" />
-        <Precinct name="3" votes="21" />
-        <Precinct name="3A" votes="24" />
-        <Precinct name="3B" votes="23" />
+        <Precinct name="3" votes="22" />
+        <Precinct name="3A" votes="25" />
+        <Precinct name="3B" votes="24" />
         <Precinct name="3C" votes="18" />
-        <Precinct name="3D" votes="2" />
-        <Precinct name="3E" votes="20" />
+        <Precinct name="3D" votes="3" />
+        <Precinct name="3E" votes="22" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="14" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="17" />
-        <Precinct name="4C" votes="28" />
-        <Precinct name="4D" votes="28" />
-        <Precinct name="4E" votes="15" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="20" />
+        <Precinct name="4C" votes="34" />
+        <Precinct name="4D" votes="29" />
+        <Precinct name="4E" votes="16" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -4867,7 +4867,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Bob Hall" party="REP" totalVotes="34565">
+    <Choice key="001" text="REP Bob Hall" party="REP" totalVotes="34621">
       <VoteType name="EARLY VOTING" votes="26835">
         <Precinct name="1" votes="1594" />
         <Precinct name="1A" votes="773" />
@@ -4926,37 +4926,37 @@
         <Precinct name="4E" votes="238" />
         <Precinct name="4F" votes="42" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="802">
-        <Precinct name="1" votes="55" />
-        <Precinct name="1A" votes="26" />
-        <Precinct name="1B" votes="38" />
-        <Precinct name="1C" votes="51" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="61" />
-        <Precinct name="2" votes="68" />
-        <Precinct name="2A" votes="53" />
-        <Precinct name="2B" votes="27" />
+      <VoteType name="BALLOT BY MAIL" votes="858">
+        <Precinct name="1" votes="58" />
+        <Precinct name="1A" votes="27" />
+        <Precinct name="1B" votes="41" />
+        <Precinct name="1C" votes="56" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="63" />
+        <Precinct name="2" votes="69" />
+        <Precinct name="2A" votes="55" />
+        <Precinct name="2B" votes="28" />
         <Precinct name="2C" votes="10" />
         <Precinct name="2D" votes="13" />
-        <Precinct name="2E" votes="14" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="14" />
+        <Precinct name="2E" votes="15" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="20" />
         <Precinct name="3A" votes="37" />
-        <Precinct name="3B" votes="42" />
-        <Precinct name="3C" votes="37" />
-        <Precinct name="3D" votes="19" />
-        <Precinct name="3E" votes="32" />
-        <Precinct name="3F" votes="45" />
+        <Precinct name="3B" votes="43" />
+        <Precinct name="3C" votes="39" />
+        <Precinct name="3D" votes="20" />
+        <Precinct name="3E" votes="38" />
+        <Precinct name="3F" votes="46" />
         <Precinct name="4" votes="24" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="11" />
-        <Precinct name="4C" votes="40" />
+        <Precinct name="4A" votes="22" />
+        <Precinct name="4B" votes="12" />
+        <Precinct name="4C" votes="49" />
         <Precinct name="4D" votes="21" />
-        <Precinct name="4E" votes="18" />
+        <Precinct name="4E" votes="19" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Keenen Colbert" party="DEM" totalVotes="18652">
+    <Choice key="002" text="DEM Keenen Colbert" party="DEM" totalVotes="18686">
       <VoteType name="EARLY VOTING" votes="15077">
         <Precinct name="1" votes="785" />
         <Precinct name="1A" votes="607" />
@@ -5015,33 +5015,33 @@
         <Precinct name="4E" votes="152" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="519">
+      <VoteType name="BALLOT BY MAIL" votes="553">
         <Precinct name="1" votes="26" />
-        <Precinct name="1A" votes="19" />
-        <Precinct name="1B" votes="28" />
-        <Precinct name="1C" votes="22" />
+        <Precinct name="1A" votes="22" />
+        <Precinct name="1B" votes="30" />
+        <Precinct name="1C" votes="23" />
         <Precinct name="1D" votes="11" />
-        <Precinct name="1E" votes="34" />
-        <Precinct name="2" votes="39" />
-        <Precinct name="2A" votes="28" />
+        <Precinct name="1E" votes="36" />
+        <Precinct name="2" votes="40" />
+        <Precinct name="2A" votes="29" />
         <Precinct name="2B" votes="6" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="16" />
-        <Precinct name="2E" votes="19" />
+        <Precinct name="2D" votes="20" />
+        <Precinct name="2E" votes="21" />
         <Precinct name="2F" votes="14" />
-        <Precinct name="3" votes="20" />
-        <Precinct name="3A" votes="23" />
-        <Precinct name="3B" votes="23" />
+        <Precinct name="3" votes="21" />
+        <Precinct name="3A" votes="24" />
+        <Precinct name="3B" votes="24" />
         <Precinct name="3C" votes="20" />
-        <Precinct name="3D" votes="2" />
-        <Precinct name="3E" votes="21" />
+        <Precinct name="3D" votes="3" />
+        <Precinct name="3E" votes="23" />
         <Precinct name="3F" votes="15" />
         <Precinct name="4" votes="14" />
-        <Precinct name="4A" votes="16" />
-        <Precinct name="4B" votes="19" />
-        <Precinct name="4C" votes="31" />
-        <Precinct name="4D" votes="30" />
-        <Precinct name="4E" votes="14" />
+        <Precinct name="4A" votes="17" />
+        <Precinct name="4B" votes="22" />
+        <Precinct name="4C" votes="37" />
+        <Precinct name="4D" votes="31" />
+        <Precinct name="4E" votes="15" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -5076,7 +5076,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Katrina Pierson" party="REP" totalVotes="33655">
+    <Choice key="001" text="REP Katrina Pierson" party="REP" totalVotes="33712">
       <VoteType name="EARLY VOTING" votes="26149">
         <Precinct name="1" votes="1527" />
         <Precinct name="1A" votes="748" />
@@ -5135,37 +5135,37 @@
         <Precinct name="4E" votes="236" />
         <Precinct name="4F" votes="44" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="729">
-        <Precinct name="1" votes="53" />
-        <Precinct name="1A" votes="25" />
-        <Precinct name="1B" votes="34" />
-        <Precinct name="1C" votes="47" />
-        <Precinct name="1D" votes="8" />
-        <Precinct name="1E" votes="57" />
-        <Precinct name="2" votes="60" />
-        <Precinct name="2A" votes="44" />
-        <Precinct name="2B" votes="27" />
+      <VoteType name="BALLOT BY MAIL" votes="786">
+        <Precinct name="1" votes="56" />
+        <Precinct name="1A" votes="26" />
+        <Precinct name="1B" votes="37" />
+        <Precinct name="1C" votes="53" />
+        <Precinct name="1D" votes="10" />
+        <Precinct name="1E" votes="59" />
+        <Precinct name="2" votes="61" />
+        <Precinct name="2A" votes="46" />
+        <Precinct name="2B" votes="28" />
         <Precinct name="2C" votes="9" />
         <Precinct name="2D" votes="13" />
-        <Precinct name="2E" votes="15" />
-        <Precinct name="2F" votes="15" />
-        <Precinct name="3" votes="13" />
+        <Precinct name="2E" votes="16" />
+        <Precinct name="2F" votes="17" />
+        <Precinct name="3" votes="19" />
         <Precinct name="3A" votes="38" />
-        <Precinct name="3B" votes="34" />
-        <Precinct name="3C" votes="31" />
-        <Precinct name="3D" votes="18" />
-        <Precinct name="3E" votes="29" />
-        <Precinct name="3F" votes="44" />
+        <Precinct name="3B" votes="35" />
+        <Precinct name="3C" votes="33" />
+        <Precinct name="3D" votes="19" />
+        <Precinct name="3E" votes="35" />
+        <Precinct name="3F" votes="45" />
         <Precinct name="4" votes="20" />
-        <Precinct name="4A" votes="14" />
-        <Precinct name="4B" votes="8" />
-        <Precinct name="4C" votes="33" />
+        <Precinct name="4A" votes="19" />
+        <Precinct name="4B" votes="9" />
+        <Precinct name="4C" votes="42" />
         <Precinct name="4D" votes="18" />
-        <Precinct name="4E" votes="18" />
+        <Precinct name="4E" votes="19" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Orlando Lopez" party="DEM" totalVotes="19106">
+    <Choice key="002" text="DEM Orlando Lopez" party="DEM" totalVotes="19140">
       <VoteType name="EARLY VOTING" votes="15495">
         <Precinct name="1" votes="829" />
         <Precinct name="1A" votes="633" />
@@ -5224,33 +5224,33 @@
         <Precinct name="4E" votes="155" />
         <Precinct name="4F" votes="13" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="453">
+      <VoteType name="BALLOT BY MAIL" votes="487">
         <Precinct name="1" votes="26" />
-        <Precinct name="1A" votes="14" />
-        <Precinct name="1B" votes="28" />
+        <Precinct name="1A" votes="17" />
+        <Precinct name="1B" votes="30" />
         <Precinct name="1C" votes="24" />
         <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="31" />
-        <Precinct name="2" votes="41" />
-        <Precinct name="2A" votes="25" />
+        <Precinct name="1E" votes="33" />
+        <Precinct name="2" votes="42" />
+        <Precinct name="2A" votes="27" />
         <Precinct name="2B" votes="5" />
         <Precinct name="2C" votes="6" />
-        <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="14" />
+        <Precinct name="2D" votes="19" />
+        <Precinct name="2E" votes="16" />
         <Precinct name="2F" votes="14" />
-        <Precinct name="3" votes="12" />
-        <Precinct name="3A" votes="20" />
-        <Precinct name="3B" votes="17" />
+        <Precinct name="3" votes="13" />
+        <Precinct name="3A" votes="21" />
+        <Precinct name="3B" votes="18" />
         <Precinct name="3C" votes="17" />
-        <Precinct name="3D" votes="2" />
-        <Precinct name="3E" votes="17" />
+        <Precinct name="3D" votes="3" />
+        <Precinct name="3E" votes="19" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="7" />
-        <Precinct name="4A" votes="12" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="28" />
-        <Precinct name="4D" votes="26" />
-        <Precinct name="4E" votes="11" />
+        <Precinct name="4A" votes="13" />
+        <Precinct name="4B" votes="17" />
+        <Precinct name="4C" votes="34" />
+        <Precinct name="4D" votes="27" />
+        <Precinct name="4E" votes="12" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -5285,7 +5285,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Scott Brister" party="REP" totalVotes="34799">
+    <Choice key="001" text="REP Scott Brister" party="REP" totalVotes="34854">
       <VoteType name="EARLY VOTING" votes="26962">
         <Precinct name="1" votes="1599" />
         <Precinct name="1A" votes="778" />
@@ -5344,37 +5344,37 @@
         <Precinct name="4E" votes="243" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="890">
-        <Precinct name="1" votes="56" />
-        <Precinct name="1A" votes="27" />
-        <Precinct name="1B" votes="41" />
-        <Precinct name="1C" votes="57" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="62" />
-        <Precinct name="2" votes="74" />
-        <Precinct name="2A" votes="58" />
-        <Precinct name="2B" votes="27" />
+      <VoteType name="BALLOT BY MAIL" votes="945">
+        <Precinct name="1" votes="59" />
+        <Precinct name="1A" votes="28" />
+        <Precinct name="1B" votes="44" />
+        <Precinct name="1C" votes="62" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="64" />
+        <Precinct name="2" votes="75" />
+        <Precinct name="2A" votes="59" />
+        <Precinct name="2B" votes="28" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="20" />
+        <Precinct name="2E" votes="18" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="26" />
         <Precinct name="3A" votes="43" />
-        <Precinct name="3B" votes="45" />
-        <Precinct name="3C" votes="42" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="37" />
-        <Precinct name="3F" votes="51" />
+        <Precinct name="3B" votes="46" />
+        <Precinct name="3C" votes="44" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="43" />
+        <Precinct name="3F" votes="52" />
         <Precinct name="4" votes="28" />
-        <Precinct name="4A" votes="19" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="47" />
+        <Precinct name="4A" votes="24" />
+        <Precinct name="4B" votes="15" />
+        <Precinct name="4C" votes="56" />
         <Precinct name="4D" votes="26" />
-        <Precinct name="4E" votes="21" />
+        <Precinct name="4E" votes="22" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Jerry Zimmerer" party="DEM" totalVotes="18374">
+    <Choice key="002" text="DEM Jerry Zimmerer" party="DEM" totalVotes="18409">
       <VoteType name="EARLY VOTING" votes="14825">
         <Precinct name="1" votes="771" />
         <Precinct name="1A" votes="604" />
@@ -5433,33 +5433,33 @@
         <Precinct name="4E" votes="148" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="567">
+      <VoteType name="BALLOT BY MAIL" votes="602">
         <Precinct name="1" votes="29" />
-        <Precinct name="1A" votes="21" />
-        <Precinct name="1B" votes="29" />
-        <Precinct name="1C" votes="23" />
+        <Precinct name="1A" votes="24" />
+        <Precinct name="1B" votes="31" />
+        <Precinct name="1C" votes="24" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="39" />
-        <Precinct name="2" votes="44" />
-        <Precinct name="2A" votes="25" />
+        <Precinct name="1E" votes="41" />
+        <Precinct name="2" votes="45" />
+        <Precinct name="2A" votes="27" />
         <Precinct name="2B" votes="10" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="18" />
-        <Precinct name="2E" votes="18" />
+        <Precinct name="2D" votes="22" />
+        <Precinct name="2E" votes="20" />
         <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="22" />
-        <Precinct name="3A" votes="24" />
-        <Precinct name="3B" votes="26" />
+        <Precinct name="3" votes="23" />
+        <Precinct name="3A" votes="25" />
+        <Precinct name="3B" votes="27" />
         <Precinct name="3C" votes="18" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="22" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="24" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="17" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="37" />
-        <Precinct name="4D" votes="32" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="25" />
+        <Precinct name="4C" votes="43" />
+        <Precinct name="4D" votes="33" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -5494,7 +5494,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Scott K. Field" party="REP" totalVotes="34684">
+    <Choice key="001" text="REP Scott K. Field" party="REP" totalVotes="34740">
       <VoteType name="EARLY VOTING" votes="26915">
         <Precinct name="1" votes="1594" />
         <Precinct name="1A" votes="780" />
@@ -5553,37 +5553,37 @@
         <Precinct name="4E" votes="240" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="874">
-        <Precinct name="1" votes="57" />
-        <Precinct name="1A" votes="27" />
-        <Precinct name="1B" votes="39" />
-        <Precinct name="1C" votes="57" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="61" />
-        <Precinct name="2" votes="72" />
-        <Precinct name="2A" votes="56" />
-        <Precinct name="2B" votes="27" />
+      <VoteType name="BALLOT BY MAIL" votes="930">
+        <Precinct name="1" votes="60" />
+        <Precinct name="1A" votes="28" />
+        <Precinct name="1B" votes="42" />
+        <Precinct name="1C" votes="63" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="63" />
+        <Precinct name="2" votes="73" />
+        <Precinct name="2A" votes="57" />
+        <Precinct name="2B" votes="28" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="16" />
-        <Precinct name="2E" votes="14" />
-        <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="18" />
+        <Precinct name="2E" votes="15" />
+        <Precinct name="2F" votes="18" />
+        <Precinct name="3" votes="24" />
         <Precinct name="3A" votes="43" />
-        <Precinct name="3B" votes="45" />
-        <Precinct name="3C" votes="41" />
-        <Precinct name="3D" votes="21" />
-        <Precinct name="3E" votes="37" />
-        <Precinct name="3F" votes="50" />
+        <Precinct name="3B" votes="46" />
+        <Precinct name="3C" votes="43" />
+        <Precinct name="3D" votes="22" />
+        <Precinct name="3E" votes="43" />
+        <Precinct name="3F" votes="51" />
         <Precinct name="4" votes="28" />
-        <Precinct name="4A" votes="18" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="47" />
+        <Precinct name="4A" votes="23" />
+        <Precinct name="4B" votes="15" />
+        <Precinct name="4C" votes="56" />
         <Precinct name="4D" votes="25" />
-        <Precinct name="4E" votes="21" />
+        <Precinct name="4E" votes="22" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Tom Baker" party="DEM" totalVotes="18463">
+    <Choice key="002" text="DEM Tom Baker" party="DEM" totalVotes="18497">
       <VoteType name="EARLY VOTING" votes="14858">
         <Precinct name="1" votes="774" />
         <Precinct name="1A" votes="605" />
@@ -5642,33 +5642,33 @@
         <Precinct name="4E" votes="151" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="570">
+      <VoteType name="BALLOT BY MAIL" votes="604">
         <Precinct name="1" votes="28" />
-        <Precinct name="1A" votes="21" />
-        <Precinct name="1B" votes="31" />
+        <Precinct name="1A" votes="24" />
+        <Precinct name="1B" votes="33" />
         <Precinct name="1C" votes="24" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="38" />
-        <Precinct name="2" votes="45" />
-        <Precinct name="2A" votes="24" />
+        <Precinct name="1E" votes="40" />
+        <Precinct name="2" votes="46" />
+        <Precinct name="2A" votes="26" />
         <Precinct name="2B" votes="10" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="17" />
-        <Precinct name="2E" votes="21" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="23" />
         <Precinct name="2F" votes="16" />
-        <Precinct name="3" votes="21" />
-        <Precinct name="3A" votes="24" />
-        <Precinct name="3B" votes="26" />
+        <Precinct name="3" votes="22" />
+        <Precinct name="3A" votes="25" />
+        <Precinct name="3B" votes="27" />
         <Precinct name="3C" votes="18" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="21" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="23" />
         <Precinct name="3F" votes="17" />
         <Precinct name="4" votes="17" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="37" />
-        <Precinct name="4D" votes="32" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="25" />
+        <Precinct name="4C" votes="43" />
+        <Precinct name="4D" votes="33" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="3" />
       </VoteType>
     </Choice>
@@ -5703,7 +5703,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP April Farris" party="REP" totalVotes="34869">
+    <Choice key="001" text="REP April Farris" party="REP" totalVotes="34923">
       <VoteType name="EARLY VOTING" votes="27038">
         <Precinct name="1" votes="1600" />
         <Precinct name="1A" votes="775" />
@@ -5762,37 +5762,37 @@
         <Precinct name="4E" votes="241" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="885">
-        <Precinct name="1" votes="56" />
-        <Precinct name="1A" votes="25" />
-        <Precinct name="1B" votes="41" />
-        <Precinct name="1C" votes="57" />
-        <Precinct name="1D" votes="9" />
-        <Precinct name="1E" votes="62" />
-        <Precinct name="2" votes="70" />
-        <Precinct name="2A" votes="59" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="939">
+        <Precinct name="1" votes="59" />
+        <Precinct name="1A" votes="26" />
+        <Precinct name="1B" votes="44" />
+        <Precinct name="1C" votes="62" />
+        <Precinct name="1D" votes="11" />
+        <Precinct name="1E" votes="64" />
+        <Precinct name="2" votes="71" />
+        <Precinct name="2A" votes="60" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="11" />
         <Precinct name="2D" votes="16" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="15" />
-        <Precinct name="3" votes="19" />
+        <Precinct name="2E" votes="18" />
+        <Precinct name="2F" votes="17" />
+        <Precinct name="3" votes="25" />
         <Precinct name="3A" votes="42" />
-        <Precinct name="3B" votes="47" />
-        <Precinct name="3C" votes="42" />
-        <Precinct name="3D" votes="22" />
-        <Precinct name="3E" votes="39" />
-        <Precinct name="3F" votes="51" />
+        <Precinct name="3B" votes="48" />
+        <Precinct name="3C" votes="44" />
+        <Precinct name="3D" votes="23" />
+        <Precinct name="3E" votes="45" />
+        <Precinct name="3F" votes="52" />
         <Precinct name="4" votes="28" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="14" />
-        <Precinct name="4C" votes="48" />
+        <Precinct name="4A" votes="21" />
+        <Precinct name="4B" votes="15" />
+        <Precinct name="4C" votes="57" />
         <Precinct name="4D" votes="25" />
-        <Precinct name="4E" votes="23" />
+        <Precinct name="4E" votes="24" />
         <Precinct name="4F" votes="5" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Marc M. Meyer" party="DEM" totalVotes="18233">
+    <Choice key="002" text="DEM Marc M. Meyer" party="DEM" totalVotes="18267">
       <VoteType name="EARLY VOTING" votes="14717">
         <Precinct name="1" votes="767" />
         <Precinct name="1A" votes="609" />
@@ -5851,33 +5851,33 @@
         <Precinct name="4E" votes="149" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="552">
+      <VoteType name="BALLOT BY MAIL" votes="586">
         <Precinct name="1" votes="28" />
-        <Precinct name="1A" votes="19" />
-        <Precinct name="1B" votes="29" />
-        <Precinct name="1C" votes="23" />
+        <Precinct name="1A" votes="22" />
+        <Precinct name="1B" votes="31" />
+        <Precinct name="1C" votes="24" />
         <Precinct name="1D" votes="13" />
-        <Precinct name="1E" votes="35" />
-        <Precinct name="2" votes="46" />
-        <Precinct name="2A" votes="24" />
+        <Precinct name="1E" votes="37" />
+        <Precinct name="2" votes="47" />
+        <Precinct name="2A" votes="26" />
         <Precinct name="2B" votes="9" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="17" />
-        <Precinct name="2E" votes="18" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="20" />
         <Precinct name="2F" votes="17" />
-        <Precinct name="3" votes="22" />
-        <Precinct name="3A" votes="25" />
-        <Precinct name="3B" votes="23" />
+        <Precinct name="3" votes="23" />
+        <Precinct name="3A" votes="26" />
+        <Precinct name="3B" votes="24" />
         <Precinct name="3C" votes="17" />
-        <Precinct name="3D" votes="3" />
-        <Precinct name="3E" votes="19" />
+        <Precinct name="3D" votes="4" />
+        <Precinct name="3E" votes="21" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="17" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="22" />
-        <Precinct name="4C" votes="36" />
-        <Precinct name="4D" votes="33" />
-        <Precinct name="4E" votes="15" />
+        <Precinct name="4A" votes="18" />
+        <Precinct name="4B" votes="24" />
+        <Precinct name="4C" votes="42" />
+        <Precinct name="4D" votes="34" />
+        <Precinct name="4E" votes="16" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -5912,7 +5912,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Matthew Kolodoski" party="REP" totalVotes="34409">
+    <Choice key="001" text="REP Matthew Kolodoski" party="REP" totalVotes="34465">
       <VoteType name="EARLY VOTING" votes="26750">
         <Precinct name="1" votes="1594" />
         <Precinct name="1A" votes="771" />
@@ -5971,37 +5971,37 @@
         <Precinct name="4E" votes="239" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="814">
-        <Precinct name="1" votes="52" />
-        <Precinct name="1A" votes="28" />
-        <Precinct name="1B" votes="38" />
-        <Precinct name="1C" votes="52" />
-        <Precinct name="1D" votes="10" />
-        <Precinct name="1E" votes="59" />
-        <Precinct name="2" votes="65" />
-        <Precinct name="2A" votes="56" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="870">
+        <Precinct name="1" votes="55" />
+        <Precinct name="1A" votes="29" />
+        <Precinct name="1B" votes="41" />
+        <Precinct name="1C" votes="58" />
+        <Precinct name="1D" votes="12" />
+        <Precinct name="1E" votes="61" />
+        <Precinct name="2" votes="66" />
+        <Precinct name="2A" votes="57" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="10" />
         <Precinct name="2D" votes="16" />
-        <Precinct name="2E" votes="14" />
-        <Precinct name="2F" votes="15" />
-        <Precinct name="3" votes="15" />
+        <Precinct name="2E" votes="15" />
+        <Precinct name="2F" votes="17" />
+        <Precinct name="3" votes="21" />
         <Precinct name="3A" votes="37" />
-        <Precinct name="3B" votes="42" />
-        <Precinct name="3C" votes="38" />
-        <Precinct name="3D" votes="20" />
-        <Precinct name="3E" votes="31" />
-        <Precinct name="3F" votes="48" />
+        <Precinct name="3B" votes="43" />
+        <Precinct name="3C" votes="40" />
+        <Precinct name="3D" votes="21" />
+        <Precinct name="3E" votes="37" />
+        <Precinct name="3F" votes="49" />
         <Precinct name="4" votes="25" />
-        <Precinct name="4A" votes="17" />
-        <Precinct name="4B" votes="12" />
-        <Precinct name="4C" votes="44" />
+        <Precinct name="4A" votes="22" />
+        <Precinct name="4B" votes="13" />
+        <Precinct name="4C" votes="53" />
         <Precinct name="4D" votes="23" />
-        <Precinct name="4E" votes="19" />
+        <Precinct name="4E" votes="20" />
         <Precinct name="4F" votes="3" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Amanda Reichek" party="DEM" totalVotes="18646">
+    <Choice key="002" text="DEM Amanda Reichek" party="DEM" totalVotes="18680">
       <VoteType name="EARLY VOTING" votes="15027">
         <Precinct name="1" votes="779" />
         <Precinct name="1A" votes="614" />
@@ -6060,33 +6060,33 @@
         <Precinct name="4E" votes="152" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="547">
+      <VoteType name="BALLOT BY MAIL" votes="581">
         <Precinct name="1" votes="31" />
-        <Precinct name="1A" votes="20" />
-        <Precinct name="1B" votes="29" />
+        <Precinct name="1A" votes="23" />
+        <Precinct name="1B" votes="31" />
         <Precinct name="1C" votes="24" />
         <Precinct name="1D" votes="12" />
-        <Precinct name="1E" votes="37" />
-        <Precinct name="2" votes="42" />
-        <Precinct name="2A" votes="27" />
+        <Precinct name="1E" votes="39" />
+        <Precinct name="2" votes="43" />
+        <Precinct name="2A" votes="29" />
         <Precinct name="2B" votes="7" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="17" />
-        <Precinct name="2E" votes="21" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="23" />
         <Precinct name="2F" votes="15" />
-        <Precinct name="3" votes="23" />
-        <Precinct name="3A" votes="24" />
-        <Precinct name="3B" votes="22" />
+        <Precinct name="3" votes="24" />
+        <Precinct name="3A" votes="25" />
+        <Precinct name="3B" votes="23" />
         <Precinct name="3C" votes="15" />
-        <Precinct name="3D" votes="2" />
-        <Precinct name="3E" votes="21" />
+        <Precinct name="3D" votes="3" />
+        <Precinct name="3E" votes="23" />
         <Precinct name="3F" votes="15" />
         <Precinct name="4" votes="16" />
-        <Precinct name="4A" votes="15" />
-        <Precinct name="4B" votes="21" />
-        <Precinct name="4C" votes="34" />
-        <Precinct name="4D" votes="31" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="16" />
+        <Precinct name="4B" votes="24" />
+        <Precinct name="4C" votes="40" />
+        <Precinct name="4D" votes="32" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -6121,7 +6121,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Ben Smith" party="REP" totalVotes="34593">
+    <Choice key="001" text="REP Ben Smith" party="REP" totalVotes="34650">
       <VoteType name="EARLY VOTING" votes="26873">
         <Precinct name="1" votes="1593" />
         <Precinct name="1A" votes="776" />
@@ -6180,37 +6180,37 @@
         <Precinct name="4E" votes="237" />
         <Precinct name="4F" votes="42" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="827">
-        <Precinct name="1" votes="53" />
-        <Precinct name="1A" votes="27" />
-        <Precinct name="1B" votes="40" />
-        <Precinct name="1C" votes="55" />
-        <Precinct name="1D" votes="10" />
-        <Precinct name="1E" votes="64" />
-        <Precinct name="2" votes="65" />
-        <Precinct name="2A" votes="59" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="884">
+        <Precinct name="1" votes="56" />
+        <Precinct name="1A" votes="28" />
+        <Precinct name="1B" votes="43" />
+        <Precinct name="1C" votes="61" />
+        <Precinct name="1D" votes="12" />
+        <Precinct name="1E" votes="66" />
+        <Precinct name="2" votes="66" />
+        <Precinct name="2A" votes="60" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="10" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="14" />
-        <Precinct name="2F" votes="15" />
-        <Precinct name="3" votes="15" />
+        <Precinct name="2E" votes="15" />
+        <Precinct name="2F" votes="17" />
+        <Precinct name="3" votes="21" />
         <Precinct name="3A" votes="37" />
-        <Precinct name="3B" votes="42" />
-        <Precinct name="3C" votes="38" />
-        <Precinct name="3D" votes="20" />
-        <Precinct name="3E" votes="31" />
-        <Precinct name="3F" votes="48" />
+        <Precinct name="3B" votes="43" />
+        <Precinct name="3C" votes="40" />
+        <Precinct name="3D" votes="21" />
+        <Precinct name="3E" votes="37" />
+        <Precinct name="3F" votes="49" />
         <Precinct name="4" votes="25" />
-        <Precinct name="4A" votes="18" />
-        <Precinct name="4B" votes="12" />
-        <Precinct name="4C" votes="42" />
+        <Precinct name="4A" votes="23" />
+        <Precinct name="4B" votes="14" />
+        <Precinct name="4C" votes="51" />
         <Precinct name="4D" votes="23" />
-        <Precinct name="4E" votes="20" />
+        <Precinct name="4E" votes="21" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Monica Purdy" party="DEM" totalVotes="18451">
+    <Choice key="002" text="DEM Monica Purdy" party="DEM" totalVotes="18484">
       <VoteType name="EARLY VOTING" votes="14896">
         <Precinct name="1" votes="774" />
         <Precinct name="1A" votes="605" />
@@ -6269,33 +6269,33 @@
         <Precinct name="4E" votes="152" />
         <Precinct name="4F" votes="14" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="531">
+      <VoteType name="BALLOT BY MAIL" votes="564">
         <Precinct name="1" votes="30" />
-        <Precinct name="1A" votes="20" />
-        <Precinct name="1B" votes="27" />
+        <Precinct name="1A" votes="23" />
+        <Precinct name="1B" votes="29" />
         <Precinct name="1C" votes="22" />
         <Precinct name="1D" votes="12" />
-        <Precinct name="1E" votes="30" />
-        <Precinct name="2" votes="43" />
-        <Precinct name="2A" votes="25" />
+        <Precinct name="1E" votes="32" />
+        <Precinct name="2" votes="44" />
+        <Precinct name="2A" votes="27" />
         <Precinct name="2B" votes="7" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="17" />
-        <Precinct name="2E" votes="21" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="23" />
         <Precinct name="2F" votes="14" />
-        <Precinct name="3" votes="21" />
-        <Precinct name="3A" votes="24" />
-        <Precinct name="3B" votes="22" />
+        <Precinct name="3" votes="22" />
+        <Precinct name="3A" votes="25" />
+        <Precinct name="3B" votes="23" />
         <Precinct name="3C" votes="14" />
-        <Precinct name="3D" votes="2" />
-        <Precinct name="3E" votes="21" />
+        <Precinct name="3D" votes="3" />
+        <Precinct name="3E" votes="23" />
         <Precinct name="3F" votes="15" />
         <Precinct name="4" votes="16" />
-        <Precinct name="4A" votes="16" />
-        <Precinct name="4B" votes="21" />
-        <Precinct name="4C" votes="36" />
-        <Precinct name="4D" votes="30" />
-        <Precinct name="4E" votes="16" />
+        <Precinct name="4A" votes="17" />
+        <Precinct name="4B" votes="23" />
+        <Precinct name="4C" votes="42" />
+        <Precinct name="4D" votes="31" />
+        <Precinct name="4E" votes="17" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -6330,7 +6330,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Ashley Wysocki" party="REP" totalVotes="34676">
+    <Choice key="001" text="REP Ashley Wysocki" party="REP" totalVotes="34731">
       <VoteType name="EARLY VOTING" votes="26940">
         <Precinct name="1" votes="1592" />
         <Precinct name="1A" votes="772" />
@@ -6389,37 +6389,37 @@
         <Precinct name="4E" votes="244" />
         <Precinct name="4F" votes="43" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="837">
-        <Precinct name="1" votes="55" />
-        <Precinct name="1A" votes="30" />
-        <Precinct name="1B" votes="42" />
-        <Precinct name="1C" votes="53" />
-        <Precinct name="1D" votes="10" />
-        <Precinct name="1E" votes="63" />
-        <Precinct name="2" votes="67" />
-        <Precinct name="2A" votes="58" />
-        <Precinct name="2B" votes="26" />
+      <VoteType name="BALLOT BY MAIL" votes="892">
+        <Precinct name="1" votes="58" />
+        <Precinct name="1A" votes="31" />
+        <Precinct name="1B" votes="45" />
+        <Precinct name="1C" votes="58" />
+        <Precinct name="1D" votes="12" />
+        <Precinct name="1E" votes="65" />
+        <Precinct name="2" votes="68" />
+        <Precinct name="2A" votes="59" />
+        <Precinct name="2B" votes="27" />
         <Precinct name="2C" votes="10" />
         <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="16" />
-        <Precinct name="2F" votes="14" />
-        <Precinct name="3" votes="15" />
+        <Precinct name="2E" votes="17" />
+        <Precinct name="2F" votes="16" />
+        <Precinct name="3" votes="21" />
         <Precinct name="3A" votes="38" />
-        <Precinct name="3B" votes="43" />
-        <Precinct name="3C" votes="38" />
-        <Precinct name="3D" votes="20" />
-        <Precinct name="3E" votes="31" />
-        <Precinct name="3F" votes="47" />
+        <Precinct name="3B" votes="44" />
+        <Precinct name="3C" votes="40" />
+        <Precinct name="3D" votes="21" />
+        <Precinct name="3E" votes="37" />
+        <Precinct name="3F" votes="48" />
         <Precinct name="4" votes="25" />
-        <Precinct name="4A" votes="18" />
-        <Precinct name="4B" votes="12" />
-        <Precinct name="4C" votes="44" />
+        <Precinct name="4A" votes="23" />
+        <Precinct name="4B" votes="13" />
+        <Precinct name="4C" votes="53" />
         <Precinct name="4D" votes="23" />
-        <Precinct name="4E" votes="20" />
+        <Precinct name="4E" votes="21" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Andrea D. Plumlee" party="DEM" totalVotes="18308">
+    <Choice key="002" text="DEM Andrea D. Plumlee" party="DEM" totalVotes="18342">
       <VoteType name="EARLY VOTING" votes="14797">
         <Precinct name="1" votes="777" />
         <Precinct name="1A" votes="609" />
@@ -6478,33 +6478,33 @@
         <Precinct name="4E" votes="147" />
         <Precinct name="4F" votes="13" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="513">
+      <VoteType name="BALLOT BY MAIL" votes="547">
         <Precinct name="1" votes="27" />
-        <Precinct name="1A" votes="18" />
-        <Precinct name="1B" votes="25" />
-        <Precinct name="1C" votes="22" />
+        <Precinct name="1A" votes="21" />
+        <Precinct name="1B" votes="27" />
+        <Precinct name="1C" votes="23" />
         <Precinct name="1D" votes="12" />
-        <Precinct name="1E" votes="30" />
-        <Precinct name="2" votes="37" />
-        <Precinct name="2A" votes="26" />
+        <Precinct name="1E" votes="32" />
+        <Precinct name="2" votes="38" />
+        <Precinct name="2A" votes="28" />
         <Precinct name="2B" votes="7" />
         <Precinct name="2C" votes="7" />
-        <Precinct name="2D" votes="17" />
-        <Precinct name="2E" votes="19" />
+        <Precinct name="2D" votes="21" />
+        <Precinct name="2E" votes="21" />
         <Precinct name="2F" votes="13" />
-        <Precinct name="3" votes="23" />
-        <Precinct name="3A" votes="22" />
-        <Precinct name="3B" votes="21" />
+        <Precinct name="3" votes="24" />
+        <Precinct name="3A" votes="23" />
+        <Precinct name="3B" votes="22" />
         <Precinct name="3C" votes="15" />
-        <Precinct name="3D" votes="2" />
-        <Precinct name="3E" votes="18" />
+        <Precinct name="3D" votes="3" />
+        <Precinct name="3E" votes="20" />
         <Precinct name="3F" votes="16" />
         <Precinct name="4" votes="16" />
-        <Precinct name="4A" votes="16" />
-        <Precinct name="4B" votes="21" />
-        <Precinct name="4C" votes="34" />
-        <Precinct name="4D" votes="31" />
-        <Precinct name="4E" votes="16" />
+        <Precinct name="4A" votes="17" />
+        <Precinct name="4B" votes="24" />
+        <Precinct name="4C" votes="39" />
+        <Precinct name="4D" votes="32" />
+        <Precinct name="4E" votes="17" />
         <Precinct name="4F" votes="2" />
       </VoteType>
     </Choice>
@@ -6539,7 +6539,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP J. Brian Williams" party="REP" totalVotes="43261">
+    <Choice key="001" text="REP J. Brian Williams" party="REP" totalVotes="43328">
       <VoteType name="EARLY VOTING" votes="33801">
         <Precinct name="1" votes="1941" />
         <Precinct name="1A" votes="1048" />
@@ -6598,33 +6598,33 @@
         <Precinct name="4E" votes="326" />
         <Precinct name="4F" votes="49" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="770">
-        <Precinct name="1" votes="50" />
-        <Precinct name="1A" votes="29" />
-        <Precinct name="1B" votes="40" />
-        <Precinct name="1C" votes="50" />
-        <Precinct name="1D" votes="4" />
-        <Precinct name="1E" votes="56" />
-        <Precinct name="2" votes="67" />
-        <Precinct name="2A" votes="50" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="837">
+        <Precinct name="1" votes="53" />
+        <Precinct name="1A" votes="31" />
+        <Precinct name="1B" votes="43" />
+        <Precinct name="1C" votes="56" />
+        <Precinct name="1D" votes="5" />
+        <Precinct name="1E" votes="59" />
+        <Precinct name="2" votes="69" />
+        <Precinct name="2A" votes="52" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="9" />
-        <Precinct name="2D" votes="16" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="19" />
-        <Precinct name="3" votes="15" />
-        <Precinct name="3A" votes="34" />
-        <Precinct name="3B" votes="37" />
-        <Precinct name="3C" votes="34" />
-        <Precinct name="3D" votes="19" />
-        <Precinct name="3E" votes="33" />
-        <Precinct name="3F" votes="45" />
+        <Precinct name="2D" votes="17" />
+        <Precinct name="2E" votes="20" />
+        <Precinct name="2F" votes="21" />
+        <Precinct name="3" votes="21" />
+        <Precinct name="3A" votes="35" />
+        <Precinct name="3B" votes="39" />
+        <Precinct name="3C" votes="36" />
+        <Precinct name="3D" votes="20" />
+        <Precinct name="3E" votes="39" />
+        <Precinct name="3F" votes="46" />
         <Precinct name="4" votes="18" />
-        <Precinct name="4A" votes="16" />
-        <Precinct name="4B" votes="8" />
-        <Precinct name="4C" votes="35" />
-        <Precinct name="4D" votes="23" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="21" />
+        <Precinct name="4B" votes="9" />
+        <Precinct name="4C" votes="46" />
+        <Precinct name="4D" votes="24" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
@@ -6659,7 +6659,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Kenda Culpepper" party="REP" totalVotes="43479">
+    <Choice key="001" text="REP Kenda Culpepper" party="REP" totalVotes="43546">
       <VoteType name="EARLY VOTING" votes="33932">
         <Precinct name="1" votes="1951" />
         <Precinct name="1A" votes="1051" />
@@ -6718,33 +6718,33 @@
         <Precinct name="4E" votes="323" />
         <Precinct name="4F" votes="50" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="790">
-        <Precinct name="1" votes="52" />
-        <Precinct name="1A" votes="31" />
-        <Precinct name="1B" votes="39" />
-        <Precinct name="1C" votes="51" />
-        <Precinct name="1D" votes="4" />
-        <Precinct name="1E" votes="57" />
-        <Precinct name="2" votes="74" />
-        <Precinct name="2A" votes="51" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="857">
+        <Precinct name="1" votes="55" />
+        <Precinct name="1A" votes="33" />
+        <Precinct name="1B" votes="42" />
+        <Precinct name="1C" votes="57" />
+        <Precinct name="1D" votes="6" />
+        <Precinct name="1E" votes="60" />
+        <Precinct name="2" votes="76" />
+        <Precinct name="2A" votes="53" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="9" />
-        <Precinct name="2D" votes="16" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="20" />
-        <Precinct name="3" votes="11" />
-        <Precinct name="3A" votes="35" />
-        <Precinct name="3B" votes="39" />
-        <Precinct name="3C" votes="35" />
-        <Precinct name="3D" votes="19" />
-        <Precinct name="3E" votes="31" />
-        <Precinct name="3F" votes="47" />
+        <Precinct name="2D" votes="17" />
+        <Precinct name="2E" votes="20" />
+        <Precinct name="2F" votes="22" />
+        <Precinct name="3" votes="16" />
+        <Precinct name="3A" votes="36" />
+        <Precinct name="3B" votes="41" />
+        <Precinct name="3C" votes="37" />
+        <Precinct name="3D" votes="20" />
+        <Precinct name="3E" votes="37" />
+        <Precinct name="3F" votes="48" />
         <Precinct name="4" votes="20" />
-        <Precinct name="4A" votes="14" />
-        <Precinct name="4B" votes="10" />
-        <Precinct name="4C" votes="37" />
-        <Precinct name="4D" votes="24" />
-        <Precinct name="4E" votes="18" />
+        <Precinct name="4A" votes="19" />
+        <Precinct name="4B" votes="11" />
+        <Precinct name="4C" votes="48" />
+        <Precinct name="4D" votes="25" />
+        <Precinct name="4E" votes="19" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
@@ -6779,7 +6779,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Frank New" party="REP" totalVotes="43382">
+    <Choice key="001" text="REP Frank New" party="REP" totalVotes="43450">
       <VoteType name="EARLY VOTING" votes="33868">
         <Precinct name="1" votes="1929" />
         <Precinct name="1A" votes="1045" />
@@ -6838,33 +6838,33 @@
         <Precinct name="4E" votes="322" />
         <Precinct name="4F" votes="49" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="789">
-        <Precinct name="1" votes="53" />
-        <Precinct name="1A" votes="31" />
-        <Precinct name="1B" votes="41" />
-        <Precinct name="1C" votes="51" />
-        <Precinct name="1D" votes="4" />
-        <Precinct name="1E" votes="58" />
-        <Precinct name="2" votes="71" />
-        <Precinct name="2A" votes="50" />
-        <Precinct name="2B" votes="24" />
+      <VoteType name="BALLOT BY MAIL" votes="857">
+        <Precinct name="1" votes="56" />
+        <Precinct name="1A" votes="33" />
+        <Precinct name="1B" votes="44" />
+        <Precinct name="1C" votes="57" />
+        <Precinct name="1D" votes="6" />
+        <Precinct name="1E" votes="61" />
+        <Precinct name="2" votes="73" />
+        <Precinct name="2A" votes="52" />
+        <Precinct name="2B" votes="25" />
         <Precinct name="2C" votes="9" />
-        <Precinct name="2D" votes="16" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="18" />
-        <Precinct name="3" votes="14" />
-        <Precinct name="3A" votes="35" />
-        <Precinct name="3B" votes="39" />
-        <Precinct name="3C" votes="36" />
-        <Precinct name="3D" votes="19" />
-        <Precinct name="3E" votes="31" />
-        <Precinct name="3F" votes="48" />
+        <Precinct name="2D" votes="17" />
+        <Precinct name="2E" votes="20" />
+        <Precinct name="2F" votes="20" />
+        <Precinct name="3" votes="20" />
+        <Precinct name="3A" votes="36" />
+        <Precinct name="3B" votes="41" />
+        <Precinct name="3C" votes="38" />
+        <Precinct name="3D" votes="20" />
+        <Precinct name="3E" votes="37" />
+        <Precinct name="3F" votes="49" />
         <Precinct name="4" votes="20" />
-        <Precinct name="4A" votes="14" />
-        <Precinct name="4B" votes="8" />
-        <Precinct name="4C" votes="37" />
-        <Precinct name="4D" votes="24" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="19" />
+        <Precinct name="4B" votes="9" />
+        <Precinct name="4C" votes="48" />
+        <Precinct name="4D" votes="25" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
@@ -6899,7 +6899,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Ben Massar" party="REP" totalVotes="43241">
+    <Choice key="001" text="REP Ben Massar" party="REP" totalVotes="43309">
       <VoteType name="EARLY VOTING" votes="33764">
         <Precinct name="1" votes="1932" />
         <Precinct name="1A" votes="1042" />
@@ -6958,33 +6958,33 @@
         <Precinct name="4E" votes="323" />
         <Precinct name="4F" votes="48" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="771">
-        <Precinct name="1" votes="52" />
-        <Precinct name="1A" votes="29" />
-        <Precinct name="1B" votes="39" />
-        <Precinct name="1C" votes="51" />
-        <Precinct name="1D" votes="4" />
-        <Precinct name="1E" votes="57" />
-        <Precinct name="2" votes="69" />
-        <Precinct name="2A" votes="47" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="839">
+        <Precinct name="1" votes="55" />
+        <Precinct name="1A" votes="31" />
+        <Precinct name="1B" votes="42" />
+        <Precinct name="1C" votes="57" />
+        <Precinct name="1D" votes="6" />
+        <Precinct name="1E" votes="60" />
+        <Precinct name="2" votes="71" />
+        <Precinct name="2A" votes="49" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="9" />
-        <Precinct name="2D" votes="17" />
-        <Precinct name="2E" votes="16" />
-        <Precinct name="2F" votes="17" />
-        <Precinct name="3" votes="14" />
-        <Precinct name="3A" votes="35" />
-        <Precinct name="3B" votes="37" />
-        <Precinct name="3C" votes="34" />
-        <Precinct name="3D" votes="19" />
-        <Precinct name="3E" votes="31" />
-        <Precinct name="3F" votes="46" />
+        <Precinct name="2D" votes="18" />
+        <Precinct name="2E" votes="19" />
+        <Precinct name="2F" votes="19" />
+        <Precinct name="3" votes="20" />
+        <Precinct name="3A" votes="36" />
+        <Precinct name="3B" votes="39" />
+        <Precinct name="3C" votes="36" />
+        <Precinct name="3D" votes="20" />
+        <Precinct name="3E" votes="37" />
+        <Precinct name="3F" votes="47" />
         <Precinct name="4" votes="19" />
-        <Precinct name="4A" votes="15" />
-        <Precinct name="4B" votes="8" />
-        <Precinct name="4C" votes="35" />
-        <Precinct name="4D" votes="25" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="20" />
+        <Precinct name="4B" votes="9" />
+        <Precinct name="4C" votes="46" />
+        <Precinct name="4D" votes="26" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
@@ -7019,7 +7019,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Lea Carlson" party="REP" totalVotes="43370">
+    <Choice key="001" text="REP Lea Carlson" party="REP" totalVotes="43437">
       <VoteType name="EARLY VOTING" votes="33881">
         <Precinct name="1" votes="1933" />
         <Precinct name="1A" votes="1055" />
@@ -7078,33 +7078,33 @@
         <Precinct name="4E" votes="322" />
         <Precinct name="4F" votes="47" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="769">
-        <Precinct name="1" votes="52" />
-        <Precinct name="1A" votes="29" />
-        <Precinct name="1B" votes="39" />
-        <Precinct name="1C" votes="50" />
-        <Precinct name="1D" votes="4" />
-        <Precinct name="1E" votes="54" />
-        <Precinct name="2" votes="69" />
-        <Precinct name="2A" votes="48" />
-        <Precinct name="2B" votes="24" />
+      <VoteType name="BALLOT BY MAIL" votes="836">
+        <Precinct name="1" votes="55" />
+        <Precinct name="1A" votes="31" />
+        <Precinct name="1B" votes="42" />
+        <Precinct name="1C" votes="56" />
+        <Precinct name="1D" votes="6" />
+        <Precinct name="1E" votes="57" />
+        <Precinct name="2" votes="71" />
+        <Precinct name="2A" votes="50" />
+        <Precinct name="2B" votes="25" />
         <Precinct name="2C" votes="9" />
-        <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="18" />
-        <Precinct name="3" votes="14" />
-        <Precinct name="3A" votes="35" />
-        <Precinct name="3B" votes="38" />
-        <Precinct name="3C" votes="34" />
-        <Precinct name="3D" votes="19" />
-        <Precinct name="3E" votes="32" />
-        <Precinct name="3F" votes="48" />
+        <Precinct name="2D" votes="16" />
+        <Precinct name="2E" votes="20" />
+        <Precinct name="2F" votes="20" />
+        <Precinct name="3" votes="20" />
+        <Precinct name="3A" votes="36" />
+        <Precinct name="3B" votes="40" />
+        <Precinct name="3C" votes="36" />
+        <Precinct name="3D" votes="20" />
+        <Precinct name="3E" votes="37" />
+        <Precinct name="3F" votes="49" />
         <Precinct name="4" votes="20" />
-        <Precinct name="4A" votes="14" />
-        <Precinct name="4B" votes="8" />
-        <Precinct name="4C" votes="35" />
-        <Precinct name="4D" votes="23" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="19" />
+        <Precinct name="4B" votes="9" />
+        <Precinct name="4C" votes="46" />
+        <Precinct name="4D" votes="24" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
@@ -7139,7 +7139,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Jennifer Fogg" party="REP" totalVotes="43316">
+    <Choice key="001" text="REP Jennifer Fogg" party="REP" totalVotes="43384">
       <VoteType name="EARLY VOTING" votes="33820">
         <Precinct name="1" votes="1935" />
         <Precinct name="1A" votes="1046" />
@@ -7198,33 +7198,33 @@
         <Precinct name="4E" votes="321" />
         <Precinct name="4F" votes="49" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="782">
-        <Precinct name="1" votes="54" />
-        <Precinct name="1A" votes="29" />
-        <Precinct name="1B" votes="41" />
-        <Precinct name="1C" votes="50" />
-        <Precinct name="1D" votes="4" />
-        <Precinct name="1E" votes="55" />
-        <Precinct name="2" votes="72" />
-        <Precinct name="2A" votes="47" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="850">
+        <Precinct name="1" votes="57" />
+        <Precinct name="1A" votes="31" />
+        <Precinct name="1B" votes="44" />
+        <Precinct name="1C" votes="56" />
+        <Precinct name="1D" votes="6" />
+        <Precinct name="1E" votes="58" />
+        <Precinct name="2" votes="74" />
+        <Precinct name="2A" votes="49" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="9" />
-        <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="19" />
-        <Precinct name="3" votes="14" />
-        <Precinct name="3A" votes="35" />
-        <Precinct name="3B" votes="38" />
-        <Precinct name="3C" votes="35" />
-        <Precinct name="3D" votes="19" />
-        <Precinct name="3E" votes="32" />
-        <Precinct name="3F" votes="47" />
+        <Precinct name="2D" votes="16" />
+        <Precinct name="2E" votes="20" />
+        <Precinct name="2F" votes="21" />
+        <Precinct name="3" votes="20" />
+        <Precinct name="3A" votes="36" />
+        <Precinct name="3B" votes="40" />
+        <Precinct name="3C" votes="37" />
+        <Precinct name="3D" votes="20" />
+        <Precinct name="3E" votes="38" />
+        <Precinct name="3F" votes="48" />
         <Precinct name="4" votes="20" />
-        <Precinct name="4A" votes="14" />
-        <Precinct name="4B" votes="8" />
-        <Precinct name="4C" votes="36" />
-        <Precinct name="4D" votes="25" />
-        <Precinct name="4E" votes="18" />
+        <Precinct name="4A" votes="19" />
+        <Precinct name="4B" votes="9" />
+        <Precinct name="4C" votes="47" />
+        <Precinct name="4D" votes="26" />
+        <Precinct name="4E" votes="19" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
@@ -7259,7 +7259,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP David Peek" party="REP" totalVotes="43218">
+    <Choice key="001" text="REP David Peek" party="REP" totalVotes="43286">
       <VoteType name="EARLY VOTING" votes="33756">
         <Precinct name="1" votes="1940" />
         <Precinct name="1A" votes="1053" />
@@ -7318,33 +7318,33 @@
         <Precinct name="4E" votes="321" />
         <Precinct name="4F" votes="48" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="766">
-        <Precinct name="1" votes="51" />
-        <Precinct name="1A" votes="30" />
-        <Precinct name="1B" votes="39" />
-        <Precinct name="1C" votes="51" />
-        <Precinct name="1D" votes="4" />
-        <Precinct name="1E" votes="55" />
-        <Precinct name="2" votes="71" />
-        <Precinct name="2A" votes="49" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="834">
+        <Precinct name="1" votes="54" />
+        <Precinct name="1A" votes="32" />
+        <Precinct name="1B" votes="42" />
+        <Precinct name="1C" votes="57" />
+        <Precinct name="1D" votes="6" />
+        <Precinct name="1E" votes="58" />
+        <Precinct name="2" votes="73" />
+        <Precinct name="2A" votes="51" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="9" />
-        <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="18" />
-        <Precinct name="3" votes="10" />
-        <Precinct name="3A" votes="35" />
-        <Precinct name="3B" votes="37" />
-        <Precinct name="3C" votes="34" />
-        <Precinct name="3D" votes="19" />
-        <Precinct name="3E" votes="30" />
-        <Precinct name="3F" votes="46" />
+        <Precinct name="2D" votes="16" />
+        <Precinct name="2E" votes="20" />
+        <Precinct name="2F" votes="20" />
+        <Precinct name="3" votes="16" />
+        <Precinct name="3A" votes="36" />
+        <Precinct name="3B" votes="39" />
+        <Precinct name="3C" votes="36" />
+        <Precinct name="3D" votes="20" />
+        <Precinct name="3E" votes="36" />
+        <Precinct name="3F" votes="47" />
         <Precinct name="4" votes="20" />
-        <Precinct name="4A" votes="14" />
-        <Precinct name="4B" votes="8" />
-        <Precinct name="4C" votes="36" />
-        <Precinct name="4D" votes="22" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="19" />
+        <Precinct name="4B" votes="9" />
+        <Precinct name="4C" votes="47" />
+        <Precinct name="4D" votes="23" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
@@ -7359,7 +7359,7 @@
       <Precinct name="2E" votes="0" />
       <Precinct name="2F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Dana K. Macalik" party="REP" totalVotes="8322">
+    <Choice key="001" text="REP Dana K. Macalik" party="REP" totalVotes="8333">
       <VoteType name="EARLY VOTING" votes="6506">
         <Precinct name="2" votes="1644" />
         <Precinct name="2A" votes="1522" />
@@ -7378,14 +7378,14 @@
         <Precinct name="2E" votes="291" />
         <Precinct name="2F" votes="82" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="201">
-        <Precinct name="2" votes="71" />
-        <Precinct name="2A" votes="48" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="212">
+        <Precinct name="2" votes="73" />
+        <Precinct name="2A" votes="50" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="9" />
-        <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="16" />
-        <Precinct name="2F" votes="17" />
+        <Precinct name="2D" votes="16" />
+        <Precinct name="2E" votes="19" />
+        <Precinct name="2F" votes="19" />
       </VoteType>
     </Choice>
   </Contest>
@@ -7399,7 +7399,7 @@
       <Precinct name="4E" votes="0" />
       <Precinct name="4F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP John Stacy" party="REP" totalVotes="10328">
+    <Choice key="001" text="REP John Stacy" party="REP" totalVotes="10346">
       <VoteType name="EARLY VOTING" votes="8026">
         <Precinct name="4" votes="1059" />
         <Precinct name="4A" votes="1444" />
@@ -7418,13 +7418,13 @@
         <Precinct name="4E" votes="323" />
         <Precinct name="4F" votes="49" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="124">
+      <VoteType name="BALLOT BY MAIL" votes="142">
         <Precinct name="4" votes="20" />
-        <Precinct name="4A" votes="15" />
-        <Precinct name="4B" votes="8" />
-        <Precinct name="4C" votes="37" />
-        <Precinct name="4D" votes="23" />
-        <Precinct name="4E" votes="17" />
+        <Precinct name="4A" votes="20" />
+        <Precinct name="4B" votes="9" />
+        <Precinct name="4C" votes="47" />
+        <Precinct name="4D" votes="24" />
+        <Precinct name="4E" votes="18" />
         <Precinct name="4F" votes="4" />
       </VoteType>
     </Choice>
@@ -7438,7 +7438,7 @@
       <Precinct name="1D" votes="0" />
       <Precinct name="1E" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Tony Norton" party="REP" totalVotes="11555">
+    <Choice key="001" text="REP Tony Norton" party="REP" totalVotes="11574">
       <VoteType name="EARLY VOTING" votes="8969">
         <Precinct name="1" votes="1927" />
         <Precinct name="1A" votes="1045" />
@@ -7455,13 +7455,13 @@
         <Precinct name="1D" votes="83" />
         <Precinct name="1E" votes="561" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="231">
-        <Precinct name="1" votes="51" />
-        <Precinct name="1A" votes="30" />
-        <Precinct name="1B" votes="40" />
-        <Precinct name="1C" votes="50" />
-        <Precinct name="1D" votes="4" />
-        <Precinct name="1E" votes="56" />
+      <VoteType name="BALLOT BY MAIL" votes="250">
+        <Precinct name="1" votes="54" />
+        <Precinct name="1A" votes="32" />
+        <Precinct name="1B" votes="43" />
+        <Precinct name="1C" votes="56" />
+        <Precinct name="1D" votes="6" />
+        <Precinct name="1E" votes="59" />
       </VoteType>
     </Choice>
   </Contest>
@@ -7475,7 +7475,7 @@
       <Precinct name="2E" votes="0" />
       <Precinct name="2F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Victor G. Carrillo" party="REP" totalVotes="8325">
+    <Choice key="001" text="REP Victor G. Carrillo" party="REP" totalVotes="8336">
       <VoteType name="EARLY VOTING" votes="6508">
         <Precinct name="2" votes="1642" />
         <Precinct name="2A" votes="1504" />
@@ -7494,14 +7494,14 @@
         <Precinct name="2E" votes="294" />
         <Precinct name="2F" votes="81" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="200">
-        <Precinct name="2" votes="69" />
-        <Precinct name="2A" votes="47" />
-        <Precinct name="2B" votes="25" />
+      <VoteType name="BALLOT BY MAIL" votes="211">
+        <Precinct name="2" votes="71" />
+        <Precinct name="2A" votes="49" />
+        <Precinct name="2B" votes="26" />
         <Precinct name="2C" votes="9" />
-        <Precinct name="2D" votes="15" />
-        <Precinct name="2E" votes="17" />
-        <Precinct name="2F" votes="18" />
+        <Precinct name="2D" votes="16" />
+        <Precinct name="2E" votes="20" />
+        <Precinct name="2F" votes="20" />
       </VoteType>
     </Choice>
   </Contest>
@@ -7515,7 +7515,7 @@
       <Precinct name="3E" votes="0" />
       <Precinct name="3F" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Steve Frazier" party="REP" totalVotes="12948">
+    <Choice key="001" text="REP Steve Frazier" party="REP" totalVotes="12967">
       <VoteType name="EARLY VOTING" votes="10204">
         <Precinct name="3" votes="950" />
         <Precinct name="3A" votes="1769" />
@@ -7534,14 +7534,14 @@
         <Precinct name="3E" votes="304" />
         <Precinct name="3F" votes="451" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="210">
-        <Precinct name="3" votes="11" />
-        <Precinct name="3A" votes="35" />
-        <Precinct name="3B" votes="37" />
-        <Precinct name="3C" votes="33" />
-        <Precinct name="3D" votes="19" />
-        <Precinct name="3E" votes="29" />
-        <Precinct name="3F" votes="46" />
+      <VoteType name="BALLOT BY MAIL" votes="229">
+        <Precinct name="3" votes="17" />
+        <Precinct name="3A" votes="36" />
+        <Precinct name="3B" votes="39" />
+        <Precinct name="3C" votes="35" />
+        <Precinct name="3D" votes="20" />
+        <Precinct name="3E" votes="35" />
+        <Precinct name="3F" votes="47" />
       </VoteType>
     </Choice>
   </Contest>
@@ -7553,7 +7553,7 @@
       <Precinct name="4D" votes="0" />
       <Precinct name="4E" votes="0" />
     </VoteType>
-    <Choice key="001" text="Joshua Martin" totalVotes="2079">
+    <Choice key="001" text="Joshua Martin" totalVotes="2084">
       <VoteType name="EARLY VOTING" votes="1613">
         <Precinct name="3" votes="283" />
         <Precinct name="4" votes="289" />
@@ -7568,15 +7568,15 @@
         <Precinct name="4D" votes="80" />
         <Precinct name="4E" votes="99" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="27">
-        <Precinct name="3" votes="3" />
+      <VoteType name="BALLOT BY MAIL" votes="32">
+        <Precinct name="3" votes="5" />
         <Precinct name="4" votes="3" />
-        <Precinct name="4A" votes="3" />
+        <Precinct name="4A" votes="5" />
         <Precinct name="4D" votes="13" />
-        <Precinct name="4E" votes="5" />
+        <Precinct name="4E" votes="6" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="Randy Long" totalVotes="2029">
+    <Choice key="002" text="Randy Long" totalVotes="2031">
       <VoteType name="EARLY VOTING" votes="1616">
         <Precinct name="3" votes="288" />
         <Precinct name="4" votes="293" />
@@ -7591,15 +7591,15 @@
         <Precinct name="4D" votes="75" />
         <Precinct name="4E" votes="82" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="29">
-        <Precinct name="3" votes="3" />
+      <VoteType name="BALLOT BY MAIL" votes="31">
+        <Precinct name="3" votes="4" />
         <Precinct name="4" votes="8" />
-        <Precinct name="4A" votes="4" />
+        <Precinct name="4A" votes="5" />
         <Precinct name="4D" votes="8" />
         <Precinct name="4E" votes="6" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="Stephanie Adams" totalVotes="3708">
+    <Choice key="003" text="Stephanie Adams" totalVotes="3711">
       <VoteType name="EARLY VOTING" votes="3030">
         <Precinct name="3" votes="461" />
         <Precinct name="4" votes="471" />
@@ -7614,11 +7614,11 @@
         <Precinct name="4D" votes="161" />
         <Precinct name="4E" votes="127" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="39">
-        <Precinct name="3" votes="9" />
+      <VoteType name="BALLOT BY MAIL" votes="42">
+        <Precinct name="3" votes="10" />
         <Precinct name="4" votes="4" />
-        <Precinct name="4A" votes="9" />
-        <Precinct name="4D" votes="11" />
+        <Precinct name="4A" votes="10" />
+        <Precinct name="4D" votes="12" />
         <Precinct name="4E" votes="6" />
       </VoteType>
     </Choice>
@@ -7631,7 +7631,7 @@
       <Precinct name="4D" votes="0" />
       <Precinct name="4E" votes="0" />
     </VoteType>
-    <Choice key="001" text="FOR" totalVotes="4930">
+    <Choice key="001" text="FOR" totalVotes="4939">
       <VoteType name="EARLY VOTING" votes="3946">
         <Precinct name="3" votes="692" />
         <Precinct name="4" votes="641" />
@@ -7646,15 +7646,15 @@
         <Precinct name="4D" votes="195" />
         <Precinct name="4E" votes="212" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="50">
-        <Precinct name="3" votes="9" />
+      <VoteType name="BALLOT BY MAIL" votes="59">
+        <Precinct name="3" votes="12" />
         <Precinct name="4" votes="7" />
-        <Precinct name="4A" votes="11" />
-        <Precinct name="4D" votes="12" />
-        <Precinct name="4E" votes="11" />
+        <Precinct name="4A" votes="15" />
+        <Precinct name="4D" votes="13" />
+        <Precinct name="4E" votes="12" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="AGAINST" totalVotes="3457">
+    <Choice key="002" text="AGAINST" totalVotes="3459">
       <VoteType name="EARLY VOTING" votes="2768">
         <Precinct name="3" votes="436" />
         <Precinct name="4" votes="471" />
@@ -7669,8 +7669,8 @@
         <Precinct name="4D" votes="138" />
         <Precinct name="4E" votes="110" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="56">
-        <Precinct name="3" votes="8" />
+      <VoteType name="BALLOT BY MAIL" votes="58">
+        <Precinct name="3" votes="10" />
         <Precinct name="4" votes="9" />
         <Precinct name="4A" votes="8" />
         <Precinct name="4D" votes="22" />
@@ -7686,7 +7686,7 @@
       <Precinct name="4D" votes="0" />
       <Precinct name="4E" votes="0" />
     </VoteType>
-    <Choice key="001" text="FOR" totalVotes="5159">
+    <Choice key="001" text="FOR" totalVotes="5169">
       <VoteType name="EARLY VOTING" votes="4150">
         <Precinct name="3" votes="712" />
         <Precinct name="4" votes="690" />
@@ -7701,15 +7701,15 @@
         <Precinct name="4D" votes="199" />
         <Precinct name="4E" votes="215" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="58">
-        <Precinct name="3" votes="10" />
+      <VoteType name="BALLOT BY MAIL" votes="68">
+        <Precinct name="3" votes="14" />
         <Precinct name="4" votes="8" />
-        <Precinct name="4A" votes="9" />
-        <Precinct name="4D" votes="19" />
-        <Precinct name="4E" votes="12" />
+        <Precinct name="4A" votes="13" />
+        <Precinct name="4D" votes="20" />
+        <Precinct name="4E" votes="13" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="AGAINST" totalVotes="3265">
+    <Choice key="002" text="AGAINST" totalVotes="3267">
       <VoteType name="EARLY VOTING" votes="2591">
         <Precinct name="3" votes="431" />
         <Precinct name="4" votes="433" />
@@ -7724,8 +7724,8 @@
         <Precinct name="4D" votes="136" />
         <Precinct name="4E" votes="107" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="54">
-        <Precinct name="3" votes="8" />
+      <VoteType name="BALLOT BY MAIL" votes="56">
+        <Precinct name="3" votes="10" />
         <Precinct name="4" votes="8" />
         <Precinct name="4A" votes="12" />
         <Precinct name="4D" votes="16" />
@@ -7741,7 +7741,7 @@
       <Precinct name="4D" votes="0" />
       <Precinct name="4E" votes="0" />
     </VoteType>
-    <Choice key="001" text="FOR" totalVotes="5021">
+    <Choice key="001" text="FOR" totalVotes="5029">
       <VoteType name="EARLY VOTING" votes="4049">
         <Precinct name="3" votes="693" />
         <Precinct name="4" votes="676" />
@@ -7756,15 +7756,15 @@
         <Precinct name="4D" votes="193" />
         <Precinct name="4E" votes="211" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="56">
-        <Precinct name="3" votes="10" />
+      <VoteType name="BALLOT BY MAIL" votes="64">
+        <Precinct name="3" votes="13" />
         <Precinct name="4" votes="8" />
-        <Precinct name="4A" votes="12" />
+        <Precinct name="4A" votes="16" />
         <Precinct name="4D" votes="16" />
-        <Precinct name="4E" votes="10" />
+        <Precinct name="4E" votes="11" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="AGAINST" totalVotes="3336">
+    <Choice key="002" text="AGAINST" totalVotes="3339">
       <VoteType name="EARLY VOTING" votes="2640">
         <Precinct name="3" votes="434" />
         <Precinct name="4" votes="444" />
@@ -7779,11 +7779,11 @@
         <Precinct name="4D" votes="139" />
         <Precinct name="4E" votes="110" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="51">
-        <Precinct name="3" votes="8" />
+      <VoteType name="BALLOT BY MAIL" votes="54">
+        <Precinct name="3" votes="10" />
         <Precinct name="4" votes="8" />
         <Precinct name="4A" votes="7" />
-        <Precinct name="4D" votes="18" />
+        <Precinct name="4D" votes="19" />
         <Precinct name="4E" votes="10" />
       </VoteType>
     </Choice>
@@ -7796,7 +7796,7 @@
       <Precinct name="4D" votes="0" />
       <Precinct name="4E" votes="0" />
     </VoteType>
-    <Choice key="001" text="FOR" totalVotes="5133">
+    <Choice key="001" text="FOR" totalVotes="5143">
       <VoteType name="EARLY VOTING" votes="4133">
         <Precinct name="3" votes="700" />
         <Precinct name="4" votes="682" />
@@ -7811,15 +7811,15 @@
         <Precinct name="4D" votes="192" />
         <Precinct name="4E" votes="212" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="60">
-        <Precinct name="3" votes="10" />
+      <VoteType name="BALLOT BY MAIL" votes="70">
+        <Precinct name="3" votes="14" />
         <Precinct name="4" votes="8" />
-        <Precinct name="4A" votes="13" />
-        <Precinct name="4D" votes="18" />
-        <Precinct name="4E" votes="11" />
+        <Precinct name="4A" votes="17" />
+        <Precinct name="4D" votes="19" />
+        <Precinct name="4E" votes="12" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="AGAINST" totalVotes="3239">
+    <Choice key="002" text="AGAINST" totalVotes="3242">
       <VoteType name="EARLY VOTING" votes="2566">
         <Precinct name="3" votes="428" />
         <Precinct name="4" votes="431" />
@@ -7834,10 +7834,10 @@
         <Precinct name="4D" votes="141" />
         <Precinct name="4E" votes="107" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="50">
-        <Precinct name="3" votes="8" />
+      <VoteType name="BALLOT BY MAIL" votes="53">
+        <Precinct name="3" votes="10" />
         <Precinct name="4" votes="8" />
-        <Precinct name="4A" votes="6" />
+        <Precinct name="4A" votes="7" />
         <Precinct name="4D" votes="17" />
         <Precinct name="4E" votes="11" />
       </VoteType>
@@ -7847,26 +7847,26 @@
     <VoteType name="regVotersCounty" votes="0">
       <Precinct name="1D" votes="0" />
     </VoteType>
-    <Choice key="001" text="FOR" totalVotes="180">
+    <Choice key="001" text="FOR" totalVotes="181">
       <VoteType name="EARLY VOTING" votes="143">
         <Precinct name="1D" votes="143" />
       </VoteType>
       <VoteType name="ELECTION DAY" votes="35">
         <Precinct name="1D" votes="35" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="2">
-        <Precinct name="1D" votes="2" />
+      <VoteType name="BALLOT BY MAIL" votes="3">
+        <Precinct name="1D" votes="3" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="AGAINST" totalVotes="240">
+    <Choice key="002" text="AGAINST" totalVotes="241">
       <VoteType name="EARLY VOTING" votes="180">
         <Precinct name="1D" votes="180" />
       </VoteType>
       <VoteType name="ELECTION DAY" votes="54">
         <Precinct name="1D" votes="54" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="6">
-        <Precinct name="1D" votes="6" />
+      <VoteType name="BALLOT BY MAIL" votes="7">
+        <Precinct name="1D" votes="7" />
       </VoteType>
     </Choice>
   </Contest>
@@ -7874,26 +7874,26 @@
     <VoteType name="regVotersCounty" votes="0">
       <Precinct name="1D" votes="0" />
     </VoteType>
-    <Choice key="001" text="FOR" totalVotes="191">
+    <Choice key="001" text="FOR" totalVotes="192">
       <VoteType name="EARLY VOTING" votes="148">
         <Precinct name="1D" votes="148" />
       </VoteType>
       <VoteType name="ELECTION DAY" votes="41">
         <Precinct name="1D" votes="41" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="2">
-        <Precinct name="1D" votes="2" />
+      <VoteType name="BALLOT BY MAIL" votes="3">
+        <Precinct name="1D" votes="3" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="AGAINST" totalVotes="228">
+    <Choice key="002" text="AGAINST" totalVotes="229">
       <VoteType name="EARLY VOTING" votes="174">
         <Precinct name="1D" votes="174" />
       </VoteType>
       <VoteType name="ELECTION DAY" votes="48">
         <Precinct name="1D" votes="48" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="6">
-        <Precinct name="1D" votes="6" />
+      <VoteType name="BALLOT BY MAIL" votes="7">
+        <Precinct name="1D" votes="7" />
       </VoteType>
     </Choice>
   </Contest>
@@ -7912,15 +7912,15 @@
         <Precinct name="1D" votes="3" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="AGAINST" totalVotes="258">
+    <Choice key="002" text="AGAINST" totalVotes="260">
       <VoteType name="EARLY VOTING" votes="194">
         <Precinct name="1D" votes="194" />
       </VoteType>
       <VoteType name="ELECTION DAY" votes="59">
         <Precinct name="1D" votes="59" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="5">
-        <Precinct name="1D" votes="5" />
+      <VoteType name="BALLOT BY MAIL" votes="7">
+        <Precinct name="1D" votes="7" />
       </VoteType>
     </Choice>
   </Contest>
@@ -7939,15 +7939,15 @@
         <Precinct name="1D" votes="2" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="AGAINST" totalVotes="284">
+    <Choice key="002" text="AGAINST" totalVotes="286">
       <VoteType name="EARLY VOTING" votes="214">
         <Precinct name="1D" votes="214" />
       </VoteType>
       <VoteType name="ELECTION DAY" votes="64">
         <Precinct name="1D" votes="64" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="6">
-        <Precinct name="1D" votes="6" />
+      <VoteType name="BALLOT BY MAIL" votes="8">
+        <Precinct name="1D" votes="8" />
       </VoteType>
     </Choice>
   </Contest>
@@ -7966,15 +7966,15 @@
         <Precinct name="1D" votes="4" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="AGAINST" totalVotes="215">
+    <Choice key="002" text="AGAINST" totalVotes="217">
       <VoteType name="EARLY VOTING" votes="169">
         <Precinct name="1D" votes="169" />
       </VoteType>
       <VoteType name="ELECTION DAY" votes="42">
         <Precinct name="1D" votes="42" />
       </VoteType>
-      <VoteType name="BALLOT BY MAIL" votes="4">
-        <Precinct name="1D" votes="4" />
+      <VoteType name="BALLOT BY MAIL" votes="6">
+        <Precinct name="1D" votes="6" />
       </VoteType>
     </Choice>
   </Contest>

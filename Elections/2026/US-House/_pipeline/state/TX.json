@@ -1,0 +1,28 @@
+{
+  "last_probe": "2026-12-03T04:40:14Z",
+  "last_result": {
+    "probe_id": "tx-poller-manifests",
+    "found": true,
+    "blocked": false,
+    "official": false,
+    "fingerprint": "0ef49f3116f832a8",
+    "version": "manifest-20261202-0003.csv",
+    "timestamp": null,
+    "detail": "28 Clarity counties verified across 67 poller manifests; newest manifest-20261202-0003.csv",
+    "url": "file:///Users/cervas/tx-2026-enr/manifests/manifest-20261202-0003.csv"
+  },
+  "probes": [
+    {
+      "at": "2026-12-03T04:40:14Z",
+      "probe_id": "tx-poller-manifests",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "0ef49f3116f832a8",
+      "detail": "28 Clarity counties verified across 67 poller manifests; newest manifest-20261202-0003.csv"
+    }
+  ],
+  "built_fingerprint": "0ef49f3116f832a8",
+  "built_at": "2026-12-03T04:41:00Z",
+  "built_level": "unofficial"
+}

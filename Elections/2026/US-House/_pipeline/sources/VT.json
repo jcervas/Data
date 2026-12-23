@@ -1,0 +1,26 @@
+{
+  "state": "VT",
+  "current": "certified",
+  "want": null,
+  "check_after": "2027-01-15",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "election-catalog",
+      "url": "https://static.electionresults.vermont.gov/elections/elections.json",
+      "method": "GET",
+      "expect": {"status": 200},
+      "first_bytes": "[",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "VT_fetch.py", "_raw/VT"],
+    ["python3", "-I", "VT_build.py", "_raw/VT/latest", "."]
+  ],
+  "status_args": {
+    "validation": "rows sum to the state's published statewide candidate totals and Total Votes Cast; ballots cast per town equal the turnout feed (247 towns)"
+  },
+  "notes": "Official since the 11/17/2026 republish (catalog isOfficial=true). Under 17 V.S.A. s 2592 town canvassing committees met 2026-11-10; the state canvassing committee certifies statewide offices thereafter; nothing more is expected, so want is null. Data paths are timestamped and rotate (SCHEMA.md), so the run re-derives everything from the portal bundle -> elections.json -> election manifest. The catalog URL is the stable entry point for a probe; its fingerprint also changes when other elections are added. VT_fetch.py points _raw/VT/latest (a symlink) at the new snapshot."
+}

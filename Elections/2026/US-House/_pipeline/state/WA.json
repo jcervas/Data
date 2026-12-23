@@ -1,0 +1,28 @@
+{
+  "last_probe": "2026-12-03T04:41:02Z",
+  "last_result": {
+    "probe_id": "ev-data-publish-version",
+    "found": true,
+    "blocked": false,
+    "official": true,
+    "fingerprint": "abb9fbd0-c216-4afa-9f2b-4e3a1fa58e05",
+    "version": "abb9fbd0-c216-4afa-9f2b-4e3a1fa58e05",
+    "timestamp": "2026-12-02T18:26:52Z",
+    "detail": "election ids on 2026-11-03: ['20261103']; isOfficialResults=True includePrecinctResults=True precinct workbook blob=['Results_b5edc8e9-0fe1-4a9d-8c87-b96a79c69640.xlsx']",
+    "url": "https://results.votewa.gov/cdn/results/01000000-f977-1a83-1ed4-08ddd69e9e69/Results_b5edc8e9-0fe1-4a9d-8c87-b96a79c69640.xlsx"
+  },
+  "probes": [
+    {
+      "at": "2026-12-03T04:41:02Z",
+      "probe_id": "ev-data-publish-version",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "abb9fbd0-c216-4afa-9f2b-4e3a1fa58e05",
+      "detail": "election ids on 2026-11-03: ['20261103']; isOfficialResults=True includePrecinctResults=True precinct workbook blob=['Results_b5edc8e9-0fe1-4a9d-8c87-b96a79c69640.xlsx']"
+    }
+  ],
+  "built_fingerprint": "abb9fbd0-c216-4afa-9f2b-4e3a1fa58e05",
+  "built_at": "2026-12-03T04:46:01Z",
+  "built_level": "certified"
+}

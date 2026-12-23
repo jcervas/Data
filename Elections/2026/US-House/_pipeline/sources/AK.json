@@ -1,0 +1,25 @@
+{
+  "state": "AK",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-25",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "precinct-csv",
+      "url": "https://www.elections.alaska.gov/enr/26GENR/results/GA_ENR_Precinct_State_of_Alaska.csv",
+      "method": "HEAD",
+      "expect": {"status": 200, "content_type": "text/csv"},
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "AK_fetch.py", "26GENR"],
+    ["python3", "-I", "AK_build.py"]
+  ],
+  "status_args": {
+    "validation": "candidate totals equal the OFFICIAL ElectionSummaryReportRPT.pdf round-1 figures exactly (asserted in AK_build.py); per-unit PDF Hill/McDermott and Total Votes cross-checked against the CSV for all 523 units"
+  },
+  "notes": "Certified: the 11/23/2026 summary report reads OFFICIAL RESULTS, 401 of 401 precincts; Division of Elections certification target was 2026-11-25 (AS 15.15.450, after the AS 15.15.440 review). ROUND 1 FIRST-CHOICE ONLY, deliberately: RCV round totals are not precinct-level and are not in this collection. The same URLs are republished in place, so the HEAD fingerprint (ETag) only flags an amended canvass. TLS: never disable verification; AK_fetch.py completes a missing chain from the leaf's AIA intermediate (verified against the system roots) or fails. Stay off .html paths (AWS WAF CAPTCHA answering 405)."
+}

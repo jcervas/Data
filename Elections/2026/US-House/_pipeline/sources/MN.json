@@ -1,0 +1,25 @@
+{
+  "state": "MN",
+  "current": "unofficial",
+  "want": null,
+  "check_after": "2026-11-24",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "ushousepct",
+      "url": "https://electionresultsfiles.sos.mn.gov/20261103/ushousepct.txt",
+      "method": "HEAD",
+      "expect": {"status": 200, "content_type": "text/plain"},
+      "means": "posted"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "MN_fetch.py", "20261103"],
+    ["python3", "-I", "MN_build.py", "_raw/MN", "MN_2026_house_precinct.csv"]
+  ],
+  "status_args": {
+    "validation": "all 8 CDs equal ushouse.txt candidate by candidate and all county x district x candidate cells equal USHouseCty.txt, asserted in MN_build.py"
+  },
+  "notes": "The State Canvassing Board meets the third Tuesday after the general (Minn. Stat. 204C.33 subd. 3), 2026-11-24, and the files host republished ushousepct.txt/ushouse.txt/USHouseCty.txt/allracesbyprecinct.txt that day at 18:48 GMT; the collection now holds that version. The text files carry NO certified/official marker, and the pages that would say so (electionresults.sos.mn.gov, www.sos.mn.gov) are behind a Radware bot manager that must not be worked around, so no script can tell certified from unofficial here. 'want' is null because nothing further is expected and no probe could detect certification; 'current' stays 'unofficial' by the official-only-if-the-source-says rule. A human with a browser can confirm the canvass report and then record --official true. Use only electionresultsfiles.sos.mn.gov."
+}

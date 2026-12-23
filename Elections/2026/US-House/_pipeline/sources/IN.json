@@ -1,0 +1,27 @@
+{
+  "state": "IN",
+  "current": "unofficial",
+  "want": "certified",
+  "check_after": "2026-11-24",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "enr-settings-certified",
+      "url": "https://enr.indianavoters.in.gov/site/data/settings.json",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "json"},
+      "first_bytes": "{",
+      "contains": "\"Certified\"\\s*:\\s*\"T\"",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "IN_fetch.py"],
+    ["python3", "-I", "IN_build.py", "--latest"]
+  ],
+  "status_args": {
+    "validation": "all 9 CD totals and all candidate x district totals equal the state's OffCatC_1005_A.json district summary exactly, asserted in IN_build.py"
+  },
+  "notes": "Indiana's county canvass statements are due noon November 16 and the Election Division tabulates and the Secretary of State certifies at noon November 24 (IC 3-12-4 and IC 3-12-5; see ../IN-2026-precinct-sources/README.md 'What to expect after November 16'), so check_after is 2026-11-24. As of 2026-11-26 the ENR settings.json still reads Certified:F (VersionCode 20261119_100058); the 2024 archive instance flipped to Certified:T with VersionCode 20241213, i.e. the ENR flag can trail certification by weeks. The host 403s urllib's default UA; IN_fetch.py sends a browser UA. ../IN-2026-precinct-sources/ holds the county-site fallback survey and the geography join (separate project, not edited here); the statewide export is the route for this collection."
+}

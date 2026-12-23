@@ -1,0 +1,40 @@
+{
+  "state": "WV",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-12-04",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "clarity-statewide-banner",
+      "argv": [
+        "python3",
+        "-I",
+        "_pipeline/probes/clarity_probe.py",
+        "https://results.enr.clarityelections.com",
+        "WV/127496"
+      ],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "WV_fetch.py"
+    ],
+    [
+      "python3",
+      "-I",
+      "WV_build.py",
+      "_raw/WV",
+      "WV_2026_house_precinct.csv"
+    ]
+  ],
+  "status_args": {
+    "validation": "precinct rows sum exactly to the statewide Clarity district totals for every candidate in both CDs, exact in every county x candidate cell against the state json/ALL.json and each county's own summary.json"
+  },
+  "notes": "Current CSV: post-county-canvass Clarity data (statewide site updated 11/17/2026 10:30 AM EST, ver 387101), banner 'Unofficial Results'. Dates: county boards of canvassers convene on the fifth day after the election excluding Sundays, Nov 9, 2026 (W. Va. Code 3-6-9(a)(1)); multi-county results may not be certified until 48 hours after the last county's public declaration (3-6-9(a)(8), (e)); county clerks transmit certificates to the Secretary of State within 30 days of the election, Dec 3, 2026 (W. Va. Code 3-6-11), hence check_after Dec 4. Watch for the banner to change to Official/Certified; no separate statewide precinct file has been found on sos.wv.gov (the survey lists none). Precinct detail exists only in the county sites' JSON layer (json/ALL.json + json/en/summary.json; every reports/detail*.zip 404s). WV_fetch.py reads the statewide EID from the Clarity link on https://sos.wv.gov/elections (KNOWN_EID 127496 fallback, always verified); the probe hard-codes 127496. A full run is ~170 serial Clarity requests (~5 min).",
+  "last_rebuilt": "2026-12-04T04:46:11Z"
+}

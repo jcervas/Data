@@ -36,8 +36,10 @@ Run:  python3 -I GA_fetch.py                     # into ./_raw/GA
 
 Re-pull after county certification (5:00 PM Mon Nov 9 2026, O.C.G.A.
 21-2-493(k)) and after the SoS canvass (5:00 PM the 17th day, Nov 20 2026,
-O.C.G.A. 21-2-499), then diff. The export URL is the same on every pull, so a
-certified re-run overwrites in place -- use --stamp to keep both.
+O.C.G.A. 21-2-499), then diff. The export URL is the same on every pull, so
+every pull is stamped by default and nothing is overwritten. The certified
+republish (isOfficialResults true, asOf 2026-11-20T15:50:56Z) was pulled
+2026-11-26.
 """
 import argparse
 import datetime
@@ -66,6 +68,7 @@ def get(url, dest, as_json=False):
     """Fetch url -> dest. Retries; checks we got a body, not an error page."""
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     last = None
+    time.sleep(1.1)      # serial, >= 1 s between requests to the same host
     for attempt in range(4):
         try:
             with urllib.request.urlopen(req, timeout=300, context=CTX) as r:
@@ -82,8 +85,11 @@ def get(url, dest, as_json=False):
                         f"that do not parse; first 200: {body[:200]!r}")
             with open(dest, "wb") as fh:
                 fh.write(body)
-            print(f"  wrote {os.path.basename(dest)}  "
-                  f"({len(body):,} bytes, {ctype or 'no content-type'})")
+            if not body.strip():
+                raise ValueError("empty body (a well-formed empty response is a failure)")
+            print(f"  wrote {os.path.basename(dest)}  HTTP {r.status} "
+                  f"({len(body):,} bytes, {ctype or 'no content-type'}, "
+                  f"first byte {body[:1]!r})")
             return json.loads(body) if as_json else body
         except Exception as exc:          # noqa: BLE001
             last = exc
@@ -220,14 +226,18 @@ def main():
                     help="election date to resolve (default %(default)s)")
     ap.add_argument("--election-id", default=None,
                     help="skip resolution and use this publicElectionId")
-    ap.add_argument("--stamp", nargs="?", const="auto", default=None,
+    ap.add_argument("--stamp", nargs="?", const="auto", default="auto",
                     help="suffix filenames with a UTC stamp to keep successive "
-                         "pulls side by side")
+                         "pulls side by side (the default since 2026-11-26, so "
+                         "no snapshot is overwritten; GA_build.py _raw/GA/ "
+                         "picks the newest)")
+    ap.add_argument("--no-stamp", action="store_true",
+                    help="write the unstamped canonical names (overwrites)")
     ap.add_argument("--xcheck", action="store_true",
                     help="also run the county-level cross-check against the Excel")
     a = ap.parse_args()
 
-    stamp = a.stamp
+    stamp = None if a.no_stamp else a.stamp
     if stamp == "auto":
         stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     suf = f"_{stamp}" if stamp else ""

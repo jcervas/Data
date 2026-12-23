@@ -1,0 +1,47 @@
+{
+  "state": "CT",
+  "current": "unofficial",
+  "want": "certified",
+  "check_after": "2026-11-27",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "electionhistory-2026-general-posted",
+      "url": "https://electionhistory.ct.gov/search?df=2026&dt=2026&bq=false",
+      "method": "GET",
+      "expect": {
+        "status": 200,
+        "content_type": "html"
+      },
+      "contains": "2026 Nov 0?3",
+      "means": "certified"
+    },
+    {
+      "id": "ems-house-numbers",
+      "argv": [
+        "python3",
+        "-I",
+        "_pipeline/probes/CT.py"
+      ],
+      "means": "posted"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "CT_fetch.py"
+    ],
+    [
+      "python3",
+      "-I",
+      "CT_build.py"
+    ]
+  ],
+  "status_args": {
+    "validation": "polling-place rows sum to the SOTS stateVotes district totals and every candidate line exactly (5/5 CDs), and every town x CD cell equals townVotes, all from one data version"
+  },
+  "notes": "Holds the EMS election-night reporting export (every town still '( *Unofficial Results )' on 2026-11-26). CGS 9-315: votes for members of Congress are publicly counted (canvassed) by the Secretary, Treasurer and Comptroller on the last Wednesday of the month in which they were cast = 2026-11-25 (2024: certified 2024-11-27). The certified canvass has historically landed on electionhistory.ct.gov (an ElectionStats-type archive; on 2026-11-26 its newest 2026 election is the Sep 01 primary): the first probe fires when a '2026 Nov 03' election appears there. That site is a DIFFERENT source and format from CT_fetch.py (the EMS report generator) -- when it fires, a new fetch/build for electionhistory.ct.gov voting-district results is needed, not just a re-run; until then the run steps refresh the EMS export. The second probe watches the EMS US House numbers (hash of stateVotes House entries; the data version alone bumps without changes). CT_fetch.py makes ~240 serial requests (~15 min): the report generator is not concurrency-safe.",
+  "last_rebuilt": "2026-12-02T04:56:13Z"
+}

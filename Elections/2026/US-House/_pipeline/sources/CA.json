@@ -1,0 +1,24 @@
+{
+  "state": "CA",
+  "current": "none",
+  "want": "certified",
+  "check_after": "2026-12-15",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "swdb-g26-state-index",
+      "url": "https://statewidedatabase.org/pub/data/G26/state/",
+      "method": "GET",
+      "expect": {
+        "status": 200,
+        "content_type": "html"
+      },
+      "contains": "g26[^\\\"<]{0,40}sov|sov[^\\\"<]{0,40}g26",
+      "means": "certified"
+    }
+  ],
+  "run": [],
+  "notes": "California's precinct product is the Statewide Database (UC Berkeley) srprec-level Statement of Vote, built from the certified SOV. The SoS certifies 38 days after the election (Elections Code 15501), about December 11, 2026; SWDB has historically posted months later (status revisit_after 2027-05-15), so this is a weekly check. No CA fetch/build exists yet: when it posts, the pipeline writes ATTENTION.md.",
+  "status_args": {}
+}

@@ -8,21 +8,20 @@
     "ByParish_70199.csv": 3134,
     "ByParish_70200.csv": 1716,
     "ByPrecinct_70195.csv": 52797,
-    "ByPrecinct_70196.csv": 63930,
+    "ByPrecinct_70196.csv": 63931,
     "ByPrecinct_70197.csv": 62714,
     "ByPrecinct_70198.csv": 71115,
-    "ByPrecinct_70199.csv": 98487,
-    "ByPrecinct_70200.csv": 72732,
-    "ElectionDates.json": 91491,
+    "ByPrecinct_70199.csv": 98489,
+    "ByPrecinct_70200.csv": 72747,
+    "ElectionDates.json": 91777,
     "ElectionRaces.json": 102830,
     "ParishesInElection.json": 5851,
     "RacesCandidates_Multiparish.json": 51488,
-    "Votes_Multiparish.json": 32769
+    "Votes_Multiparish.json": 33155
   },
   "election_date": "2026-11-03",
   "endpoint": "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=<path>",
-  "note": "retrieved is the timestamp of the original 2026-11-07 pull, which is what LA_2026_house_precinct.csv carries. LA_fetch.py has been re-run against the same blob folder and every file came back byte-identical, so this manifest describes those pulls too.",
-  "official": false,
+  "official": true,
   "pk_election_id": "344",
   "races": [
     {
@@ -62,6 +61,6 @@
       "race_id": "70200"
     }
   ],
-  "retrieved": "2026-11-07T21:45:00Z",
+  "retrieved": "2026-11-26T21:46:55Z",
   "state": "LA"
 }

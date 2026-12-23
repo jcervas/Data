@@ -1,34 +1,34 @@
 {
- "probed": "20261107T225952Z",
+ "probed": "20261126T215650Z",
  "certification_due": "2026-11-10",
  "statute": "W.S. 22-16-118",
  "artifacts": {
   "2026_Wyoming_General_Results.zip": {
    "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Results.zip",
-   "http_status": 404,
-   "content_type": "text/html",
-   "present": false,
-   "detail": "HTTP 404",
-   "sha256": null,
-   "bytes": null
+   "http_status": 200,
+   "content_type": "application/x-zip-compressed",
+   "present": true,
+   "detail": "647,239 bytes, application/x-zip-compressed",
+   "sha256": "c378306bd8df97437a3d11fac7792e23a8297a7e3eded8129a9cd61e3e654ff1",
+   "bytes": 647239
   },
   "2026_Wyoming_General_Election_Results.pdf": {
    "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Election_Results.pdf",
-   "http_status": 404,
-   "content_type": "text/html",
-   "present": false,
-   "detail": "HTTP 404",
-   "sha256": null,
-   "bytes": null
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "3,604,153 bytes, application/pdf",
+   "sha256": "16b14a97332c0face48fbbb656f8827d80e0bf429f5438ea419a6ef3cd3c2916",
+   "bytes": 3604153
   },
   "2026_General_State_Canvassing_Board_Minutes.pdf": {
    "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf",
-   "http_status": 404,
-   "content_type": "text/html",
-   "present": false,
-   "detail": "HTTP 404",
-   "sha256": null,
-   "bytes": null
+   "http_status": 200,
+   "content_type": "application/pdf",
+   "present": true,
+   "detail": "11,326,996 bytes, application/pdf",
+   "sha256": "e6463cc4bb79069ed30242bdd9b825323307be28346f996568eaff514a0e5798",
+   "bytes": 11326996
   }
  }
 }

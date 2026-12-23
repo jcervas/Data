@@ -1,0 +1,24 @@
+{
+  "state": "IL",
+  "current": "none",
+  "want": "certified",
+  "check_after": "2026-12-04",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "isbe-vote-totals-list",
+      "url": "https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx",
+      "method": "GET",
+      "expect": {
+        "status": 200,
+        "content_type": "html"
+      },
+      "contains": "11/0?3/2026",
+      "means": "certified"
+    }
+  ],
+  "run": [],
+  "notes": "ISBE lists an election on its vote-totals pages after the State Board certifies (the 2024 general appeared 12/4/2024); 'Precinct Downloads by Office' then gives one statewide CSV per office. The regex matches the general's date only, since '2026 General Primary' would also match a name-based pattern. No IL fetch/build yet.",
+  "status_args": {}
+}

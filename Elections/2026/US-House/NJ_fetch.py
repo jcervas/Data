@@ -83,6 +83,15 @@ Writes _raw/NJ/clarity_json/<County>.{ALL,summary,vt,electionsettings}.json
                                             timestamp NJ_build.py stamps in)
        _raw/NJ/election-night-results.html  (the state page, as pulled)
 
+SNAPSHOTS AND POLITENESS (November 26, 2026). Each run now writes everything
+above into a NEW directory _raw/NJ/snapshots/<YYYYmmddTHHMMSSZ>/ and points
+_raw/NJ/LATEST at it (NJ_build.py follows LATEST); the November 7 pull stays
+in the flat layout directly under _raw/NJ/. Every Clarity request goes through
+_pipeline/probes/clarity_common.py: strictly serial, >= 1.6 s apart, 405
+backed off 30 / 120 / 120 s as a throttle, and HTTP 403 aborts the run with
+exit code 3, never retried around. Election ids come only from the state page
+or a county's own elections.json -- never scanned.
+
 Run:  python3 -I NJ_fetch.py [--raw DIR]
 
 Needs pdftotext (poppler) only for cands.txt. If it is missing the script says
@@ -100,6 +109,10 @@ import sys
 import time
 import urllib.error
 import urllib.request
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                "_pipeline", "probes"))
+import clarity_common as cc  # noqa: E402
 
 CLARITY = "https://results.enr.clarityelections.com"
 STATE_PAGE = "https://nj.gov/state/elections/election-night-results.shtml"
@@ -138,7 +151,11 @@ NJ_TEMPLATED = ["2026-official-general-results-us-house.pdf"] + [
 
 # ------------------------------------------------------------------ fetching
 def fetch(url, timeout=120):
-    """Return (status, ctype, body). Never raises for an HTTP error status."""
+    """Return (status, ctype, body). Never raises for an HTTP error status,
+    except that a Clarity 403 raises cc.ClarityBlocked (stop everything)."""
+    if "clarityelections.com" in url:
+        return cc.get(url, timeout)
+    time.sleep(1.0)
     req = urllib.request.Request(url, headers={
         "User-Agent": UA, "Accept-Encoding": "gzip", "Connection": "close"})
     try:
@@ -252,12 +269,18 @@ def discover_eid(slug):
 # --------------------------------------------------------------------- main
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
-    raw = os.path.join(here, "_raw", "NJ")
+    top = os.path.join(here, "_raw", "NJ")
     if "--raw" in sys.argv:
-        raw = os.path.abspath(sys.argv[sys.argv.index("--raw") + 1])
+        top = os.path.abspath(sys.argv[sys.argv.index("--raw") + 1])
+    now = datetime.datetime.now(datetime.timezone.utc)
+    retrieved = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    stamp = now.strftime("%Y%m%dT%H%M%SZ")
+    raw = os.path.join(top, "snapshots", stamp)
     os.makedirs(os.path.join(raw, "clarity_json"), exist_ok=True)
-    retrieved = datetime.datetime.now(datetime.timezone.utc).strftime(
-        "%Y-%m-%dT%H:%M:%SZ")
+    # cands.txt fallback if pdftotext or the PDF is unavailable this run
+    if os.path.exists(os.path.join(top, "cands.txt")):
+        shutil.copy2(os.path.join(top, "cands.txt"),
+                     os.path.join(raw, "cands.txt"))
 
     man = {"state": "NJ", "retrieved": retrieved, "election_date": ELECTION_DATE,
            "state_page": STATE_PAGE, "clarity_host": CLARITY,
@@ -358,6 +381,8 @@ def main():
                 continue
             save(os.path.join(cdir, f"{slug}.{key}.json"), body)
             if key == "electionsettings":
+                rec["site_official"], rec["site_banner"] = \
+                    cc.header_status(data)
                 ed = (data.get("settings", {})
                           .get("electiondetails", {}))
                 got = str(ed.get("electiondate", ""))
@@ -422,8 +447,8 @@ def main():
         flag = "  PROTECTED" if rec.get("protected") else ""
         print(f"  {name:<12} eid={eid} ver={ver} "
               f"prec={rec.get('n_precinct_elements', '?'):>5} "
-              f"detailxml={'yes' if drec['ok'] else 'no ':>3}{flag}")
-        time.sleep(0.3)
+              f"detailxml={'yes' if drec['ok'] else 'no ':>3}{flag} "
+              f"banner={rec.get('site_banner')!r}")
 
     # ---- 3. the non-Clarity counties, recorded not fetched ---------------
     for name, why in NON_CLARITY.items():
@@ -479,7 +504,6 @@ def main():
         if is_pdf:
             live.append(fn)
             save(os.path.join(raw, "nj_gov_2026", fn), body)
-        time.sleep(0.15)
     if live:
         man["notes"].append(
             f"Division has posted {len(live)} of {len(NJ_TEMPLATED)} templated "
@@ -511,9 +535,20 @@ def main():
         for f in man["failures"]:
             print(f"  ! {f}")
     print(f"\nmanifest: {os.path.join(raw, 'NJ_fetch_manifest.json')}")
+    man["request_log"] = cc.LOG
+    with open(os.path.join(raw, "NJ_fetch_manifest.json"), "w") as fh:
+        json.dump(man, fh, indent=1, sort_keys=False)
     # A county site going dark is news, not a crash: report, exit non-zero.
-    return 1 if man["failures"] else 0
+    if man["failures"]:
+        return 1
+    with open(os.path.join(top, "LATEST"), "w") as fh:
+        fh.write(os.path.relpath(raw, top) + "\n")
+    print(f"LATEST -> {os.path.relpath(raw, top)}")
+    return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except (cc.ClarityBlocked, cc.ClarityThrottled) as e:
+        cc.die_blocked(e, "NJ")

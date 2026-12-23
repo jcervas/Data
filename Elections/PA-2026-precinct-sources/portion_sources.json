@@ -1,0 +1,13 @@
+{
+  "_note": "Counties whose results are a Dominion 'Colorado Export by Portion' table in an ArcGIS Online feature service. The value gives the portal and the ITEM ID (the service URL is looked up at run time). Bedford's is NOT the ElectionResults_dashboard item in arcgis_sources.json's not_yet (2022 election, last edited 2023): the county's results page links a different dashboard, Election_Results, owned by ATCS_bedford.",
+  "sources": {
+    "Bedford": {
+      "portal": "https://www.arcgis.com",
+      "owner": "ATCS_bedford",
+      "item": "78eb292ce436450b85dc249bd3069741",
+      "dashboard": "https://bedfordplanning.maps.arcgis.com/apps/dashboards/ee275d760e184bcf973bce78daad64fb",
+      "geometry_item": "f32ed1cd6ef24ac3979397113cac1530",
+      "note": "Election_Results dashboard (ATCS_bedford, modified 11/3/2026 8:39 PM) reading 'Colorado Export by Portion' (modified 11/3/2026 10:02 PM). 480 rows, 40 precincts, Election Day / Mail-In / Provisional columns. geometry_item is the same owner's 'Voting_Precinct' layer, modified 11/3/2026, not yet fetched."
+    }
+  }
+}

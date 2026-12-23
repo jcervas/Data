@@ -35,15 +35,18 @@ office/candidatename/partyname/machine+absentee+early/totalvotessum. They are
 the obvious download and they are the wrong one. Election-district granularity
 exists ONLY in the ENR JSON endpoints this script fetches.
 """
+import datetime
 import json
 import os
 import re
 import sys
+import time
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(HERE, "_raw", "DE")
 HOST = "https://elections.delaware.gov"
+PAUSE = 1.0
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 
@@ -68,10 +71,14 @@ def get(url, want=None):
     CivicPlus-style hosts return 200 + text/html for paths holding nothing, and
     elections.delaware.gov returns a 404 HTML body for a missing election id.
     """
+    time.sleep(PAUSE)                   # serial, >= 1 s between requests
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req) as r:
+    with urllib.request.urlopen(req, timeout=120) as r:
         body = r.read()
         ctype = r.headers.get("Content-Type", "")
+        print(f"  {r.status} {ctype} {len(body)} B first={body[:1]!r}  {url}")
+    if not body:
+        raise SystemExit(f"{url}: 200 with an empty body")
     if want and want not in ctype:
         raise SystemExit(
             f"{url}\n  expected Content-Type containing {want!r}, got {ctype!r} "
@@ -115,6 +122,11 @@ def discover(election_id):
 def main():
     election_id = (sys.argv[1] if len(sys.argv) > 1 else "GE2026").upper()
     os.makedirs(RAW, exist_ok=True)
+    # every run also keeps a dated copy; the flat files are what DE_build.py reads
+    # (added 2026-11-26: earlier runs overwrote the flat files with no snapshot)
+    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    snap = os.path.join(RAW, "snapshots", election_id, stamp)
+    os.makedirs(snap, exist_ok=True)
     stems = discover(election_id)
 
     wrote = 0
@@ -127,8 +139,9 @@ def main():
             raise SystemExit(f"{url}: expected a non-empty JSON array, "
                              f"got {type(obj).__name__}.")
         out = os.path.join(RAW, name)
-        with open(out, "wb") as fh:
-            fh.write(body)
+        for dst in (os.path.join(snap, name), out):
+            with open(dst, "wb") as fh:
+                fh.write(body)
         print(f"wrote {out}  ({len(body)} bytes, {len(obj)} objects)")
         wrote += 1
 

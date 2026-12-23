@@ -331,6 +331,188 @@
         ],
         "placeholder_still_linked": true
       }
+    },
+    {
+      "retrieved": "2026-11-26T21:43:45Z",
+      "election": "2026 General",
+      "base_url": "https://elections.hawaii.gov/wp-content/results/2026%20General/",
+      "files": [
+        {
+          "name": "media.txt",
+          "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt",
+          "status": 200,
+          "content_type": "text/plain",
+          "last_modified": "Thu, 26 Nov 2026 21:43:30 GMT",
+          "bytes": 1885088,
+          "md5": "dff05d859b1b112509d08be44f638a6d",
+          "required": true,
+          "ok": true,
+          "first_bytes": "Column1\tColumn2\tColumn3\tColumn4\tColumn5\t",
+          "header_lines": [
+            "Column1\tColumn2\tColumn3\tColumn4\tColumn5\tColumn6\tColumn7\tColumn8\tColumn9\tColumn10\tColumn11\tColumn12\tColumn13\tColumn14\tColumn15\tColumn16\r",
+            "#FormatVersion 1\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\r",
+            "\"#\"\"Precinct_Name\"\"\"\tSplit_Name\tprecinct_splitId\tReg_voters\tBallots\tReporting\tContest_id\tContest_title\tContest_party\tChoice_id\tCandidate_name\tChoice_party\tCandidate_Type\tMail votes\tIn-Person votes\t\r"
+          ],
+          "data_rows": 25766,
+          "col_counts": [
+            16
+          ],
+          "baseline_rows": 25766,
+          "us_house_rows": 1438,
+          "change": "CHANGED (was c14cb4e27ef259bd138a318905ed6340)",
+          "snapshot": "snapshots/media.20261126T214345Z.txt"
+        },
+        {
+          "name": "summary.txt",
+          "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt",
+          "status": 200,
+          "content_type": "text/plain",
+          "last_modified": "Thu, 26 Nov 2026 21:39:16 GMT",
+          "bytes": 22026,
+          "md5": "b22146039c02d937420cc885a9a00cfa",
+          "required": true,
+          "ok": true,
+          "first_bytes": "#FormatVersion 1\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\r\n#C",
+          "change": "CHANGED (was 27d4d44f52c9aa202ceef3cf9f77ed54)",
+          "snapshot": "snapshots/summary.20261126T214345Z.txt"
+        },
+        {
+          "name": "precinct.pdf",
+          "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/precinct.pdf",
+          "status": 200,
+          "content_type": "application/pdf",
+          "last_modified": "Wed, 11 Nov 2026 06:11:20 GMT",
+          "bytes": 4645591,
+          "md5": "f78cba099d38922196ca24235e2c4db7",
+          "required": true,
+          "ok": true,
+          "change": "CHANGED (was f6c24ea90e645252498b78eb85bf2609)",
+          "snapshot": "snapshots/precinct.20261126T214345Z.pdf"
+        },
+        {
+          "name": "coh.pdf",
+          "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/coh.pdf",
+          "status": 200,
+          "content_type": "application/pdf",
+          "last_modified": "Wed, 11 Nov 2026 05:50:40 GMT",
+          "bytes": 9441,
+          "md5": "a0615c6083ad7e3821625502fa6d7a99",
+          "required": true,
+          "ok": true,
+          "change": "CHANGED (was dbcaa15447cfdce5a93b32566b57061e)",
+          "snapshot": "snapshots/coh.20261126T214345Z.pdf"
+        },
+        {
+          "name": "com.pdf",
+          "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/com.pdf",
+          "status": 200,
+          "content_type": "application/pdf",
+          "last_modified": "Wed, 11 Nov 2026 05:50:40 GMT",
+          "bytes": 15082,
+          "md5": "43007b53144f937da008cc9680ae5b84",
+          "required": true,
+          "ok": true,
+          "change": "CHANGED (was 77ea430e1aacf5cfd6c19b810fca9e5e)",
+          "snapshot": "snapshots/com.20261126T214345Z.pdf"
+        },
+        {
+          "name": "cok.pdf",
+          "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/cok.pdf",
+          "status": 200,
+          "content_type": "application/pdf",
+          "last_modified": "Wed, 11 Nov 2026 05:50:40 GMT",
+          "bytes": 8592,
+          "md5": "6c2b474c9e78cf22ea82eec8f622ea48",
+          "required": true,
+          "ok": true,
+          "change": "CHANGED (was 093f16e48df38c030b6b1facfb77c847)",
+          "snapshot": "snapshots/cok.20261126T214345Z.pdf"
+        },
+        {
+          "name": "cch.pdf",
+          "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/cch.pdf",
+          "status": 200,
+          "content_type": "application/pdf",
+          "last_modified": "Wed, 11 Nov 2026 06:11:20 GMT",
+          "bytes": 23908,
+          "md5": "fe0769106aa8ee14257439f6a31a897f",
+          "required": true,
+          "ok": true,
+          "change": "CHANGED (was e57a9715cb880db9075e6b6d9ae4cbe1)",
+          "snapshot": "snapshots/cch.20261126T214345Z.pdf"
+        },
+        {
+          "name": "histatewide.pdf",
+          "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/histatewide.pdf",
+          "status": 200,
+          "content_type": "application/pdf",
+          "last_modified": "Wed, 11 Nov 2026 06:11:20 GMT",
+          "bytes": 40138,
+          "md5": "d0bc41f535086e90a98a2b80fc908fb8",
+          "required": false,
+          "ok": true,
+          "change": "CHANGED (was 17f688320e4ef16e27ce75c62a8cfb50)",
+          "snapshot": "snapshots/histatewide.20261126T214345Z.pdf"
+        }
+      ],
+      "certification_probe": {
+        "archive_dir": "https://files.hawaii.gov/elections/files/results/2026/General/",
+        "probes": [
+          {
+            "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/sov.pdf",
+            "status": 200,
+            "content_type": "application/pdf",
+            "last_modified": "Wed, 11 Nov 2026 06:11:20 GMT",
+            "bytes": 3397047,
+            "looks_real": true
+          },
+          {
+            "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/hi_sov.pdf",
+            "status": 404,
+            "content_type": "text/html",
+            "last_modified": null,
+            "bytes": 120572,
+            "looks_real": false
+          },
+          {
+            "url": "https://files.hawaii.gov/elections/files/results/2026/General/hi_sov.pdf",
+            "status": 404,
+            "content_type": "text/html",
+            "last_modified": null,
+            "bytes": 196,
+            "looks_real": false
+          },
+          {
+            "url": "https://files.hawaii.gov/elections/files/results/2026/General/sov.pdf",
+            "status": 404,
+            "content_type": "text/html",
+            "last_modified": null,
+            "bytes": 196,
+            "looks_real": false
+          },
+          {
+            "url": "https://files.hawaii.gov/elections/files/results/2026/General/media.txt",
+            "status": 404,
+            "content_type": "text/html",
+            "last_modified": null,
+            "bytes": 196,
+            "looks_real": false
+          },
+          {
+            "url": "https://files.hawaii.gov/elections/files/results/2026/General/summary.txt",
+            "status": 404,
+            "content_type": "text/html",
+            "last_modified": null,
+            "bytes": 196,
+            "looks_real": false
+          }
+        ],
+        "linked_on_nav_page": [
+          "https://elections.hawaii.gov/wp-content/results/2026 General/sov.pdf",
+          "https://elections.hawaii.gov/wp-content/results/2026 Primary/hi_sov.pdf"
+        ],
+        "placeholder_still_linked": false
+      }
     }
   ]
 }

@@ -434,7 +434,18 @@ def main():
                     help='override the retrieved timestamp')
     # Positional fallback so the original "AZ_build.py BASE RAWDIR" call works.
     ap.add_argument('legacy', nargs='*', help=argparse.SUPPRESS)
+    ap.add_argument('--latest', action='store_true',
+                    help='read the newest dated pull under _raw/AZ '
+                         '(AZ_fetch.py --new-dir)')
     args = ap.parse_args()
+    if args.latest:
+        base = os.path.join(here, '_raw', 'AZ')
+        ds = sorted(d for d in os.listdir(base)
+                    if re.match(r'^\d{4}-\d{2}-\d{2}', d) and os.path.exists(
+                        os.path.join(base, d, 'AZ_fetch_manifest.json')))
+        if not ds:
+            sys.exit('--latest: no dated pull under _raw/AZ')
+        args.raw_dir = os.path.join(base, ds[-1])
 
     out_dir, raw_dir = args.out_dir, args.raw_dir
     if len(args.legacy) == 2:

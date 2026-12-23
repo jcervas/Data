@@ -1,199 +1,320 @@
 #!/usr/bin/env python3
-"""Build MO_2026_house_precinct.csv from the Tally ENR St. Louis County export.
+"""Build MO_2026_house_precinct.csv from the Tally ENR (KNOWiNK) exports.
 
-COVERAGE WARNING -- this file is PARTIAL BY CONSTRUCTION. It contains exactly
-one of Missouri's 115 county-equivalents: St. Louis County (FIPS 29189), which
-is the only Missouri jurisdiction publishing machine-readable precinct results
-for the 2026 general. It covers part of MO-1 and part of MO-2 and nothing else.
-Missouri has no statewide precinct source; see _status/MO.json.
+    python3 -I MO_build.py [snapshot_dir] [out_csv]
+      defaults: _raw/MO/<the snapshot named in _raw/MO/LATEST>, MO_2026_house_precinct.csv
 
-The script RECONCILES against the Secretary of State's own published
-county-by-candidate figures in
-    _raw/MO/MO_2026_house_county_by_candidate_unofficial.csv
-and raises rather than writing a non-reconciling file.
+COVERAGE WARNING -- PARTIAL BY CONSTRUCTION. Missouri has no free statewide
+precinct source (the SoS sells its precinct file). This file holds the 28
+election authorities that take part in the SoS's Tally ENR pilot, read from
+two exports MO_fetch.py saves side by side:
 
-Run MO_fetch.py first.
+  FullDataFile_mo.json   the statewide pilot (client "mo", "This is a pilot
+                         displaying participating counties"), all 8 CDs,
+                         precinct Locations for every participating authority.
+  FullDataFile_stl.json  St. Louis County's own client ("stl"), CDs 1 and 2.
+
+St. Louis County (29189) is taken from the stl export, every other authority
+from the mo export. Measured 2026-11-26: the stl export is IsOfficial=true
+(lastUpdated 11/18) while the pilot still carries St. Louis County at its
+election-night figures (147,672 / 239,993 = the Nov 7 numbers), so the county's
+own certified file is strictly newer. Each row's source_url names its export.
+
+Checks (all hard failures; nothing is written unless every one passes):
+  A. absent/null TotalVotes semantics, re-proven every run: in every precinct
+     that publishes its own TotalVotes the present choices sum to it exactly
+     (zero residual), and every absent/null choice's vote-type split is 0, so
+     absent/null == 0. A residual anywhere stops the build.
+  B. every choice's TotalVotes == the sum of its vote-type entries.
+  C. every authority x choice subtotal in each export == the sum of that
+     authority's precinct rows (per ChoiceID).
+  D. every contest x choice total in each export == the sum of all its
+     precinct rows (the mo pilot is checked including its stale St. Louis
+     rows, so the pilot is proven internally exact before any row is dropped).
+  E. emitted rows per district x candidate == mo contest total - mo St. Louis
+     County subtotal + stl contest total.
+  F. (county_fips, precinct, district, candidate, party) is unique.
+
+Pooled units (ABSENTEE, CENTRAL POLL, Federal, Provisional ...) are emitted
+under the source's own label with precinct_id as printed; never allocated.
+
+Geography: Tally keys are 5-digit FIPS except "29002" = "Kansas City" (the
+Kansas City Board of Elections, the Jackson County part of Kansas City). That
+pseudo-key is not a county: county stays "Kansas City" as the state prints
+it and county_fips is 29095 (Jackson), per _raw/MO/MO_election_authorities_116.csv.
+Their precinct names and ids are disjoint (checked).
+
+The Nov 7 SoS county-by-candidate table (_raw/MO/MO_2026_house_county_by_
+candidate_unofficial.csv) is printed as a drift report only: it is election
+night, and enr.sos.mo.gov now blocks scripted clients (not worked around).
 """
+import collections
 import csv
 import json
 import os
+import re
 import sys
-from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(HERE, "_raw", "MO")
-OUT = os.path.join(HERE, "MO_2026_house_precinct.csv")
-TOTALS = os.path.join(RAW, "MO_2026_house_county_by_candidate_unofficial.csv")
-
-GUID = "a3c1db39-6def-4ac8-b9bd-b33592113c8a"
-SRC = ("https://results.tally-enr.com/results/stl/%s/FullDataFile.json" % GUID)
-IN = os.path.join(RAW, "MO_stl_tally_FullDataFile_%s.json" % GUID[:8])
-
-COUNTY_NAME = "St. Louis"      # as the Secretary of State prints it
-COUNTY_FIPS = "29189"          # NOT 29510, which is St. Louis City
 STATE_FIPS = "29"
+STL_FIPS = "29189"
+PSEUDO_FIPS = {"29002": "29095"}      # Kansas City Board of Elections -> Jackson
 
-# The Tally export carries only a PartyID GUID per choice, never a party string.
-# These three GUIDs are stable across both US House contests in the file. The
-# party labels and the Title Case candidate spellings below are the Secretary of
-# State's own, taken from the ENR "Pick a Race" view and cross-checked
-# candidate-by-candidate against this file. Explicit mapping, not a heuristic:
-# there are six candidates, and a name-splitting rule would mis-handle the
-# suffix in "Paul Berry III" and the three-token "Brandon Coulter Daugherty".
-PARTY_BY_GUID = {
-    "1de8bb5e-be0a-4778-a4cf-7f7f8a4eeeac": ("REP", "Republican"),
-    "de6d8039-d674-4981-9cbb-580b1140e17f": ("DEM", "Democratic"),
-    "ad4883f3-b3c4-435a-96b6-597d10016e57": ("LIB", "Libertarian"),
-}
-
-# Tally's upper-case choice name -> (SoS county-table name, SCHEMA "Last, First")
+# Source string -> SCHEMA "Last, First Middle". Explicit, not a parser: suffixes
+# ("Paul Berry III", "Emanuel Cleaver, II") and nicknames break any rule. The
+# stl export prints the same names upper case; matched case-insensitively.
 CANDIDATES = {
-    "PAUL BERRY III":            ("Paul Berry III",            "Berry, Paul III"),
-    "WESLEY BELL":               ("Wesley Bell",               "Bell, Wesley"),
-    "TOM SCHMITZ":               ("Tom Schmitz",               "Schmitz, Tom"),
-    "ANN WAGNER":                ("Ann Wagner",                "Wagner, Ann"),
-    "FRED WELLMAN":              ("Fred Wellman",              "Wellman, Fred"),
-    "BRANDON COULTER DAUGHERTY": ("Brandon Coulter Daugherty", "Daugherty, Brandon Coulter"),
+    "Paul Berry III": "Berry, Paul III",
+    "Wesley Bell": "Bell, Wesley",
+    "Tom Schmitz": "Schmitz, Tom",
+    "Ann Wagner": "Wagner, Ann",
+    "Fred Wellman": "Wellman, Fred",
+    "Brandon Coulter Daugherty": "Daugherty, Brandon Coulter",
+    "Bob Onder": "Onder, Bob",
+    "Bethany E Mann": "Mann, Bethany E",
+    "Jim Higgins": "Higgins, Jim",
+    "Mark Alford": "Alford, Mark",
+    "Jordan Herrera": "Herrera, Jordan",
+    "Thomas Holbrook": "Holbrook, Thomas",
+    "Rick Brattin": "Brattin, Rick",
+    "Emanuel Cleaver, II": "Cleaver, Emanuel II",
+    "Randall (Randy) Langkraehr": "Langkraehr, Randall (Randy)",
+    "Chris Stigall": "Stigall, Chris",
+    "Josh Smead": "Smead, Josh",
+    "Andy Maidment": "Maidment, Andy",
+    "Eric W. Burlison": "Burlison, Eric W.",
+    "Missi Hesketh": "Hesketh, Missi",
+    "Kevin Craig": "Craig, Kevin",
+    "Jason T. Smith": "Smith, Jason T.",
+    "Chris Reichard": "Reichard, Chris",
+    "Rebecca Sharpe Lombard": "Lombard, Rebecca Sharpe",
+    "Write-in": "Write-in",
 }
+CAND_UC = {k.upper(): v for k, v in CANDIDATES.items()}
+PARTY = {"Republican": "REP", "Democratic": "DEM", "Libertarian": "LIB",
+         "Green": "GRN", "Constitution": "CON", "No Party": "WRITEIN"}
 
-DISTRICT_BY_CONTEST = {
-    "U.S. REPRESENTATIVE -  DISTRICT 1": 1,
-    "U.S. REPRESENTATIVE -  DISTRICT 2": 2,
-}
+COLS = ["state", "state_fips", "county", "county_fips", "precinct", "precinct_id",
+        "district", "office", "candidate", "party", "party_raw", "votes",
+        "source_url", "retrieved"]
 
 
-def load_sos_targets():
-    """SoS published St. Louis County figures: {(district, sos_name): votes}."""
-    if not os.path.exists(TOTALS):
-        sys.exit("missing reconciliation target %s" % TOTALS)
+class Failed(Exception):
+    pass
+
+
+def house_contests(d):
     out = {}
-    with open(TOTALS, newline="", encoding="utf-8") as fh:
-        for r in csv.DictReader(fh):
-            if r["jurisdiction"] != COUNTY_NAME:
-                continue
-            out[(int(r["district"]), r["candidate"])] = int(r["votes"])
-    if not out:
-        sys.exit("no %s rows found in %s" % (COUNTY_NAME, TOTALS))
+    for c in d["ContestData"]:
+        n = c["ContestName"].upper().replace(" ", "")
+        if "REPRESENTATIVE" in n and n.startswith("U.S."):
+            m = re.search(r"DISTRICT(\d+)$", n)
+            if not m:
+                raise Failed(f"US House contest without a district: {c['ContestName']!r}")
+            cd = int(m.group(1))
+            if cd in out:
+                raise Failed(f"two contests for CD {cd}")
+            out[cd] = c
     return out
 
 
+def tv(ch):
+    v = ch.get("TotalVotes")
+    return 0 if v is None else int(v)
+
+
+def check_export(label, contests, log):
+    """Checks A-D on one export. Returns nothing; raises Failed."""
+    absent = resid_checked = zero_prec = 0
+    for cd, c in sorted(contests.items()):
+        cont = collections.Counter()
+        for cf, L in (c.get("Locations") or {}).items():
+            sub = L.get("Locations") or {}
+            if not sub:
+                raise Failed(f"{label} CD{cd} {cf}: no precinct Locations")
+            auth = collections.Counter()
+            for pid, P in sub.items():
+                chs = P.get("Choices") or []
+                present = [ch for ch in chs if ch.get("TotalVotes") is not None]
+                for ch in chs:
+                    modes = ch.get("Votes") or []
+                    msum = sum(int(m.get("Votes") or 0) for m in modes)
+                    if ch.get("TotalVotes") is None:
+                        absent += 1
+                        if msum != 0:
+                            raise Failed(f"{label} CD{cd} {cf}/{pid}: absent TotalVotes but "
+                                         f"vote-type split sums to {msum} (REDACTED, not zero)")
+                    elif modes and msum != tv(ch):
+                        raise Failed(f"{label} CD{cd} {cf}/{pid} {ch['Name']}: TotalVotes "
+                                     f"{tv(ch)} != vote-type sum {msum}")
+                    auth[ch["ChoiceID"]] += tv(ch)
+                if P.get("TotalVotes") is not None:
+                    resid_checked += 1
+                    s = sum(tv(ch) for ch in present)
+                    if s != int(P["TotalVotes"]):
+                        raise Failed(f"{label} CD{cd} {cf}/{pid}: choices sum {s} != precinct "
+                                     f"TotalVotes {P['TotalVotes']} (residual -> absent is NOT zero)")
+                elif present and any(tv(ch) for ch in present):
+                    raise Failed(f"{label} CD{cd} {cf}/{pid}: no precinct total but votes present")
+                else:
+                    zero_prec += 1
+            want = {ch["ChoiceID"]: tv(ch) for ch in (L.get("Choices") or [])}
+            if want != {k: auth.get(k, 0) for k in want} or set(auth) - set(want):
+                raise Failed(f"{label} CD{cd} {cf} ({L.get('LocationName')}): authority subtotal "
+                             f"{want} != precinct sums {dict(auth)}")
+            cont.update(auth)
+        want = {ch["ChoiceID"]: tv(ch) for ch in c["Choices"]}
+        if want != {k: cont.get(k, 0) for k in want} or set(cont) - set(want):
+            raise Failed(f"{label} CD{cd}: contest totals {want} != precinct sums {dict(cont)}")
+    log.append(f"  {label}: A absent/null TotalVotes {absent} (all with a zero split); "
+               f"{resid_checked} precinct totals with zero residual; {zero_prec} wholly-zero precincts "
+               f"-> absent == 0. B/C/D: vote-type sums, authority subtotals and contest totals exact.")
+
+
 def main():
-    if not os.path.exists(IN):
-        sys.exit("missing %s -- run MO_fetch.py first" % IN)
-    with open(IN, encoding="utf-8") as fh:
-        d = json.load(fh)
+    if len(sys.argv) > 1:
+        snap = sys.argv[1]
+    else:
+        snap = os.path.join(RAW, open(os.path.join(RAW, "LATEST")).read().strip())
+    out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "MO_2026_house_precinct.csv")
+    meta = json.load(open(os.path.join(snap, "_meta.json")))
+    retrieved = meta["retrieved"]
+    mo = json.load(open(os.path.join(snap, "FullDataFile_mo.json"), encoding="utf-8"))
+    stl = json.load(open(os.path.join(snap, "FullDataFile_stl.json"), encoding="utf-8"))
+    parties = {}
+    for cl in ("mo", "stl"):
+        info = json.load(open(os.path.join(snap, f"ElectionInfo_{cl}.json")))["response"]
+        for k, v in info["parties"].items():
+            if parties.setdefault(k, v["partyName"]) != v["partyName"]:
+                raise SystemExit(f"PartyID {k} named differently by mo and stl")
+    auth = {}
+    with open(os.path.join(RAW, "MO_election_authorities_116.csv"), newline="") as fh:
+        for r in csv.DictReader(fh):
+            auth[r["enr_jurisdiction"]] = r["county_fips"]
+    url_mo = meta["clients"]["mo"]["url"]
+    url_stl = meta["clients"]["stl"]["url"]
+    print(f"snapshot {snap}")
+    for cl in ("mo", "stl"):
+        m = meta["clients"][cl]
+        print(f"  {cl}: {m['election_id']} IsOfficial={m['IsOfficial_export']} lastUpdated={m['lastUpdated_api']}")
 
-    ed = d.get("ElectionData") or {}
-    if ed.get("ElectionID") != GUID:
-        sys.exit("ElectionID %s != expected %s" % (ed.get("ElectionID"), GUID))
-    official = bool(ed.get("IsOfficial"))
-    print("ElectionID %s  IsOfficial=%s" % (GUID, official))
-    print("Message: %s" % ed.get("ElectionMessage"))
+    log, rows = [], []
+    try:
+        hm, hs = house_contests(mo), house_contests(stl)
+        if sorted(hm) != list(range(1, 9)):
+            raise Failed(f"mo pilot House contests {sorted(hm)}, expected 1-8")
+        if sorted(hs) != [1, 2]:
+            raise Failed(f"stl House contests {sorted(hs)}, expected 1-2")
+        check_export("mo", hm, log)
+        check_export("stl", hs, log)
 
-    retrieved = datetime.fromtimestamp(os.path.getmtime(IN), timezone.utc)
-    retrieved = retrieved.strftime("%Y-%m-%dT%H:%M:%SZ")
+        expect = collections.Counter()
+        for cd, c in hm.items():
+            for ch in c["Choices"]:
+                expect[(cd, ch["Name"].upper())] += tv(ch)
+            s = (c["Locations"].get(STL_FIPS) or {}).get("Choices") or []
+            for ch in s:
+                expect[(cd, ch["Name"].upper())] -= tv(ch)
+        for cd, c in hs.items():
+            for ch in c["Choices"]:
+                expect[(cd, ch["Name"].upper())] += tv(ch)
 
-    rows = []
-    seen_contests = []
-    for c in d.get("ContestData") or []:
-        name = c.get("ContestName")
-        if name not in DISTRICT_BY_CONTEST:
-            continue
-        cd = DISTRICT_BY_CONTEST[name]
-        seen_contests.append(name)
-        locs = c.get("Locations") or {}
-        if set(locs) != {COUNTY_FIPS}:
-            sys.exit("contest %r county keys %s, expected only %s"
-                     % (name, sorted(locs), COUNTY_FIPS))
-        precincts = (locs[COUNTY_FIPS].get("Locations") or {})
-        if not precincts:
-            sys.exit("contest %r has no precinct nodes" % name)
-        for pid, pnode in precincts.items():
-            pname = pnode.get("LocationName") or pid
-            for ch in (pnode.get("Choices") or []):
-                raw = (ch.get("Name") or "").strip()
-                if raw not in CANDIDATES:
-                    sys.exit("unmapped candidate %r in %r" % (raw, name))
-                if ch.get("PartyID") not in PARTY_BY_GUID:
-                    sys.exit("unmapped PartyID %r for %r" % (ch.get("PartyID"), raw))
-                party, party_raw = PARTY_BY_GUID[ch["PartyID"]]
-                _, pretty = CANDIDATES[raw]
-                # Tally writes JSON null, not 0, for a candidate with no votes
-                # in a precinct (180 of 2,922 US House choice rows here). That
-                # null IS zero, not missing: in every precinct with a mix of
-                # nulls and integers, the integers sum exactly to the
-                # precinct's own TotalVotes, and treating null as 0 reproduces
-                # the Secretary of State's county figures to the vote (the
-                # assertion below). The 18 precincts whose every choice is null
-                # are the non-reporting ones (974 total, 956 reporting); they
-                # are emitted as 0-vote rows so the precinct roster stays
-                # complete rather than silently losing precincts.
-                votes = ch.get("TotalVotes")
-                if votes is None:
-                    votes = 0
-                if not isinstance(votes, int) or votes < 0:
-                    sys.exit("bad TotalVotes %r for %r in %s" % (votes, raw, pid))
-                # Guard the one real double-count risk: never let a per-mode
-                # figure stand in for the all-modes total.
-                modes = ch.get("Votes") or []
-                if modes and sum((m.get("Votes") or 0) for m in modes) != votes:
-                    sys.exit("mode split != TotalVotes for %r in %s" % (raw, pid))
-                rows.append({
-                    "state": "MO",
-                    "state_fips": STATE_FIPS,
-                    "county": COUNTY_NAME,
-                    "county_fips": COUNTY_FIPS,
-                    "precinct": pname,
-                    "precinct_id": pid,
-                    "district": cd,
-                    "office": "US House",
-                    "candidate": pretty,
-                    "party": party,
-                    "party_raw": party_raw,
-                    "votes": votes,
-                    "source_url": SRC,
-                    "retrieved": retrieved,
-                })
+        def emit(cd, cf, L, url, label):
+            cname = (L.get("LocationName") or "").strip()
+            fips = PSEUDO_FIPS.get(cf, cf)
+            if not re.fullmatch(r"29\d{3}", fips):
+                raise Failed(f"{label} key {cf!r} is not a Missouri FIPS")
+            if auth.get(cname) != fips:
+                raise Failed(f"{label} authority {cname!r} ({cf}) does not map to {fips} in "
+                             f"MO_election_authorities_116.csv (has {auth.get(cname)})")
+            for pid, P in L["Locations"].items():
+                pname = (P.get("LocationName") or "").strip()
+                if not pname:
+                    raise Failed(f"{label} {cf}/{pid}: empty precinct name")
+                for ch in P.get("Choices") or []:
+                    cand = CAND_UC.get(ch["Name"].strip().upper())
+                    if cand is None:
+                        raise Failed(f"unmapped candidate {ch['Name']!r} (CD{cd}); add it by hand")
+                    praw = parties.get(ch.get("PartyID"))
+                    if praw not in PARTY:
+                        raise Failed(f"unmapped party {praw!r} for {ch['Name']!r}")
+                    party = PARTY[praw]
+                    if (party == "WRITEIN") != (cand == "Write-in"):
+                        raise Failed(f"party/candidate disagreement: {ch['Name']!r} {praw!r}")
+                    rows.append({"state": "MO", "state_fips": STATE_FIPS, "county": cname,
+                                 "county_fips": fips, "precinct": pname, "precinct_id": str(pid),
+                                 "district": cd, "office": "US House", "candidate": cand,
+                                 "party": party, "party_raw": praw, "votes": tv(ch),
+                                 "source_url": url, "retrieved": retrieved,
+                                 "_src": ch["Name"].upper()})
 
-    if sorted(seen_contests) != sorted(DISTRICT_BY_CONTEST):
-        sys.exit("expected both US House contests, saw %s" % seen_contests)
-    if not rows:
-        sys.exit("no rows built")
+        for cd, c in sorted(hm.items()):
+            for cf, L in c["Locations"].items():
+                if cf != STL_FIPS:
+                    emit(cd, cf, L, url_mo, "mo")
+        for cd, c in sorted(hs.items()):
+            for cf, L in c["Locations"].items():
+                if cf != STL_FIPS:
+                    raise Failed(f"stl export carries a non-St. Louis County key {cf}")
+                emit(cd, cf, L, url_stl, "stl")
 
-    # ---- reconciliation: refuse to write a file that does not add up --------
-    targets = load_sos_targets()
-    got = {}
+        got = collections.Counter()
+        for r in rows:
+            got[(r["district"], r["_src"])] += r["votes"]
+        if +got != +expect or any(got[k] != expect[k] for k in expect):
+            bad = {k: (got.get(k), expect.get(k)) for k in set(got) | set(expect) if got.get(k, 0) != expect.get(k, 0)}
+            raise Failed(f"E. district x candidate mismatch: {bad}")
+        log.append(f"  E. emitted rows equal mo contest totals - mo St. Louis County + stl contest totals "
+                   f"in all {len(expect)} district x candidate cells")
+        keys = collections.Counter((r["county_fips"], r["precinct"], r["district"], r["candidate"], r["party"])
+                                   for r in rows)
+        dup = [k for k, v in keys.items() if v > 1]
+        if dup:
+            raise Failed(f"F. duplicate keys: {dup[:5]}")
+        log.append(f"  F. {len(keys)} unique (county_fips, precinct, district, candidate, party) keys")
+    except Failed as e:
+        print("\n".join(log))
+        sys.exit(f"BUILD REFUSED -- nothing written: {e}")
+
+    print("\n".join(log))
+    for cd in range(1, 9):
+        s = sum(r["votes"] for r in rows if r["district"] == cd)
+        a = sorted({r["county"] for r in rows if r["district"] == cd})
+        print(f"  CD{cd}: {s:>8,} votes, {len(a)} authorities: {', '.join(a)}")
+
+    # drift report only (not a gate): Nov 7 SoS election-night county table
+    p = os.path.join(RAW, "MO_2026_house_county_by_candidate_unofficial.csv")
+    if os.path.exists(p):
+        sos = collections.Counter()
+        sos_all = collections.Counter()
+        names = {r["county"] for r in rows}
+        for r in csv.DictReader(open(p, newline="")):
+            sos_all[int(r["district"])] += int(r["votes"])
+            if r["jurisdiction"] in names:
+                sos[(int(r["district"]), r["jurisdiction"])] += int(r["votes"])
+        now = collections.Counter()
+        for r in rows:
+            now[(r["district"], r["county"])] += r["votes"]
+        print(f"\n  drift vs Nov 7 SoS election-night table (information only): "
+              f"covered authorities {sum(now.values()):,} now vs {sum(sos.values()):,} on Nov 7; "
+              f"Nov 7 statewide House total {sum(sos_all.values()):,}")
+        complete = [cd for cd in range(1, 9)
+                    if {j for (d, j) in sos if d == cd} == {r['county'] for r in rows if r['district'] == cd}
+                    and sum(1 for r in csv.DictReader(open(p, newline="")) if int(r['district']) == cd and r['jurisdiction'] not in names) == 0]
+        print(f"  districts whose every Nov 7 jurisdiction is in this file: {complete}")
+
+    rows.sort(key=lambda r: (r["county_fips"], r["county"], r["district"], r["precinct_id"], r["candidate"]))
     for r in rows:
-        sos_name = next(s for _, (s, p) in CANDIDATES.items() if p == r["candidate"])
-        got[(r["district"], sos_name)] = got.get((r["district"], sos_name), 0) + r["votes"]
-
-    bad = []
-    for key in sorted(set(targets) | set(got)):
-        want, have = targets.get(key), got.get(key)
-        flag = "OK" if want == have else "MISMATCH"
-        print("  CD%-2s %-28s source=%-8s SoS=%-8s %s"
-              % (key[0], key[1], have, want, flag))
-        if want != have:
-            bad.append((key, have, want))
-    if bad:
-        for key, have, want in bad:
-            print("MISMATCH %s: built %s, SoS published %s" % (key, have, want))
-        sys.exit("RECONCILIATION FAILED -- refusing to write %s" % OUT)
-
-    nprec = len({(r["district"], r["precinct_id"]) for r in rows})
-    print("\nreconciles: %d rows, %d precinct x district units, %d votes"
-          % (len(rows), nprec, sum(r["votes"] for r in rows)))
-
-    cols = ["state", "state_fips", "county", "county_fips", "precinct",
-            "precinct_id", "district", "office", "candidate", "party",
-            "party_raw", "votes", "source_url", "retrieved"]
-    with open(OUT, "w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=cols, lineterminator="\n")
+        del r["_src"]
+    with open(out + ".part", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=COLS, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
-    print("wrote %s" % OUT)
-    print("NOTE: PARTIAL -- St. Louis County (29189) only, 1 of 115 "
-          "Missouri county-equivalents, part of MO-1 and part of MO-2.")
+    os.replace(out + ".part", out)
+    print(f"\nwrote {out}: {len(rows)} rows, "
+          f"{len({(r['county_fips'], r['county'], r['precinct']) for r in rows})} precincts, "
+          f"{len({r['county'] for r in rows})} authorities, {sum(r['votes'] for r in rows):,} votes")
 
 
 if __name__ == "__main__":

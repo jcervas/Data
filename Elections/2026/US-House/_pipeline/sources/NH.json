@@ -1,0 +1,36 @@
+{
+  "state": "NH",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-12-01",
+  "interval_hours": 72,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "cd-workbooks-md5",
+      "argv": [
+        "python3",
+        "-I",
+        "_pipeline/probes/NH.py"
+      ],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "NH_fetch.py"
+    ],
+    [
+      "python3",
+      "-I",
+      "NH_build.py"
+    ]
+  ],
+  "status_args": {
+    "validation": "rows summed by district equal each workbook's TOTALS row for both CDs and every candidate line; 320-town crosswalk bijection"
+  },
+  "notes": "sos.nh.gov is Akamai-fronted; NH_fetch.py and the probe shell out to curl with the header set measured on Nov 7-9 (urllib is refused). If the probe reports blocked, stop: do not add headers. NH never labels the town/ward workbooks official ('subject to change if clerks submit amendments'), so 'certified' cannot be read off the source; the probe's md5 fingerprint detects amendments and its official flag stays false. Recount deadline: the Friday after the election (RSA 660:1, 2026-11-06). Tabulation and declaration by the Secretary of State (RSA 659:81, no fixed date). check_after 2026-12-01 = the prior run's revisit; if nothing has changed by mid-December, consider want null.",
+  "last_rebuilt": "2026-12-01T04:50:19Z"
+}

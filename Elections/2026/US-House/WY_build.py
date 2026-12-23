@@ -233,8 +233,30 @@ def find_excel():
     return cands[0] if cands else None
 
 
+# Excel auto-converted some precinct labels to DATES when the workbook was typed
+# ("1-1" -> 2022-01-01).  The 2026 certified workbook has them in Carbon,
+# Converse and Crook, each cell carrying a display format of mm\-dd or m\-d.
+# The label as the source prints it is the cell rendered in ITS OWN format
+# ("01-01" or "1-1"), which is also what the county PDFs print.  Any other date
+# format refuses the build rather than guessing.  (Added 2026-11-26.)
+DATE_LABEL_FORMATS = {"mm\\-dd": "%02d-%02d", "m\\-d": "%d-%d"}
+
+
+def excel_label(cell):
+    v = cell.value
+    if hasattr(v, "year") and hasattr(v, "month"):
+        fmt = getattr(cell, "number_format", None)
+        if fmt not in DATE_LABEL_FORMATS:
+            raise Refuse(f"precinct label stored as a date {v!r} with display "
+                         f"format {fmt!r}; only {sorted(DATE_LABEL_FORMATS)} "
+                         f"are understood")
+        return DATE_LABEL_FORMATS[fmt] % (v.month, v.day)
+    return v
+
+
 def read_excel_sheet(county, ws_obj):
-    rows_raw = list(ws_obj.iter_rows(values_only=True))
+    rows_raw = [[excel_label(r[0])] + [c.value for c in r[1:]] if r else []
+                for r in ws_obj.iter_rows()]
     hi = next((i for i, r in enumerate(rows_raw[:15]) if ws(r[0]) == "Precinct"), None)
     if hi is None:
         raise Refuse(f"{county}: no header row with 'Precinct' in column A")
@@ -348,6 +370,66 @@ def load_control():
     return ctl
 
 
+def load_control_excel():
+    """Certified control: 'Statewide Candidates' sheet of the summaries workbook.
+
+    Added 2026-11-26.  Reads the United States Representative block (band row,
+    then a header row whose labels must name the same candidates and parties as
+    COLUMNS), one row per county and a Total row.  Returns the same shape as
+    load_control() plus `county_votes`, so verify() can check every county too.
+    """
+    import openpyxl
+    cands = [p for p in sorted(glob.glob(os.path.join(EXCEL_DIR, "*.xls*")))
+             if "Summar" in os.path.basename(p)]
+    if len(cands) != 1:
+        raise Refuse(f"expected one summaries workbook in {EXCEL_DIR}, got {cands}")
+    wb = openpyxl.load_workbook(cands[0], data_only=True, read_only=True)
+    if "Statewide Candidates" not in wb.sheetnames:
+        raise Refuse(f"{cands[0]}: no 'Statewide Candidates' sheet: {wb.sheetnames}")
+    rows = list(wb["Statewide Candidates"].iter_rows(values_only=True))
+    bi = next((i for i, r in enumerate(rows[:15])
+               if any(ws(c) == CONTEST for c in r)), None)
+    if bi is None:
+        raise Refuse(f"{cands[0]}: no {CONTEST!r} band")
+    band, hdr = rows[bi], rows[bi + 1]
+    starts = [j for j in range(len(band)) if ws(band[j])]
+    k = next(i for i, j in enumerate(starts) if ws(band[j]) == CONTEST)
+    cols = list(range(starts[k], starts[k + 1] if k + 1 < len(starts) else len(hdr)))
+    labels = [ws(hdr[j]) for j in cols]
+    if len(labels) != NCOL:
+        raise Refuse(f"summaries: US House block has {len(labels)} columns: {labels}")
+    for lab, (cand, party, praw) in zip(labels, COLUMNS):
+        if praw == "NA":
+            if lab != cand:
+                raise Refuse(f"summaries: expected column {cand!r}, got {lab!r}")
+            continue
+        m = re.fullmatch(r"(.+?)\s*\(([A-Z]+)\)", lab)
+        if not m or m.group(2) != praw or \
+                tuple(ws(m.group(1)).split()) != CAND_BY_PARTY[praw][2]:
+            raise Refuse(f"summaries: column {lab!r} is not {cand} ({praw})")
+    county_votes, total = {}, None
+    for r in rows[bi + 2:]:
+        lab = ws(r[0])
+        if not lab:
+            continue
+        vals = [r[j] for j in cols]
+        if not all(isinstance(v, int) and not isinstance(v, bool) for v in vals):
+            raise Refuse(f"summaries: {lab} has a non-integer cell {vals}")
+        if lab.lower() == "total":
+            total = vals
+            break
+        county_votes[lab] = vals
+    if total is None:
+        raise Refuse("summaries: no Total row under the US House block")
+    if set(county_votes) != set(FIPS):
+        raise Refuse(f"summaries: county rows {sorted(county_votes)} != FIPS set")
+    if [sum(v[i] for v in county_votes.values()) for i in range(NCOL)] != total:
+        raise Refuse("summaries: county rows do not sum to the sheet's own Total")
+    return {"contest": CONTEST, "columns": [c[0] for c in COLUMNS], "votes": total,
+            "county_votes": county_votes,
+            "source_url": ZIP_URL + " -> " + os.path.basename(cands[0])}
+
+
 def verify(counties, unpublished, ctl):
     """All of it, or nothing gets written."""
     problems = []
@@ -370,6 +452,10 @@ def verify(counties, unpublished, ctl):
         problems.append(f"{county} {prec}: column {col!r} is unpublished "
                         f"({mark!r}) -- that column cannot be reconciled and "
                         f"SCHEMA forbids a blank votes cell")
+    for county, want in sorted(ctl.get("county_votes", {}).items()):
+        if county in counties and list(counties[county][1]) != list(want):
+            problems.append(f"{county}: PbP Total {list(counties[county][1])} != "
+                            f"summaries workbook {list(want)}")
     if not problems:
         grand = [sum(counties[c][1][i] for c in counties) for i in range(NCOL)]
         if grand != list(ctl["votes"]):
@@ -458,7 +544,9 @@ def main():
         counties = read_pdf_counties()
         retrieved, src_url = PDF_RETRIEVED, None
 
-    ctl = load_control()
+    # the certified PbP workbook reconciles against the certified summaries
+    # workbook; the PDF path against the (unofficial) statewide-summary decode
+    ctl = load_control_excel() if source == "excel" else load_control()
     problems = verify(counties, unpublished, ctl)
 
     if source == "excel" and not args.no_cross_check:
@@ -507,8 +595,9 @@ def main():
     for (cand, party, _), t in zip(COLUMNS, grand):
         print(f"  {cand:<16} {party:<8} {t:>7,}")
     print(f"  {'ALL COLUMNS':<16} {'':<8} {sum(grand):>7,}")
-    print(f"reconciles: 23/23 county Total rows, and the statewide row from "
-          f"{os.path.basename(ctl['source_url'])}")
+    print(f"reconciles: 23/23 county Total rows"
+          + (", 23/23 county rows of the summaries workbook" if ctl.get("county_votes") else "")
+          + f", and the statewide row from {os.path.basename(ctl['source_url'])}")
 
     if args.dry_run:
         print("--dry-run: nothing written")

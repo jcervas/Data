@@ -570,7 +570,29 @@ def reconcile(rows, totals_path, writein_path):
     return ok, residuals
 
 
+CERTIFIED_NOT_IMPLEMENTED = """\
+--certified is NOT IMPLEMENTED YET (placeholder added 2026-11-26), on purpose.
+
+The State Board's certified per-county CSVs (KY_fetch.py --layer 1 ->
+_raw/KY/certified_csv/<County>_2026g_summary.csv, plus KY_2026g_summary.csv
+statewide) were 117 of 120 on 2026-11-26 (missing Breathitt, Jefferson,
+Rowan).  A build from them needs two decisions this script will not make
+silently:
+  * the certified files MERGE split precincts ("B102 - COL" + "B102 - S1" ->
+    "B102"), so the precinct units differ from the election-night CSV;
+  * they carry NO undervotes/overvotes (only Total and Election Day votes),
+    so the 14,888 UNDER/OVER votes in the current CSV would be dropped.
+On the 117 posted counties the certified candidate totals equal the current
+CSV's, and the certified STATEWIDE write-ins (0/0/0/15/8/208) equal the ENR's.
+See _pipeline/sources/KY.json.  Exiting 1 so the pipeline keeps the
+existing CSV.
+"""
+
+
 def main():
+    if len(sys.argv) >= 2 and sys.argv[1] == "--certified":
+        sys.stderr.write(CERTIFIED_NOT_IMPLEMENTED)
+        sys.exit(1)
     if len(sys.argv) < 7:
         raise SystemExit(__doc__.strip().split("Usage")[-1])
     tdir, fipspath, enr5, totals_path, writein_path, outdir = sys.argv[1:7]

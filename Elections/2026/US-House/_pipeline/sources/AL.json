@@ -1,0 +1,40 @@
+{
+  "state": "AL",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-12-08",
+  "interval_hours": 72,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "precinct-zip-republished",
+      "url": "https://www.sos.alabama.gov/sites/default/files/election-data/2026-11/2026GeneralElectionPrecinctResults.zip",
+      "method": "HEAD",
+      "expect": {
+        "status": 200,
+        "content_type": "zip"
+      },
+      "first_bytes": "PK",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "AL_fetch.py"
+    ],
+    [
+      "python3",
+      "-I",
+      "AL_build.py"
+    ]
+  ],
+  "status_args": {
+    "validation": "every candidate and write-in line in all 7 CDs equals the State Canvassing Board certification of 2026-11-23 (scanned PDF; totals hard-coded in AL_build.py as a check only)",
+    "source_url": "https://www.sos.alabama.gov/sites/default/files/election-data/2026-11/2026GeneralElectionPrecinctResults.zip",
+    "county_level_share": 0.0342
+  },
+  "notes": "The ZIP posted 2026-11-16 (ETag \"6afb8957-fbfba\") already equals the State Canvassing Board certification of 2026-11-23 line for line, but neither the ZIP nor its download row says certified, so official stays false. Certification: county canvass at noon on the second Friday after the election (Ala. Code 17-12-15, 2026-11-13); certificates for Congress within 10 days of the SoS receiving county returns (17-12-21); the Board met and certified 2026-11-23 (2026StateCertificationofGeneralElectionResults-Canvassing.pdf). The probe fires if the ZIP is republished (ETag change; in 2024 the precinct ZIP landed 2024-12-05, after certification). If AL_build.py then fails reconciliation, the republished numbers differ from the certification: re-read the certification PDF (pp. 21-33, district Total rows) and any amended certification before touching the CERTIFIED table. If the SoS labels a file certified, set want to null.",
+  "last_rebuilt": "2026-12-08T04:42:11Z"
+}

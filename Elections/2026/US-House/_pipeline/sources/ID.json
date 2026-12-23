@@ -1,0 +1,23 @@
+{
+  "state": "ID",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-24",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "ev-data-publish-version",
+      "argv": ["python3", "-I", "_pipeline/probes/ID.py"],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "ID_fetch.py", "nov2026"],
+    ["python3", "-I", "ID_build.py", "--source", "excel"]
+  ],
+  "status_args": {
+    "validation": "precinct rows equal the official workbook's county totals in every county x district x choice cell (Over/Under included) and the published district totals exactly"
+  },
+  "notes": "Certified. The State Board of Canvassers meets within 21 days of the general election (Idaho Code 34-1211), i.e. by November 24, 2026; the SoS feed flipped to isOfficialResults true with asOf 2026-11-23T18:57:24Z and posted the 'Summary and Precinct Results Excel', which the CSV is now built from (ID_build.py --source excel; the export route is kept as --source export). The workbook's blobName GUID rotates, so ID_fetch.py re-reads it from /data every run and saves it stamped under _raw/ID/official/. The 2024-precedent archive.sos.idaho.gov / archive.voteidaho.gov paths still 404 on 2026-11-26; ID_fetch.py keeps probing them. Nothing more is expected; the probe fingerprint is publishVersionId."
+}

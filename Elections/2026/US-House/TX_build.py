@@ -306,6 +306,11 @@ def clarity(cdir, manifest):
     return out, modes, info
 
 
+# (county_fips, district) contests deliberately left out of the sidecar because
+# the source's own mode columns do not add up to its totals (filled by harris).
+NO_MODE_SPLIT = set()
+
+
 def harris(pvdir, summary, fips="48201"):
     out, modes, info = [], [], []
     doc = json.load(open(summary, encoding="utf-8"))
@@ -329,6 +334,27 @@ def harris(pvdir, summary, fips="48201"):
                     source_url=url, retrieved=iso(pv_path))
         cands = [split_party(n, None) for n in c["ca"]]
         totals = [0] * len(cands)
+        # Since the canvass file (dt 2026-11-12) the three published mode
+        # columns no longer always add up to `v`: 77 of 103 CD 2 precincts
+        # carry a few votes outside Absentee/Early/Election (provisional-type
+        # ballots the app does not break out). `v` still reproduces the
+        # contest `tv` exactly, so the MAIN file uses `v`; the sidecar omits
+        # any contest whose modes do not sum, rather than inventing a residual
+        # mode. Each such contest is named in the build output.
+        modes_ok = all(
+            sum(pv[k][i][j] for k in ("AbsenteeVotes", "EarlyVotes",
+                                      "ElectionVotes")) == pv["v"][i][j]
+            for i in range(len(pv["p"])) for j in range(len(cands)))
+        if not modes_ok:
+            NO_MODE_SPLIT.add((fips, str(cd)))
+            n_bad = sum(
+                1 for i in range(len(pv["p"])) if any(
+                    sum(pv[k][i][j] for k in ("AbsenteeVotes", "EarlyVotes",
+                                              "ElectionVotes"))
+                    != pv["v"][i][j] for j in range(len(cands))))
+            print(f"  note: Harris CD{cd}: mode columns miss v in {n_bad} of "
+                  f"{len(pv['p'])} precincts; main file uses v, sidecar "
+                  f"omits this contest", file=sys.stderr)
         for i, prec in enumerate(pv["p"]):
             row = dict(base, precinct=prec, precinct_id=prec)
             v = pv["v"][i]
@@ -336,14 +362,11 @@ def harris(pvdir, summary, fips="48201"):
                      ("EARLY", pv["EarlyVotes"][i]),
                      ("ELECTION DAY", pv["ElectionVotes"][i])]
             for j, (name, raw, party) in enumerate(cands):
-                if sum(p[1][j] for p in parts) != v[j]:
-                    problems.append(f"Harris CD{cd} {prec} {name}: modes do "
-                                    f"not sum to v")
                 totals[j] += v[j]
                 source_numeric[(fips, str(cd))] += 1
                 out.append(dict(row, candidate=name, party=party,
                                 party_raw=raw, votes=v[j]))
-                for mode, arr in parts:
+                for mode, arr in (parts if modes_ok else ()):
                     modes.append(dict(row, candidate=name, party=party,
                                       party_raw=raw, votes=arr[j], mode=mode))
             for nm, party, keys in (
@@ -355,7 +378,8 @@ def harris(pvdir, summary, fips="48201"):
                                            "ElectionOverVotes"))):
                 out.append(dict(row, candidate=nm, party=party, party_raw="NA",
                                 votes=sum(pv[k][i] for k in keys)))
-                for k, mode in zip(keys, ("ABSENTEE", "EARLY", "ELECTION DAY")):
+                for k, mode in (zip(keys, ("ABSENTEE", "EARLY", "ELECTION DAY"))
+                                if modes_ok else ()):
                     modes.append(dict(row, candidate=nm, party=party,
                                       party_raw="NA", votes=pv[k][i],
                                       mode=mode))
@@ -461,7 +485,8 @@ def main():
         problems.append(f"bymode does not reconcile for {len(diff)} keys, "
                         f"e.g. {diff[:3]}")
     nocover = sorted(k for k in main_tot if k not in mode_tot)
-    bad_cover = [k for k in nocover if k[3] not in ("Undervotes", "Overvotes")]
+    bad_cover = [k for k in nocover if k[3] not in ("Undervotes", "Overvotes")
+                 and (k[0], k[2]) not in NO_MODE_SPLIT]
     if bad_cover:
         problems.append(f"{len(bad_cover)} candidate keys missing from bymode, "
                         f"e.g. {bad_cover[:3]}")

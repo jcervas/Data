@@ -46,6 +46,8 @@ import sys
 from collections import defaultdict
 
 STATE, STATE_FIPS = "OR", "41"
+# Overwritten in main() from OR_fetch_manifest.json["retrieved"] (the time of
+# the pull api/ came from); this constant is only the Nov 7 original pull.
 RETRIEVED = "2026-11-07T22:05:00Z"
 
 # Verified against
@@ -275,6 +277,12 @@ def main(argv=None):
     api_dir = os.path.abspath(args.api_dir)
     totals = args.totals or os.path.join(os.path.dirname(api_dir),
                                          "OR_county_totals_published.csv")
+
+    global RETRIEVED
+    man = os.path.join(os.path.dirname(api_dir), "OR_fetch_manifest.json")
+    if os.path.exists(man):
+        RETRIEVED = json.load(open(man, encoding="utf-8"))["retrieved"]
+    sys.stderr.write(f"[retrieved] {RETRIEVED} (from {man})\n")
 
     prec_by_cd = load_prec(api_dir)
     pub, county_tot, published_statewide = load_published(totals)

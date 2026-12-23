@@ -1,0 +1,227 @@
+{
+  "last_probe": "2026-12-22T22:40:06Z",
+  "last_result": {
+    "probe_id": "sos-certified-precinct-xlsx",
+    "found": false,
+    "blocked": true,
+    "official": null,
+    "fingerprint": null,
+    "version": null,
+    "timestamp": null,
+    "detail": "blocked: HTTP 200",
+    "url": "https://www.coloradosos.gov/pubs/elections/Results/Archives.html"
+  },
+  "probes": [
+    {
+      "at": "2026-11-30T04:40:06Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-01T04:40:04Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-02T04:40:06Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-03T04:40:01Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-04T04:40:06Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-05T04:40:06Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-06T04:40:02Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-07T04:54:32Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-08T04:42:26Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-09T04:42:29Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-10T04:40:06Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-11T04:44:57Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-12T04:51:22Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-13T04:40:06Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-14T04:40:40Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-15T04:40:10Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-16T04:40:59Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None curl exit 6: curl: (6) Could not resolve host: www.coloradosos.gov"
+    },
+    {
+      "at": "2026-12-17T16:40:06Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-18T16:40:02Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-19T18:08:08Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None curl exit 6: curl: (6) Could not resolve host: www.coloradosos.gov"
+    },
+    {
+      "at": "2026-12-20T22:53:52Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-21T22:40:07Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-22T22:40:06Z",
+      "probe_id": "sos-certified-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    }
+  ],
+  "blocked_since": "2026-11-30T04:40:06Z",
+  "attention_sent": [
+    "blocked:2026-11-30"
+  ]
+}

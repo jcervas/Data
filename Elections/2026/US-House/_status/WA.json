@@ -2,21 +2,25 @@
   "state": "WA",
   "status": "partial",
   "precinct_level_available": true,
+  "official": true,
   "source_name": "Washington Secretary of State, 2026 General, \"Summary and Precinct Results Excel\" statewide export (Enhanced Voting platform, results.votewa.gov)",
-  "source_url": "https://results.votewa.gov/cdn/results/01000000-f977-1a83-1ed4-08ddd69e9e69/Results_8fc2881f-7279-4051-aff2-4c2f32f12911.xlsx",
+  "source_url": "https://results.votewa.gov/cdn/results/01000000-f977-1a83-1ed4-08ddd69e9e69/Results_a64121e6-3e56-43b3-aea8-7bab4a342615.xlsx",
+  "source_version": "abb9fbd0-c216-4afa-9f2b-4e3a1fa58e05",
+  "source_timestamp": "2026-12-02T18:26:52Z",
   "format": "XLSX, 38.9 MB, 3 sheets: 'Summary Results' (county x contest x choice), 'Precinct Results' and 'Precinct Results (2)' (precinct x contest x choice; split across two sheets because the row count exceeds Excel's limit)",
-  "retrieved": "2026-11-07T22:57:48Z",
-  "official": false,
-  "n_precincts": 5350,
+  "retrieved": "2026-12-03T04:42:31Z",
+  "refreshed": "2026-12-03T04:46:01Z",
+  "n_precincts": 5264,
   "n_counties": 38,
   "n_districts": 8,
-  "n_rows": 26750,
-  "total_votes": 2077111,
-  "validation": "Precinct rows reconcile EXACTLY to the state's published county-level totals for 35 of 39 counties and for 4 of 10 congressional districts (CD 2, 3, 6, 10 at 100.00%, candidate votes, write-ins, undervotes and overvotes all matching to the vote). The other 6 CDs are short only by counties that have not loaded precinct detail into the state feed: King (CD 1/7/8/9, 776,627 votes), Douglas (CD 4 and 8, 11,576), Asotin (CD 5, 7,228), Columbia (CD 5, 102). Statewide the file carries 2,035,303 of the 2,830,836 published candidate votes = 71.90%. Nothing was adjusted, allocated or estimated.",
+  "n_rows": 26320,
+  "total_votes": 2303732,
+  "validation": "every county x district pair either equals the published county totals choice by choice, or is short only by state-blanked small precincts (proven per pair), or is wholly unpopulated and excluded (King)",
   "county_level_share": 0.0,
   "expected_precinct_date": "2026-11-24",
   "revisit_after": "2026-11-24",
   "county_site_fallback": false,
+  "notes": "[2026-12-03] Pipeline rebuild: probe ev-data-publish-version found certified (election ids on 2026-11-03: ['20261103']; isOfficialResults=True includePrecinctResults=True precinct workbook blob=['Re). | [2026-11-26] Re-pulled the 11/25 publish (isOfficialResults true after the 11/24 county canvass; SoS certifies by Dec 3): Douglas, Asotin and Columbia now complete, +220,246 candidate votes in file. New: the workbook blanks every choice of 86 precincts under ~10 ballots (no rows written for them; the JSON export prints those cells as 0, so it was not used). King still has no precinct detail in the state feed. | WA runs a top-two general, so both finalists in a district can prefer the same party; in 2026 every one of the 10 House contests is one Democrat vs one Republican plus a pooled 'Write-in' line. party_raw carries the state's own string, '(Prefers Democratic Party)' / '(Prefers Republican Party)'. candidate is the source's display string verbatim ('Marie Gluesenkamp Perez', 'Edwin H. Feller') -- the export publishes a single name field and inverting it to 'Last, First' would guess wrong on compound surnames, which SCHEMA.md permits. precinct_id is NA: the export publishes no precinct code, only the printed name; the API does expose a per-county-election precinct GUID (and, for King only, a parenthesized split-precinct code inside the name) if phase two needs a machine key. undervotes and overvotes ARE published at precinct level and are kept as party UNDER / OVER per schema rule 2 -- 40,389 undervotes and 1,419 overvotes are in the file. There are NO pooled countywide units: Washington being all-mail, every ballot lands in a geographic precinct, so county_level_share is 0.0 and schema rule 3 never applies here. 164 precincts in the file report 0 ballots cast so far; those are kept verbatim as published rather than dropped. No mode/vote-type split exists anywhere in this feed (groupResults is null on all 54,210 rows), so no _bymode sidecar was written. Raw artifacts in _raw/WA/: the two source workbooks, WA_2026_house_county_totals_published.csv and WA_2026_house_district_totals_published.csv (the reconciliation targets, 300 county x choice rows and 60 district x choice rows), the three API JSON captures, and the Census national_county2020.txt used for county FIPS. Scripts: WA_fetch.py (re-runnable download) then WA_build.py (reconciles and writes). Neither hard-codes a blob URL or a county skip-list. PHASE TWO: King County Elections publishes its own precinct-level results independently (it is 27.4% of the statewide House vote and all of CD 7 and CD 9) and is the single highest-value county target in the state; Douglas, Asotin and Columbia are the only others short.",
   "counts_still_rising": true,
   "incompleteness": {
     "statement": "WASHINGTON IS ALL VOTE-BY-MAIL AND THESE TOTALS ARE INCOMPLETE, NOT MERELY UNOFFICIAL. Ballots postmarked by election day keep arriving and keep being counted for weeks. Every number in WA_2026_house_precinct.csv is a snapshot of the count as of 2026-11-07T12:34:56Z (the feed's own 'asOf'), and it WILL rise substantially before certification. Do not treat any WA margin, turnout rate or precinct total here as final.",
@@ -109,7 +113,6 @@
     "The /stats timestamps use inconsistent fractional-second precision -- SEVEN digits on most entries ('.8866667+00:00') and as few as TWO on others ('.18+00:00'). datetime.fromisoformat rejects both before Python 3.11, so a staleness check that swallows ValueError reports zero stale estimates when 17 of 39 are days old. Normalize the fraction to exactly 6 digits.",
     "The precinct sheet row counts are 1,048,575 and 222,242 -- the first sheet is pinned at Excel's exact maximum, which is the tell that the data is split. A reader that stops at the first sheet loses 17% of the rows here and would lose more as the count grows."
   ],
-  "notes": "WA runs a top-two general, so both finalists in a district can prefer the same party; in 2026 every one of the 10 House contests is one Democrat vs one Republican plus a pooled 'Write-in' line. party_raw carries the state's own string, '(Prefers Democratic Party)' / '(Prefers Republican Party)'. candidate is the source's display string verbatim ('Marie Gluesenkamp Perez', 'Edwin H. Feller') -- the export publishes a single name field and inverting it to 'Last, First' would guess wrong on compound surnames, which SCHEMA.md permits. precinct_id is NA: the export publishes no precinct code, only the printed name; the API does expose a per-county-election precinct GUID (and, for King only, a parenthesized split-precinct code inside the name) if phase two needs a machine key. undervotes and overvotes ARE published at precinct level and are kept as party UNDER / OVER per schema rule 2 -- 40,389 undervotes and 1,419 overvotes are in the file. There are NO pooled countywide units: Washington being all-mail, every ballot lands in a geographic precinct, so county_level_share is 0.0 and schema rule 3 never applies here. 164 precincts in the file report 0 ballots cast so far; those are kept verbatim as published rather than dropped. No mode/vote-type split exists anywhere in this feed (groupResults is null on all 54,210 rows), so no _bymode sidecar was written. Raw artifacts in _raw/WA/: the two source workbooks, WA_2026_house_county_totals_published.csv and WA_2026_house_district_totals_published.csv (the reconciliation targets, 300 county x choice rows and 60 district x choice rows), the three API JSON captures, and the Census national_county2020.txt used for county FIPS. Scripts: WA_fetch.py (re-runnable download) then WA_build.py (reconciles and writes). Neither hard-codes a blob URL or a county skip-list. PHASE TWO: King County Elections publishes its own precinct-level results independently (it is 27.4% of the statewide House vote and all of CD 7 and CD 9) and is the single highest-value county target in the state; Douglas, Asotin and Columbia are the only others short.",
   "source_url_is_not_an_input": "This URL is a RECORD of what the 2026-11-07T22:57:48Z run resolved, not a re-usable input. The blobName GUID rotates on every publish and there is no stable alias. MEASURED ON WASHINGTON: blobName moved from Results_58a871ca-c83f-46fd-a4dc-4e75c524bee9.xlsx (publish 12:34:56Z) to Results_8fc2881f-7279-4051-aff2-4c2f32f12911.xlsx (publish 22:43:31Z), and afterwards the SUPERSEDED url still answered HTTP 200, Content-Type application/octet-stream, 38,905,394 bytes, sha256 d6a21a99... -- the old snapshot served intact, no 404, no redirect, and the workbook's own internal dates unchanged. Re-run WA_fetch.py to re-derive it; never read this field back as a download target.",
   "reproducibility": {
     "fetch_script": "WA_fetch.py",
@@ -120,5 +123,31 @@
     "exclusion_is_measured_not_hard_coded": "WA_build.py holds no county skip-list. It classifies every county x district pair against the state's own published county totals as reconciled / partial / unpopulated / overage, and excludes a county only when every one of its districts measures `unpopulated` or its precinct keys are not unique. On 2026-11-07 that selects King alone (5,484 non-unique keys on top of the all-zero block). Douglas, Asotin and Columbia measure `partial` and are KEPT verbatim with their shortfalls reported. When King loads precinct detail at canvass it is picked up automatically, with no edit to any script.",
     "refusals": "The build exits non-zero without writing if any pair shows an overage (precinct sum > published control, i.e. double counting), if a pair's total reconciles while one of its choices does not (column-alignment bug), if the two saved reconciliation targets disagree with each other, if no pair reconciles at all, if a county with real votes has non-unique precinct keys, or if written + accounted-missing != published for any district."
   },
-  "king_county_populated_yet": "NO, as of the 2026-11-07T22:43:31Z republish. All 3,685 King precinct units still carry 0 for every value including Ballots Cast, while King's county-level controls are unchanged at 93,117 / 315,779 / 157,803 / 209,928 for CD 1/7/8/9. Re-run the pipeline after the 2026-11-24 county canvass certification."
+  "king_county_populated_yet": "NO, as of the 2026-11-07T22:43:31Z republish. All 3,685 King precinct units still carry 0 for every value including Ballots Cast, while King's county-level controls are unchanged at 93,117 / 315,779 / 157,803 / 209,928 for CD 1/7/8/9. Re-run the pipeline after the 2026-11-24 county canvass certification.",
+  "history": [
+    {
+      "refreshed": "2026-11-26T22:01:30Z",
+      "by": "manual",
+      "status": "partial",
+      "official": true,
+      "source_version": "Summary and Precinct Results Excel Results_a64121e6-3e56-43b3-aea8-7bab4a342615.xlsx; publishVersionId 48ed739a-37bc-4f71-9232-8ace8f692b48; isOfficialResults true",
+      "source_timestamp": "2026-11-25T07:59:50Z",
+      "retrieved": "2026-11-26T21:56:06Z",
+      "n_rows": 26320,
+      "total_votes": 2303730,
+      "note": "Re-pulled the 11/25 publish (isOfficialResults true after the 11/24 county canvass; SoS certifies by Dec 3): Douglas, Asotin and Columbia now complete, +220,246 candidate votes in file. New: the workbook blanks every choice of 86 precincts under ~10 ballots (no rows written for them; the JSON export prints those cells as 0, so it was not used). King still has no precinct detail in the state feed."
+    },
+    {
+      "refreshed": "2026-12-03T04:46:01Z",
+      "by": "pipeline",
+      "status": "partial",
+      "official": true,
+      "source_version": "abb9fbd0-c216-4afa-9f2b-4e3a1fa58e05",
+      "source_timestamp": "2026-12-02T18:26:52Z",
+      "retrieved": "2026-12-03T04:42:31Z",
+      "n_rows": 26320,
+      "total_votes": 2303732,
+      "note": "Pipeline rebuild: probe ev-data-publish-version found certified (election ids on 2026-11-03: ['20261103']; isOfficialResults=True includePrecinctResults=True precinct workbook blob=['Re)."
+    }
+  ]
 }

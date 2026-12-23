@@ -1,0 +1,55 @@
+{
+  "last_probe": "2026-12-18T04:44:35Z",
+  "last_result": {
+    "probe_id": "nv-silverstate-root",
+    "found": true,
+    "blocked": false,
+    "official": false,
+    "fingerprint": "etag:\"041284fd6add1:0\"",
+    "version": "\"041284fd6add1:0\"",
+    "timestamp": "2026-11-02T19:04:42Z",
+    "detail": "HTTP 200 text/html",
+    "url": "https://silverstateelection.nv.gov/"
+  },
+  "probes": [
+    {
+      "at": "2026-11-27T04:40:18Z",
+      "probe_id": "nv-silverstate-root",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "etag:\"041284fd6add1:0\"",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-04T04:40:38Z",
+      "probe_id": "nv-silverstate-root",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "etag:\"041284fd6add1:0\"",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-11T04:53:12Z",
+      "probe_id": "nv-silverstate-root",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "etag:\"041284fd6add1:0\"",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-18T04:44:35Z",
+      "probe_id": "nv-silverstate-root",
+      "found": true,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "etag:\"041284fd6add1:0\"",
+      "detail": "HTTP 200 text/html"
+    }
+  ],
+  "attention_sent": [
+    "norun:etag:\"041284fd6add1:0\""
+  ]
+}

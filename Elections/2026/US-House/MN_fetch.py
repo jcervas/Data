@@ -41,6 +41,10 @@ totals out of ushouse.txt / USHouseCty.txt, so it follows along automatically.
 import datetime
 import os
 import sys
+import time
+import shutil
+import json
+import hashlib
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -81,11 +85,23 @@ CENSUS = {
 }
 
 
+HEADERS_SEEN = {}
+
+
 def get(url, dest):
+    time.sleep(1.0)                     # serial, >= 1 s between requests
     req = urllib.request.Request(url, headers={"Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=180) as r:
         ctype = r.headers.get("Content-Type", "")
         body = r.read()
+        HEADERS_SEEN[os.path.basename(dest)] = {
+            "status": r.status, "content_type": ctype, "bytes": len(body),
+            "last_modified": r.headers.get("Last-Modified"),
+            "etag": r.headers.get("ETag"),
+            "sha256": hashlib.sha256(body).hexdigest()}
+        print(f"  {r.status} {ctype} {len(body):,} B first={body[:1]!r}  {url}")
+    if not body:
+        raise SystemExit(f"{url}: 200 with an empty body")
     # A Radware interception returns 200 + text/html.  Fail loudly on it rather
     # than writing a CAPTCHA page over a good data file.
     if "text/plain" not in ctype:
@@ -116,6 +132,21 @@ def main():
     if "--no-allraces" not in flags:
         wanted = wanted + LARGE_FILES
 
+    # Keep the previous pull (added 2026-11-26; earlier runs overwrote in
+    # place): copy it to _raw/MN/snapshots/<its RETRIEVED stamp>/ first.
+    rt = os.path.join(RAW, "retrieved.txt")
+    if os.path.exists(rt):
+        old = dict(l.split("=", 1) for l in open(rt).read().split() if "=" in l)
+        snap = os.path.join(RAW, "snapshots",
+                            old.get("RETRIEVED", "unknown").replace("-", "").replace(":", ""))
+        if not os.path.exists(snap):
+            os.makedirs(snap)
+            for name in wanted + ["retrieved.txt", "fetch_manifest.json"]:
+                src = os.path.join(RAW, name)
+                if os.path.exists(src):
+                    shutil.copy2(src, snap)
+            print(f"previous pull kept at {snap}")
+
     for name in wanted:
         n = get(base + name, os.path.join(RAW, name))
         print(f"{name:<26} {n:>10,} bytes")
@@ -127,6 +158,9 @@ def main():
     # MN_build.py stamps every row's `retrieved` and `source_url` from this.
     with open(os.path.join(RAW, "retrieved.txt"), "w", encoding="utf-8") as fh:
         fh.write(f"RETRIEVED={stamp}\nBASE_URL={base}\n")
+    with open(os.path.join(RAW, "fetch_manifest.json"), "w", encoding="utf-8") as fh:
+        json.dump({"retrieved": stamp, "base_url": base, "files": HEADERS_SEEN},
+                  fh, indent=1)
     print(f"\nretrieved.txt  RETRIEVED={stamp}  BASE_URL={base}")
     print("next: python3 -I MN_build.py _raw/MN MN_2026_house_precinct.csv")
     return 0

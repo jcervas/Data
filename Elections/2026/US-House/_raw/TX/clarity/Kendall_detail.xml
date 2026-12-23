@@ -2,29 +2,29 @@
 <!--Election result snapshot imported from Tabulation System
 -->
 <ElectionResult>
-  <Timestamp>11/3/2026 9:02:14 PM CST</Timestamp>
+  <Timestamp>11/19/2026 11:21:17 AM CST</Timestamp>
   <ElectionName>2026 Joint Election</ElectionName>
   <ElectionDate>11/3/2026</ElectionDate>
   <Region>Kendall</Region>
-  <VoterTurnout totalVoters="40497" ballotsCast="26276" voterTurnout="64.88">
+  <VoterTurnout totalVoters="40410" ballotsCast="26311" voterTurnout="65.11">
     <Precincts>
-      <Precinct name="1010" totalVoters="2698" ballotsCast="1481" voterTurnout="54.89" percentReporting="4" />
+      <Precinct name="1010" totalVoters="2698" ballotsCast="1482" voterTurnout="54.93" percentReporting="4" />
       <Precinct name="1030" totalVoters="267" ballotsCast="174" voterTurnout="65.17" percentReporting="4" />
-      <Precinct name="1050" totalVoters="3570" ballotsCast="2206" voterTurnout="61.79" percentReporting="4" />
-      <Precinct name="1110" totalVoters="3142" ballotsCast="2119" voterTurnout="67.44" percentReporting="4" />
-      <Precinct name="2020" totalVoters="2735" ballotsCast="1988" voterTurnout="72.69" percentReporting="4" />
-      <Precinct name="2060" totalVoters="2708" ballotsCast="1614" voterTurnout="59.60" percentReporting="4" />
-      <Precinct name="2080" totalVoters="2404" ballotsCast="1599" voterTurnout="66.51" percentReporting="4" />
-      <Precinct name="2120" totalVoters="3644" ballotsCast="2644" voterTurnout="72.56" percentReporting="4" />
-      <Precinct name="3010" totalVoters="2359" ballotsCast="1422" voterTurnout="60.28" percentReporting="4" />
-      <Precinct name="3030" totalVoters="2709" ballotsCast="1922" voterTurnout="70.95" percentReporting="4" />
-      <Precinct name="3040" totalVoters="1431" ballotsCast="966" voterTurnout="67.51" percentReporting="4" />
-      <Precinct name="3050" totalVoters="2313" ballotsCast="1488" voterTurnout="64.33" percentReporting="4" />
-      <Precinct name="3060" totalVoters="862" ballotsCast="569" voterTurnout="66.01" percentReporting="4" />
-      <Precinct name="4050" totalVoters="2887" ballotsCast="1780" voterTurnout="61.66" percentReporting="4" />
-      <Precinct name="4070" totalVoters="1834" ballotsCast="1226" voterTurnout="66.85" percentReporting="4" />
-      <Precinct name="4090" totalVoters="1687" ballotsCast="1050" voterTurnout="62.24" percentReporting="4" />
-      <Precinct name="4100" totalVoters="3160" ballotsCast="2028" voterTurnout="64.18" percentReporting="4" />
+      <Precinct name="1050" totalVoters="3570" ballotsCast="2212" voterTurnout="61.96" percentReporting="4" />
+      <Precinct name="1110" totalVoters="3142" ballotsCast="2122" voterTurnout="67.54" percentReporting="4" />
+      <Precinct name="2020" totalVoters="2735" ballotsCast="1989" voterTurnout="72.72" percentReporting="4" />
+      <Precinct name="2060" totalVoters="2708" ballotsCast="1615" voterTurnout="59.64" percentReporting="4" />
+      <Precinct name="2080" totalVoters="2404" ballotsCast="1603" voterTurnout="66.68" percentReporting="4" />
+      <Precinct name="2120" totalVoters="3644" ballotsCast="2648" voterTurnout="72.67" percentReporting="4" />
+      <Precinct name="3010" totalVoters="2359" ballotsCast="1424" voterTurnout="60.36" percentReporting="4" />
+      <Precinct name="3030" totalVoters="2709" ballotsCast="1924" voterTurnout="71.02" percentReporting="4" />
+      <Precinct name="3040" totalVoters="1431" ballotsCast="967" voterTurnout="67.58" percentReporting="4" />
+      <Precinct name="3050" totalVoters="2313" ballotsCast="1490" voterTurnout="64.42" percentReporting="4" />
+      <Precinct name="3060" totalVoters="862" ballotsCast="571" voterTurnout="66.24" percentReporting="4" />
+      <Precinct name="4050" totalVoters="2887" ballotsCast="1782" voterTurnout="61.72" percentReporting="4" />
+      <Precinct name="4070" totalVoters="1834" ballotsCast="1227" voterTurnout="66.90" percentReporting="4" />
+      <Precinct name="4090" totalVoters="1687" ballotsCast="1051" voterTurnout="62.30" percentReporting="4" />
+      <Precinct name="4100" totalVoters="3160" ballotsCast="2030" voterTurnout="64.24" percentReporting="4" />
     </Precincts>
   </VoterTurnout>
   <VoteCenters totalVoteCenters="10" VoteCentersPartiallyReported="0" VoteCentersCompletelyReported="10" />
@@ -48,25 +48,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Ken Paxton" party="REP" totalVotes="18437">
-      <VoteType name="Absentee" votes="696">
+    <Choice key="001" text="REP Ken Paxton" party="REP" totalVotes="18455">
+      <VoteType name="Absentee" votes="708">
         <Precinct name="1010" votes="33" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="87" />
+        <Precinct name="1050" votes="89" />
         <Precinct name="1110" votes="72" />
-        <Precinct name="2020" votes="49" />
+        <Precinct name="2020" votes="50" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="62" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="63" />
         <Precinct name="3010" votes="17" />
-        <Precinct name="3030" votes="46" />
+        <Precinct name="3030" votes="47" />
         <Precinct name="3040" votes="20" />
-        <Precinct name="3050" votes="53" />
+        <Precinct name="3050" votes="55" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="54" />
         <Precinct name="4070" votes="42" />
-        <Precinct name="4090" votes="31" />
-        <Precinct name="4100" votes="48" />
+        <Precinct name="4090" votes="32" />
+        <Precinct name="4100" votes="49" />
       </VoteType>
       <VoteType name="Early Voting" votes="13345">
         <Precinct name="1010" votes="701" />
@@ -87,45 +87,45 @@
         <Precinct name="4090" votes="516" />
         <Precinct name="4100" votes="1089" />
       </VoteType>
-      <VoteType name="Election Day" votes="4396">
+      <VoteType name="Election Day" votes="4402">
         <Precinct name="1010" votes="193" />
         <Precinct name="1030" votes="17" />
-        <Precinct name="1050" votes="291" />
+        <Precinct name="1050" votes="292" />
         <Precinct name="1110" votes="246" />
         <Precinct name="2020" votes="363" />
         <Precinct name="2060" votes="261" />
         <Precinct name="2080" votes="161" />
-        <Precinct name="2120" votes="332" />
-        <Precinct name="3010" votes="180" />
+        <Precinct name="2120" votes="333" />
+        <Precinct name="3010" votes="181" />
         <Precinct name="3030" votes="470" />
         <Precinct name="3040" votes="143" />
         <Precinct name="3050" votes="166" />
         <Precinct name="3060" votes="116" />
-        <Precinct name="4050" votes="641" />
-        <Precinct name="4070" votes="336" />
+        <Precinct name="4050" votes="643" />
+        <Precinct name="4070" votes="337" />
         <Precinct name="4090" votes="175" />
         <Precinct name="4100" votes="305" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM James Talarico" party="DEM" totalVotes="7189">
-      <VoteType name="Absentee" votes="403">
+    <Choice key="002" text="DEM James Talarico" party="DEM" totalVotes="7206">
+      <VoteType name="Absentee" votes="417">
         <Precinct name="1010" votes="19" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="28" />
-        <Precinct name="1110" votes="26" />
+        <Precinct name="1050" votes="30" />
+        <Precinct name="1110" votes="29" />
         <Precinct name="2020" votes="32" />
         <Precinct name="2060" votes="21" />
-        <Precinct name="2080" votes="26" />
-        <Precinct name="2120" votes="34" />
-        <Precinct name="3010" votes="27" />
-        <Precinct name="3030" votes="24" />
-        <Precinct name="3040" votes="7" />
+        <Precinct name="2080" votes="27" />
+        <Precinct name="2120" votes="36" />
+        <Precinct name="3010" votes="28" />
+        <Precinct name="3030" votes="25" />
+        <Precinct name="3040" votes="8" />
         <Precinct name="3050" votes="23" />
-        <Precinct name="3060" votes="9" />
+        <Precinct name="3060" votes="11" />
         <Precinct name="4050" votes="38" />
         <Precinct name="4070" votes="27" />
         <Precinct name="4090" votes="25" />
-        <Precinct name="4100" votes="31" />
+        <Precinct name="4100" votes="32" />
       </VoteType>
       <VoteType name="Early Voting" votes="5361">
         <Precinct name="1010" votes="398" />
@@ -146,13 +146,13 @@
         <Precinct name="4090" votes="222" />
         <Precinct name="4100" votes="411" />
       </VoteType>
-      <VoteType name="Election Day" votes="1425">
-        <Precinct name="1010" votes="92" />
+      <VoteType name="Election Day" votes="1428">
+        <Precinct name="1010" votes="93" />
         <Precinct name="1030" votes="3" />
-        <Precinct name="1050" votes="135" />
+        <Precinct name="1050" votes="136" />
         <Precinct name="1110" votes="75" />
         <Precinct name="2020" votes="80" />
-        <Precinct name="2060" votes="114" />
+        <Precinct name="2060" votes="115" />
         <Precinct name="2080" votes="51" />
         <Precinct name="2120" votes="107" />
         <Precinct name="3010" votes="84" />
@@ -305,25 +305,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Mark Teixeira" party="REP" totalVotes="19288">
-      <VoteType name="Absentee" votes="725">
+    <Choice key="001" text="REP Mark Teixeira" party="REP" totalVotes="19306">
+      <VoteType name="Absentee" votes="738">
         <Precinct name="1010" votes="34" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="94" />
+        <Precinct name="1050" votes="96" />
         <Precinct name="1110" votes="77" />
-        <Precinct name="2020" votes="52" />
+        <Precinct name="2020" votes="53" />
         <Precinct name="2060" votes="21" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="65" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="67" />
         <Precinct name="3010" votes="19" />
-        <Precinct name="3030" votes="47" />
+        <Precinct name="3030" votes="48" />
         <Precinct name="3040" votes="24" />
-        <Precinct name="3050" votes="50" />
+        <Precinct name="3050" votes="52" />
         <Precinct name="3060" votes="16" />
         <Precinct name="4050" votes="58" />
         <Precinct name="4070" votes="44" />
-        <Precinct name="4090" votes="31" />
-        <Precinct name="4100" votes="49" />
+        <Precinct name="4090" votes="32" />
+        <Precinct name="4100" votes="50" />
       </VoteType>
       <VoteType name="Early Voting" votes="13882">
         <Precinct name="1010" votes="733" />
@@ -344,45 +344,45 @@
         <Precinct name="4090" votes="531" />
         <Precinct name="4100" votes="1130" />
       </VoteType>
-      <VoteType name="Election Day" votes="4681">
+      <VoteType name="Election Day" votes="4686">
         <Precinct name="1010" votes="213" />
         <Precinct name="1030" votes="19" />
-        <Precinct name="1050" votes="317" />
+        <Precinct name="1050" votes="318" />
         <Precinct name="1110" votes="257" />
         <Precinct name="2020" votes="393" />
         <Precinct name="2060" votes="277" />
         <Precinct name="2080" votes="180" />
-        <Precinct name="2120" votes="356" />
-        <Precinct name="3010" votes="200" />
+        <Precinct name="2120" votes="357" />
+        <Precinct name="3010" votes="201" />
         <Precinct name="3030" votes="492" />
         <Precinct name="3040" votes="151" />
         <Precinct name="3050" votes="184" />
         <Precinct name="3060" votes="117" />
-        <Precinct name="4050" votes="672" />
+        <Precinct name="4050" votes="674" />
         <Precinct name="4070" votes="344" />
         <Precinct name="4090" votes="185" />
         <Precinct name="4100" votes="324" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Kristin Hook" party="DEM" totalVotes="6557">
-      <VoteType name="Absentee" votes="369">
+    <Choice key="002" text="DEM Kristin Hook" party="DEM" totalVotes="6572">
+      <VoteType name="Absentee" votes="381">
         <Precinct name="1010" votes="20" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="23" />
-        <Precinct name="1110" votes="24" />
+        <Precinct name="1050" votes="24" />
+        <Precinct name="1110" votes="27" />
         <Precinct name="2020" votes="29" />
         <Precinct name="2060" votes="22" />
-        <Precinct name="2080" votes="24" />
-        <Precinct name="2120" votes="30" />
-        <Precinct name="3010" votes="25" />
-        <Precinct name="3030" votes="22" />
-        <Precinct name="3040" votes="5" />
+        <Precinct name="2080" votes="25" />
+        <Precinct name="2120" votes="31" />
+        <Precinct name="3010" votes="26" />
+        <Precinct name="3030" votes="23" />
+        <Precinct name="3040" votes="6" />
         <Precinct name="3050" votes="19" />
-        <Precinct name="3060" votes="9" />
+        <Precinct name="3060" votes="11" />
         <Precinct name="4050" votes="33" />
         <Precinct name="4070" votes="25" />
         <Precinct name="4090" votes="25" />
-        <Precinct name="4100" votes="28" />
+        <Precinct name="4100" votes="29" />
       </VoteType>
       <VoteType name="Early Voting" votes="4920">
         <Precinct name="1010" votes="368" />
@@ -403,13 +403,13 @@
         <Precinct name="4090" votes="208" />
         <Precinct name="4100" votes="388" />
       </VoteType>
-      <VoteType name="Election Day" votes="1268">
+      <VoteType name="Election Day" votes="1271">
         <Precinct name="1010" votes="81" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="117" />
+        <Precinct name="1050" votes="118" />
         <Precinct name="1110" votes="67" />
         <Precinct name="2020" votes="57" />
-        <Precinct name="2060" votes="103" />
+        <Precinct name="2060" votes="104" />
         <Precinct name="2080" votes="41" />
         <Precinct name="2120" votes="92" />
         <Precinct name="3010" votes="78" />
@@ -418,7 +418,7 @@
         <Precinct name="3050" votes="63" />
         <Precinct name="3060" votes="25" />
         <Precinct name="4050" votes="236" />
-        <Precinct name="4070" votes="52" />
+        <Precinct name="4070" votes="53" />
         <Precinct name="4090" votes="53" />
         <Precinct name="4100" votes="76" />
       </VoteType>
@@ -444,25 +444,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Greg Abbott" party="REP" totalVotes="19152">
-      <VoteType name="Absentee" votes="733">
+    <Choice key="001" text="REP Greg Abbott" party="REP" totalVotes="19170">
+      <VoteType name="Absentee" votes="745">
         <Precinct name="1010" votes="35" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="88" />
+        <Precinct name="1050" votes="90" />
         <Precinct name="1110" votes="77" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="22" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="65" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="66" />
         <Precinct name="3010" votes="19" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="50" />
         <Precinct name="3040" votes="24" />
-        <Precinct name="3050" votes="55" />
+        <Precinct name="3050" votes="57" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="58" />
         <Precinct name="4070" votes="43" />
-        <Precinct name="4090" votes="33" />
-        <Precinct name="4100" votes="49" />
+        <Precinct name="4090" votes="34" />
+        <Precinct name="4100" votes="50" />
       </VoteType>
       <VoteType name="Early Voting" votes="13803">
         <Precinct name="1010" votes="741" />
@@ -483,45 +483,45 @@
         <Precinct name="4090" votes="524" />
         <Precinct name="4100" votes="1134" />
       </VoteType>
-      <VoteType name="Election Day" votes="4616">
+      <VoteType name="Election Day" votes="4622">
         <Precinct name="1010" votes="207" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="313" />
+        <Precinct name="1050" votes="314" />
         <Precinct name="1110" votes="258" />
         <Precinct name="2020" votes="384" />
         <Precinct name="2060" votes="273" />
         <Precinct name="2080" votes="173" />
-        <Precinct name="2120" votes="350" />
-        <Precinct name="3010" votes="189" />
+        <Precinct name="2120" votes="351" />
+        <Precinct name="3010" votes="190" />
         <Precinct name="3030" votes="493" />
         <Precinct name="3040" votes="151" />
         <Precinct name="3050" votes="183" />
         <Precinct name="3060" votes="119" />
-        <Precinct name="4050" votes="667" />
-        <Precinct name="4070" votes="347" />
+        <Precinct name="4050" votes="669" />
+        <Precinct name="4070" votes="348" />
         <Precinct name="4090" votes="177" />
         <Precinct name="4100" votes="314" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Gina Hinojosa" party="DEM" totalVotes="6654">
-      <VoteType name="Absentee" votes="362">
+    <Choice key="002" text="DEM Gina Hinojosa" party="DEM" totalVotes="6666">
+      <VoteType name="Absentee" votes="371">
         <Precinct name="1010" votes="18" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="28" />
-        <Precinct name="1110" votes="23" />
+        <Precinct name="1050" votes="30" />
+        <Precinct name="1110" votes="25" />
         <Precinct name="2020" votes="29" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="24" />
-        <Precinct name="2120" votes="29" />
-        <Precinct name="3010" votes="24" />
-        <Precinct name="3030" votes="18" />
+        <Precinct name="2080" votes="25" />
+        <Precinct name="2120" votes="30" />
+        <Precinct name="3010" votes="25" />
+        <Precinct name="3030" votes="19" />
         <Precinct name="3040" votes="5" />
         <Precinct name="3050" votes="18" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="34" />
         <Precinct name="4070" votes="24" />
         <Precinct name="4090" votes="24" />
-        <Precinct name="4100" votes="30" />
+        <Precinct name="4100" votes="31" />
       </VoteType>
       <VoteType name="Early Voting" votes="5021">
         <Precinct name="1010" votes="372" />
@@ -542,13 +542,13 @@
         <Precinct name="4090" votes="213" />
         <Precinct name="4100" votes="383" />
       </VoteType>
-      <VoteType name="Election Day" votes="1271">
-        <Precinct name="1010" votes="82" />
+      <VoteType name="Election Day" votes="1274">
+        <Precinct name="1010" votes="83" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="118" />
+        <Precinct name="1050" votes="119" />
         <Precinct name="1110" votes="65" />
         <Precinct name="2020" votes="61" />
-        <Precinct name="2060" votes="108" />
+        <Precinct name="2060" votes="109" />
         <Precinct name="2080" votes="42" />
         <Precinct name="2120" votes="94" />
         <Precinct name="3010" votes="82" />
@@ -562,8 +562,8 @@
         <Precinct name="4100" votes="68" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Pat Dixon" party="LIB" totalVotes="353">
-      <VoteType name="Absentee" votes="3">
+    <Choice key="003" text="LIB Pat Dixon" party="LIB" totalVotes="354">
+      <VoteType name="Absentee" votes="4">
         <Precinct name="1010" votes="0" />
         <Precinct name="1030" votes="0" />
         <Precinct name="1050" votes="0" />
@@ -571,7 +571,7 @@
         <Precinct name="2020" votes="0" />
         <Precinct name="2060" votes="0" />
         <Precinct name="2080" votes="0" />
-        <Precinct name="2120" votes="0" />
+        <Precinct name="2120" votes="1" />
         <Precinct name="3010" votes="0" />
         <Precinct name="3030" votes="2" />
         <Precinct name="3040" votes="0" />
@@ -621,8 +621,8 @@
         <Precinct name="4100" votes="18" />
       </VoteType>
     </Choice>
-    <Choice key="005" text="Write-in" totalVotes="24">
-      <VoteType name="Absentee" votes="0">
+    <Choice key="005" text="Write-in" totalVotes="25">
+      <VoteType name="Absentee" votes="1">
         <Precinct name="1010" votes="0" />
         <Precinct name="1030" votes="0" />
         <Precinct name="1050" votes="0" />
@@ -635,7 +635,7 @@
         <Precinct name="3030" votes="0" />
         <Precinct name="3040" votes="0" />
         <Precinct name="3050" votes="0" />
-        <Precinct name="3060" votes="0" />
+        <Precinct name="3060" votes="1" />
         <Precinct name="4050" votes="0" />
         <Precinct name="4070" votes="0" />
         <Precinct name="4090" votes="0" />
@@ -701,25 +701,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Dan Patrick" party="REP" totalVotes="18944">
-      <VoteType name="Absentee" votes="733">
+    <Choice key="001" text="REP Dan Patrick" party="REP" totalVotes="18962">
+      <VoteType name="Absentee" votes="745">
         <Precinct name="1010" votes="35" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="93" />
+        <Precinct name="1050" votes="95" />
         <Precinct name="1110" votes="76" />
-        <Precinct name="2020" votes="52" />
+        <Precinct name="2020" votes="53" />
         <Precinct name="2060" votes="22" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="66" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="67" />
         <Precinct name="3010" votes="19" />
-        <Precinct name="3030" votes="47" />
+        <Precinct name="3030" votes="48" />
         <Precinct name="3040" votes="22" />
-        <Precinct name="3050" votes="54" />
+        <Precinct name="3050" votes="56" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="58" />
         <Precinct name="4070" votes="43" />
-        <Precinct name="4090" votes="34" />
-        <Precinct name="4100" votes="50" />
+        <Precinct name="4090" votes="35" />
+        <Precinct name="4100" votes="51" />
       </VoteType>
       <VoteType name="Early Voting" votes="13661">
         <Precinct name="1010" votes="726" />
@@ -740,45 +740,45 @@
         <Precinct name="4090" votes="524" />
         <Precinct name="4100" votes="1119" />
       </VoteType>
-      <VoteType name="Election Day" votes="4550">
+      <VoteType name="Election Day" votes="4556">
         <Precinct name="1010" votes="207" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="310" />
+        <Precinct name="1050" votes="311" />
         <Precinct name="1110" votes="255" />
         <Precinct name="2020" votes="379" />
         <Precinct name="2060" votes="263" />
         <Precinct name="2080" votes="178" />
-        <Precinct name="2120" votes="349" />
-        <Precinct name="3010" votes="184" />
+        <Precinct name="2120" votes="350" />
+        <Precinct name="3010" votes="185" />
         <Precinct name="3030" votes="478" />
         <Precinct name="3040" votes="147" />
         <Precinct name="3050" votes="187" />
         <Precinct name="3060" votes="116" />
-        <Precinct name="4050" votes="648" />
-        <Precinct name="4070" votes="326" />
+        <Precinct name="4050" votes="650" />
+        <Precinct name="4070" votes="327" />
         <Precinct name="4090" votes="185" />
         <Precinct name="4100" votes="320" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Vikki Goodwin" party="DEM" totalVotes="6448">
-      <VoteType name="Absentee" votes="359">
+    <Choice key="002" text="DEM Vikki Goodwin" party="DEM" totalVotes="6458">
+      <VoteType name="Absentee" votes="367">
         <Precinct name="1010" votes="19" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="24" />
-        <Precinct name="1110" votes="23" />
+        <Precinct name="1050" votes="25" />
+        <Precinct name="1110" votes="25" />
         <Precinct name="2020" votes="29" />
         <Precinct name="2060" votes="18" />
         <Precinct name="2080" votes="22" />
-        <Precinct name="2120" votes="30" />
-        <Precinct name="3010" votes="24" />
-        <Precinct name="3030" votes="19" />
+        <Precinct name="2120" votes="32" />
+        <Precinct name="3010" votes="25" />
+        <Precinct name="3030" votes="20" />
         <Precinct name="3040" votes="7" />
         <Precinct name="3050" votes="19" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="34" />
         <Precinct name="4070" votes="24" />
         <Precinct name="4090" votes="23" />
-        <Precinct name="4100" votes="29" />
+        <Precinct name="4100" votes="30" />
       </VoteType>
       <VoteType name="Early Voting" votes="4876">
         <Precinct name="1010" votes="363" />
@@ -799,13 +799,13 @@
         <Precinct name="4090" votes="207" />
         <Precinct name="4100" votes="369" />
       </VoteType>
-      <VoteType name="Election Day" votes="1213">
+      <VoteType name="Election Day" votes="1215">
         <Precinct name="1010" votes="79" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="114" />
+        <Precinct name="1050" votes="115" />
         <Precinct name="1110" votes="64" />
         <Precinct name="2020" votes="57" />
-        <Precinct name="2060" votes="105" />
+        <Precinct name="2060" votes="106" />
         <Precinct name="2080" votes="34" />
         <Precinct name="2120" votes="89" />
         <Precinct name="3010" votes="75" />
@@ -878,15 +878,15 @@
         <Precinct name="4100" votes="11" />
       </VoteType>
     </Choice>
-    <Choice key="004" text="GRN Kevin McCormick" party="GRN" totalVotes="155">
-      <VoteType name="Absentee" votes="2">
+    <Choice key="004" text="GRN Kevin McCormick" party="GRN" totalVotes="156">
+      <VoteType name="Absentee" votes="3">
         <Precinct name="1010" votes="0" />
         <Precinct name="1030" votes="0" />
         <Precinct name="1050" votes="0" />
         <Precinct name="1110" votes="0" />
         <Precinct name="2020" votes="1" />
         <Precinct name="2060" votes="0" />
-        <Precinct name="2080" votes="1" />
+        <Precinct name="2080" votes="2" />
         <Precinct name="2120" votes="0" />
         <Precinct name="3010" votes="0" />
         <Precinct name="3030" votes="0" />
@@ -937,8 +937,8 @@
         <Precinct name="4100" votes="3" />
       </VoteType>
     </Choice>
-    <Choice key="006" text="Write-in" totalVotes="10">
-      <VoteType name="Absentee" votes="0">
+    <Choice key="006" text="Write-in" totalVotes="11">
+      <VoteType name="Absentee" votes="1">
         <Precinct name="1010" votes="0" />
         <Precinct name="1030" votes="0" />
         <Precinct name="1050" votes="0" />
@@ -951,7 +951,7 @@
         <Precinct name="3030" votes="0" />
         <Precinct name="3040" votes="0" />
         <Precinct name="3050" votes="0" />
-        <Precinct name="3060" votes="0" />
+        <Precinct name="3060" votes="1" />
         <Precinct name="4050" votes="0" />
         <Precinct name="4070" votes="0" />
         <Precinct name="4090" votes="0" />
@@ -1017,25 +1017,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Mayes Middleton" party="REP" totalVotes="19128">
-      <VoteType name="Absentee" votes="719">
+    <Choice key="001" text="REP Mayes Middleton" party="REP" totalVotes="19145">
+      <VoteType name="Absentee" votes="731">
         <Precinct name="1010" votes="33" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="93" />
+        <Precinct name="1050" votes="95" />
         <Precinct name="1110" votes="74" />
-        <Precinct name="2020" votes="51" />
+        <Precinct name="2020" votes="52" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="66" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="67" />
         <Precinct name="3010" votes="18" />
-        <Precinct name="3030" votes="47" />
+        <Precinct name="3030" votes="48" />
         <Precinct name="3040" votes="21" />
-        <Precinct name="3050" votes="51" />
+        <Precinct name="3050" votes="53" />
         <Precinct name="3060" votes="17" />
         <Precinct name="4050" votes="58" />
         <Precinct name="4070" votes="43" />
-        <Precinct name="4090" votes="33" />
-        <Precinct name="4100" votes="50" />
+        <Precinct name="4090" votes="34" />
+        <Precinct name="4100" votes="51" />
       </VoteType>
       <VoteType name="Early Voting" votes="13805">
         <Precinct name="1010" votes="729" />
@@ -1056,45 +1056,45 @@
         <Precinct name="4090" votes="535" />
         <Precinct name="4100" votes="1131" />
       </VoteType>
-      <VoteType name="Election Day" votes="4604">
+      <VoteType name="Election Day" votes="4609">
         <Precinct name="1010" votes="204" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="304" />
+        <Precinct name="1050" votes="305" />
         <Precinct name="1110" votes="257" />
         <Precinct name="2020" votes="382" />
         <Precinct name="2060" votes="272" />
         <Precinct name="2080" votes="176" />
-        <Precinct name="2120" votes="354" />
-        <Precinct name="3010" votes="186" />
+        <Precinct name="2120" votes="355" />
+        <Precinct name="3010" votes="187" />
         <Precinct name="3030" votes="487" />
         <Precinct name="3040" votes="149" />
         <Precinct name="3050" votes="185" />
         <Precinct name="3060" votes="116" />
-        <Precinct name="4050" votes="663" />
+        <Precinct name="4050" votes="665" />
         <Precinct name="4070" votes="345" />
         <Precinct name="4090" votes="185" />
         <Precinct name="4100" votes="321" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Nathan Johnson" party="DEM" totalVotes="6411">
-      <VoteType name="Absentee" votes="369">
+    <Choice key="002" text="DEM Nathan Johnson" party="DEM" totalVotes="6421">
+      <VoteType name="Absentee" votes="377">
         <Precinct name="1010" votes="21" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="24" />
-        <Precinct name="1110" votes="24" />
+        <Precinct name="1050" votes="25" />
+        <Precinct name="1110" votes="26" />
         <Precinct name="2020" votes="29" />
         <Precinct name="2060" votes="21" />
-        <Precinct name="2080" votes="24" />
-        <Precinct name="2120" votes="30" />
-        <Precinct name="3010" votes="24" />
-        <Precinct name="3030" votes="22" />
+        <Precinct name="2080" votes="25" />
+        <Precinct name="2120" votes="31" />
+        <Precinct name="3010" votes="25" />
+        <Precinct name="3030" votes="23" />
         <Precinct name="3040" votes="7" />
         <Precinct name="3050" votes="18" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="33" />
         <Precinct name="4070" votes="24" />
         <Precinct name="4090" votes="24" />
-        <Precinct name="4100" votes="29" />
+        <Precinct name="4100" votes="30" />
       </VoteType>
       <VoteType name="Early Voting" votes="4836">
         <Precinct name="1010" votes="361" />
@@ -1115,13 +1115,13 @@
         <Precinct name="4090" votes="201" />
         <Precinct name="4100" votes="368" />
       </VoteType>
-      <VoteType name="Election Day" votes="1206">
+      <VoteType name="Election Day" votes="1208">
         <Precinct name="1010" votes="81" />
         <Precinct name="1030" votes="1" />
-        <Precinct name="1050" votes="116" />
+        <Precinct name="1050" votes="117" />
         <Precinct name="1110" votes="63" />
         <Precinct name="2020" votes="58" />
-        <Precinct name="2060" votes="101" />
+        <Precinct name="2060" votes="102" />
         <Precinct name="2080" votes="39" />
         <Precinct name="2120" votes="84" />
         <Precinct name="3010" votes="72" />
@@ -1135,8 +1135,8 @@
         <Precinct name="4100" votes="66" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Tom Oxford" party="LIB" totalVotes="434">
-      <VoteType name="Absentee" votes="5">
+    <Choice key="003" text="LIB Tom Oxford" party="LIB" totalVotes="435">
+      <VoteType name="Absentee" votes="6">
         <Precinct name="1010" votes="1" />
         <Precinct name="1030" votes="0" />
         <Precinct name="1050" votes="0" />
@@ -1144,7 +1144,7 @@
         <Precinct name="2020" votes="0" />
         <Precinct name="2060" votes="0" />
         <Precinct name="2080" votes="0" />
-        <Precinct name="2120" votes="0" />
+        <Precinct name="2120" votes="1" />
         <Precinct name="3010" votes="0" />
         <Precinct name="3030" votes="0" />
         <Precinct name="3040" votes="0" />
@@ -1215,25 +1215,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Don Huffines" party="REP" totalVotes="19125">
-      <VoteType name="Absentee" votes="719">
+    <Choice key="001" text="REP Don Huffines" party="REP" totalVotes="19142">
+      <VoteType name="Absentee" votes="731">
         <Precinct name="1010" votes="33" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="92" />
+        <Precinct name="1050" votes="94" />
         <Precinct name="1110" votes="75" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="66" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="67" />
         <Precinct name="3010" votes="18" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="50" />
         <Precinct name="3040" votes="22" />
-        <Precinct name="3050" votes="49" />
+        <Precinct name="3050" votes="51" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="55" />
         <Precinct name="4070" votes="42" />
-        <Precinct name="4090" votes="33" />
-        <Precinct name="4100" votes="50" />
+        <Precinct name="4090" votes="34" />
+        <Precinct name="4100" votes="51" />
       </VoteType>
       <VoteType name="Early Voting" votes="13808">
         <Precinct name="1010" votes="732" />
@@ -1254,45 +1254,45 @@
         <Precinct name="4090" votes="531" />
         <Precinct name="4100" votes="1133" />
       </VoteType>
-      <VoteType name="Election Day" votes="4598">
+      <VoteType name="Election Day" votes="4603">
         <Precinct name="1010" votes="203" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="305" />
+        <Precinct name="1050" votes="306" />
         <Precinct name="1110" votes="253" />
         <Precinct name="2020" votes="381" />
         <Precinct name="2060" votes="276" />
         <Precinct name="2080" votes="177" />
-        <Precinct name="2120" votes="352" />
-        <Precinct name="3010" votes="189" />
+        <Precinct name="2120" votes="353" />
+        <Precinct name="3010" votes="190" />
         <Precinct name="3030" votes="487" />
         <Precinct name="3040" votes="147" />
         <Precinct name="3050" votes="182" />
         <Precinct name="3060" votes="117" />
-        <Precinct name="4050" votes="662" />
+        <Precinct name="4050" votes="664" />
         <Precinct name="4070" votes="343" />
         <Precinct name="4090" votes="185" />
         <Precinct name="4100" votes="321" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Sarah Eckhardt" party="DEM" totalVotes="6350">
-      <VoteType name="Absentee" votes="358">
+    <Choice key="002" text="DEM Sarah Eckhardt" party="DEM" totalVotes="6359">
+      <VoteType name="Absentee" votes="365">
         <Precinct name="1010" votes="19" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="23" />
-        <Precinct name="1110" votes="24" />
+        <Precinct name="1050" votes="24" />
+        <Precinct name="1110" votes="26" />
         <Precinct name="2020" votes="26" />
         <Precinct name="2060" votes="22" />
-        <Precinct name="2080" votes="22" />
+        <Precinct name="2080" votes="23" />
         <Precinct name="2120" votes="29" />
-        <Precinct name="3010" votes="25" />
-        <Precinct name="3030" votes="20" />
+        <Precinct name="3010" votes="26" />
+        <Precinct name="3030" votes="21" />
         <Precinct name="3040" votes="6" />
         <Precinct name="3050" votes="17" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="34" />
         <Precinct name="4070" votes="24" />
         <Precinct name="4090" votes="24" />
-        <Precinct name="4100" votes="28" />
+        <Precinct name="4100" votes="29" />
       </VoteType>
       <VoteType name="Early Voting" votes="4805">
         <Precinct name="1010" votes="360" />
@@ -1313,13 +1313,13 @@
         <Precinct name="4090" votes="206" />
         <Precinct name="4100" votes="357" />
       </VoteType>
-      <VoteType name="Election Day" votes="1187">
+      <VoteType name="Election Day" votes="1189">
         <Precinct name="1010" votes="80" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="110" />
+        <Precinct name="1050" votes="111" />
         <Precinct name="1110" votes="66" />
         <Precinct name="2020" votes="53" />
-        <Precinct name="2060" votes="97" />
+        <Precinct name="2060" votes="98" />
         <Precinct name="2080" votes="37" />
         <Precinct name="2120" votes="87" />
         <Precinct name="3010" votes="73" />
@@ -1333,11 +1333,11 @@
         <Precinct name="4100" votes="64" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB V. Alonzo Echavarria-Garza" party="LIB" totalVotes="358">
-      <VoteType name="Absentee" votes="6">
+    <Choice key="003" text="LIB V. Alonzo Echavarria-Garza" party="LIB" totalVotes="359">
+      <VoteType name="Absentee" votes="7">
         <Precinct name="1010" votes="1" />
         <Precinct name="1030" votes="0" />
-        <Precinct name="1050" votes="0" />
+        <Precinct name="1050" votes="1" />
         <Precinct name="1110" votes="2" />
         <Precinct name="2020" votes="1" />
         <Precinct name="2060" votes="0" />
@@ -1392,8 +1392,8 @@
         <Precinct name="4100" votes="11" />
       </VoteType>
     </Choice>
-    <Choice key="004" text="GRN Shehla Faizi" party="GRN" totalVotes="95">
-      <VoteType name="Absentee" votes="1">
+    <Choice key="004" text="GRN Shehla Faizi" party="GRN" totalVotes="96">
+      <VoteType name="Absentee" votes="2">
         <Precinct name="1010" votes="0" />
         <Precinct name="1030" votes="0" />
         <Precinct name="1050" votes="0" />
@@ -1401,7 +1401,7 @@
         <Precinct name="2020" votes="0" />
         <Precinct name="2060" votes="0" />
         <Precinct name="2080" votes="1" />
-        <Precinct name="2120" votes="0" />
+        <Precinct name="2120" votes="1" />
         <Precinct name="3010" votes="0" />
         <Precinct name="3030" votes="0" />
         <Precinct name="3040" votes="0" />
@@ -1472,25 +1472,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Dawn Buckingham" party="REP" totalVotes="19300">
-      <VoteType name="Absentee" votes="727">
+    <Choice key="001" text="REP Dawn Buckingham" party="REP" totalVotes="19318">
+      <VoteType name="Absentee" votes="739">
         <Precinct name="1010" votes="34" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="91" />
+        <Precinct name="1050" votes="93" />
         <Precinct name="1110" votes="76" />
-        <Precinct name="2020" votes="55" />
+        <Precinct name="2020" votes="56" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="68" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="70" />
         <Precinct name="3010" votes="18" />
-        <Precinct name="3030" votes="48" />
+        <Precinct name="3030" votes="49" />
         <Precinct name="3040" votes="23" />
-        <Precinct name="3050" votes="51" />
+        <Precinct name="3050" votes="52" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="55" />
         <Precinct name="4070" votes="41" />
-        <Precinct name="4090" votes="34" />
-        <Precinct name="4100" votes="51" />
+        <Precinct name="4090" votes="35" />
+        <Precinct name="4100" votes="52" />
       </VoteType>
       <VoteType name="Early Voting" votes="13932">
         <Precinct name="1010" votes="727" />
@@ -1511,45 +1511,45 @@
         <Precinct name="4090" votes="536" />
         <Precinct name="4100" votes="1130" />
       </VoteType>
-      <VoteType name="Election Day" votes="4641">
+      <VoteType name="Election Day" votes="4647">
         <Precinct name="1010" votes="206" />
         <Precinct name="1030" votes="19" />
-        <Precinct name="1050" votes="308" />
+        <Precinct name="1050" votes="309" />
         <Precinct name="1110" votes="264" />
         <Precinct name="2020" votes="384" />
         <Precinct name="2060" votes="274" />
         <Precinct name="2080" votes="180" />
-        <Precinct name="2120" votes="356" />
-        <Precinct name="3010" votes="191" />
+        <Precinct name="2120" votes="357" />
+        <Precinct name="3010" votes="192" />
         <Precinct name="3030" votes="491" />
         <Precinct name="3040" votes="146" />
         <Precinct name="3050" votes="183" />
         <Precinct name="3060" votes="119" />
-        <Precinct name="4050" votes="668" />
-        <Precinct name="4070" votes="346" />
+        <Precinct name="4050" votes="670" />
+        <Precinct name="4070" votes="347" />
         <Precinct name="4090" votes="185" />
         <Precinct name="4100" votes="321" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Benjamin Flores" party="DEM" totalVotes="6091">
-      <VoteType name="Absentee" votes="341">
+    <Choice key="002" text="DEM Benjamin Flores" party="DEM" totalVotes="6101">
+      <VoteType name="Absentee" votes="349">
         <Precinct name="1010" votes="20" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="24" />
-        <Precinct name="1110" votes="22" />
+        <Precinct name="1050" votes="25" />
+        <Precinct name="1110" votes="24" />
         <Precinct name="2020" votes="24" />
         <Precinct name="2060" votes="21" />
-        <Precinct name="2080" votes="23" />
-        <Precinct name="2120" votes="27" />
-        <Precinct name="3010" votes="22" />
-        <Precinct name="3030" votes="18" />
+        <Precinct name="2080" votes="24" />
+        <Precinct name="2120" votes="28" />
+        <Precinct name="3010" votes="23" />
+        <Precinct name="3030" votes="19" />
         <Precinct name="3040" votes="3" />
         <Precinct name="3050" votes="16" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="33" />
         <Precinct name="4070" votes="24" />
         <Precinct name="4090" votes="22" />
-        <Precinct name="4100" votes="27" />
+        <Precinct name="4100" votes="28" />
       </VoteType>
       <VoteType name="Early Voting" votes="4618">
         <Precinct name="1010" votes="355" />
@@ -1570,13 +1570,13 @@
         <Precinct name="4090" votes="200" />
         <Precinct name="4100" votes="360" />
       </VoteType>
-      <VoteType name="Election Day" votes="1132">
+      <VoteType name="Election Day" votes="1134">
         <Precinct name="1010" votes="77" />
         <Precinct name="1030" votes="0" />
-        <Precinct name="1050" votes="111" />
+        <Precinct name="1050" votes="112" />
         <Precinct name="1110" votes="57" />
         <Precinct name="2020" votes="51" />
-        <Precinct name="2060" votes="94" />
+        <Precinct name="2060" votes="95" />
         <Precinct name="2080" votes="35" />
         <Precinct name="2120" votes="77" />
         <Precinct name="3010" votes="71" />
@@ -1590,8 +1590,8 @@
         <Precinct name="4100" votes="66" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Neill Snider" party="LIB" totalVotes="391">
-      <VoteType name="Absentee" votes="7">
+    <Choice key="003" text="LIB Neill Snider" party="LIB" totalVotes="392">
+      <VoteType name="Absentee" votes="8">
         <Precinct name="1010" votes="0" />
         <Precinct name="1030" votes="0" />
         <Precinct name="1050" votes="0" />
@@ -1603,7 +1603,7 @@
         <Precinct name="3010" votes="0" />
         <Precinct name="3030" votes="1" />
         <Precinct name="3040" votes="1" />
-        <Precinct name="3050" votes="0" />
+        <Precinct name="3050" votes="1" />
         <Precinct name="3060" votes="0" />
         <Precinct name="4050" votes="1" />
         <Precinct name="4070" votes="1" />
@@ -1670,25 +1670,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Nate Sheets" party="REP" totalVotes="19166">
-      <VoteType name="Absentee" votes="717">
+    <Choice key="001" text="REP Nate Sheets" party="REP" totalVotes="19186">
+      <VoteType name="Absentee" votes="731">
         <Precinct name="1010" votes="33" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="91" />
+        <Precinct name="1050" votes="93" />
         <Precinct name="1110" votes="74" />
-        <Precinct name="2020" votes="56" />
+        <Precinct name="2020" votes="57" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="63" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="66" />
         <Precinct name="3010" votes="18" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="50" />
         <Precinct name="3040" votes="24" />
-        <Precinct name="3050" votes="50" />
+        <Precinct name="3050" votes="52" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="55" />
         <Precinct name="4070" votes="41" />
-        <Precinct name="4090" votes="33" />
-        <Precinct name="4100" votes="49" />
+        <Precinct name="4090" votes="34" />
+        <Precinct name="4100" votes="50" />
       </VoteType>
       <VoteType name="Early Voting" votes="13852">
         <Precinct name="1010" votes="729" />
@@ -1709,45 +1709,45 @@
         <Precinct name="4090" votes="527" />
         <Precinct name="4100" votes="1128" />
       </VoteType>
-      <VoteType name="Election Day" votes="4597">
+      <VoteType name="Election Day" votes="4603">
         <Precinct name="1010" votes="207" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="303" />
+        <Precinct name="1050" votes="304" />
         <Precinct name="1110" votes="258" />
         <Precinct name="2020" votes="380" />
         <Precinct name="2060" votes="274" />
         <Precinct name="2080" votes="180" />
-        <Precinct name="2120" votes="351" />
-        <Precinct name="3010" votes="191" />
+        <Precinct name="2120" votes="352" />
+        <Precinct name="3010" votes="192" />
         <Precinct name="3030" votes="483" />
         <Precinct name="3040" votes="148" />
         <Precinct name="3050" votes="185" />
         <Precinct name="3060" votes="120" />
-        <Precinct name="4050" votes="657" />
-        <Precinct name="4070" votes="342" />
+        <Precinct name="4050" votes="659" />
+        <Precinct name="4070" votes="343" />
         <Precinct name="4090" votes="182" />
         <Precinct name="4100" votes="318" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Clayton Tucker" party="DEM" totalVotes="6193">
-      <VoteType name="Absentee" votes="351">
+    <Choice key="002" text="DEM Clayton Tucker" party="DEM" totalVotes="6201">
+      <VoteType name="Absentee" votes="357">
         <Precinct name="1010" votes="21" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="22" />
-        <Precinct name="1110" votes="23" />
+        <Precinct name="1050" votes="23" />
+        <Precinct name="1110" votes="25" />
         <Precinct name="2020" votes="24" />
         <Precinct name="2060" votes="21" />
         <Precinct name="2080" votes="24" />
         <Precinct name="2120" votes="31" />
-        <Precinct name="3010" votes="23" />
-        <Precinct name="3030" votes="16" />
+        <Precinct name="3010" votes="24" />
+        <Precinct name="3030" votes="17" />
         <Precinct name="3040" votes="3" />
         <Precinct name="3050" votes="18" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="34" />
         <Precinct name="4070" votes="25" />
         <Precinct name="4090" votes="23" />
-        <Precinct name="4100" votes="28" />
+        <Precinct name="4100" votes="29" />
       </VoteType>
       <VoteType name="Early Voting" votes="4672">
         <Precinct name="1010" votes="352" />
@@ -1768,13 +1768,13 @@
         <Precinct name="4090" votes="205" />
         <Precinct name="4100" votes="361" />
       </VoteType>
-      <VoteType name="Election Day" votes="1170">
+      <VoteType name="Election Day" votes="1172">
         <Precinct name="1010" votes="79" />
         <Precinct name="1030" votes="0" />
-        <Precinct name="1050" votes="112" />
+        <Precinct name="1050" votes="113" />
         <Precinct name="1110" votes="62" />
         <Precinct name="2020" votes="56" />
-        <Precinct name="2060" votes="97" />
+        <Precinct name="2060" votes="98" />
         <Precinct name="2080" votes="35" />
         <Precinct name="2120" votes="85" />
         <Precinct name="3010" votes="68" />
@@ -1788,15 +1788,15 @@
         <Precinct name="4100" votes="66" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Austin R. Kelly" party="LIB" totalVotes="427">
-      <VoteType name="Absentee" votes="10">
+    <Choice key="003" text="LIB Austin R. Kelly" party="LIB" totalVotes="428">
+      <VoteType name="Absentee" votes="11">
         <Precinct name="1010" votes="0" />
         <Precinct name="1030" votes="0" />
         <Precinct name="1050" votes="0" />
         <Precinct name="1110" votes="1" />
         <Precinct name="2020" votes="1" />
         <Precinct name="2060" votes="1" />
-        <Precinct name="2080" votes="0" />
+        <Precinct name="2080" votes="1" />
         <Precinct name="2120" votes="1" />
         <Precinct name="3010" votes="1" />
         <Precinct name="3030" votes="3" />
@@ -1868,25 +1868,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Bo French" party="REP" totalVotes="18828">
-      <VoteType name="Absentee" votes="691">
+    <Choice key="001" text="REP Bo French" party="REP" totalVotes="18844">
+      <VoteType name="Absentee" votes="702">
         <Precinct name="1010" votes="33" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="85" />
+        <Precinct name="1050" votes="87" />
         <Precinct name="1110" votes="70" />
-        <Precinct name="2020" votes="51" />
+        <Precinct name="2020" votes="52" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="65" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="67" />
         <Precinct name="3010" votes="16" />
-        <Precinct name="3030" votes="45" />
+        <Precinct name="3030" votes="46" />
         <Precinct name="3040" votes="21" />
-        <Precinct name="3050" votes="49" />
+        <Precinct name="3050" votes="50" />
         <Precinct name="3060" votes="16" />
         <Precinct name="4050" votes="55" />
         <Precinct name="4070" votes="41" />
         <Precinct name="4090" votes="32" />
-        <Precinct name="4100" votes="49" />
+        <Precinct name="4100" votes="50" />
       </VoteType>
       <VoteType name="Early Voting" votes="13606">
         <Precinct name="1010" votes="708" />
@@ -1907,45 +1907,45 @@
         <Precinct name="4090" votes="521" />
         <Precinct name="4100" votes="1115" />
       </VoteType>
-      <VoteType name="Election Day" votes="4531">
+      <VoteType name="Election Day" votes="4536">
         <Precinct name="1010" votes="202" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="305" />
+        <Precinct name="1050" votes="306" />
         <Precinct name="1110" votes="258" />
         <Precinct name="2020" votes="369" />
         <Precinct name="2060" votes="270" />
         <Precinct name="2080" votes="176" />
-        <Precinct name="2120" votes="346" />
-        <Precinct name="3010" votes="180" />
+        <Precinct name="2120" votes="347" />
+        <Precinct name="3010" votes="181" />
         <Precinct name="3030" votes="480" />
         <Precinct name="3040" votes="142" />
         <Precinct name="3050" votes="180" />
         <Precinct name="3060" votes="117" />
-        <Precinct name="4050" votes="655" />
+        <Precinct name="4050" votes="657" />
         <Precinct name="4070" votes="337" />
         <Precinct name="4090" votes="182" />
         <Precinct name="4100" votes="314" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Jon Rosenthal" party="DEM" totalVotes="6476">
-      <VoteType name="Absentee" votes="357">
+    <Choice key="002" text="DEM Jon Rosenthal" party="DEM" totalVotes="6487">
+      <VoteType name="Absentee" votes="365">
         <Precinct name="1010" votes="19" />
         <Precinct name="1030" votes="5" />
-        <Precinct name="1050" votes="23" />
-        <Precinct name="1110" votes="23" />
+        <Precinct name="1050" votes="24" />
+        <Precinct name="1110" votes="25" />
         <Precinct name="2020" votes="28" />
         <Precinct name="2060" votes="22" />
         <Precinct name="2080" votes="25" />
-        <Precinct name="2120" votes="31" />
-        <Precinct name="3010" votes="21" />
-        <Precinct name="3030" votes="19" />
+        <Precinct name="2120" votes="32" />
+        <Precinct name="3010" votes="22" />
+        <Precinct name="3030" votes="20" />
         <Precinct name="3040" votes="6" />
         <Precinct name="3050" votes="17" />
         <Precinct name="3060" votes="8" />
         <Precinct name="4050" votes="35" />
         <Precinct name="4070" votes="24" />
-        <Precinct name="4090" votes="23" />
-        <Precinct name="4100" votes="28" />
+        <Precinct name="4090" votes="24" />
+        <Precinct name="4100" votes="29" />
       </VoteType>
       <VoteType name="Early Voting" votes="4898">
         <Precinct name="1010" votes="370" />
@@ -1966,13 +1966,13 @@
         <Precinct name="4090" votes="207" />
         <Precinct name="4100" votes="377" />
       </VoteType>
-      <VoteType name="Election Day" votes="1221">
+      <VoteType name="Election Day" votes="1224">
         <Precinct name="1010" votes="77" />
         <Precinct name="1030" votes="1" />
-        <Precinct name="1050" votes="107" />
+        <Precinct name="1050" votes="108" />
         <Precinct name="1110" votes="62" />
         <Precinct name="2020" votes="63" />
-        <Precinct name="2060" votes="97" />
+        <Precinct name="2060" votes="98" />
         <Precinct name="2080" votes="36" />
         <Precinct name="2120" votes="89" />
         <Precinct name="3010" votes="80" />
@@ -1981,25 +1981,25 @@
         <Precinct name="3050" votes="53" />
         <Precinct name="3060" votes="25" />
         <Precinct name="4050" votes="238" />
-        <Precinct name="4070" votes="52" />
+        <Precinct name="4070" votes="53" />
         <Precinct name="4090" votes="50" />
         <Precinct name="4100" votes="70" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Arthur DiBianca" party="LIB" totalVotes="434">
-      <VoteType name="Absentee" votes="7">
+    <Choice key="003" text="LIB Arthur DiBianca" party="LIB" totalVotes="436">
+      <VoteType name="Absentee" votes="9">
         <Precinct name="1010" votes="1" />
         <Precinct name="1030" votes="1" />
         <Precinct name="1050" votes="0" />
         <Precinct name="1110" votes="3" />
         <Precinct name="2020" votes="0" />
         <Precinct name="2060" votes="0" />
-        <Precinct name="2080" votes="0" />
+        <Precinct name="2080" votes="1" />
         <Precinct name="2120" votes="0" />
         <Precinct name="3010" votes="0" />
         <Precinct name="3030" votes="1" />
         <Precinct name="3040" votes="0" />
-        <Precinct name="3050" votes="0" />
+        <Precinct name="3050" votes="1" />
         <Precinct name="3060" votes="0" />
         <Precinct name="4050" votes="0" />
         <Precinct name="4070" votes="1" />
@@ -2066,25 +2066,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Jimmy Blacklock" party="REP" totalVotes="19391">
-      <VoteType name="Absentee" votes="724">
+    <Choice key="001" text="REP Jimmy Blacklock" party="REP" totalVotes="19409">
+      <VoteType name="Absentee" votes="736">
         <Precinct name="1010" votes="35" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="88" />
+        <Precinct name="1050" votes="90" />
         <Precinct name="1110" votes="73" />
-        <Precinct name="2020" votes="56" />
+        <Precinct name="2020" votes="57" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="66" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="67" />
         <Precinct name="3010" votes="18" />
-        <Precinct name="3030" votes="47" />
+        <Precinct name="3030" votes="48" />
         <Precinct name="3040" votes="25" />
-        <Precinct name="3050" votes="51" />
+        <Precinct name="3050" votes="53" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="57" />
         <Precinct name="4070" votes="41" />
-        <Precinct name="4090" votes="34" />
-        <Precinct name="4100" votes="51" />
+        <Precinct name="4090" votes="35" />
+        <Precinct name="4100" votes="52" />
       </VoteType>
       <VoteType name="Early Voting" votes="13989">
         <Precinct name="1010" votes="736" />
@@ -2105,45 +2105,45 @@
         <Precinct name="4090" votes="536" />
         <Precinct name="4100" votes="1137" />
       </VoteType>
-      <VoteType name="Election Day" votes="4678">
+      <VoteType name="Election Day" votes="4684">
         <Precinct name="1010" votes="209" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="312" />
+        <Precinct name="1050" votes="313" />
         <Precinct name="1110" votes="258" />
         <Precinct name="2020" votes="390" />
         <Precinct name="2060" votes="287" />
         <Precinct name="2080" votes="178" />
-        <Precinct name="2120" votes="352" />
-        <Precinct name="3010" votes="191" />
+        <Precinct name="2120" votes="353" />
+        <Precinct name="3010" votes="192" />
         <Precinct name="3030" votes="497" />
         <Precinct name="3040" votes="148" />
         <Precinct name="3050" votes="190" />
         <Precinct name="3060" votes="119" />
-        <Precinct name="4050" votes="664" />
-        <Precinct name="4070" votes="350" />
+        <Precinct name="4050" votes="666" />
+        <Precinct name="4070" votes="351" />
         <Precinct name="4090" votes="187" />
         <Precinct name="4100" votes="328" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Maggie Ellis" party="DEM" totalVotes="6374">
-      <VoteType name="Absentee" votes="346">
+    <Choice key="002" text="DEM Maggie Ellis" party="DEM" totalVotes="6385">
+      <VoteType name="Absentee" votes="355">
         <Precinct name="1010" votes="18" />
         <Precinct name="1030" votes="5" />
-        <Precinct name="1050" votes="23" />
-        <Precinct name="1110" votes="23" />
+        <Precinct name="1050" votes="24" />
+        <Precinct name="1110" votes="25" />
         <Precinct name="2020" votes="25" />
         <Precinct name="2060" votes="21" />
-        <Precinct name="2080" votes="23" />
-        <Precinct name="2120" votes="27" />
-        <Precinct name="3010" votes="24" />
-        <Precinct name="3030" votes="20" />
+        <Precinct name="2080" votes="24" />
+        <Precinct name="2120" votes="29" />
+        <Precinct name="3010" votes="25" />
+        <Precinct name="3030" votes="21" />
         <Precinct name="3040" votes="4" />
         <Precinct name="3050" votes="16" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="34" />
         <Precinct name="4070" votes="25" />
         <Precinct name="4090" votes="21" />
-        <Precinct name="4100" votes="28" />
+        <Precinct name="4100" votes="29" />
       </VoteType>
       <VoteType name="Early Voting" votes="4796">
         <Precinct name="1010" votes="359" />
@@ -2164,13 +2164,13 @@
         <Precinct name="4090" votes="203" />
         <Precinct name="4100" votes="371" />
       </VoteType>
-      <VoteType name="Election Day" votes="1232">
+      <VoteType name="Election Day" votes="1234">
         <Precinct name="1010" votes="81" />
         <Precinct name="1030" votes="3" />
-        <Precinct name="1050" votes="118" />
+        <Precinct name="1050" votes="119" />
         <Precinct name="1110" votes="68" />
         <Precinct name="2020" votes="53" />
-        <Precinct name="2060" votes="93" />
+        <Precinct name="2060" votes="94" />
         <Precinct name="2080" votes="40" />
         <Precinct name="2120" votes="90" />
         <Precinct name="3010" votes="82" />
@@ -2205,25 +2205,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP James P. Sullivan" party="REP" totalVotes="19401">
-      <VoteType name="Absentee" votes="726">
+    <Choice key="001" text="REP James P. Sullivan" party="REP" totalVotes="19420">
+      <VoteType name="Absentee" votes="739">
         <Precinct name="1010" votes="32" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="90" />
+        <Precinct name="1050" votes="92" />
         <Precinct name="1110" votes="75" />
-        <Precinct name="2020" votes="54" />
+        <Precinct name="2020" votes="55" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="68" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="70" />
         <Precinct name="3010" votes="19" />
-        <Precinct name="3030" votes="48" />
+        <Precinct name="3030" votes="49" />
         <Precinct name="3040" votes="25" />
-        <Precinct name="3050" votes="51" />
+        <Precinct name="3050" votes="53" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="56" />
         <Precinct name="4070" votes="42" />
-        <Precinct name="4090" votes="33" />
-        <Precinct name="4100" votes="51" />
+        <Precinct name="4090" votes="34" />
+        <Precinct name="4100" votes="52" />
       </VoteType>
       <VoteType name="Early Voting" votes="13976">
         <Precinct name="1010" votes="735" />
@@ -2244,45 +2244,45 @@
         <Precinct name="4090" votes="539" />
         <Precinct name="4100" votes="1139" />
       </VoteType>
-      <VoteType name="Election Day" votes="4699">
+      <VoteType name="Election Day" votes="4705">
         <Precinct name="1010" votes="211" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="317" />
+        <Precinct name="1050" votes="318" />
         <Precinct name="1110" votes="265" />
         <Precinct name="2020" votes="391" />
         <Precinct name="2060" votes="282" />
         <Precinct name="2080" votes="179" />
-        <Precinct name="2120" votes="353" />
-        <Precinct name="3010" votes="196" />
+        <Precinct name="2120" votes="354" />
+        <Precinct name="3010" votes="197" />
         <Precinct name="3030" votes="501" />
         <Precinct name="3040" votes="149" />
         <Precinct name="3050" votes="188" />
         <Precinct name="3060" votes="120" />
-        <Precinct name="4050" votes="665" />
-        <Precinct name="4070" votes="344" />
+        <Precinct name="4050" votes="667" />
+        <Precinct name="4070" votes="345" />
         <Precinct name="4090" votes="189" />
         <Precinct name="4100" votes="331" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Chari Kelly" party="DEM" totalVotes="6299">
-      <VoteType name="Absentee" votes="343">
+    <Choice key="002" text="DEM Chari Kelly" party="DEM" totalVotes="6309">
+      <VoteType name="Absentee" votes="351">
         <Precinct name="1010" votes="18" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="23" />
-        <Precinct name="1110" votes="21" />
+        <Precinct name="1050" votes="24" />
+        <Precinct name="1110" votes="23" />
         <Precinct name="2020" votes="26" />
         <Precinct name="2060" votes="21" />
-        <Precinct name="2080" votes="22" />
-        <Precinct name="2120" votes="28" />
-        <Precinct name="3010" votes="22" />
-        <Precinct name="3030" votes="19" />
+        <Precinct name="2080" votes="23" />
+        <Precinct name="2120" votes="29" />
+        <Precinct name="3010" votes="23" />
+        <Precinct name="3030" votes="20" />
         <Precinct name="3040" votes="4" />
         <Precinct name="3050" votes="16" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="34" />
         <Precinct name="4070" votes="24" />
         <Precinct name="4090" votes="23" />
-        <Precinct name="4100" votes="27" />
+        <Precinct name="4100" votes="28" />
       </VoteType>
       <VoteType name="Early Voting" votes="4763">
         <Precinct name="1010" votes="356" />
@@ -2303,13 +2303,13 @@
         <Precinct name="4090" votes="197" />
         <Precinct name="4100" votes="367" />
       </VoteType>
-      <VoteType name="Election Day" votes="1193">
+      <VoteType name="Election Day" votes="1195">
         <Precinct name="1010" votes="77" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="113" />
+        <Precinct name="1050" votes="114" />
         <Precinct name="1110" votes="62" />
         <Precinct name="2020" votes="53" />
-        <Precinct name="2060" votes="96" />
+        <Precinct name="2060" votes="97" />
         <Precinct name="2080" votes="39" />
         <Precinct name="2120" votes="91" />
         <Precinct name="3010" votes="77" />
@@ -2344,25 +2344,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Kyle Hawkins" party="REP" totalVotes="19311">
-      <VoteType name="Absentee" votes="718">
+    <Choice key="001" text="REP Kyle Hawkins" party="REP" totalVotes="19328">
+      <VoteType name="Absentee" votes="730">
         <Precinct name="1010" votes="35" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="90" />
+        <Precinct name="1050" votes="92" />
         <Precinct name="1110" votes="74" />
-        <Precinct name="2020" votes="51" />
+        <Precinct name="2020" votes="52" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="68" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="69" />
         <Precinct name="3010" votes="17" />
-        <Precinct name="3030" votes="48" />
+        <Precinct name="3030" votes="49" />
         <Precinct name="3040" votes="25" />
-        <Precinct name="3050" votes="51" />
+        <Precinct name="3050" votes="53" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="55" />
         <Precinct name="4070" votes="41" />
-        <Precinct name="4090" votes="33" />
-        <Precinct name="4100" votes="49" />
+        <Precinct name="4090" votes="34" />
+        <Precinct name="4100" votes="50" />
       </VoteType>
       <VoteType name="Early Voting" votes="13919">
         <Precinct name="1010" votes="726" />
@@ -2383,45 +2383,45 @@
         <Precinct name="4090" votes="534" />
         <Precinct name="4100" votes="1137" />
       </VoteType>
-      <VoteType name="Election Day" votes="4674">
+      <VoteType name="Election Day" votes="4679">
         <Precinct name="1010" votes="209" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="316" />
+        <Precinct name="1050" votes="317" />
         <Precinct name="1110" votes="259" />
         <Precinct name="2020" votes="389" />
         <Precinct name="2060" votes="281" />
         <Precinct name="2080" votes="180" />
-        <Precinct name="2120" votes="354" />
-        <Precinct name="3010" votes="195" />
+        <Precinct name="2120" votes="355" />
+        <Precinct name="3010" votes="196" />
         <Precinct name="3030" votes="497" />
         <Precinct name="3040" votes="146" />
         <Precinct name="3050" votes="190" />
         <Precinct name="3060" votes="122" />
-        <Precinct name="4050" votes="662" />
+        <Precinct name="4050" votes="664" />
         <Precinct name="4070" votes="344" />
         <Precinct name="4090" votes="185" />
         <Precinct name="4100" votes="327" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Kristen Hawkins" party="DEM" totalVotes="6385">
-      <VoteType name="Absentee" votes="357">
+    <Choice key="002" text="DEM Kristen Hawkins" party="DEM" totalVotes="6397">
+      <VoteType name="Absentee" votes="366">
         <Precinct name="1010" votes="20" />
         <Precinct name="1030" votes="5" />
-        <Precinct name="1050" votes="23" />
-        <Precinct name="1110" votes="23" />
+        <Precinct name="1050" votes="24" />
+        <Precinct name="1110" votes="25" />
         <Precinct name="2020" votes="29" />
         <Precinct name="2060" votes="22" />
-        <Precinct name="2080" votes="23" />
-        <Precinct name="2120" votes="29" />
-        <Precinct name="3010" votes="23" />
-        <Precinct name="3030" votes="21" />
+        <Precinct name="2080" votes="24" />
+        <Precinct name="2120" votes="31" />
+        <Precinct name="3010" votes="24" />
+        <Precinct name="3030" votes="22" />
         <Precinct name="3040" votes="4" />
         <Precinct name="3050" votes="16" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="35" />
         <Precinct name="4070" votes="25" />
         <Precinct name="4090" votes="22" />
-        <Precinct name="4100" votes="28" />
+        <Precinct name="4100" votes="29" />
       </VoteType>
       <VoteType name="Early Voting" votes="4815">
         <Precinct name="1010" votes="363" />
@@ -2442,13 +2442,13 @@
         <Precinct name="4090" votes="205" />
         <Precinct name="4100" votes="367" />
       </VoteType>
-      <VoteType name="Election Day" votes="1213">
+      <VoteType name="Election Day" votes="1216">
         <Precinct name="1010" votes="80" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="112" />
+        <Precinct name="1050" votes="113" />
         <Precinct name="1110" votes="67" />
         <Precinct name="2020" votes="56" />
-        <Precinct name="2060" votes="94" />
+        <Precinct name="2060" votes="95" />
         <Precinct name="2080" votes="37" />
         <Precinct name="2120" votes="88" />
         <Precinct name="3010" votes="77" />
@@ -2457,7 +2457,7 @@
         <Precinct name="3050" votes="52" />
         <Precinct name="3060" votes="21" />
         <Precinct name="4050" votes="238" />
-        <Precinct name="4070" votes="51" />
+        <Precinct name="4070" votes="52" />
         <Precinct name="4090" votes="48" />
         <Precinct name="4100" votes="70" />
       </VoteType>
@@ -2483,25 +2483,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Brett Busby" party="REP" totalVotes="19462">
-      <VoteType name="Absentee" votes="728">
+    <Choice key="001" text="REP Brett Busby" party="REP" totalVotes="19480">
+      <VoteType name="Absentee" votes="741">
         <Precinct name="1010" votes="35" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="89" />
+        <Precinct name="1050" votes="91" />
         <Precinct name="1110" votes="71" />
-        <Precinct name="2020" votes="56" />
+        <Precinct name="2020" votes="57" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="68" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="69" />
         <Precinct name="3010" votes="18" />
-        <Precinct name="3030" votes="52" />
+        <Precinct name="3030" votes="53" />
         <Precinct name="3040" votes="24" />
-        <Precinct name="3050" votes="51" />
+        <Precinct name="3050" votes="53" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="57" />
         <Precinct name="4070" votes="42" />
-        <Precinct name="4090" votes="33" />
-        <Precinct name="4100" votes="49" />
+        <Precinct name="4090" votes="34" />
+        <Precinct name="4100" votes="51" />
       </VoteType>
       <VoteType name="Early Voting" votes="14017">
         <Precinct name="1010" votes="731" />
@@ -2522,38 +2522,38 @@
         <Precinct name="4090" votes="540" />
         <Precinct name="4100" votes="1143" />
       </VoteType>
-      <VoteType name="Election Day" votes="4717">
+      <VoteType name="Election Day" votes="4722">
         <Precinct name="1010" votes="209" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="317" />
+        <Precinct name="1050" votes="318" />
         <Precinct name="1110" votes="264" />
         <Precinct name="2020" votes="389" />
         <Precinct name="2060" votes="281" />
         <Precinct name="2080" votes="182" />
-        <Precinct name="2120" votes="361" />
-        <Precinct name="3010" votes="195" />
+        <Precinct name="2120" votes="362" />
+        <Precinct name="3010" votes="196" />
         <Precinct name="3030" votes="499" />
         <Precinct name="3040" votes="147" />
         <Precinct name="3050" votes="192" />
         <Precinct name="3060" votes="120" />
-        <Precinct name="4050" votes="679" />
+        <Precinct name="4050" votes="681" />
         <Precinct name="4070" votes="347" />
         <Precinct name="4090" votes="185" />
         <Precinct name="4100" votes="332" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Gisela D. Triana" party="DEM" totalVotes="6208">
-      <VoteType name="Absentee" votes="341">
+    <Choice key="002" text="DEM Gisela D. Triana" party="DEM" totalVotes="6219">
+      <VoteType name="Absentee" votes="349">
         <Precinct name="1010" votes="19" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="23" />
-        <Precinct name="1110" votes="22" />
+        <Precinct name="1050" votes="24" />
+        <Precinct name="1110" votes="24" />
         <Precinct name="2020" votes="25" />
         <Precinct name="2060" votes="21" />
-        <Precinct name="2080" votes="23" />
-        <Precinct name="2120" votes="28" />
-        <Precinct name="3010" votes="22" />
-        <Precinct name="3030" votes="16" />
+        <Precinct name="2080" votes="24" />
+        <Precinct name="2120" votes="30" />
+        <Precinct name="3010" votes="23" />
+        <Precinct name="3030" votes="17" />
         <Precinct name="3040" votes="5" />
         <Precinct name="3050" votes="16" />
         <Precinct name="3060" votes="9" />
@@ -2581,13 +2581,13 @@
         <Precinct name="4090" votes="203" />
         <Precinct name="4100" votes="363" />
       </VoteType>
-      <VoteType name="Election Day" votes="1165">
+      <VoteType name="Election Day" votes="1168">
         <Precinct name="1010" votes="80" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="114" />
+        <Precinct name="1050" votes="115" />
         <Precinct name="1110" votes="62" />
         <Precinct name="2020" votes="57" />
-        <Precinct name="2060" votes="92" />
+        <Precinct name="2060" votes="93" />
         <Precinct name="2080" votes="35" />
         <Precinct name="2120" votes="80" />
         <Precinct name="3010" votes="77" />
@@ -2596,7 +2596,7 @@
         <Precinct name="3050" votes="49" />
         <Precinct name="3060" votes="22" />
         <Precinct name="4050" votes="222" />
-        <Precinct name="4070" votes="47" />
+        <Precinct name="4070" votes="48" />
         <Precinct name="4090" votes="47" />
         <Precinct name="4100" votes="65" />
       </VoteType>
@@ -2622,25 +2622,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Thomas Smith" party="REP" totalVotes="19256">
-      <VoteType name="Absentee" votes="723">
+    <Choice key="001" text="REP Thomas Smith" party="REP" totalVotes="19275">
+      <VoteType name="Absentee" votes="737">
         <Precinct name="1010" votes="35" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="89" />
+        <Precinct name="1050" votes="91" />
         <Precinct name="1110" votes="74" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="67" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="70" />
         <Precinct name="3010" votes="18" />
-        <Precinct name="3030" votes="50" />
+        <Precinct name="3030" votes="51" />
         <Precinct name="3040" votes="21" />
-        <Precinct name="3050" votes="51" />
+        <Precinct name="3050" votes="53" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="55" />
         <Precinct name="4070" votes="42" />
-        <Precinct name="4090" votes="36" />
-        <Precinct name="4100" votes="49" />
+        <Precinct name="4090" votes="37" />
+        <Precinct name="4100" votes="50" />
       </VoteType>
       <VoteType name="Early Voting" votes="13893">
         <Precinct name="1010" votes="731" />
@@ -2661,45 +2661,45 @@
         <Precinct name="4090" votes="537" />
         <Precinct name="4100" votes="1132" />
       </VoteType>
-      <VoteType name="Election Day" votes="4640">
+      <VoteType name="Election Day" votes="4645">
         <Precinct name="1010" votes="210" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="311" />
+        <Precinct name="1050" votes="312" />
         <Precinct name="1110" votes="261" />
         <Precinct name="2020" votes="383" />
         <Precinct name="2060" votes="278" />
         <Precinct name="2080" votes="178" />
-        <Precinct name="2120" votes="352" />
-        <Precinct name="3010" votes="189" />
+        <Precinct name="2120" votes="353" />
+        <Precinct name="3010" votes="190" />
         <Precinct name="3030" votes="497" />
         <Precinct name="3040" votes="149" />
         <Precinct name="3050" votes="187" />
         <Precinct name="3060" votes="118" />
-        <Precinct name="4050" votes="659" />
+        <Precinct name="4050" votes="661" />
         <Precinct name="4070" votes="341" />
         <Precinct name="4090" votes="184" />
         <Precinct name="4100" votes="325" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Okey Anyiam" party="DEM" totalVotes="5936">
-      <VoteType name="Absentee" votes="335">
+    <Choice key="002" text="DEM Okey Anyiam" party="DEM" totalVotes="5944">
+      <VoteType name="Absentee" votes="341">
         <Precinct name="1010" votes="17" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="21" />
-        <Precinct name="1110" votes="22" />
+        <Precinct name="1050" votes="22" />
+        <Precinct name="1110" votes="24" />
         <Precinct name="2020" votes="24" />
         <Precinct name="2060" votes="21" />
         <Precinct name="2080" votes="23" />
         <Precinct name="2120" votes="28" />
-        <Precinct name="3010" votes="23" />
-        <Precinct name="3030" votes="17" />
+        <Precinct name="3010" votes="24" />
+        <Precinct name="3030" votes="18" />
         <Precinct name="3040" votes="5" />
         <Precinct name="3050" votes="15" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="33" />
         <Precinct name="4070" votes="25" />
         <Precinct name="4090" votes="18" />
-        <Precinct name="4100" votes="28" />
+        <Precinct name="4100" votes="29" />
       </VoteType>
       <VoteType name="Early Voting" votes="4516">
         <Precinct name="1010" votes="340" />
@@ -2720,13 +2720,13 @@
         <Precinct name="4090" votes="191" />
         <Precinct name="4100" votes="347" />
       </VoteType>
-      <VoteType name="Election Day" votes="1085">
+      <VoteType name="Election Day" votes="1087">
         <Precinct name="1010" votes="72" />
         <Precinct name="1030" votes="0" />
-        <Precinct name="1050" votes="103" />
+        <Precinct name="1050" votes="104" />
         <Precinct name="1110" votes="57" />
         <Precinct name="2020" votes="47" />
-        <Precinct name="2060" votes="91" />
+        <Precinct name="2060" votes="92" />
         <Precinct name="2080" votes="36" />
         <Precinct name="2120" votes="80" />
         <Precinct name="3010" votes="68" />
@@ -2740,15 +2740,15 @@
         <Precinct name="4100" votes="59" />
       </VoteType>
     </Choice>
-    <Choice key="003" text="LIB Mark Ash" party="LIB" totalVotes="506">
-      <VoteType name="Absentee" votes="9">
+    <Choice key="003" text="LIB Mark Ash" party="LIB" totalVotes="508">
+      <VoteType name="Absentee" votes="10">
         <Precinct name="1010" votes="0" />
         <Precinct name="1030" votes="0" />
         <Precinct name="1050" votes="1" />
         <Precinct name="1110" votes="1" />
         <Precinct name="2020" votes="1" />
         <Precinct name="2060" votes="0" />
-        <Precinct name="2080" votes="0" />
+        <Precinct name="2080" votes="1" />
         <Precinct name="2120" votes="0" />
         <Precinct name="3010" votes="0" />
         <Precinct name="3030" votes="0" />
@@ -2779,7 +2779,7 @@
         <Precinct name="4090" votes="13" />
         <Precinct name="4100" votes="31" />
       </VoteType>
-      <VoteType name="Election Day" votes="171">
+      <VoteType name="Election Day" votes="172">
         <Precinct name="1010" votes="8" />
         <Precinct name="1030" votes="3" />
         <Precinct name="1050" votes="16" />
@@ -2794,7 +2794,7 @@
         <Precinct name="3050" votes="9" />
         <Precinct name="3060" votes="3" />
         <Precinct name="4050" votes="20" />
-        <Precinct name="4070" votes="13" />
+        <Precinct name="4070" votes="14" />
         <Precinct name="4090" votes="5" />
         <Precinct name="4100" votes="14" />
       </VoteType>
@@ -2820,25 +2820,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Kevin Patrick Yeary" party="REP" totalVotes="19440">
-      <VoteType name="Absentee" votes="720">
+    <Choice key="001" text="REP Kevin Patrick Yeary" party="REP" totalVotes="19458">
+      <VoteType name="Absentee" votes="732">
         <Precinct name="1010" votes="33" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="86" />
+        <Precinct name="1050" votes="88" />
         <Precinct name="1110" votes="75" />
-        <Precinct name="2020" votes="52" />
+        <Precinct name="2020" votes="53" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="67" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="68" />
         <Precinct name="3010" votes="19" />
-        <Precinct name="3030" votes="50" />
+        <Precinct name="3030" votes="51" />
         <Precinct name="3040" votes="23" />
-        <Precinct name="3050" votes="51" />
+        <Precinct name="3050" votes="53" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="55" />
         <Precinct name="4070" votes="43" />
-        <Precinct name="4090" votes="35" />
-        <Precinct name="4100" votes="48" />
+        <Precinct name="4090" votes="36" />
+        <Precinct name="4100" votes="49" />
       </VoteType>
       <VoteType name="Early Voting" votes="14049">
         <Precinct name="1010" votes="740" />
@@ -2859,45 +2859,45 @@
         <Precinct name="4090" votes="541" />
         <Precinct name="4100" votes="1145" />
       </VoteType>
-      <VoteType name="Election Day" votes="4671">
+      <VoteType name="Election Day" votes="4677">
         <Precinct name="1010" votes="211" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="312" />
+        <Precinct name="1050" votes="313" />
         <Precinct name="1110" votes="262" />
         <Precinct name="2020" votes="387" />
         <Precinct name="2060" votes="280" />
         <Precinct name="2080" votes="183" />
-        <Precinct name="2120" votes="355" />
-        <Precinct name="3010" votes="190" />
+        <Precinct name="2120" votes="356" />
+        <Precinct name="3010" votes="191" />
         <Precinct name="3030" votes="501" />
         <Precinct name="3040" votes="147" />
         <Precinct name="3050" votes="188" />
         <Precinct name="3060" votes="119" />
-        <Precinct name="4050" votes="666" />
-        <Precinct name="4070" votes="342" />
+        <Precinct name="4050" votes="668" />
+        <Precinct name="4070" votes="343" />
         <Precinct name="4090" votes="183" />
         <Precinct name="4100" votes="327" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Audra Riley" party="DEM" totalVotes="6170">
-      <VoteType name="Absentee" votes="335">
+    <Choice key="002" text="DEM Audra Riley" party="DEM" totalVotes="6181">
+      <VoteType name="Absentee" votes="344">
         <Precinct name="1010" votes="17" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="24" />
-        <Precinct name="1110" votes="19" />
+        <Precinct name="1050" votes="25" />
+        <Precinct name="1110" votes="21" />
         <Precinct name="2020" votes="26" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="23" />
-        <Precinct name="2120" votes="27" />
-        <Precinct name="3010" votes="22" />
-        <Precinct name="3030" votes="17" />
+        <Precinct name="2080" votes="24" />
+        <Precinct name="2120" votes="29" />
+        <Precinct name="3010" votes="23" />
+        <Precinct name="3030" votes="18" />
         <Precinct name="3040" votes="5" />
         <Precinct name="3050" votes="15" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="34" />
         <Precinct name="4070" votes="23" />
         <Precinct name="4090" votes="20" />
-        <Precinct name="4100" votes="28" />
+        <Precinct name="4100" votes="29" />
       </VoteType>
       <VoteType name="Early Voting" votes="4648">
         <Precinct name="1010" votes="356" />
@@ -2918,13 +2918,13 @@
         <Precinct name="4090" votes="198" />
         <Precinct name="4100" votes="356" />
       </VoteType>
-      <VoteType name="Election Day" votes="1187">
+      <VoteType name="Election Day" votes="1189">
         <Precinct name="1010" votes="77" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="114" />
+        <Precinct name="1050" votes="115" />
         <Precinct name="1110" votes="65" />
         <Precinct name="2020" votes="53" />
-        <Precinct name="2060" votes="92" />
+        <Precinct name="2060" votes="93" />
         <Precinct name="2080" votes="33" />
         <Precinct name="2120" votes="86" />
         <Precinct name="3010" votes="81" />
@@ -2959,25 +2959,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP John Messinger" party="REP" totalVotes="19328">
-      <VoteType name="Absentee" votes="712">
+    <Choice key="001" text="REP John Messinger" party="REP" totalVotes="19346">
+      <VoteType name="Absentee" votes="724">
         <Precinct name="1010" votes="31" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="87" />
+        <Precinct name="1050" votes="89" />
         <Precinct name="1110" votes="74" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="66" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="67" />
         <Precinct name="3010" votes="18" />
-        <Precinct name="3030" votes="50" />
+        <Precinct name="3030" votes="51" />
         <Precinct name="3040" votes="21" />
-        <Precinct name="3050" votes="51" />
+        <Precinct name="3050" votes="53" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="55" />
         <Precinct name="4070" votes="41" />
-        <Precinct name="4090" votes="35" />
-        <Precinct name="4100" votes="48" />
+        <Precinct name="4090" votes="36" />
+        <Precinct name="4100" votes="49" />
       </VoteType>
       <VoteType name="Early Voting" votes="13971">
         <Precinct name="1010" votes="736" />
@@ -2998,45 +2998,45 @@
         <Precinct name="4090" votes="536" />
         <Precinct name="4100" votes="1137" />
       </VoteType>
-      <VoteType name="Election Day" votes="4645">
+      <VoteType name="Election Day" votes="4651">
         <Precinct name="1010" votes="210" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="313" />
+        <Precinct name="1050" votes="314" />
         <Precinct name="1110" votes="259" />
         <Precinct name="2020" votes="384" />
         <Precinct name="2060" votes="278" />
         <Precinct name="2080" votes="177" />
-        <Precinct name="2120" votes="353" />
-        <Precinct name="3010" votes="193" />
+        <Precinct name="2120" votes="354" />
+        <Precinct name="3010" votes="194" />
         <Precinct name="3030" votes="499" />
         <Precinct name="3040" votes="147" />
         <Precinct name="3050" votes="187" />
         <Precinct name="3060" votes="117" />
-        <Precinct name="4050" votes="662" />
-        <Precinct name="4070" votes="344" />
+        <Precinct name="4050" votes="664" />
+        <Precinct name="4070" votes="345" />
         <Precinct name="4090" votes="181" />
         <Precinct name="4100" votes="323" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Holly Taylor" party="DEM" totalVotes="6264">
-      <VoteType name="Absentee" votes="346">
+    <Choice key="002" text="DEM Holly Taylor" party="DEM" totalVotes="6275">
+      <VoteType name="Absentee" votes="355">
         <Precinct name="1010" votes="20" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="23" />
-        <Precinct name="1110" votes="22" />
+        <Precinct name="1050" votes="24" />
+        <Precinct name="1110" votes="24" />
         <Precinct name="2020" votes="25" />
         <Precinct name="2060" votes="21" />
-        <Precinct name="2080" votes="23" />
-        <Precinct name="2120" votes="29" />
-        <Precinct name="3010" votes="23" />
-        <Precinct name="3030" votes="17" />
+        <Precinct name="2080" votes="24" />
+        <Precinct name="2120" votes="31" />
+        <Precinct name="3010" votes="24" />
+        <Precinct name="3030" votes="18" />
         <Precinct name="3040" votes="7" />
         <Precinct name="3050" votes="16" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="34" />
         <Precinct name="4070" votes="25" />
         <Precinct name="4090" votes="19" />
-        <Precinct name="4100" votes="27" />
+        <Precinct name="4100" votes="28" />
       </VoteType>
       <VoteType name="Early Voting" votes="4708">
         <Precinct name="1010" votes="357" />
@@ -3057,13 +3057,13 @@
         <Precinct name="4090" votes="203" />
         <Precinct name="4100" votes="367" />
       </VoteType>
-      <VoteType name="Election Day" votes="1210">
+      <VoteType name="Election Day" votes="1212">
         <Precinct name="1010" votes="77" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="113" />
+        <Precinct name="1050" votes="114" />
         <Precinct name="1110" votes="68" />
         <Precinct name="2020" votes="53" />
-        <Precinct name="2060" votes="94" />
+        <Precinct name="2060" votes="95" />
         <Precinct name="2080" votes="38" />
         <Precinct name="2120" votes="87" />
         <Precinct name="3010" votes="78" />
@@ -3098,25 +3098,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Ellen Troxclair" party="REP" totalVotes="19214">
-      <VoteType name="Absentee" votes="710">
+    <Choice key="001" text="REP Ellen Troxclair" party="REP" totalVotes="19234">
+      <VoteType name="Absentee" votes="724">
         <Precinct name="1010" votes="33" />
         <Precinct name="1030" votes="1" />
-        <Precinct name="1050" votes="89" />
+        <Precinct name="1050" votes="91" />
         <Precinct name="1110" votes="75" />
-        <Precinct name="2020" votes="54" />
+        <Precinct name="2020" votes="55" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="62" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="65" />
         <Precinct name="3010" votes="16" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="50" />
         <Precinct name="3040" votes="23" />
-        <Precinct name="3050" votes="53" />
+        <Precinct name="3050" votes="55" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="55" />
         <Precinct name="4070" votes="41" />
-        <Precinct name="4090" votes="33" />
-        <Precinct name="4100" votes="47" />
+        <Precinct name="4090" votes="34" />
+        <Precinct name="4100" votes="48" />
       </VoteType>
       <VoteType name="Early Voting" votes="13827">
         <Precinct name="1010" votes="727" />
@@ -3137,45 +3137,45 @@
         <Precinct name="4090" votes="525" />
         <Precinct name="4100" votes="1121" />
       </VoteType>
-      <VoteType name="Election Day" votes="4677">
+      <VoteType name="Election Day" votes="4683">
         <Precinct name="1010" votes="214" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="316" />
+        <Precinct name="1050" votes="317" />
         <Precinct name="1110" votes="264" />
         <Precinct name="2020" votes="386" />
         <Precinct name="2060" votes="278" />
         <Precinct name="2080" votes="179" />
-        <Precinct name="2120" votes="361" />
-        <Precinct name="3010" votes="189" />
+        <Precinct name="2120" votes="362" />
+        <Precinct name="3010" votes="190" />
         <Precinct name="3030" votes="498" />
         <Precinct name="3040" votes="146" />
         <Precinct name="3050" votes="188" />
         <Precinct name="3060" votes="117" />
-        <Precinct name="4050" votes="672" />
-        <Precinct name="4070" votes="341" />
+        <Precinct name="4050" votes="674" />
+        <Precinct name="4070" votes="342" />
         <Precinct name="4090" votes="183" />
         <Precinct name="4100" votes="327" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Tom Luck" party="DEM" totalVotes="6309">
-      <VoteType name="Absentee" votes="357">
+    <Choice key="002" text="DEM Tom Luck" party="DEM" totalVotes="6318">
+      <VoteType name="Absentee" votes="364">
         <Precinct name="1010" votes="19" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="22" />
-        <Precinct name="1110" votes="21" />
+        <Precinct name="1050" votes="23" />
+        <Precinct name="1110" votes="23" />
         <Precinct name="2020" votes="27" />
         <Precinct name="2060" votes="22" />
-        <Precinct name="2080" votes="24" />
+        <Precinct name="2080" votes="25" />
         <Precinct name="2120" votes="31" />
-        <Precinct name="3010" votes="24" />
-        <Precinct name="3030" votes="18" />
+        <Precinct name="3010" votes="25" />
+        <Precinct name="3030" votes="19" />
         <Precinct name="3040" votes="4" />
         <Precinct name="3050" votes="17" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="34" />
         <Precinct name="4070" votes="25" />
         <Precinct name="4090" votes="24" />
-        <Precinct name="4100" votes="30" />
+        <Precinct name="4100" votes="31" />
       </VoteType>
       <VoteType name="Early Voting" votes="4759">
         <Precinct name="1010" votes="354" />
@@ -3196,13 +3196,13 @@
         <Precinct name="4090" votes="201" />
         <Precinct name="4100" votes="380" />
       </VoteType>
-      <VoteType name="Election Day" votes="1193">
+      <VoteType name="Election Day" votes="1195">
         <Precinct name="1010" votes="77" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="110" />
+        <Precinct name="1050" votes="111" />
         <Precinct name="1110" votes="61" />
         <Precinct name="2020" votes="55" />
-        <Precinct name="2060" votes="96" />
+        <Precinct name="2060" votes="97" />
         <Precinct name="2080" votes="36" />
         <Precinct name="2120" votes="84" />
         <Precinct name="3010" votes="83" />
@@ -3237,25 +3237,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Scott Brister" party="REP" totalVotes="19423">
-      <VoteType name="Absentee" votes="719">
+    <Choice key="001" text="REP Scott Brister" party="REP" totalVotes="19441">
+      <VoteType name="Absentee" votes="732">
         <Precinct name="1010" votes="34" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="87" />
+        <Precinct name="1050" votes="89" />
         <Precinct name="1110" votes="77" />
-        <Precinct name="2020" votes="54" />
+        <Precinct name="2020" votes="55" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="44" />
-        <Precinct name="2120" votes="66" />
+        <Precinct name="2080" votes="47" />
+        <Precinct name="2120" votes="68" />
         <Precinct name="3010" votes="19" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="50" />
         <Precinct name="3040" votes="22" />
-        <Precinct name="3050" votes="50" />
+        <Precinct name="3050" votes="52" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="56" />
         <Precinct name="4070" votes="42" />
-        <Precinct name="4090" votes="33" />
-        <Precinct name="4100" votes="47" />
+        <Precinct name="4090" votes="34" />
+        <Precinct name="4100" votes="48" />
       </VoteType>
       <VoteType name="Early Voting" votes="14034">
         <Precinct name="1010" votes="737" />
@@ -3276,45 +3276,45 @@
         <Precinct name="4090" votes="539" />
         <Precinct name="4100" votes="1145" />
       </VoteType>
-      <VoteType name="Election Day" votes="4670">
+      <VoteType name="Election Day" votes="4675">
         <Precinct name="1010" votes="210" />
         <Precinct name="1030" votes="17" />
-        <Precinct name="1050" votes="314" />
+        <Precinct name="1050" votes="315" />
         <Precinct name="1110" votes="264" />
         <Precinct name="2020" votes="388" />
         <Precinct name="2060" votes="281" />
         <Precinct name="2080" votes="178" />
-        <Precinct name="2120" votes="358" />
-        <Precinct name="3010" votes="195" />
+        <Precinct name="2120" votes="359" />
+        <Precinct name="3010" votes="196" />
         <Precinct name="3030" votes="493" />
         <Precinct name="3040" votes="146" />
         <Precinct name="3050" votes="189" />
         <Precinct name="3060" votes="118" />
-        <Precinct name="4050" votes="669" />
+        <Precinct name="4050" votes="671" />
         <Precinct name="4070" votes="341" />
         <Precinct name="4090" votes="182" />
         <Precinct name="4100" votes="327" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Jerry Zimmerer" party="DEM" totalVotes="6162">
-      <VoteType name="Absentee" votes="338">
+    <Choice key="002" text="DEM Jerry Zimmerer" party="DEM" totalVotes="6172">
+      <VoteType name="Absentee" votes="345">
         <Precinct name="1010" votes="18" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="22" />
-        <Precinct name="1110" votes="20" />
+        <Precinct name="1050" votes="23" />
+        <Precinct name="1110" votes="22" />
         <Precinct name="2020" votes="24" />
         <Precinct name="2060" votes="22" />
-        <Precinct name="2080" votes="22" />
+        <Precinct name="2080" votes="23" />
         <Precinct name="2120" votes="28" />
-        <Precinct name="3010" votes="22" />
-        <Precinct name="3030" votes="18" />
+        <Precinct name="3010" votes="23" />
+        <Precinct name="3030" votes="19" />
         <Precinct name="3040" votes="5" />
         <Precinct name="3050" votes="15" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="33" />
         <Precinct name="4070" votes="24" />
         <Precinct name="4090" votes="21" />
-        <Precinct name="4100" votes="29" />
+        <Precinct name="4100" votes="30" />
       </VoteType>
       <VoteType name="Early Voting" votes="4642">
         <Precinct name="1010" votes="351" />
@@ -3335,13 +3335,13 @@
         <Precinct name="4090" votes="198" />
         <Precinct name="4100" votes="356" />
       </VoteType>
-      <VoteType name="Election Day" votes="1182">
+      <VoteType name="Election Day" votes="1185">
         <Precinct name="1010" votes="80" />
         <Precinct name="1030" votes="3" />
-        <Precinct name="1050" votes="112" />
+        <Precinct name="1050" votes="113" />
         <Precinct name="1110" votes="62" />
         <Precinct name="2020" votes="51" />
-        <Precinct name="2060" votes="92" />
+        <Precinct name="2060" votes="93" />
         <Precinct name="2080" votes="37" />
         <Precinct name="2120" votes="84" />
         <Precinct name="3010" votes="76" />
@@ -3350,7 +3350,7 @@
         <Precinct name="3050" votes="54" />
         <Precinct name="3060" votes="23" />
         <Precinct name="4050" votes="229" />
-        <Precinct name="4070" votes="50" />
+        <Precinct name="4070" votes="51" />
         <Precinct name="4090" votes="46" />
         <Precinct name="4100" votes="65" />
       </VoteType>
@@ -3376,25 +3376,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Scott K. Field" party="REP" totalVotes="19404">
-      <VoteType name="Absentee" votes="715">
+    <Choice key="001" text="REP Scott K. Field" party="REP" totalVotes="19422">
+      <VoteType name="Absentee" votes="727">
         <Precinct name="1010" votes="34" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="88" />
+        <Precinct name="1050" votes="90" />
         <Precinct name="1110" votes="75" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="66" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="67" />
         <Precinct name="3010" votes="18" />
-        <Precinct name="3030" votes="50" />
+        <Precinct name="3030" votes="51" />
         <Precinct name="3040" votes="22" />
-        <Precinct name="3050" votes="48" />
+        <Precinct name="3050" votes="50" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="56" />
         <Precinct name="4070" votes="42" />
-        <Precinct name="4090" votes="35" />
-        <Precinct name="4100" votes="47" />
+        <Precinct name="4090" votes="36" />
+        <Precinct name="4100" votes="48" />
       </VoteType>
       <VoteType name="Early Voting" votes="14051">
         <Precinct name="1010" votes="736" />
@@ -3415,45 +3415,45 @@
         <Precinct name="4090" votes="537" />
         <Precinct name="4100" votes="1146" />
       </VoteType>
-      <VoteType name="Election Day" votes="4638">
+      <VoteType name="Election Day" votes="4644">
         <Precinct name="1010" votes="209" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="313" />
+        <Precinct name="1050" votes="314" />
         <Precinct name="1110" votes="264" />
         <Precinct name="2020" votes="381" />
         <Precinct name="2060" votes="277" />
         <Precinct name="2080" votes="176" />
-        <Precinct name="2120" votes="353" />
-        <Precinct name="3010" votes="193" />
+        <Precinct name="2120" votes="354" />
+        <Precinct name="3010" votes="194" />
         <Precinct name="3030" votes="496" />
         <Precinct name="3040" votes="146" />
         <Precinct name="3050" votes="184" />
         <Precinct name="3060" votes="118" />
-        <Precinct name="4050" votes="664" />
-        <Precinct name="4070" votes="342" />
+        <Precinct name="4050" votes="666" />
+        <Precinct name="4070" votes="343" />
         <Precinct name="4090" votes="181" />
         <Precinct name="4100" votes="323" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Tom Baker" party="DEM" totalVotes="6173">
-      <VoteType name="Absentee" votes="343">
+    <Choice key="002" text="DEM Tom Baker" party="DEM" totalVotes="6183">
+      <VoteType name="Absentee" votes="351">
         <Precinct name="1010" votes="18" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="23" />
-        <Precinct name="1110" votes="21" />
+        <Precinct name="1050" votes="24" />
+        <Precinct name="1110" votes="23" />
         <Precinct name="2020" votes="25" />
         <Precinct name="2060" votes="22" />
-        <Precinct name="2080" votes="24" />
-        <Precinct name="2120" votes="28" />
-        <Precinct name="3010" votes="23" />
-        <Precinct name="3030" votes="17" />
+        <Precinct name="2080" votes="25" />
+        <Precinct name="2120" votes="29" />
+        <Precinct name="3010" votes="24" />
+        <Precinct name="3030" votes="18" />
         <Precinct name="3040" votes="5" />
         <Precinct name="3050" votes="16" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="33" />
         <Precinct name="4070" votes="24" />
         <Precinct name="4090" votes="21" />
-        <Precinct name="4100" votes="28" />
+        <Precinct name="4100" votes="29" />
       </VoteType>
       <VoteType name="Early Voting" votes="4621">
         <Precinct name="1010" votes="352" />
@@ -3474,13 +3474,13 @@
         <Precinct name="4090" votes="200" />
         <Precinct name="4100" votes="356" />
       </VoteType>
-      <VoteType name="Election Day" votes="1209">
+      <VoteType name="Election Day" votes="1211">
         <Precinct name="1010" votes="81" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="113" />
+        <Precinct name="1050" votes="114" />
         <Precinct name="1110" votes="62" />
         <Precinct name="2020" votes="55" />
-        <Precinct name="2060" votes="96" />
+        <Precinct name="2060" votes="97" />
         <Precinct name="2080" votes="36" />
         <Precinct name="2120" votes="88" />
         <Precinct name="3010" votes="79" />
@@ -3515,25 +3515,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP April Farris" party="REP" totalVotes="19468">
-      <VoteType name="Absentee" votes="722">
+    <Choice key="001" text="REP April Farris" party="REP" totalVotes="19486">
+      <VoteType name="Absentee" votes="734">
         <Precinct name="1010" votes="34" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="91" />
+        <Precinct name="1050" votes="93" />
         <Precinct name="1110" votes="75" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="19" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="66" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="67" />
         <Precinct name="3010" votes="18" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="50" />
         <Precinct name="3040" votes="23" />
-        <Precinct name="3050" votes="49" />
+        <Precinct name="3050" votes="51" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="58" />
         <Precinct name="4070" votes="42" />
-        <Precinct name="4090" votes="35" />
-        <Precinct name="4100" votes="47" />
+        <Precinct name="4090" votes="36" />
+        <Precinct name="4100" votes="48" />
       </VoteType>
       <VoteType name="Early Voting" votes="14056">
         <Precinct name="1010" votes="737" />
@@ -3554,45 +3554,45 @@
         <Precinct name="4090" votes="539" />
         <Precinct name="4100" votes="1141" />
       </VoteType>
-      <VoteType name="Election Day" votes="4690">
+      <VoteType name="Election Day" votes="4696">
         <Precinct name="1010" votes="210" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="316" />
+        <Precinct name="1050" votes="317" />
         <Precinct name="1110" votes="264" />
         <Precinct name="2020" votes="393" />
         <Precinct name="2060" votes="276" />
         <Precinct name="2080" votes="178" />
-        <Precinct name="2120" votes="358" />
-        <Precinct name="3010" votes="195" />
+        <Precinct name="2120" votes="359" />
+        <Precinct name="3010" votes="196" />
         <Precinct name="3030" votes="503" />
         <Precinct name="3040" votes="148" />
         <Precinct name="3050" votes="191" />
         <Precinct name="3060" votes="118" />
-        <Precinct name="4050" votes="669" />
-        <Precinct name="4070" votes="340" />
+        <Precinct name="4050" votes="671" />
+        <Precinct name="4070" votes="341" />
         <Precinct name="4090" votes="185" />
         <Precinct name="4100" votes="328" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Marc M. Meyer" party="DEM" totalVotes="6094">
-      <VoteType name="Absentee" votes="334">
+    <Choice key="002" text="DEM Marc M. Meyer" party="DEM" totalVotes="6104">
+      <VoteType name="Absentee" votes="342">
         <Precinct name="1010" votes="18" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="21" />
-        <Precinct name="1110" votes="20" />
+        <Precinct name="1050" votes="22" />
+        <Precinct name="1110" votes="22" />
         <Precinct name="2020" votes="25" />
         <Precinct name="2060" votes="22" />
-        <Precinct name="2080" votes="22" />
-        <Precinct name="2120" votes="29" />
-        <Precinct name="3010" votes="22" />
-        <Precinct name="3030" votes="16" />
+        <Precinct name="2080" votes="23" />
+        <Precinct name="2120" votes="30" />
+        <Precinct name="3010" votes="23" />
+        <Precinct name="3030" votes="17" />
         <Precinct name="3040" votes="5" />
         <Precinct name="3050" votes="16" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="31" />
         <Precinct name="4070" votes="24" />
         <Precinct name="4090" votes="20" />
-        <Precinct name="4100" votes="28" />
+        <Precinct name="4100" votes="29" />
       </VoteType>
       <VoteType name="Early Voting" votes="4608">
         <Precinct name="1010" votes="352" />
@@ -3613,13 +3613,13 @@
         <Precinct name="4090" votes="199" />
         <Precinct name="4100" votes="358" />
       </VoteType>
-      <VoteType name="Election Day" votes="1152">
+      <VoteType name="Election Day" votes="1154">
         <Precinct name="1010" votes="77" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="108" />
+        <Precinct name="1050" votes="109" />
         <Precinct name="1110" votes="61" />
         <Precinct name="2020" votes="48" />
-        <Precinct name="2060" votes="95" />
+        <Precinct name="2060" votes="96" />
         <Precinct name="2080" votes="37" />
         <Precinct name="2120" votes="83" />
         <Precinct name="3010" votes="75" />
@@ -3654,25 +3654,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Bert Richardson" party="REP" totalVotes="19398">
-      <VoteType name="Absentee" votes="720">
+    <Choice key="001" text="REP Bert Richardson" party="REP" totalVotes="19417">
+      <VoteType name="Absentee" votes="733">
         <Precinct name="1010" votes="32" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="88" />
+        <Precinct name="1050" votes="90" />
         <Precinct name="1110" votes="75" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="67" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="69" />
         <Precinct name="3010" votes="19" />
-        <Precinct name="3030" votes="51" />
+        <Precinct name="3030" votes="52" />
         <Precinct name="3040" votes="23" />
-        <Precinct name="3050" votes="50" />
+        <Precinct name="3050" votes="52" />
         <Precinct name="3060" votes="18" />
         <Precinct name="4050" votes="56" />
         <Precinct name="4070" votes="42" />
-        <Precinct name="4090" votes="33" />
-        <Precinct name="4100" votes="48" />
+        <Precinct name="4090" votes="34" />
+        <Precinct name="4100" votes="49" />
       </VoteType>
       <VoteType name="Early Voting" votes="14007">
         <Precinct name="1010" votes="729" />
@@ -3693,45 +3693,45 @@
         <Precinct name="4090" votes="537" />
         <Precinct name="4100" votes="1148" />
       </VoteType>
-      <VoteType name="Election Day" votes="4671">
+      <VoteType name="Election Day" votes="4677">
         <Precinct name="1010" votes="211" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="309" />
+        <Precinct name="1050" votes="310" />
         <Precinct name="1110" votes="258" />
         <Precinct name="2020" votes="387" />
         <Precinct name="2060" votes="279" />
         <Precinct name="2080" votes="178" />
-        <Precinct name="2120" votes="356" />
-        <Precinct name="3010" votes="195" />
+        <Precinct name="2120" votes="357" />
+        <Precinct name="3010" votes="196" />
         <Precinct name="3030" votes="499" />
         <Precinct name="3040" votes="148" />
         <Precinct name="3050" votes="190" />
         <Precinct name="3060" votes="119" />
-        <Precinct name="4050" votes="671" />
-        <Precinct name="4070" votes="344" />
+        <Precinct name="4050" votes="673" />
+        <Precinct name="4070" votes="345" />
         <Precinct name="4090" votes="181" />
         <Precinct name="4100" votes="328" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Antonia 'Toni' Arteaga" party="DEM" totalVotes="6102">
-      <VoteType name="Absentee" votes="341">
+    <Choice key="002" text="DEM Antonia 'Toni' Arteaga" party="DEM" totalVotes="6111">
+      <VoteType name="Absentee" votes="348">
         <Precinct name="1010" votes="19" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="24" />
-        <Precinct name="1110" votes="20" />
+        <Precinct name="1050" votes="25" />
+        <Precinct name="1110" votes="22" />
         <Precinct name="2020" votes="27" />
         <Precinct name="2060" votes="21" />
-        <Precinct name="2080" votes="23" />
+        <Precinct name="2080" votes="24" />
         <Precinct name="2120" votes="28" />
-        <Precinct name="3010" votes="22" />
-        <Precinct name="3030" votes="16" />
+        <Precinct name="3010" votes="23" />
+        <Precinct name="3030" votes="17" />
         <Precinct name="3040" votes="5" />
         <Precinct name="3050" votes="16" />
         <Precinct name="3060" votes="9" />
         <Precinct name="4050" votes="34" />
         <Precinct name="4070" votes="24" />
         <Precinct name="4090" votes="19" />
-        <Precinct name="4100" votes="28" />
+        <Precinct name="4100" votes="29" />
       </VoteType>
       <VoteType name="Early Voting" votes="4585">
         <Precinct name="1010" votes="349" />
@@ -3752,13 +3752,13 @@
         <Precinct name="4090" votes="197" />
         <Precinct name="4100" votes="352" />
       </VoteType>
-      <VoteType name="Election Day" votes="1176">
+      <VoteType name="Election Day" votes="1178">
         <Precinct name="1010" votes="79" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="115" />
+        <Precinct name="1050" votes="116" />
         <Precinct name="1110" votes="68" />
         <Precinct name="2020" votes="53" />
-        <Precinct name="2060" votes="93" />
+        <Precinct name="2060" votes="94" />
         <Precinct name="2080" votes="35" />
         <Precinct name="2120" votes="84" />
         <Precinct name="3010" votes="75" />
@@ -3793,25 +3793,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Kirsten Barron Cohoon" party="REP" totalVotes="21304">
-      <VoteType name="Absentee" votes="756">
+    <Choice key="001" text="REP Kirsten Barron Cohoon" party="REP" totalVotes="21324">
+      <VoteType name="Absentee" votes="770">
         <Precinct name="1010" votes="38" />
         <Precinct name="1030" votes="3" />
-        <Precinct name="1050" votes="97" />
+        <Precinct name="1050" votes="99" />
         <Precinct name="1110" votes="73" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="22" />
-        <Precinct name="2080" votes="48" />
-        <Precinct name="2120" votes="72" />
+        <Precinct name="2080" votes="51" />
+        <Precinct name="2120" votes="74" />
         <Precinct name="3010" votes="20" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="51" />
         <Precinct name="3040" votes="23" />
-        <Precinct name="3050" votes="56" />
+        <Precinct name="3050" votes="58" />
         <Precinct name="3060" votes="21" />
         <Precinct name="4050" votes="57" />
         <Precinct name="4070" votes="41" />
-        <Precinct name="4090" votes="37" />
-        <Precinct name="4100" votes="46" />
+        <Precinct name="4090" votes="38" />
+        <Precinct name="4100" votes="47" />
       </VoteType>
       <VoteType name="Early Voting" votes="15408">
         <Precinct name="1010" votes="830" />
@@ -3832,22 +3832,22 @@
         <Precinct name="4090" votes="590" />
         <Precinct name="4100" votes="1259" />
       </VoteType>
-      <VoteType name="Election Day" votes="5140">
+      <VoteType name="Election Day" votes="5146">
         <Precinct name="1010" votes="241" />
         <Precinct name="1030" votes="19" />
-        <Precinct name="1050" votes="361" />
+        <Precinct name="1050" votes="362" />
         <Precinct name="1110" votes="288" />
         <Precinct name="2020" votes="412" />
         <Precinct name="2060" votes="314" />
         <Precinct name="2080" votes="199" />
-        <Precinct name="2120" votes="402" />
-        <Precinct name="3010" votes="222" />
+        <Precinct name="2120" votes="403" />
+        <Precinct name="3010" votes="223" />
         <Precinct name="3030" votes="539" />
         <Precinct name="3040" votes="164" />
         <Precinct name="3050" votes="211" />
         <Precinct name="3060" votes="126" />
-        <Precinct name="4050" votes="727" />
-        <Precinct name="4070" votes="362" />
+        <Precinct name="4050" votes="729" />
+        <Precinct name="4070" votes="363" />
         <Precinct name="4090" votes="199" />
         <Precinct name="4100" votes="354" />
       </VoteType>
@@ -3873,25 +3873,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Katherine McDaniel" party="REP" totalVotes="21214">
-      <VoteType name="Absentee" votes="751">
+    <Choice key="001" text="REP Katherine McDaniel" party="REP" totalVotes="21234">
+      <VoteType name="Absentee" votes="765">
         <Precinct name="1010" votes="39" />
         <Precinct name="1030" votes="4" />
-        <Precinct name="1050" votes="94" />
+        <Precinct name="1050" votes="96" />
         <Precinct name="1110" votes="71" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="21" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="74" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="76" />
         <Precinct name="3010" votes="20" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="51" />
         <Precinct name="3040" votes="24" />
-        <Precinct name="3050" votes="56" />
+        <Precinct name="3050" votes="58" />
         <Precinct name="3060" votes="21" />
         <Precinct name="4050" votes="55" />
         <Precinct name="4070" votes="45" />
-        <Precinct name="4090" votes="34" />
-        <Precinct name="4100" votes="48" />
+        <Precinct name="4090" votes="35" />
+        <Precinct name="4100" votes="49" />
       </VoteType>
       <VoteType name="Early Voting" votes="15351">
         <Precinct name="1010" votes="825" />
@@ -3912,22 +3912,22 @@
         <Precinct name="4090" votes="596" />
         <Precinct name="4100" votes="1254" />
       </VoteType>
-      <VoteType name="Election Day" votes="5112">
+      <VoteType name="Election Day" votes="5118">
         <Precinct name="1010" votes="243" />
         <Precinct name="1030" votes="19" />
-        <Precinct name="1050" votes="355" />
+        <Precinct name="1050" votes="356" />
         <Precinct name="1110" votes="290" />
         <Precinct name="2020" votes="409" />
         <Precinct name="2060" votes="313" />
         <Precinct name="2080" votes="197" />
-        <Precinct name="2120" votes="396" />
-        <Precinct name="3010" votes="221" />
+        <Precinct name="2120" votes="397" />
+        <Precinct name="3010" votes="222" />
         <Precinct name="3030" votes="535" />
         <Precinct name="3040" votes="162" />
         <Precinct name="3050" votes="207" />
         <Precinct name="3060" votes="124" />
-        <Precinct name="4050" votes="731" />
-        <Precinct name="4070" votes="362" />
+        <Precinct name="4050" votes="733" />
+        <Precinct name="4070" votes="363" />
         <Precinct name="4090" votes="199" />
         <Precinct name="4100" votes="349" />
       </VoteType>
@@ -3953,25 +3953,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Nicole Short Bishop" party="REP" totalVotes="20933">
-      <VoteType name="Absentee" votes="747">
+    <Choice key="001" text="REP Nicole Short Bishop" party="REP" totalVotes="20952">
+      <VoteType name="Absentee" votes="761">
         <Precinct name="1010" votes="37" />
         <Precinct name="1030" votes="3" />
-        <Precinct name="1050" votes="96" />
+        <Precinct name="1050" votes="98" />
         <Precinct name="1110" votes="75" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="21" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="70" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="72" />
         <Precinct name="3010" votes="18" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="51" />
         <Precinct name="3040" votes="24" />
-        <Precinct name="3050" votes="54" />
+        <Precinct name="3050" votes="56" />
         <Precinct name="3060" votes="21" />
         <Precinct name="4050" votes="55" />
         <Precinct name="4070" votes="43" />
-        <Precinct name="4090" votes="36" />
-        <Precinct name="4100" votes="49" />
+        <Precinct name="4090" votes="37" />
+        <Precinct name="4100" votes="50" />
       </VoteType>
       <VoteType name="Early Voting" votes="15120">
         <Precinct name="1010" votes="801" />
@@ -3992,21 +3992,21 @@
         <Precinct name="4090" votes="586" />
         <Precinct name="4100" votes="1244" />
       </VoteType>
-      <VoteType name="Election Day" votes="5066">
+      <VoteType name="Election Day" votes="5071">
         <Precinct name="1010" votes="237" />
         <Precinct name="1030" votes="19" />
-        <Precinct name="1050" votes="354" />
+        <Precinct name="1050" votes="355" />
         <Precinct name="1110" votes="281" />
         <Precinct name="2020" votes="403" />
         <Precinct name="2060" votes="309" />
         <Precinct name="2080" votes="195" />
-        <Precinct name="2120" votes="398" />
-        <Precinct name="3010" votes="220" />
+        <Precinct name="2120" votes="399" />
+        <Precinct name="3010" votes="221" />
         <Precinct name="3030" votes="531" />
         <Precinct name="3040" votes="162" />
         <Precinct name="3050" votes="207" />
         <Precinct name="3060" votes="126" />
-        <Precinct name="4050" votes="719" />
+        <Precinct name="4050" votes="721" />
         <Precinct name="4070" votes="356" />
         <Precinct name="4090" votes="198" />
         <Precinct name="4100" votes="351" />
@@ -4033,25 +4033,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Ricky Gleason" party="REP" totalVotes="20764">
-      <VoteType name="Absentee" votes="741">
+    <Choice key="001" text="REP Ricky Gleason" party="REP" totalVotes="20784">
+      <VoteType name="Absentee" votes="755">
         <Precinct name="1010" votes="39" />
         <Precinct name="1030" votes="3" />
-        <Precinct name="1050" votes="94" />
+        <Precinct name="1050" votes="96" />
         <Precinct name="1110" votes="71" />
-        <Precinct name="2020" votes="52" />
+        <Precinct name="2020" votes="53" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="70" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="72" />
         <Precinct name="3010" votes="20" />
-        <Precinct name="3030" votes="50" />
+        <Precinct name="3030" votes="52" />
         <Precinct name="3040" votes="22" />
-        <Precinct name="3050" votes="54" />
+        <Precinct name="3050" votes="56" />
         <Precinct name="3060" votes="21" />
         <Precinct name="4050" votes="56" />
         <Precinct name="4070" votes="44" />
-        <Precinct name="4090" votes="35" />
-        <Precinct name="4100" votes="48" />
+        <Precinct name="4090" votes="36" />
+        <Precinct name="4100" votes="49" />
       </VoteType>
       <VoteType name="Early Voting" votes="14975">
         <Precinct name="1010" votes="786" />
@@ -4072,22 +4072,22 @@
         <Precinct name="4090" votes="587" />
         <Precinct name="4100" votes="1214" />
       </VoteType>
-      <VoteType name="Election Day" votes="5048">
+      <VoteType name="Election Day" votes="5054">
         <Precinct name="1010" votes="233" />
         <Precinct name="1030" votes="19" />
-        <Precinct name="1050" votes="356" />
+        <Precinct name="1050" votes="357" />
         <Precinct name="1110" votes="294" />
         <Precinct name="2020" votes="396" />
         <Precinct name="2060" votes="312" />
         <Precinct name="2080" votes="189" />
-        <Precinct name="2120" votes="397" />
-        <Precinct name="3010" votes="210" />
+        <Precinct name="2120" votes="398" />
+        <Precinct name="3010" votes="211" />
         <Precinct name="3030" votes="528" />
         <Precinct name="3040" votes="154" />
         <Precinct name="3050" votes="202" />
         <Precinct name="3060" votes="125" />
-        <Precinct name="4050" votes="725" />
-        <Precinct name="4070" votes="357" />
+        <Precinct name="4050" votes="727" />
+        <Precinct name="4070" votes="358" />
         <Precinct name="4090" votes="202" />
         <Precinct name="4100" votes="349" />
       </VoteType>
@@ -4113,25 +4113,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Susan Jackson" party="REP" totalVotes="20995">
-      <VoteType name="Absentee" votes="751">
+    <Choice key="001" text="REP Susan Jackson" party="REP" totalVotes="21015">
+      <VoteType name="Absentee" votes="765">
         <Precinct name="1010" votes="39" />
         <Precinct name="1030" votes="3" />
-        <Precinct name="1050" votes="96" />
+        <Precinct name="1050" votes="98" />
         <Precinct name="1110" votes="75" />
-        <Precinct name="2020" votes="54" />
+        <Precinct name="2020" votes="55" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="71" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="73" />
         <Precinct name="3010" votes="21" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="51" />
         <Precinct name="3040" votes="22" />
-        <Precinct name="3050" votes="56" />
+        <Precinct name="3050" votes="58" />
         <Precinct name="3060" votes="21" />
         <Precinct name="4050" votes="54" />
         <Precinct name="4070" votes="44" />
-        <Precinct name="4090" votes="34" />
-        <Precinct name="4100" votes="49" />
+        <Precinct name="4090" votes="35" />
+        <Precinct name="4100" votes="50" />
       </VoteType>
       <VoteType name="Early Voting" votes="15179">
         <Precinct name="1010" votes="807" />
@@ -4152,22 +4152,22 @@
         <Precinct name="4090" votes="587" />
         <Precinct name="4100" votes="1256" />
       </VoteType>
-      <VoteType name="Election Day" votes="5065">
+      <VoteType name="Election Day" votes="5071">
         <Precinct name="1010" votes="235" />
         <Precinct name="1030" votes="19" />
-        <Precinct name="1050" votes="349" />
+        <Precinct name="1050" votes="350" />
         <Precinct name="1110" votes="286" />
         <Precinct name="2020" votes="402" />
         <Precinct name="2060" votes="315" />
         <Precinct name="2080" votes="189" />
-        <Precinct name="2120" votes="391" />
-        <Precinct name="3010" votes="217" />
+        <Precinct name="2120" votes="392" />
+        <Precinct name="3010" votes="218" />
         <Precinct name="3030" votes="535" />
         <Precinct name="3040" votes="155" />
         <Precinct name="3050" votes="200" />
         <Precinct name="3060" votes="126" />
-        <Precinct name="4050" votes="733" />
-        <Precinct name="4070" votes="363" />
+        <Precinct name="4050" votes="735" />
+        <Precinct name="4070" votes="364" />
         <Precinct name="4090" votes="201" />
         <Precinct name="4100" votes="349" />
       </VoteType>
@@ -4193,25 +4193,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Denise Maxwell" party="REP" totalVotes="20989">
-      <VoteType name="Absentee" votes="758">
+    <Choice key="001" text="REP Denise Maxwell" party="REP" totalVotes="21008">
+      <VoteType name="Absentee" votes="772">
         <Precinct name="1010" votes="38" />
         <Precinct name="1030" votes="3" />
-        <Precinct name="1050" votes="97" />
+        <Precinct name="1050" votes="99" />
         <Precinct name="1110" votes="75" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="70" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="72" />
         <Precinct name="3010" votes="20" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="51" />
         <Precinct name="3040" votes="24" />
-        <Precinct name="3050" votes="56" />
+        <Precinct name="3050" votes="58" />
         <Precinct name="3060" votes="21" />
         <Precinct name="4050" votes="57" />
         <Precinct name="4070" votes="45" />
-        <Precinct name="4090" votes="37" />
-        <Precinct name="4100" votes="50" />
+        <Precinct name="4090" votes="38" />
+        <Precinct name="4100" votes="51" />
       </VoteType>
       <VoteType name="Early Voting" votes="15153">
         <Precinct name="1010" votes="805" />
@@ -4232,21 +4232,21 @@
         <Precinct name="4090" votes="585" />
         <Precinct name="4100" votes="1241" />
       </VoteType>
-      <VoteType name="Election Day" votes="5078">
+      <VoteType name="Election Day" votes="5083">
         <Precinct name="1010" votes="236" />
         <Precinct name="1030" votes="19" />
-        <Precinct name="1050" votes="352" />
+        <Precinct name="1050" votes="353" />
         <Precinct name="1110" votes="289" />
         <Precinct name="2020" votes="400" />
         <Precinct name="2060" votes="314" />
         <Precinct name="2080" votes="190" />
-        <Precinct name="2120" votes="392" />
-        <Precinct name="3010" votes="215" />
+        <Precinct name="2120" votes="393" />
+        <Precinct name="3010" votes="216" />
         <Precinct name="3030" votes="535" />
         <Precinct name="3040" votes="154" />
         <Precinct name="3050" votes="203" />
         <Precinct name="3060" votes="127" />
-        <Precinct name="4050" votes="735" />
+        <Precinct name="4050" votes="737" />
         <Precinct name="4070" votes="365" />
         <Precinct name="4090" votes="201" />
         <Precinct name="4100" votes="351" />
@@ -4273,25 +4273,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Sheryl D'Spain" party="REP" totalVotes="21059">
-      <VoteType name="Absentee" votes="761">
+    <Choice key="001" text="REP Sheryl D'Spain" party="REP" totalVotes="21080">
+      <VoteType name="Absentee" votes="775">
         <Precinct name="1010" votes="40" />
         <Precinct name="1030" votes="4" />
-        <Precinct name="1050" votes="97" />
+        <Precinct name="1050" votes="99" />
         <Precinct name="1110" votes="75" />
-        <Precinct name="2020" votes="53" />
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="41" />
-        <Precinct name="2120" votes="72" />
+        <Precinct name="2080" votes="44" />
+        <Precinct name="2120" votes="74" />
         <Precinct name="3010" votes="23" />
-        <Precinct name="3030" votes="49" />
+        <Precinct name="3030" votes="51" />
         <Precinct name="3040" votes="24" />
-        <Precinct name="3050" votes="54" />
+        <Precinct name="3050" votes="56" />
         <Precinct name="3060" votes="21" />
         <Precinct name="4050" votes="56" />
         <Precinct name="4070" votes="45" />
-        <Precinct name="4090" votes="36" />
-        <Precinct name="4100" votes="51" />
+        <Precinct name="4090" votes="37" />
+        <Precinct name="4100" votes="52" />
       </VoteType>
       <VoteType name="Early Voting" votes="15212">
         <Precinct name="1010" votes="815" />
@@ -4312,22 +4312,22 @@
         <Precinct name="4090" votes="582" />
         <Precinct name="4100" votes="1255" />
       </VoteType>
-      <VoteType name="Election Day" votes="5086">
-        <Precinct name="1010" votes="237" />
+      <VoteType name="Election Day" votes="5093">
+        <Precinct name="1010" votes="238" />
         <Precinct name="1030" votes="19" />
-        <Precinct name="1050" votes="352" />
+        <Precinct name="1050" votes="353" />
         <Precinct name="1110" votes="291" />
         <Precinct name="2020" votes="402" />
         <Precinct name="2060" votes="315" />
         <Precinct name="2080" votes="188" />
-        <Precinct name="2120" votes="393" />
-        <Precinct name="3010" votes="218" />
+        <Precinct name="2120" votes="394" />
+        <Precinct name="3010" votes="219" />
         <Precinct name="3030" votes="538" />
         <Precinct name="3040" votes="154" />
         <Precinct name="3050" votes="202" />
         <Precinct name="3060" votes="126" />
-        <Precinct name="4050" votes="731" />
-        <Precinct name="4070" votes="367" />
+        <Precinct name="4050" votes="733" />
+        <Precinct name="4070" votes="368" />
         <Precinct name="4090" votes="200" />
         <Precinct name="4100" votes="353" />
       </VoteType>
@@ -4353,25 +4353,25 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Wes Rexrode" party="REP" totalVotes="20881">
-      <VoteType name="Absentee" votes="746">
+    <Choice key="001" text="REP Wes Rexrode" party="REP" totalVotes="20901">
+      <VoteType name="Absentee" votes="760">
         <Precinct name="1010" votes="38" />
         <Precinct name="1030" votes="3" />
-        <Precinct name="1050" votes="94" />
+        <Precinct name="1050" votes="96" />
         <Precinct name="1110" votes="73" />
-        <Precinct name="2020" votes="54" />
+        <Precinct name="2020" votes="55" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="42" />
-        <Precinct name="2120" votes="71" />
+        <Precinct name="2080" votes="45" />
+        <Precinct name="2120" votes="73" />
         <Precinct name="3010" votes="21" />
-        <Precinct name="3030" votes="47" />
+        <Precinct name="3030" votes="49" />
         <Precinct name="3040" votes="24" />
-        <Precinct name="3050" votes="53" />
+        <Precinct name="3050" votes="55" />
         <Precinct name="3060" votes="21" />
         <Precinct name="4050" votes="57" />
         <Precinct name="4070" votes="44" />
-        <Precinct name="4090" votes="34" />
-        <Precinct name="4100" votes="50" />
+        <Precinct name="4090" votes="35" />
+        <Precinct name="4100" votes="51" />
       </VoteType>
       <VoteType name="Early Voting" votes="15094">
         <Precinct name="1010" votes="806" />
@@ -4392,22 +4392,22 @@
         <Precinct name="4090" votes="583" />
         <Precinct name="4100" votes="1230" />
       </VoteType>
-      <VoteType name="Election Day" votes="5041">
+      <VoteType name="Election Day" votes="5047">
         <Precinct name="1010" votes="235" />
         <Precinct name="1030" votes="19" />
-        <Precinct name="1050" votes="346" />
+        <Precinct name="1050" votes="347" />
         <Precinct name="1110" votes="289" />
         <Precinct name="2020" votes="402" />
         <Precinct name="2060" votes="309" />
         <Precinct name="2080" votes="189" />
-        <Precinct name="2120" votes="390" />
-        <Precinct name="3010" votes="211" />
+        <Precinct name="2120" votes="391" />
+        <Precinct name="3010" votes="212" />
         <Precinct name="3030" votes="533" />
         <Precinct name="3040" votes="153" />
         <Precinct name="3050" votes="200" />
         <Precinct name="3060" votes="126" />
-        <Precinct name="4050" votes="732" />
-        <Precinct name="4070" votes="362" />
+        <Precinct name="4050" votes="734" />
+        <Precinct name="4070" votes="363" />
         <Precinct name="4090" votes="199" />
         <Precinct name="4100" votes="346" />
       </VoteType>
@@ -4420,12 +4420,12 @@
       <Precinct name="2080" votes="0" />
       <Precinct name="2120" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Andra Wisian" party="REP" totalVotes="6349">
-      <VoteType name="Absentee" votes="184">
-        <Precinct name="2020" votes="54" />
+    <Choice key="001" text="REP Andra Wisian" party="REP" totalVotes="6356">
+      <VoteType name="Absentee" votes="190">
+        <Precinct name="2020" votes="55" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="43" />
-        <Precinct name="2120" votes="67" />
+        <Precinct name="2080" votes="46" />
+        <Precinct name="2120" votes="69" />
       </VoteType>
       <VoteType name="Early Voting" votes="4863">
         <Precinct name="2020" votes="1220" />
@@ -4433,11 +4433,11 @@
         <Precinct name="2080" votes="1087" />
         <Precinct name="2120" votes="1660" />
       </VoteType>
-      <VoteType name="Election Day" votes="1302">
+      <VoteType name="Election Day" votes="1303">
         <Precinct name="2020" votes="404" />
         <Precinct name="2060" votes="311" />
         <Precinct name="2080" votes="191" />
-        <Precinct name="2120" votes="396" />
+        <Precinct name="2120" votes="397" />
       </VoteType>
     </Choice>
   </Contest>
@@ -4448,12 +4448,12 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Chad Alan Carpenter" party="REP" totalVotes="4791">
-      <VoteType name="Absentee" votes="187">
+    <Choice key="001" text="REP Chad Alan Carpenter" party="REP" totalVotes="4796">
+      <VoteType name="Absentee" votes="189">
         <Precinct name="4050" votes="60" />
         <Precinct name="4070" votes="45" />
-        <Precinct name="4090" votes="34" />
-        <Precinct name="4100" votes="48" />
+        <Precinct name="4090" votes="35" />
+        <Precinct name="4100" votes="49" />
       </VoteType>
       <VoteType name="Early Voting" votes="2975">
         <Precinct name="4050" votes="555" />
@@ -4461,9 +4461,9 @@
         <Precinct name="4090" votes="582" />
         <Precinct name="4100" votes="1230" />
       </VoteType>
-      <VoteType name="Election Day" votes="1629">
-        <Precinct name="4050" votes="726" />
-        <Precinct name="4070" votes="359" />
+      <VoteType name="Election Day" votes="1632">
+        <Precinct name="4050" votes="728" />
+        <Precinct name="4070" votes="360" />
         <Precinct name="4090" votes="198" />
         <Precinct name="4100" votes="346" />
       </VoteType>
@@ -4476,11 +4476,11 @@
       <Precinct name="1050" votes="0" />
       <Precinct name="1110" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Michele Van Stavern" party="REP" totalVotes="4095">
-      <VoteType name="Absentee" votes="203">
+    <Choice key="001" text="REP Michele Van Stavern" party="REP" totalVotes="4098">
+      <VoteType name="Absentee" votes="205">
         <Precinct name="1010" votes="36" />
         <Precinct name="1030" votes="2" />
-        <Precinct name="1050" votes="91" />
+        <Precinct name="1050" votes="93" />
         <Precinct name="1110" votes="74" />
       </VoteType>
       <VoteType name="Early Voting" votes="3096">
@@ -4489,19 +4489,19 @@
         <Precinct name="1050" votes="1074" />
         <Precinct name="1110" votes="1183" />
       </VoteType>
-      <VoteType name="Election Day" votes="796">
+      <VoteType name="Election Day" votes="797">
         <Precinct name="1010" votes="207" />
         <Precinct name="1030" votes="18" />
-        <Precinct name="1050" votes="311" />
+        <Precinct name="1050" votes="312" />
         <Precinct name="1110" votes="260" />
       </VoteType>
     </Choice>
-    <Choice key="002" text="DEM Adriann R. Wolfe" party="DEM" totalVotes="1560">
-      <VoteType name="Absentee" votes="64">
+    <Choice key="002" text="DEM Adriann R. Wolfe" party="DEM" totalVotes="1563">
+      <VoteType name="Absentee" votes="67">
         <Precinct name="1010" votes="17" />
         <Precinct name="1030" votes="6" />
-        <Precinct name="1050" votes="22" />
-        <Precinct name="1110" votes="19" />
+        <Precinct name="1050" votes="23" />
+        <Precinct name="1110" votes="21" />
       </VoteType>
       <VoteType name="Early Voting" votes="1252">
         <Precinct name="1010" votes="322" />
@@ -4524,12 +4524,12 @@
       <Precinct name="2080" votes="0" />
       <Precinct name="2120" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Dave Neighbor" party="REP" totalVotes="6304">
-      <VoteType name="Absentee" votes="188">
-        <Precinct name="2020" votes="53" />
+    <Choice key="001" text="REP Dave Neighbor" party="REP" totalVotes="6311">
+      <VoteType name="Absentee" votes="194">
+        <Precinct name="2020" votes="54" />
         <Precinct name="2060" votes="20" />
-        <Precinct name="2080" votes="44" />
-        <Precinct name="2120" votes="71" />
+        <Precinct name="2080" votes="47" />
+        <Precinct name="2120" votes="73" />
       </VoteType>
       <VoteType name="Early Voting" votes="4821">
         <Precinct name="2020" votes="1220" />
@@ -4537,11 +4537,11 @@
         <Precinct name="2080" votes="1074" />
         <Precinct name="2120" votes="1629" />
       </VoteType>
-      <VoteType name="Election Day" votes="1295">
+      <VoteType name="Election Day" votes="1296">
         <Precinct name="2020" votes="396" />
         <Precinct name="2060" votes="311" />
         <Precinct name="2080" votes="188" />
-        <Precinct name="2120" votes="400" />
+        <Precinct name="2120" votes="401" />
       </VoteType>
     </Choice>
   </Contest>
@@ -4553,12 +4553,12 @@
       <Precinct name="3050" votes="0" />
       <Precinct name="3060" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Debby S. Hudson" party="REP" totalVotes="5194">
-      <VoteType name="Absentee" votes="172">
+    <Choice key="001" text="REP Debby S. Hudson" party="REP" totalVotes="5199">
+      <VoteType name="Absentee" votes="176">
         <Precinct name="3010" votes="21" />
-        <Precinct name="3030" votes="51" />
+        <Precinct name="3030" votes="53" />
         <Precinct name="3040" votes="24" />
-        <Precinct name="3050" votes="55" />
+        <Precinct name="3050" votes="57" />
         <Precinct name="3060" votes="21" />
       </VoteType>
       <VoteType name="Early Voting" votes="3785">
@@ -4568,8 +4568,8 @@
         <Precinct name="3050" votes="943" />
         <Precinct name="3060" votes="315" />
       </VoteType>
-      <VoteType name="Election Day" votes="1237">
-        <Precinct name="3010" votes="218" />
+      <VoteType name="Election Day" votes="1238">
+        <Precinct name="3010" votes="219" />
         <Precinct name="3030" votes="530" />
         <Precinct name="3040" votes="157" />
         <Precinct name="3050" votes="207" />
@@ -4584,12 +4584,12 @@
       <Precinct name="4090" votes="0" />
       <Precinct name="4100" votes="0" />
     </VoteType>
-    <Choice key="001" text="REP Frieda J. Pressler" party="REP" totalVotes="4520">
-      <VoteType name="Absentee" votes="166">
+    <Choice key="001" text="REP Frieda J. Pressler" party="REP" totalVotes="4525">
+      <VoteType name="Absentee" votes="168">
         <Precinct name="4050" votes="42" />
         <Precinct name="4070" votes="44" />
-        <Precinct name="4090" votes="34" />
-        <Precinct name="4100" votes="46" />
+        <Precinct name="4090" votes="35" />
+        <Precinct name="4100" votes="47" />
       </VoteType>
       <VoteType name="Early Voting" votes="2852">
         <Precinct name="4050" votes="513" />
@@ -4597,9 +4597,9 @@
         <Precinct name="4090" votes="567" />
         <Precinct name="4100" votes="1190" />
       </VoteType>
-      <VoteType name="Election Day" votes="1502">
-        <Precinct name="4050" votes="640" />
-        <Precinct name="4070" votes="330" />
+      <VoteType name="Election Day" votes="1505">
+        <Precinct name="4050" votes="642" />
+        <Precinct name="4070" votes="331" />
         <Precinct name="4090" votes="193" />
         <Precinct name="4100" votes="339" />
       </VoteType>

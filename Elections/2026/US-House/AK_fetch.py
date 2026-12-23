@@ -32,15 +32,21 @@ THREE ACCESS FACTS.  Each one alone makes Alaska look like it published nothing.
     this same precinct CSV -- there is no separate summary CSV, and
     ElectionSummaryReportRPT.csv / GA_ENR_State_of_Alaska.csv both 404.
 
-(2) THE HOST SERVES AN INCOMPLETE TLS CHAIN.
-    It does not send the intermediate certificate.  Anything that validates properly
-    fails: WebFetch dies with "unable to verify the first certificate", and plain
-    `curl` returns exit 60 / HTTP 000.  `curl -k` with a browser UA works, as does
-    urllib with an unverified SSLContext, which is what fetch() below does -- but only
-    after trying a verified handshake first, and only while shouting about it, and
-    every payload is content-verified and sha256'd (see verify_* below) precisely
-    because the transport was not authenticated.  A TLS failure here is NOT a dead
-    host.
+(2) THE HOST HAS SERVED AN INCOMPLETE TLS CHAIN.
+    On 2026-11-07 it did not send the intermediate certificate, so anything that
+    validates properly failed: WebFetch died with "unable to verify the first
+    certificate", and plain `curl` returned exit 60 / HTTP 000.  (On 2026-11-26 the
+    CloudFront edge sent the full GlobalSign chain and a verified handshake worked
+    with no help; the edge may differ between pulls.)
+    TLS VERIFICATION IS NEVER DISABLED HERE (changed 2026-11-26; an earlier version
+    fell back to an unverified SSLContext, i.e. `curl -k`, and that is forbidden).
+    Instead, on a verification failure fetch() completes the chain properly
+    (see complete_chain): it reads the leaf certificate, takes the issuer URL from its
+    Authority Information Access "CA Issuers" field, downloads that intermediate,
+    verifies the intermediate against the SYSTEM roots with `openssl verify` (no
+    partial-chain trust), and retries with a CA bundle of system roots plus that one
+    intermediate, verification fully on.  If any step fails, the run dies loudly.
+    A TLS failure here is NOT a dead host -- but it is never worked around unverified.
 
 (3) EVERY .html PATH IS BEHIND AN AWS WAF CAPTCHA THAT ANSWERS HTTP 405.
     https://www.elections.alaska.gov/enr/<CODE>/index.html and friends return 405 with
@@ -71,6 +77,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import zipfile
 
@@ -85,7 +92,7 @@ HEADERS = {
     "Referer": INDEX_PAGE,
 }
 HD_PAGES = [str(n) for n in range(1, 41)] + ["99"]
-PAUSE = 0.4                                        # fetch serially, politely
+PAUSE = 1.0                                        # fetch serially, >= 1 s apart
 
 WAF = ("HTTP 405 from elections.alaska.gov is the AWS WAF CAPTCHA page, not a "
        "method error. Only .html paths are gated; data files under "
@@ -101,14 +108,81 @@ def assert_data_path(url):
                          "behind the AWS WAF CAPTCHA. %s" % (url, WAF))
 
 
-_UNVERIFIED = ssl.create_default_context()
-_UNVERIFIED.check_hostname = False
-_UNVERIFIED.verify_mode = ssl.CERT_NONE
-_warned_tls = []
+_CTX = [None]                 # None = default verified context; else AIA-completed
+_SCRATCH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "_raw", "AK", "_tls")
+
+
+def _system_roots():
+    """Path of the system CA bundle Python's ssl module trusts by default."""
+    p = ssl.get_default_verify_paths()
+    for f in (p.cafile, p.openssl_cafile, "/etc/ssl/cert.pem"):
+        if f and os.path.isfile(f):
+            return f
+    raise SystemExit("no system CA bundle found -- cannot verify TLS, refusing to go on")
+
+
+def _verified_ctx(cafile=None):
+    ctx = ssl.create_default_context(cafile=cafile)
+    # demand a chain to a root in the store: an intermediate in the bundle must not
+    # be accepted as a trust anchor on its own (Python 3.13 sets this by default)
+    if hasattr(ssl, "VERIFY_X509_PARTIAL_CHAIN"):
+        ctx.verify_flags &= ~ssl.VERIFY_X509_PARTIAL_CHAIN
+    assert ctx.verify_mode == ssl.CERT_REQUIRED and ctx.check_hostname
+    return ctx
+
+
+def complete_chain(url):
+    """ACCESS FACT (2): build a verified context that completes a missing chain.
+
+    Reads the server's leaf certificate (reading it trusts nothing), takes the
+    intermediate's URL from the leaf's AIA "CA Issuers" field, downloads it, proves
+    it chains to a SYSTEM root with `openssl verify` (no -partial_chain), and returns
+    a context whose CA bundle is the system roots plus that intermediate.  Every
+    failure is fatal.  Verification is never turned off.
+    """
+    if not shutil.which("openssl"):
+        raise SystemExit("TLS chain incomplete and the openssl CLI is missing, so the "
+                         "AIA intermediate cannot be checked. Refusing to go on.")
+    host = urllib.parse.urlsplit(url).hostname
+    os.makedirs(_SCRATCH, exist_ok=True)
+    leaf_pem = ssl.get_server_certificate((host, 443))
+    leaf = os.path.join(_SCRATCH, "leaf.pem")
+    open(leaf, "w").write(leaf_pem)
+    aia = subprocess.run(["openssl", "x509", "-in", leaf, "-noout", "-text"],
+                         capture_output=True, text=True).stdout
+    m = re.search(r"CA Issuers - URI:(\S+)", aia)
+    if not m:
+        raise SystemExit("leaf certificate for %s has no AIA CA Issuers URL; cannot "
+                         "complete the chain. Refusing to go on unverified." % host)
+    ica_url = m.group(1)
+    req = urllib.request.Request(ica_url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=60) as r:   # AIA is plain http by design;
+        der = r.read()                                   # its signature is checked below
+    pem = der.decode("ascii") if der.startswith(b"-----BEGIN") else ssl.DER_cert_to_PEM_cert(der)
+    ica = os.path.join(_SCRATCH, "intermediate.pem")
+    open(ica, "w").write(pem)
+    roots = _system_roots()
+    v = subprocess.run(["openssl", "verify", "-CAfile", roots, ica],
+                       capture_output=True, text=True)
+    if v.returncode != 0 or ": OK" not in v.stdout:
+        raise SystemExit("AIA intermediate %s does NOT verify against the system roots "
+                         "(%s): %s. Refusing to go on." % (ica_url, roots,
+                                                          (v.stdout + v.stderr).strip()))
+    v2 = subprocess.run(["openssl", "verify", "-CAfile", roots, "-untrusted", ica, leaf],
+                        capture_output=True, text=True)
+    if v2.returncode != 0:
+        raise SystemExit("leaf for %s does not verify via the AIA intermediate: %s"
+                         % (host, (v2.stdout + v2.stderr).strip()))
+    bundle = os.path.join(_SCRATCH, "ca_bundle.pem")
+    with open(bundle, "w") as fh:
+        fh.write(open(roots).read().rstrip("\n") + "\n" + pem)
+    sys.stderr.write("  TLS chain incomplete; completed it from AIA %s (verified against "
+                     "%s). Verification stays ON.\n" % (ica_url, roots))
+    return _verified_ctx(bundle)
 
 
 def fetch(url):
-    """-> (bytes, headers).  Handles the broken TLS chain explicitly.
+    """-> (bytes, headers).  Handles the broken TLS chain explicitly, verified.
 
     NOTE urllib wraps the TLS failure: you get urllib.error.URLError whose .reason is
     the ssl.SSLCertVerificationError, so `except ssl.SSLCertVerificationError` never
@@ -119,36 +193,35 @@ def fetch(url):
     assert_data_path(url)
     req = urllib.request.Request(url, headers=HEADERS)
 
-    def go(ctx=None):
+    def go(ctx):
         with urllib.request.urlopen(req, timeout=180, context=ctx) as r:
             return r.read(), dict(r.headers), r.status
 
-    try:
-        body, hdrs, code = go()
-    except urllib.error.HTTPError as e:
-        if e.code == 405:
-            raise SystemExit("405 on %s -- %s" % (url, WAF))
-        if e.code == 403:
-            raise SystemExit("403 on %s -- autoindex is off on this host; request a "
-                             "file, not a directory." % url)
-        if e.code == 404:
-            raise SystemExit("404 on %s -- check the election code and remember the "
-                             "path is /enr/<CODE>/results/, not /enr<yy>/." % url)
-        raise
-    except urllib.error.URLError as e:
-        if not isinstance(e.reason, ssl.SSLCertVerificationError):
-            raise SystemExit("%s unreachable: %s" % (url, e.reason))
-        # ACCESS FACT (2): incomplete chain -- the host does not send the intermediate.
-        if not _warned_tls:
-            _warned_tls.append(1)
-            sys.stderr.write(
-                "  TLS chain incomplete (%s).\n"
-                "  Retrying UNVERIFIED for the rest of this run, which is what\n"
-                "  `curl -k` does and what WebFetch cannot do. The host is alive --\n"
-                "  this is NOT a dead host. Every payload is content-checked and\n"
-                "  sha256'd below precisely because the transport is unauthenticated.\n"
-                % e.reason.verify_message)
-        body, hdrs, code = go(_UNVERIFIED)
+    for attempt in (1, 2):
+        try:
+            body, hdrs, code = go(_CTX[0] or _verified_ctx())
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 405:
+                raise SystemExit("405 on %s -- %s" % (url, WAF))
+            if e.code == 403:
+                raise SystemExit("403 on %s -- autoindex is off on this host; request a "
+                                 "file, not a directory." % url)
+            if e.code == 404:
+                raise SystemExit("404 on %s -- check the election code and remember the "
+                                 "path is /enr/<CODE>/results/, not /enr<yy>/." % url)
+            raise
+        except urllib.error.URLError as e:
+            if not isinstance(e.reason, ssl.SSLCertVerificationError):
+                raise SystemExit("%s unreachable: %s" % (url, e.reason))
+            if attempt == 2 or _CTX[0] is not None:
+                raise SystemExit("TLS verification failed for %s even with the AIA-"
+                                 "completed chain: %s. Refusing to go on unverified."
+                                 % (url, e.reason.verify_message))
+            # ACCESS FACT (2): incomplete chain -- complete it, never skip it.
+            sys.stderr.write("  TLS verification failed (%s); completing the chain from "
+                             "the leaf's AIA field.\n" % e.reason.verify_message)
+            _CTX[0] = complete_chain(url)
     if code != 200:
         raise SystemExit("HTTP %s on %s%s" % (code, url, "  " + WAF if code == 405 else ""))
     ctype = (hdrs.get("Content-Type") or "").lower()

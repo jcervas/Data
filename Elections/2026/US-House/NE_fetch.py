@@ -4,16 +4,23 @@
 The export is an ASP.NET __doPostBack on the per-race results view, not a GET
 URL and not linked from the Results Media page. This replays it.
 
-Run:  python3 -I NE_fetch.py [YYYYMMDD]
+Run:  python3 -I NE_fetch.py [stamp]        # default stamp: UTC YYYYMMDDTHHMMZ
 
-Writes NE_CG_CD0{1,2,3}_precinct_<stamp>.xlsx and
-NE_CG_district_totals_<stamp>.csv, then re-point NE_build.py at them.
+Writes NE_CG_CD0{1,2,3}_precinct_<stamp>.xlsx, NE_CG_district_totals_<stamp>.csv
+and NE_meta_<stamp>.json (retrieved time, the page's own Unofficial/Official
+label and "last updated" stamp, per-request log), then points _raw/NE/LATEST at
+<stamp>; NE_build.py reads LATEST by default. Refuses to overwrite an existing
+stamp, so the Nov 7 files (stamp 20261107) are never touched. Serial, >= 1.1 s
+between requests; each response is checked for content (PK magic for xlsx,
+a CSV header plus rows for the totals), not just status.
 After the Board of State Canvassers certifies (fourth Monday after the
 election, Neb. Rev. Stat. 32-1037 -- 2026-11-30 for this election) the same
 postback should return official numbers.
 """
 import datetime
 import html
+import json
+import time
 import os
 import re
 import sys
@@ -61,18 +68,51 @@ def form_fields(page_html):
     return data
 
 
+LOG = []
+
+
+def logged(op, req, what):
+    time.sleep(1.1)
+    r = op.open(req, timeout=180)
+    body = r.read()
+    LOG.append({"what": what, "status": r.status, "bytes": len(body),
+                "first_bytes": body[:2].decode("latin-1"),
+                "content_type": r.headers.get("Content-Type", "")})
+    print(f"  [{r.status}] {len(body):>8} first={body[:2]!r} {what}")
+    return r, body
+
+
 def main():
-    stamp = sys.argv[1] if len(sys.argv) > 1 else \
-        datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d")
+    now = datetime.datetime.now(datetime.timezone.utc)
+    stamp = sys.argv[1] if len(sys.argv) > 1 else now.strftime("%Y%m%dT%H%MZ")
     os.makedirs(RAW, exist_ok=True)
+    if os.path.exists(os.path.join(RAW, f"NE_CG_district_totals_{stamp}.csv")):
+        raise SystemExit(f"stamp {stamp} already exists in {RAW}; refusing to overwrite")
     op = opener()
 
+    _r, body = logged(op, TOTALS, "resultsCSV district totals")
+    lines = body.decode("utf-8-sig", "replace").splitlines()
+    if not lines or not lines[0].startswith("RaceID") or len(lines) < 4:
+        raise SystemExit(f"district totals CSV is empty or not the expected shape: {lines[:2]}")
     out = os.path.join(RAW, f"NE_CG_district_totals_{stamp}.csv")
     with open(out, "wb") as fh:
-        fh.write(op.open(TOTALS).read())
-    print("wrote", out)
+        fh.write(body)
+    print("wrote", out, f"({len(lines) - 1} rows)")
 
-    page = op.open(PAGE).read().decode("utf-8", "replace")
+    _r, body = logged(op, PAGE, "resultsSW CG page")
+    page = body.decode("utf-8", "replace")
+    with open(os.path.join(RAW, f"NE_resultsSW_CG_{stamp}.html"), "wb") as fh:
+        fh.write(body)
+    txt = re.sub(r"<[^>]+>", "|", re.sub(r"<script.*?</script>", " ", page, flags=re.S))
+    txt = re.sub(r"\s*\|[\s|]*", "|", txt)
+    lab = re.search(r"\|((?:Un)?[Oo]fficial Results)\|", txt)
+    upd = re.search(r"[Ll]ast [Uu]pdated:?\|?\s*([^|]+)\|", txt)   # NE prints none (11/26)
+    meta = {"retrieved": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "stamp": stamp,
+            "page_label": lab.group(1) if lab else None,
+            "results_last_updated": upd.group(1).strip() if upd else None,
+            "hidElectionDate": (re.search(r'id="hidElectionDate" value="([^"]*)"', page) or [None, None])[1]}
+    print(f"  page: {meta['page_label']!r}, last updated {meta['results_last_updated']!r}, "
+          f"election {meta['hidElectionDate']!r}")
     base = form_fields(page)
     # sanity: the three "Precinct Level" buttons must still be there
     buttons = re.findall(r'name="([^"]*)"[^>]*class="export-button"'
@@ -89,11 +129,10 @@ def main():
             headers=dict(HEADERS + [
                 ("Content-Type", "application/x-www-form-urlencoded"),
                 ("Origin", "https://electionresults.nebraska.gov")]))
-        r = op.open(req)
-        body = r.read()
+        r, body = logged(op, req, f"CD{d} Precinct Level postback")
         ctype = r.headers.get("Content-Type", "")
         disp = r.headers.get("Content-Disposition", "")
-        if "spreadsheetml" not in ctype:
+        if "spreadsheetml" not in ctype or body[:2] != b"PK":
             raise SystemExit(f"CD{d}: expected xlsx, got {ctype!r} / {disp!r}. "
                              f"The postback target or the hidden-field set "
                              f"probably changed; re-read the page's "
@@ -102,6 +141,12 @@ def main():
         with open(out, "wb") as fh:
             fh.write(body)
         print(f"wrote {out}  ({len(body)} bytes, {disp})")
+    meta["log"] = LOG
+    with open(os.path.join(RAW, f"NE_meta_{stamp}.json"), "w") as fh:
+        json.dump(meta, fh, indent=1)
+    with open(os.path.join(RAW, "LATEST"), "w") as fh:
+        fh.write(stamp + "\n")
+    print(f"LATEST -> {stamp}")
     return 0
 
 

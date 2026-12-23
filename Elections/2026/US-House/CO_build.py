@@ -141,6 +141,12 @@ def main():
         die("usage: CO_build.py <raw_dir> <out.csv> "
             "[--totals FILE] [--retrieved ISO8601]")
     raw, out_path = os.path.abspath(args[0]), args[1]
+    # A snapshot root (_raw/CO) carries LATEST -> snapshots/<stamp>; follow it.
+    # The November 7 pull is the flat layout with no LATEST, still buildable.
+    latest = os.path.join(raw, "LATEST")
+    if os.path.exists(latest):
+        raw = os.path.join(raw, open(latest).read().strip())
+        print(f"raw set: {raw}")
 
     mpath = os.path.join(raw, "CO_fetch_manifest.json")
     if not os.path.exists(mpath):

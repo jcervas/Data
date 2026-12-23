@@ -379,8 +379,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("raw_dir")
     ap.add_argument("out_csv")
-    ap.add_argument("--retrieved", default="2026-11-07T22:05:00Z",
-                    help="ISO-8601 UTC stamp written to every row")
+    ap.add_argument("--retrieved", default=None,
+                    help="ISO-8601 UTC stamp written to every row (default: "
+                         "fetch_meta.json 'retrieved' in raw_dir, else the "
+                         "original 2026-11-07T22:05:00Z pull)")
     a = ap.parse_args()
     raw = os.path.abspath(a.raw_dir)
 
@@ -391,6 +393,10 @@ def main():
         eid = meta.get("election_id")
         print(f"snapshot metadata: retrieved {meta.get('retrieved')}, "
               f"election_id {eid}, official={meta.get('official')}")
+        if a.retrieved is None:
+            a.retrieved = meta.get("retrieved")
+    if a.retrieved is None:
+        a.retrieved = "2026-11-07T22:05:00Z"
 
     fips = load_county_fips(raw)
     pub, rid2cd = load_published(raw)

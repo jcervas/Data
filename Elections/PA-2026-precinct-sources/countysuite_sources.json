@@ -1,0 +1,16 @@
+{
+  "_note": "Counties running CountySuite Elections by Teleosoft. The value is the PRECINCTS index for the 11/3/2026 general; the Election id is carried in the URL and the precinct ids are read off the page, so nothing here needs updating between elections except this link. Greene's old domain co.greene.pa.us now redirects to greenecountypa.gov -- the crawl had the old one, which is why this county was filed as unreachable rather than easy.",
+  "sources": {
+    "Greene": "https://greenecountypa.gov/elections/Default.aspx?PageLayout=PRECINCTS&Election=30069"
+  },
+  "checked": {
+    "Greene": {
+      "split": "none, and that is the whole site, not just this layout. The header says 'Unofficial Results with MI/Abs/Prov', meaning mail-in, absentee and provisional are folded into the totals. SUMMARY, OFFICELIST, CANDIDATES, SCHOOLS and ELECTIONS were each fetched and none contains the words Absentee, Mail, Provisional, Election Day, Registered or Turnout anywhere. The contest views are the same SUMMARY layout with an OfficeID; 'Ballots Cast - Total' is OfficeID=5 and 'Ballots Cast - Blank' is OfficeID=819, which is why those two are read as turnout rather than as contests.",
+      "registration": "not published anywhere on the site, so turnout carries ballots cast with registered left empty.",
+      "election_id": "30069 is the only 2026 general. The ELECTIONS layout lists every id it has and there is nothing newer, so no official re-post has appeared yet; watch that page for one.",
+      "archive": "the same layouts hold every election back to 2006 -- 48 ids, primaries and generals, including 2010 General=20, 2020 General=10047 and 2024 General=20062. fetch_countysuite.py parses those unchanged (tested on all three), so Greene has precinct-level results for twenty years for the cost of changing the id. Nothing here fetches it, because this folder is the 2026 general and mixing years into long/ would corrupt the build.",
+      "precinct_stability": "The precinct set was compared across the 2010, 2018, 2020, 2022, 2024 and 2026 generals. One real change in sixteen years: between the 2018 and 2020 generals Dunkard Township went from four precincts (Bobtown, Dilliner, Lower, Upper) to two (#1, #2), which is the whole of the 44 -> 42 drop. 2010 through 2018 are an identical 44; 2020 through 2026 are an identical 42. Everything else that looks like a change is the county respelling its own names each cycle -- 'Morgan Chart/t Grdn' against 'Morgan Chart T Garden', 'Greene' against 'Greenetownship' -- so a 2020-2026 panel needs a name map and no geographic reallocation, and only crossing 2018/2020 needs Dunkard's four units folded into two. The practical consequence for boundaries: a Greene precinct boundary file published any time from 2020 on is still current for 2026.",
+      "polling_places": "Polling place and precinct are not the same thing and the county's notices are about the former: greenecountypa.gov/resources/59643 moves the polling place shared by Jefferson Borough and Jefferson Township #3 from Jefferson VFD to St. Marcellus Church for the 11/3/2026 general, on ADA grounds. Two precincts, one polling place, no boundary change -- which is also why a county's polling-place layer is never a precinct layer (Bucks publishes 200 polling places against 304 precincts)."
+    }
+  }
+}

@@ -153,7 +153,7 @@ GIS_PRECINCT_LAYER = (LIVE_ORIGIN +
 
 UA = "ND-2026-house-precinct-collector/1.0 (+research; contact via repo)"
 TIMEOUT = 90
-PAUSE = 0.4            # polite serial pacing
+PAUSE = 1.1            # serial pacing, >= 1 s between requests to one host (was 0.4)
 RETRIES = 3
 
 

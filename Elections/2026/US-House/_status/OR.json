@@ -2,27 +2,31 @@
   "state": "OR",
   "status": "partial",
   "precinct_level_available": true,
+  "official": false,
   "source_name": "Oregon SoS election-night results app precinct AJAX feed (results.oregonvotes.gov / ResultsAjax.svc GetMapData, category=PREC)",
   "source_url": "https://orresultswebservices.azureedge.us/ResultsAjax.svc/GetMapData?type=FED&category=PREC&raceID=300038698&osn=0&county=0&party=0",
+  "source_version": "last updated 12/10/2026 | 8:30 AM PT",
+  "source_timestamp": "2026-12-10T16:30:00Z",
   "format": "JSON (WCF/ASMX .svc, {\"d\":[MapData]}); one element per precinct x candidate; fields StatePrecinctID, PrecinctName, CountyID, CountyName, CandidateID, calcCandidate, PartyName, calcCandidateVotes",
-  "retrieved": "2026-11-07T22:05:00Z",
-  "official": false,
-  "n_precincts": 110,
-  "n_counties": 1,
-  "n_districts": 3,
-  "n_rows": 347,
-  "total_votes": 356929,
-  "validation": "Multnomah precinct rows sum EXACTLY to the SoS published Multnomah county subtotal for every candidate in all three districts Multnomah touches (CD1 Bonamici 73571 / Kahl 7961 / Write-in 141; CD3 Dexter 206098 / Ayles 42870 / Write-in 586; CD5 Bynum 21019 / Adair 3806 / Townsend 855 / Write-in 22). Statewide published US House total 1,848,033 across 6 CDs (SoS Statewide.csv export); the CSV covers 356,929 of that. validate.py OR -> 0 errors.",
-  "county_level_share": 0.8069,
+  "retrieved": "2026-12-10T16:40:17Z",
+  "refreshed": "2026-12-10T16:40:55Z",
+  "n_precincts": 179,
+  "n_counties": 5,
+  "n_districts": 4,
+  "n_rows": 554,
+  "total_votes": 487148,
+  "validation": "precinct rows of every county transmitting precinct detail equal that county's category=CTY subtotal per candidate per district (asserted by OR_build.py); category=CTY equals the page's district totals in all 6 CDs",
+  "county_level_share": 0.8042,
   "expected_precinct_date": "2026-11-30",
   "revisit_after": "2026-11-30",
   "county_site_fallback": true,
+  "notes": "[2026-12-10] Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/10/2026 | 8:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1). | [2026-12-09] Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/9/2026 | 8:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1). | [2026-12-08] Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/8/2026 | 8:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1). | [2026-12-07] Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/7/2026 | 8:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1). | [2026-12-06] Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/6/2026 | 2:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1). | [2026-12-05] Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/5/2026 | 2:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1). | [2026-12-03] Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/3/2026 | 2:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1). | [2026-12-02] Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/1/2026 | 8:45 PM PT; 2026 General precinct ZIP not yet in ESNF/18/1). | [2026-12-01] Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 11/30/2026 | 8:45 PM PT; 2026 General precinct ZIP not yet in ESNF/18/1). | [2026-11-30] Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 11/29/2026 | 8:30 PM PT; 2026 General precinct ZIP not yet in ESNF/18/1). | [2026-11-26] Refreshed 11/26: 4 counties now transmit precinct detail (Gilliam, Harney, Hood River join Multnomah), 129 precincts / 384,303 votes, up from 110 / 356,929; CD 2 gains rows, CD 4 and CD 6 still have none. Still unofficial; the 2026 General precinct ZIP in records container ESNF/18/1 is not yet posted. OR_build.py now stamps retrieved from the fetch manifest instead of a Nov 7 constant. | OREGON IS CENTRALIZED, AND THE STATE DOES PUBLISH PRECINCT RESULTS - just not all of them yet, and not through any export.\n\n1) WHAT WAS WRITTEN. OR_2026_house_precinct.csv holds 347 rows / 110 precincts / 356,929 votes - Multnomah County only, covering its slices of CD1, CD3 and CD5. Every number is a measurement from the state's own feed and reconciles to the penny against the SoS's published Multnomah county subtotals. 80.69% of the statewide US House vote is still county-level only and is NOT in the CSV. CD2, CD4 and CD6 have no precinct rows at all.\n\n2) THE CRITICAL TRAP - A FULL ROSTER OF ZEROS. The PREC feed returns all 1,318 Oregon precincts for every district whether or not the county has reported precinct detail. 35 of 36 counties come back with a complete, correctly-named, correctly-id'd precinct list in which calcCandidateVotes is 0 for every candidate. Ingesting that naively yields a beautiful 1,318-precinct statewide file that is 80% fictional zeros and still 'reconciles' at the state level only if you also drop the county rows. Build scripts must gate on 'did this county transmit anything' (OR_build.py does: it computes the reporting set first and emits only those counties).\n\n3) THE FEED'S OWN COUNTERS LIE, AS USUAL. hidPrecinctsReported=0 and PrecinctsReporting='0/1318' statewide, yet Multnomah's 110 precincts carry 356,929 real votes. Every Multnomah precinct row also has IsReported=false. Conversely the 2024 archive (eid=107) advertises hidPrecinctsReported=1194 of 1314. Neither number has anything to do with whether precinct-level vote detail is present. Measure coverage by summing votes per county, never by trusting a reporting counter.\n\n4) THIS DOES NOT FULLY SELF-HEAL - MEASURED, NOT ASSUMED. I checked the CERTIFIED 2024 general through the same feed (GetMapDataArchive, electionID=107, raceIDs 300031512-300031517 for CD1-CD6). Even post-certification only 5 of 36 counties ever populated precinct-level US House votes there: Multnomah (397,065), Jackson (114,361), Wasco (12,690), Hood River (11,998), Jefferson (11,232) - 547,346 votes, about 27% of the 2024 House vote. 31 counties were still a full roster of zeros. So unlike Utah's Enhanced Voting export, the Oregon live feed is NOT merely a post-canvass republish that completes itself. Expect it to improve to roughly a third of the vote and stop. Do not wait on it for the other two thirds.\n\n5) WHERE THE REST ACTUALLY LIVES, AND IT IS NOT 36 COUNTY WEBSITES. The SoS receives every county's precinct results by statute (ORS 254.545(7)) and archives them as ONE ZIP per election in its records system. Container ESNF/18/1 holds 22 of them, titled '<YEAR> <Election> Precinct Level Results by County', going back to 2010 - including '2026 Primary Election Precinct Level Results by County' (EPD/26/113, record 16272789, 170.52 MB) and '2022 General Election Precinct Level Results by County' (EPD/26/115, record 16286393, 116.99 MB). The 2026 GENERAL edition is the single phase-two deliverable. See phase_two_plan.\n\n6) DOWNLOAD MECHANICS FOR THAT ARCHIVE - CASE AND PATH BOTH MATTER. The working direct URL is https://records.sos.state.or.us/ORSOSWebDrawer/RecordView/<record id> (verified: 16272789 returns HTTP 200, Content-Type application/zip, 178,804,397 bytes). The paths that look right do not work: /Record/<id>/File/document is a 404, /Record/<id>/File/Document returns HTTP 500 WITH 409,600 bytes of application/zip body (a truncated file behind an error status - checking only the status code loses the file, checking only the Content-Type ships a corrupt one), and /Record/<id>/file/document.zip is 200 text/html. The ORSOSCMSearch/Search/SearchMain.aspx search UI is also a trap: feeding it the SoS's own query string returns the bare form with 'Total - 0 Records'; it needs a real postback. Enumerate via the container listing https://records.sos.state.or.us/ORSOSWebDrawer/Record?q=Container:ESNF/18/1&sortBy=recTitle+ instead, which is a plain GET.\n\n7) FUSION NOMINATION. Oregon lets a candidate be nominated by several parties and prints them all on one ballot line with ONE vote total: 'Democrat, Working Families' (Bonamici, Hoyle), 'Republican, Libertarian' (DeSpain, Adair), 'Democrat, Independent' (Beck, Salinas), 'Pacific Green, Progressive' (Filip), 'Progressive, Pacific Green' (Henry, US Senate). There is no per-party split to recover. party_raw keeps the full string verbatim; party is normalized on the FIRST (primary) nominating party. Do not emit one row per nominating party - that would multiply Oregon's vote.\n\n8) WRITE-INS ARE IN THE FEED DESPITE THE DISCLAIMER. The site says 'Write-in results are not reported on this site', but CandidateID 9901 'Write-in' carries real aggregate totals at both county and precinct level (Multnomah: 141 in CD1, 586 in CD3, 22 in CD5). Kept as party=WRITEIN, party_raw=NA. What is genuinely absent is the breakdown by write-in NAME, which the SoS says to request from Elections.SOS@sos.oregon.gov or the county.\n\n9) NO UNDERVOTES OR OVERVOTES anywhere in this feed, at any geography, in any export format. They should appear in the phase-two county abstract ZIP; expect to gain them there.\n\n10) SPLIT PRECINCTS ARE REAL AND MUST NOT BE DEDUPED. 7 of the 1,318 precincts are split across two congressional districts and appear once per district with different votes: Washington 28177 (CD1/CD6), Deschutes 27248 / 27263 / 27264 / 27268 (CD2/CD5), Multnomah 100000970 and 100000972 (CD3/CD5). The CSV key is precinct x district x candidate. One Multnomah fragment, precinct 100000972 in CD3, is a genuine measured 0 (its CD5 fragment carries the votes) and is kept as 0 per schema rule - it is inside a county that DID report, so the zero is real.\n\n11) PRECINCT NAMING IS NOT UNIFORM ACROSS COUNTIES. Multnomah prints bare 4-digit numbers ('2801', '3308'); Hood River prints 'PRECINCT 01'; Tillamook prints words ('BAY'). precinct holds the printed name verbatim; precinct_id holds StatePrecinctID, which is a stable statewide key but has two different widths - legacy short ids (Hood River '6831', Deschutes '27248') and newer long ids (Multnomah '100000930'). Keep precinct_id as CHARACTER and never do arithmetic on it.\n\n12) ACCESS. No 403 problems anywhere in Oregon. results.oregonvotes.gov, the azureedge.us service host, sos.oregon.gov and records.sos.state.or.us all serve a plain curl with an ordinary browser User-Agent. The only hard part was discovery.",
   "finest_statewide_geography": "county",
   "finest_statewide_geography_note": "The Oregon SoS results app publishes a COMPLETE statewide precinct ROSTER (1,318 precincts, verified as unique (CountyID, StatePrecinctID) pairs across all six CD feeds, and matching the app's own hidPrecinctsNotReported=1318 and PrecinctsReporting string '0/1318'), but VOTES are populated only for counties that have actually transmitted precinct-level results to the SoS under ORS 254.545(7). As of 2026-11-07 that is 1 of 36 counties (Multnomah). The other 35 counties return their full precinct list with calcCandidateVotes=0 for every candidate. Those zeros are 'not reported', NOT a measurement of zero, and are deliberately NOT emitted to the CSV. The finest COMPLETE statewide geography is therefore county.",
   "expected_precinct_date_citation": "ORS 254.545(3): county clerk shall, 'Not later than the 27th day after the election', deliver a copy of the abstracts for other-than-county offices (US Representative is such an office) to the appropriate elections official. Nov 3 2026 + 27 days = Nov 30 2026. ORS 254.545(7) is the statutory basis for the precinct feed itself: the clerk 'As soon as possible after any election ... shall electronically send each precinct's election results to the Secretary of State' - note 'as soon as possible', with no hard date, which is why coverage is ragged. Final SoS canvass and proclamation is governed by ORS 254.555(1), 'not later than the 37th day after any election' = Dec 10 2026; the 2024 general abstract was dated Dec 12 2024, which is exactly the 37th day after Nov 5 2024, confirming the SoS works to that deadline. Statutes read at https://oregon.public.law/statutes/ors_254.545 and https://oregon.public.law/statutes/ors_254.555 .",
   "certification_date": "2026-12-10",
   "totals_still_rising": true,
-  "totals_as_of": "2026-11-07T14:00:00-08:00",
+  "totals_as_of": "2026-11-26T13:30:00-08:00",
   "turnout_snapshot": {
     "ballots_counted": 1891605,
     "active_registered_voters": 3109084,
@@ -31,6 +35,9 @@
   },
   "district_totals_captured": "_raw/OR/OR_district_totals_published.csv (20 candidate x district rows, from the SoS Statewide.csv export) and _raw/OR/OR_county_totals_published.csv (157 county x district x candidate rows, from ResultsAjax.svc category=CTY). These are the later reconciliation targets.",
   "counties_reporting_precinct_detail": [
+    "Gilliam",
+    "Harney",
+    "Hood River",
     "Multnomah"
   ],
   "counties_not_reporting_precinct_detail": [
@@ -44,10 +51,7 @@
     "Curry",
     "Deschutes",
     "Douglas",
-    "Gilliam",
     "Grant",
-    "Harney",
-    "Hood River",
     "Jackson",
     "Jefferson",
     "Josephine",
@@ -71,12 +75,12 @@
     "Yamhill"
   ],
   "districts_missing_entirely": [
-    2,
     4,
     6
   ],
   "districts_partial": [
     1,
+    2,
     3,
     5
   ],
@@ -121,7 +125,6 @@
     }
   ],
   "resolution_chain": "results.oregonvotes.gov page -> var ServiceRoot = 'https://orresultswebservices.azureedge.us/' -> //Scripts/BuildPrecincts.js -> the precinct call is built there as ServiceRoot + 'ResultsAjax.svc/GetMapData?type=' + type + '&category=PREC&raceID=' + raceID + '&osn=' + osn + '&county=' + countyID + '&party=' + party. The site's own inline onclick handlers always pass osn='0' and party='' for a General, e.g. BuildPrecincts('LMEA','300001725','0','28','',false). Passing county=0 is the key move: it returns EVERY county's precincts for the race in one call instead of one call per county. Archive equivalent is GetMapDataArchive with &electionID=<eid>.",
-  "notes": "OREGON IS CENTRALIZED, AND THE STATE DOES PUBLISH PRECINCT RESULTS - just not all of them yet, and not through any export.\n\n1) WHAT WAS WRITTEN. OR_2026_house_precinct.csv holds 347 rows / 110 precincts / 356,929 votes - Multnomah County only, covering its slices of CD1, CD3 and CD5. Every number is a measurement from the state's own feed and reconciles to the penny against the SoS's published Multnomah county subtotals. 80.69% of the statewide US House vote is still county-level only and is NOT in the CSV. CD2, CD4 and CD6 have no precinct rows at all.\n\n2) THE CRITICAL TRAP - A FULL ROSTER OF ZEROS. The PREC feed returns all 1,318 Oregon precincts for every district whether or not the county has reported precinct detail. 35 of 36 counties come back with a complete, correctly-named, correctly-id'd precinct list in which calcCandidateVotes is 0 for every candidate. Ingesting that naively yields a beautiful 1,318-precinct statewide file that is 80% fictional zeros and still 'reconciles' at the state level only if you also drop the county rows. Build scripts must gate on 'did this county transmit anything' (OR_build.py does: it computes the reporting set first and emits only those counties).\n\n3) THE FEED'S OWN COUNTERS LIE, AS USUAL. hidPrecinctsReported=0 and PrecinctsReporting='0/1318' statewide, yet Multnomah's 110 precincts carry 356,929 real votes. Every Multnomah precinct row also has IsReported=false. Conversely the 2024 archive (eid=107) advertises hidPrecinctsReported=1194 of 1314. Neither number has anything to do with whether precinct-level vote detail is present. Measure coverage by summing votes per county, never by trusting a reporting counter.\n\n4) THIS DOES NOT FULLY SELF-HEAL - MEASURED, NOT ASSUMED. I checked the CERTIFIED 2024 general through the same feed (GetMapDataArchive, electionID=107, raceIDs 300031512-300031517 for CD1-CD6). Even post-certification only 5 of 36 counties ever populated precinct-level US House votes there: Multnomah (397,065), Jackson (114,361), Wasco (12,690), Hood River (11,998), Jefferson (11,232) - 547,346 votes, about 27% of the 2024 House vote. 31 counties were still a full roster of zeros. So unlike Utah's Enhanced Voting export, the Oregon live feed is NOT merely a post-canvass republish that completes itself. Expect it to improve to roughly a third of the vote and stop. Do not wait on it for the other two thirds.\n\n5) WHERE THE REST ACTUALLY LIVES, AND IT IS NOT 36 COUNTY WEBSITES. The SoS receives every county's precinct results by statute (ORS 254.545(7)) and archives them as ONE ZIP per election in its records system. Container ESNF/18/1 holds 22 of them, titled '<YEAR> <Election> Precinct Level Results by County', going back to 2010 - including '2026 Primary Election Precinct Level Results by County' (EPD/26/113, record 16272789, 170.52 MB) and '2022 General Election Precinct Level Results by County' (EPD/26/115, record 16286393, 116.99 MB). The 2026 GENERAL edition is the single phase-two deliverable. See phase_two_plan.\n\n6) DOWNLOAD MECHANICS FOR THAT ARCHIVE - CASE AND PATH BOTH MATTER. The working direct URL is https://records.sos.state.or.us/ORSOSWebDrawer/RecordView/<record id> (verified: 16272789 returns HTTP 200, Content-Type application/zip, 178,804,397 bytes). The paths that look right do not work: /Record/<id>/File/document is a 404, /Record/<id>/File/Document returns HTTP 500 WITH 409,600 bytes of application/zip body (a truncated file behind an error status - checking only the status code loses the file, checking only the Content-Type ships a corrupt one), and /Record/<id>/file/document.zip is 200 text/html. The ORSOSCMSearch/Search/SearchMain.aspx search UI is also a trap: feeding it the SoS's own query string returns the bare form with 'Total - 0 Records'; it needs a real postback. Enumerate via the container listing https://records.sos.state.or.us/ORSOSWebDrawer/Record?q=Container:ESNF/18/1&sortBy=recTitle+ instead, which is a plain GET.\n\n7) FUSION NOMINATION. Oregon lets a candidate be nominated by several parties and prints them all on one ballot line with ONE vote total: 'Democrat, Working Families' (Bonamici, Hoyle), 'Republican, Libertarian' (DeSpain, Adair), 'Democrat, Independent' (Beck, Salinas), 'Pacific Green, Progressive' (Filip), 'Progressive, Pacific Green' (Henry, US Senate). There is no per-party split to recover. party_raw keeps the full string verbatim; party is normalized on the FIRST (primary) nominating party. Do not emit one row per nominating party - that would multiply Oregon's vote.\n\n8) WRITE-INS ARE IN THE FEED DESPITE THE DISCLAIMER. The site says 'Write-in results are not reported on this site', but CandidateID 9901 'Write-in' carries real aggregate totals at both county and precinct level (Multnomah: 141 in CD1, 586 in CD3, 22 in CD5). Kept as party=WRITEIN, party_raw=NA. What is genuinely absent is the breakdown by write-in NAME, which the SoS says to request from Elections.SOS@sos.oregon.gov or the county.\n\n9) NO UNDERVOTES OR OVERVOTES anywhere in this feed, at any geography, in any export format. They should appear in the phase-two county abstract ZIP; expect to gain them there.\n\n10) SPLIT PRECINCTS ARE REAL AND MUST NOT BE DEDUPED. 7 of the 1,318 precincts are split across two congressional districts and appear once per district with different votes: Washington 28177 (CD1/CD6), Deschutes 27248 / 27263 / 27264 / 27268 (CD2/CD5), Multnomah 100000970 and 100000972 (CD3/CD5). The CSV key is precinct x district x candidate. One Multnomah fragment, precinct 100000972 in CD3, is a genuine measured 0 (its CD5 fragment carries the votes) and is kept as 0 per schema rule - it is inside a county that DID report, so the zero is real.\n\n11) PRECINCT NAMING IS NOT UNIFORM ACROSS COUNTIES. Multnomah prints bare 4-digit numbers ('2801', '3308'); Hood River prints 'PRECINCT 01'; Tillamook prints words ('BAY'). precinct holds the printed name verbatim; precinct_id holds StatePrecinctID, which is a stable statewide key but has two different widths - legacy short ids (Hood River '6831', Deschutes '27248') and newer long ids (Multnomah '100000930'). Keep precinct_id as CHARACTER and never do arithmetic on it.\n\n12) ACCESS. No 403 problems anywhere in Oregon. results.oregonvotes.gov, the azureedge.us service host, sos.oregon.gov and records.sos.state.or.us all serve a plain curl with an ordinary browser User-Agent. The only hard part was discovery.",
   "phase_two_plan": "ONE statewide ZIP, not 36 county harvests.\n\nSTEP 1 (on or after 2026-11-30, the ORS 254.545(3) 27th-day abstract deadline; be ready to retry through 2026-12-10, the ORS 254.555(1) 37th-day canvass): GET https://records.sos.state.or.us/ORSOSWebDrawer/Record?q=Container:ESNF/18/1&sortBy=recTitle+ and look for a new record titled '2026 General Election Precinct Level Results by County'. The three most recent siblings are EPD/26/113 (2026 Primary, 170.52 MB), EPD/26/114 (2022 Primary), EPD/26/115 (2022 General, 116.99 MB), so expect roughly EPD/26/116 and 120-180 MB. If it has not appeared by 2026-12-10, the fallback is the SoS 'Precinct Data' section on sos.oregon.gov/elections/Pages/electionhistory.aspx, whose '2024 precinct data' link is a records search rather than a container link, meaning the newest year is sometimes filed outside ESNF/18/1.\n\nSTEP 2: download it from https://records.sos.state.or.us/ORSOSWebDrawer/RecordView/<record id> - that exact path, that exact casing (see note 6). Verify Content-Type is application/zip AND the status is 200 AND the byte count matches the 'File size' on https://records.sos.state.or.us/ORSOSWebDrawer/Record/<id>. Land it in its own empty directory under _raw/OR/ and treat it as untrusted.\n\nSTEP 3: inventory before parsing. These ZIPs are the counties' OWN files, so expect 36 heterogeneous subtrees - some spreadsheets, some PDFs, some PDFs that are scans. Per SCHEMA, test every PDF for an embedded text layer before writing it off. Build the parser county by county, largest county first (Multnomah, Washington, Clackamas, Lane, Marion cover well over half the state).\n\nSTEP 4: the reconciliation targets are already captured. _raw/OR/OR_district_totals_published.csv (6 CDs x candidate) and _raw/OR/OR_county_totals_published.csv (157 county x district x candidate rows) are the 2026-11-07 snapshot and are NOT final - Oregon ballots postmarked by election day arrive for 7 more days, so re-pull both from the SoS exports at certification and reconcile the ZIP against the CERTIFIED totals, not against these. Keep these two files anyway as a drift check.\n\nSTEP 5: keep the live feed as a cross-check, not a source. Re-run the GetMapData PREC call for all six raceIDs at certification; the counties that do populate it (2024: Multnomah, Jackson, Wasco, Hood River, Jefferson) give a free independent verification of the ZIP's precinct numbers for about a third of the state. Any disagreement is a parser bug.\n\nSTEP 6: precinct geography for joins comes from https://data.oregon.gov/dataset/Voting-Districts-by-Precinct/r7vb-b9k4 (Voting Districts by Precinct), linked from the same SoS 'Precinct Data' section. Join on StatePrecinctID where the counties print it; otherwise on county name + printed precinct name, and per SCHEMA do not assume the join is 1:1 or that a 100% match rate means a correct match.",
   "reproduce": {
     "fetch": "python3 -I OR_fetch.py _raw/OR    # serial; snapshots to _raw/OR/snapshots/<UTC stamp>/ and refreshes _raw/OR/api/; re-reads the six raceIDs from the live page; computes the reporting set; polls the archive container and reports whether the 2026 General ZIP has appeared",
@@ -140,5 +143,139 @@
     "fetch_script": "OR_fetch.py",
     "build_script": "OR_build.py",
     "raw": "_raw/OR/ (api/ newest pull; snapshots/<stamp>/ archive of record; OR_county_totals_published.csv and OR_district_totals_published.csv = reconciliation targets; OR_sos_county_id_map.csv = SoS id -> name -> verified Census FIPS; archive_container_ESNF_18_1.csv = the 22-record precinct-ZIP archive listing; OR_fetch_manifest.json = per-run provenance; api2024/ = the certified-2024 self-heal check)"
-  }
+  },
+  "history": [
+    {
+      "refreshed": "2026-11-26T21:43:19Z",
+      "by": "manual",
+      "status": "partial",
+      "official": false,
+      "source_version": "results.oregonvotes.gov 'Results last updated: 11/26/2026 | 1:30 PM PT' (raceIDs 300038696-300038701)",
+      "source_timestamp": "2026-11-26T21:30:00Z",
+      "retrieved": "2026-11-26T21:42:20Z",
+      "n_rows": 404,
+      "total_votes": 384303,
+      "note": "Refreshed 11/26: 4 counties now transmit precinct detail (Gilliam, Harney, Hood River join Multnomah), 129 precincts / 384,303 votes, up from 110 / 356,929; CD 2 gains rows, CD 4 and CD 6 still have none. Still unofficial; the 2026 General precinct ZIP in records container ESNF/18/1 is not yet posted. OR_build.py now stamps retrieved from the fetch manifest instead of a Nov 7 constant."
+    },
+    {
+      "refreshed": "2026-11-30T04:41:14Z",
+      "by": "pipeline",
+      "status": "partial",
+      "official": false,
+      "source_version": "last updated 11/29/2026 | 8:30 PM PT",
+      "source_timestamp": "2026-11-30T04:30:00Z",
+      "retrieved": "2026-11-30T04:40:45Z",
+      "n_rows": 554,
+      "total_votes": 487135,
+      "note": "Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 11/29/2026 | 8:30 PM PT; 2026 General precinct ZIP not yet in ESNF/18/1)."
+    },
+    {
+      "refreshed": "2026-12-01T04:50:52Z",
+      "by": "pipeline",
+      "status": "partial",
+      "official": false,
+      "source_version": "last updated 11/30/2026 | 8:45 PM PT",
+      "source_timestamp": "2026-12-01T04:45:00Z",
+      "retrieved": "2026-12-01T04:50:23Z",
+      "n_rows": 554,
+      "total_votes": 487148,
+      "note": "Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 11/30/2026 | 8:45 PM PT; 2026 General precinct ZIP not yet in ESNF/18/1)."
+    },
+    {
+      "refreshed": "2026-12-02T04:57:20Z",
+      "by": "pipeline",
+      "status": "partial",
+      "official": false,
+      "source_version": "last updated 12/1/2026 | 8:45 PM PT",
+      "source_timestamp": "2026-12-02T04:45:00Z",
+      "retrieved": "2026-12-02T04:56:44Z",
+      "n_rows": 554,
+      "total_votes": 487148,
+      "note": "Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/1/2026 | 8:45 PM PT; 2026 General precinct ZIP not yet in ESNF/18/1)."
+    },
+    {
+      "refreshed": "2026-12-03T10:41:32Z",
+      "by": "pipeline",
+      "status": "partial",
+      "official": false,
+      "source_version": "last updated 12/3/2026 | 2:30 AM PT",
+      "source_timestamp": "2026-12-03T10:30:00Z",
+      "retrieved": "2026-12-03T10:40:24Z",
+      "n_rows": 554,
+      "total_votes": 487148,
+      "note": "Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/3/2026 | 2:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1)."
+    },
+    {
+      "refreshed": "2026-12-05T10:40:46Z",
+      "by": "pipeline",
+      "status": "partial",
+      "official": false,
+      "source_version": "last updated 12/5/2026 | 2:30 AM PT",
+      "source_timestamp": "2026-12-05T10:30:00Z",
+      "retrieved": "2026-12-05T10:40:16Z",
+      "n_rows": 554,
+      "total_votes": 487148,
+      "note": "Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/5/2026 | 2:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1)."
+    },
+    {
+      "refreshed": "2026-12-06T10:40:42Z",
+      "by": "pipeline",
+      "status": "partial",
+      "official": false,
+      "source_version": "last updated 12/6/2026 | 2:30 AM PT",
+      "source_timestamp": "2026-12-06T10:30:00Z",
+      "retrieved": "2026-12-06T10:40:16Z",
+      "n_rows": 554,
+      "total_votes": 487148,
+      "note": "Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/6/2026 | 2:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1)."
+    },
+    {
+      "refreshed": "2026-12-07T16:40:44Z",
+      "by": "pipeline",
+      "status": "partial",
+      "official": false,
+      "source_version": "last updated 12/7/2026 | 8:30 AM PT",
+      "source_timestamp": "2026-12-07T16:30:00Z",
+      "retrieved": "2026-12-07T16:40:15Z",
+      "n_rows": 554,
+      "total_votes": 487148,
+      "note": "Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/7/2026 | 8:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1)."
+    },
+    {
+      "refreshed": "2026-12-08T16:40:44Z",
+      "by": "pipeline",
+      "status": "partial",
+      "official": false,
+      "source_version": "last updated 12/8/2026 | 8:30 AM PT",
+      "source_timestamp": "2026-12-08T16:30:00Z",
+      "retrieved": "2026-12-08T16:40:16Z",
+      "n_rows": 554,
+      "total_votes": 487148,
+      "note": "Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/8/2026 | 8:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1)."
+    },
+    {
+      "refreshed": "2026-12-09T16:40:46Z",
+      "by": "pipeline",
+      "status": "partial",
+      "official": false,
+      "source_version": "last updated 12/9/2026 | 8:30 AM PT",
+      "source_timestamp": "2026-12-09T16:30:00Z",
+      "retrieved": "2026-12-09T16:40:11Z",
+      "n_rows": 554,
+      "total_votes": 487148,
+      "note": "Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/9/2026 | 8:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1)."
+    },
+    {
+      "refreshed": "2026-12-10T16:40:55Z",
+      "by": "pipeline",
+      "status": "partial",
+      "official": false,
+      "source_version": "last updated 12/10/2026 | 8:30 AM PT",
+      "source_timestamp": "2026-12-10T16:30:00Z",
+      "retrieved": "2026-12-10T16:40:17Z",
+      "n_rows": 554,
+      "total_votes": 487148,
+      "note": "Pipeline rebuild: probe live-feed-stamp-and-archive-zip found unofficial (live feed 12/10/2026 | 8:30 AM PT; 2026 General precinct ZIP not yet in ESNF/18/1)."
+    }
+  ]
 }

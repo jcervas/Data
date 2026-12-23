@@ -320,9 +320,13 @@ def assert_payload(data):
         return False, ["ContestData is empty or not a list"], stats
     stats["n_contests"] = len(contests)
     if len(contests) != EXPECTED_CONTESTS:
-        bad.append(f"contest count {len(contests)} != expected {EXPECTED_CONTESTS} "
-                   "(not fatal on its own, but the ballot should not change "
-                   "after election day -- check you have the right election)")
+        # A WARNING, not a gate (changed 2026-11-26). The certified export
+        # carries 1,291 contests against election night's 1,315 -- the
+        # election identity is proven by the four House contest GUIDs, the
+        # 75 county keys and the 2,768 precincts asserted below, which is
+        # what matters here. Recorded in the manifest as n_contests.
+        print(f"  ~ contest count {len(contests)} != election-night {EXPECTED_CONTESTS} "
+              "(warning only; House GUIDs / counties / precincts are the gate)")
 
     turnout = data["TurnoutData"] or {}
     stats["total_ballots_cast"] = turnout.get("TotalBallotsCast") or 0

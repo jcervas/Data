@@ -43,6 +43,7 @@ import json
 import os
 import sys
 import urllib.error
+import time
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -77,10 +78,16 @@ MANIFEST_COLS = ["stamp", "name", "url", "bytes", "content_md5_header",
 
 
 def get(url):
+    time.sleep(1.0)                     # serial, >= 1 s between requests
     req = urllib.request.Request(url, headers=HEADERS)
     try:
         with urllib.request.urlopen(req, timeout=300) as r:
-            return r.read(), dict(r.headers)
+            body = r.read()
+            print(f"  {r.status} {r.headers.get('Content-Type')} {len(body):,} B "
+                  f"first={body[:1]!r}  {url}")
+            if not body:
+                raise SystemExit(f"{url}: 200 with an empty body")
+            return body, dict(r.headers)
     except urllib.error.HTTPError as e:
         raise SystemExit(
             f"{url}\n  HTTP {e.code} {e.reason}. If this is 403 on "

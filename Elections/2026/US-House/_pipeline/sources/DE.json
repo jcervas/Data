@@ -1,0 +1,27 @@
+{
+  "state": "DE",
+  "current": "certified",
+  "want": null,
+  "check_after": "2026-11-10",
+  "interval_hours": 168,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "statewide-json-official",
+      "url": "https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json",
+      "method": "GET",
+      "expect": {"status": 200, "content_type": "json"},
+      "first_bytes": "[",
+      "contains": "OFFICIAL RESULTS",
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "DE_fetch.py", "GE2026"],
+    ["python3", "-I", "DE_build.py"]
+  ],
+  "status_args": {
+    "validation": "exact on 9 controls (statewide and per-county candidate totals from the state's own JSON; federal-only EDs by exact residual), asserted in DE_build.py"
+  },
+  "notes": "Official since ReportTime 2026-11-10T13:49:42-05:00: every Election_*_ID_GE2026.json now carries Results Type 'OFFICIAL RESULTS' (the Superior Court official canvass under 15 Del. C. ch. 57 follows the election within days; the 2024 analog went official 2024-11-12). Nothing more expected; the probe only flags an amended canvass by body hash. /reports/GE2026.html and /elections/resultsarchive/elect26/ were still 404 on 2026-11-26. Write-ins are published only as a statewide PDF and are deliberately not used."
+}

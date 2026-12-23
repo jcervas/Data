@@ -1,6 +1,6 @@
 {
   "state": "ID",
-  "fetched": "2026-11-07T23:00:01Z",
+  "fetched": "2026-11-26T21:44:06Z",
   "host": "https://results.voteidaho.gov",
   "requested_public_election_id": "nov2026",
   "requests": [
@@ -8,7 +8,7 @@
       "url": "https://results.voteidaho.gov/cdn/results/id/export-nov2026.json",
       "status": 200,
       "content_type": "application/octet-stream",
-      "bytes": 8233692
+      "bytes": 8233749
     },
     {
       "url": "https://results.voteidaho.gov/cdn/results/Id/export-nov2026.json",
@@ -20,27 +20,27 @@
   "artifacts": [
     {
       "canonical": "jurisdiction-id.json",
-      "snapshot": "snapshots/nov2026/jurisdiction-id.20261107T230002Z.json",
-      "sha256": "09aee515ef1bb875ba713676eb592508bc4b5cb9e4e9b713aa55397e7a04937d",
-      "bytes": 32247,
-      "changed_since_last_run": null,
-      "prior_sha256": null
+      "snapshot": "snapshots/nov2026/jurisdiction-id.20261126T214410Z.json",
+      "sha256": "1b71a12d50dc2a2fbdecd038fa30ec8671a78a8f25123382b5e418a0eaa26185",
+      "bytes": 32250,
+      "changed_since_last_run": false,
+      "prior_sha256": "1b71a12d50dc2a2fbdecd038fa30ec8671a78a8f25123382b5e418a0eaa26185"
     },
     {
       "canonical": "api_elections_id_nov2026_data.json",
-      "snapshot": "snapshots/nov2026/api_elections_id_nov2026_data.20261107T230002Z.json",
-      "sha256": "d895de8a19a4dbfadc955a4858461bbbf1b2b6c2ca2c928ccd05444793b2366a",
-      "bytes": 523251,
-      "changed_since_last_run": true,
-      "prior_sha256": "9122832616c4e3fb479292d135bf2c779b98db23e921d509c3de213953e3dbc5"
+      "snapshot": "snapshots/nov2026/api_elections_id_nov2026_data.20261126T214412Z.json",
+      "sha256": "8f80542bc9923b828391160805c6a7481561d124a41bcfa93177173e05b102e3",
+      "bytes": 523208,
+      "changed_since_last_run": false,
+      "prior_sha256": "8f80542bc9923b828391160805c6a7481561d124a41bcfa93177173e05b102e3"
     },
     {
       "canonical": "export-nov2026.json",
-      "snapshot": "snapshots/nov2026/export-nov2026.20261107T230003Z.json",
-      "sha256": "6b621726bf09cb95d06fb21a554316c6affe912a32d76ba5e6877d9471cde1e4",
-      "bytes": 8233692,
+      "snapshot": "snapshots/nov2026/export-nov2026.20261126T214416Z.json",
+      "sha256": "e8e285431c23ca1db1986a2db02b74341f4c697151f0f957907f5511ac83b54f",
+      "bytes": 8233749,
       "changed_since_last_run": false,
-      "prior_sha256": "6b621726bf09cb95d06fb21a554316c6affe912a32d76ba5e6877d9471cde1e4"
+      "prior_sha256": "e8e285431c23ca1db1986a2db02b74341f4c697151f0f957907f5511ac83b54f"
     }
   ],
   "jurisdiction_short_name": "id",
@@ -51,14 +51,28 @@
   "sibling_ids_same_date": [
     "nov2026"
   ],
+  "isOfficialResults": true,
+  "asOf": "2026-11-23T18:57:24.3263285Z",
+  "publishVersionId": "7803924d-7719-4ea1-9ec4-f88a522e0ffc",
+  "precinct_excel": {
+    "report_name": "Summary and Precinct Results Excel",
+    "blob_name": "Results_0d1fcfb9-0434-4333-8fea-345ea95892cc.xlsx",
+    "url": "https://results.voteidaho.gov/cdn/results/8c9d6490-6c2e-460e-8e42-0d1c8609ce42/Results_0d1fcfb9-0434-4333-8fea-345ea95892cc.xlsx",
+    "saved": "official/20261126T214413Z.Results_0d1fcfb9-0434-4333-8fea-345ea95892cc.xlsx",
+    "sha256": "8c4f8eea3f860bf06625cc45520bf0ef31815ca1f96f7965ad0ef0694956b4df",
+    "bytes": 4816546,
+    "isOfficialResults": true,
+    "asOf": "2026-11-23T18:57:24.3263285Z",
+    "publishVersionId": "7803924d-7719-4ea1-9ec4-f88a522e0ffc"
+  },
   "export_url": "https://results.voteidaho.gov/cdn/results/id/export-nov2026.json",
-  "export_created_at": "2026-11-07T00:35:16.5963565Z",
+  "export_created_at": "2026-11-23T20:01:02.9064095Z",
   "verification": {
     "includePrecinctResults": null,
     "n_localResults": 44,
     "n_precinct_units": 986,
     "n_districts": 2,
-    "precinct_scope_votes": 709442,
+    "precinct_scope_votes": 712019,
     "empty_precinct_arrays": 0
   },
   "locality": {

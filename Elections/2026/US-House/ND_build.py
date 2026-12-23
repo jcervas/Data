@@ -67,6 +67,7 @@ home precincts rather than pooling them.  Nothing here is allocated.
 import argparse
 import csv
 import json
+import os
 import re
 import sys
 
@@ -111,9 +112,13 @@ def main():
     ap = argparse.ArgumentParser(
         description="Build ND_2026_house_precinct.csv from an ND_fetch.py "
                     "snapshot.  Hard-fails rather than adjusting.")
-    ap.add_argument("raw_path", help="FullDataFile_<eid>.json")
-    ap.add_argument("info_path", help="GetElectionInfo_<eid>.json")
-    ap.add_argument("out_path", help="output CSV")
+    ap.add_argument("raw_path", nargs="?", help="FullDataFile_<eid>.json")
+    ap.add_argument("info_path", nargs="?", help="GetElectionInfo_<eid>.json")
+    ap.add_argument("out_path", nargs="?", help="output CSV")
+    ap.add_argument("--latest", action="store_true",
+                    help="build from the newest snapshot in _raw/ND/MANIFEST.json "
+                         "(paths, retrieved and source_url all taken from it) "
+                         "into ND_2026_house_precinct.csv; for the pipeline")
     ap.add_argument("--retrieved", default=DEFAULT_RETRIEVED,
                     help="ISO-8601 UTC stamp for the `retrieved` column; "
                          "use the snapshot's meta.json value")
@@ -122,6 +127,19 @@ def main():
     ap.add_argument("--contest-id", default=None,
                     help="pin the contest id; default resolves by name")
     args = ap.parse_args()
+    if args.latest:
+        here = os.path.dirname(os.path.abspath(__file__))
+        rawdir = os.path.join(here, "_raw", "ND")
+        last = json.load(open(os.path.join(rawdir, "MANIFEST.json")))[-1]
+        snap = os.path.join(rawdir, last["snapshot"])
+        eid = last["election_id"]
+        args.raw_path = os.path.join(snap, f"FullDataFile_{eid}.json")
+        args.info_path = os.path.join(snap, f"GetElectionInfo_{eid}.json")
+        args.out_path = args.out_path or os.path.join(here, "ND_2026_house_precinct.csv")
+        args.retrieved, args.source_url = last["retrieved"], last["source_url"]
+        print(f"--latest: {last['snapshot']} {last['version_id']} official={last['is_official']}")
+    if not (args.raw_path and args.info_path and args.out_path):
+        ap.error("give raw_path info_path out_path, or --latest")
     raw_path, info_path, out_path = (args.raw_path, args.info_path,
                                      args.out_path)
     source_url, retrieved = args.source_url, args.retrieved

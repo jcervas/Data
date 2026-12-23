@@ -1,0 +1,24 @@
+{
+  "state": "MO",
+  "current": "partial",
+  "want": "certified",
+  "check_after": "2026-12-08",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "tally-mo-pilot-election-info",
+      "argv": ["python3", "-I", "_pipeline/probes/AR.py", "mo"],
+      "means": "certified"
+    }
+  ],
+  "run": [
+    ["python3", "-I", "MO_fetch.py"],
+    ["python3", "-I", "MO_build.py"]
+  ],
+  "status_args": {
+    "status": "partial",
+    "validation": "precinct rows equal every authority and contest total in the mo pilot and stl exports; emitted rows equal mo contest totals - pilot St. Louis County + stl official totals in every district x candidate cell (asserted by MO_build.py)"
+  },
+  "notes": "Holds the SoS's Tally ENR pilot (client 'mo', 28 of 116 election authorities, unofficial, lastUpdated 2026-11-17T23:01:59Z) with St. Louis County from its own official 'stl' export (2026-11-18). Local verification boards issue official returns by the second Tuesday after the election, RSMo 115.507.1 = 2026-11-17; the board of state canvassers announces federal results by the second Tuesday in December, RSMo 115.511.2 = 2026-12-08 (hence check_after). The probe (shared Tally probe, cid=mo: GetElectionList + GetElectionInfo on the prod API, never the dev host) fingerprints the pilot's lastUpdated and reports isOfficial; a new stamp also catches more authorities joining the pilot. Status stays partial regardless: the full statewide precinct file is sold by the SoS Elections Division, and sos.mo.gov / enr.sos.mo.gov block scripted clients (Cloudflare), which this pipeline must not work around."
+}

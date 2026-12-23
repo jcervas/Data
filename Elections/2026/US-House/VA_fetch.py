@@ -52,12 +52,15 @@ ALSO FETCHED, as cross-checks the build does not depend on:
   * Election Turnout and EnrAbsenteeRawCSV, the other two published reports.
 
 Re-runnable: existing files are kept unless --force, so a re-run after
-certification can be diffed against the election-night snapshot.
+certification can be diffed against the election-night snapshot. Prefer a
+NEW --raw directory per pull (e.g. _raw/VA/2026-11-26) over --force, which
+overwrites; copy VA_known_residuals.json into it for VA_build.py.
 """
 import argparse
 import json
 import os
 import re
+import shutil
 import sys
 import time
 import urllib.error
@@ -80,10 +83,14 @@ def fetch(url, dest, force=False, tries=4, as_json=True):
         return json.load(open(dest, encoding="utf-8")) if as_json else None
     last = None
     for attempt in range(tries):
+        time.sleep(1.1)      # serial, >= 1 s between requests (2026-11-26)
         try:
             with urllib.request.urlopen(
                     urllib.request.Request(url, headers=UA), timeout=180) as r:
                 body = r.read()
+                code = r.status
+            if not body.strip():
+                raise ValueError("empty body")
             if as_json:
                 # parse before writing: Azure blob 404s are XML served happily
                 parsed = json.loads(body.decode("utf-8"))
@@ -93,7 +100,8 @@ def fetch(url, dest, force=False, tries=4, as_json=True):
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             with open(dest, "wb") as fh:
                 fh.write(body)
-            print(f"  {os.path.basename(dest)}  {len(body):,} bytes")
+            print(f"  HTTP {code} {os.path.basename(dest)}  {len(body):,} bytes "
+                  f"first {body[:1]!r}")
             return parsed if as_json else None
         except Exception as exc:                       # noqa: BLE001
             last = exc
@@ -105,14 +113,39 @@ EN = lambda l: next((x["text"] for x in l if x.get("languageId") == "en"),
                     l[0]["text"]) if l else None
 
 
+def latest_pull(base):
+    """Newest dated pull directory under _raw/VA (2026-11-26, then
+    2026-12-07T150000Z style); None if there is none."""
+    ds = sorted(d for d in os.listdir(base)
+                if re.match(r"^\d{4}-\d{2}-\d{2}", d)
+                and os.path.exists(os.path.join(base, d, "api", "state_data.json")))
+    return os.path.join(base, ds[-1]) if ds else None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--raw", default=os.path.join(HERE, "_raw", "VA"))
     ap.add_argument("--election", default=ELECTION)
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--all-reports", action="store_true",
+                    help="also fetch the Election Change Log (147 MB)")
     ap.add_argument("--skip-bulk", action="store_true",
                     help="skip the 27 MB cross-check export")
+    ap.add_argument("--new-dir", action="store_true",
+                    help="write into a fresh _raw/VA/<YYYY-MM-DDTHHMMSSZ>/ "
+                         "(nothing earlier is overwritten), seeded with "
+                         "VA_known_residuals.json from the newest earlier "
+                         "pull; VA_build.py --latest reads it")
     a = ap.parse_args()
+    started = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    if a.new_dir:
+        base = os.path.join(HERE, "_raw", "VA")
+        prior = latest_pull(base)
+        a.raw = os.path.join(base, time.strftime("%Y-%m-%dT%H%M%SZ", time.gmtime()))
+        os.makedirs(a.raw, exist_ok=False)
+        src = os.path.join(prior or base, "VA_known_residuals.json")
+        shutil.copy2(src, os.path.join(a.raw, "VA_known_residuals.json"))
+        print(f"new pull dir {a.raw}; residuals seeded from {src}")
     raw, eid, force = a.raw, a.election, a.force
     api_dir = os.path.join(raw, "api")
     os.makedirs(api_dir, exist_ok=True)
@@ -153,6 +186,11 @@ def main():
                  "it for the state's own PrecinctId codes")
     report_urls = {}
     for blob in reports:
+        if blob.startswith("Election Change Log") and not a.all_reports:
+            # 147 MB on 2026-11-26 and not read by VA_build.py; skipped on a
+            # Drive-synced tree unless --all-reports.
+            print(f"  skipping {blob} (--all-reports to fetch it)")
+            continue
         # local name is stable across regenerations; the URL's GUID is not
         stem = blob.split("_")[0].replace(" ", "_")
         url = f"{HOST}/cdn/results/{jur_guid}/{urllib.request.quote(blob)}"
@@ -205,6 +243,12 @@ def main():
         fetch(f"{HOST}/cdn/results/{jur['shortName'].lower()}/export-{eid}.json",
               os.path.join(raw, f"export-{eid}.json"), force)
 
+    json.dump({"started": started,
+               "retrieved": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+               "election_asOf": elect.get("asOf"),
+               "isOfficialResults": elect.get("isOfficialResults"),
+               "publishVersionId": elect.get("publishVersionId")},
+              open(os.path.join(raw, "fetch_manifest.json"), "w"), indent=1)
     print("\ndone. published district totals read from this pull:")
     cd_of = lambda s: int(re.search(r"\((\d+)", s).group(1))
     for name in sorted(published, key=cd_of):

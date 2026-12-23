@@ -1,0 +1,10 @@
+{
+  "_note": "Counties running their own Microsoft Reporting Services 'Cumulative Results Report', one PDF per municipality. 'page' is the election-night page that links them; the file list is read off it at run time (path_contains picks the links).",
+  "sources": {
+    "Fulton": {
+      "page": "https://www.co.fulton.pa.us/elections-enr-2026b.php",
+      "path_contains": "live-results/2026/General Election/",
+      "note": "13 municipal files = 13 precincts, stamped 11/3/2026 8:44-10:00 PM; the county-wide 'Cumulative Results.pdf' on the same page is run 11/10 1:14 PM and equals the state's Fulton total exactly, so the municipal files are behind the canvass (short 13 Shapiro, 11 Garrity; Election Day matches the state to the vote)."
+    }
+  }
+}

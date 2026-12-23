@@ -18,6 +18,23 @@ Nothing is hard-coded that can be read from a file.  The CSV is written only
 after every check passes: this script refuses to produce a file that does not
 reconcile.
 
+SOURCE CHOICE (added 2026-11-26).  `--source excel` (the default whenever
+_raw/ID/official/ holds a workbook) builds from the SoS's official "Summary and
+Precinct Results Excel" (publicReportCategories, blobName re-derived by
+ID_fetch.py, saved stamped as official/<UTC>.Results_<guid>.xlsx; the newest
+is read).  It is preferred because it is the state's own official precinct
+report AND it carries per-precinct Over Votes / Under Votes, which the export
+does not.  Checks in that mode, all fatal:
+  * every precinct x choice row sums to the workbook's own "Summary Results"
+    county rows, choice by choice, Over/Under included;
+  * candidate sums reconcile to the published district totals (the export's
+    statewide results) through the same reconcile() and declared residuals;
+  * every workbook precinct joins to exactly one export precinct of the same
+    county and district by name, which supplies precinct_id; the workbook's
+    candidate cells are compared cell by cell with the export's and any
+    disagreement is printed and fatal.
+`--source export` is the election-night route below, kept unchanged.
+
 Export structure:
   localResults[]                       one per county, id = 3-digit county FIPS
     .ballotItems[]                     id 'usrep1' / 'usrep2'
@@ -306,12 +323,208 @@ def reconcile(published, precinct_tot, county_tot, per_county_short, residuals):
     return errs, notes
 
 
+# ------------------------------------------------- official workbook route
+XL_HDR = ["Precinct", "County", "Office Name", "Contest ID", "Ballot Name",
+          "Choice ID", "Party", "Total"]
+XL_SUM_HDR = ["County", "Office Name", "Contest ID", "Ballot Name",
+              "Choice ID", "Party", "Total"]
+XL_SPECIAL = {"Over Votes": ("Overvotes", "OVER"),
+              "Under Votes": ("Undervotes", "UNDER")}
+
+
+def newest_workbook(raw):
+    off = os.path.join(raw, "official")
+    if not os.path.isdir(off):
+        return None
+    xs = sorted(f for f in os.listdir(off)
+                if re.match(r"^\d{8}T\d{6}Z\.Results_.*\.xlsx$", f))
+    return os.path.join(off, xs[-1]) if xs else None
+
+
+def build_from_excel(xlsx, exp, cen, manifest):
+    """Rows from the official workbook; returns (rows, precinct_tot,
+    county_tot, per_county_short). Every check here is fatal."""
+    import openpyxl
+    wb = openpyxl.load_workbook(xlsx, read_only=True, data_only=True)
+    need(wb.sheetnames[:1] == ["Summary Results"]
+         and any(n.startswith("Precinct Results") for n in wb.sheetnames),
+         f"unexpected sheets {wb.sheetnames}")
+    name2fips = {v: k for k, v in cen.items()}
+
+    def county_of(raw_name):
+        need(raw_name and raw_name.endswith(" County"),
+             f"unexpected county {raw_name!r}")
+        bare = raw_name[: -len(" County")]
+        need(bare in name2fips, f"county {bare!r} not in the Census file")
+        return bare, STATE_FIPS + name2fips[bare]
+
+    def house(contest_id):
+        if not contest_id or not str(contest_id).startswith(ITEM_PREFIX):
+            return None
+        t = str(contest_id)[len(ITEM_PREFIX):]
+        return int(t) if t.isdigit() else None
+
+    # county controls from the workbook's own Summary Results sheet
+    summ = {}
+    for i, row in enumerate(wb["Summary Results"].iter_rows(values_only=True)):
+        if i == 0:
+            need(list(row[:7]) == XL_SUM_HDR, f"Summary header {row[:7]}")
+            continue
+        d = house(row[2])
+        if d is None:
+            continue
+        need(row[1] == f"United States Representative District {d}",
+             f"office {row[1]!r} does not match contest {row[2]!r}")
+        bare, cf = county_of(row[0])
+        need(isinstance(row[6], int), f"non-integer Summary total {row!r}")
+        k = (cf, d, str(row[3]).strip())
+        need(k not in summ, f"duplicate Summary row {k}")
+        summ[k] = row[6]
+
+    # export precinct index: (county_fips, district, name) -> id, and votes
+    exp_id, exp_votes, exp_short = {}, {}, {}
+    for loc in exp["localResults"]:
+        cf = STATE_FIPS + loc["id"]
+        for item in loc["ballotItems"]:
+            d = house(item["id"])
+            if d is None:
+                continue
+            for opt in item["ballotOptions"]:
+                for p in opt.get("precinctResults") or []:
+                    k = (cf, d, p["name"])
+                    pid = p.get("id")
+                    pid = "NA" if pid in (None, "") else str(pid)
+                    need(exp_id.setdefault(k, pid) == pid,
+                         f"export precinct {k} carries two ids")
+                    exp_votes[(cf, d, p["name"], opt["name"])] = p["voteCount"]
+                k2 = (loc["name"][: -len(" County")], d, opt["name"])
+                exp_short[k2] = exp_short.get(k2, 0) + opt["voteCount"] - sum(
+                    p["voteCount"] for p in opt.get("precinctResults") or [])
+
+    rows, seen, csum, unmatched = [], set(), {}, []
+    precinct_tot, cmp_bad, ncmp = {}, [], 0
+    src = manifest.get("precinct_excel") or {}
+    src_url = src.get("url") or xlsx
+    retrieved = manifest.get("fetched")
+    need(retrieved, "ID_fetch_manifest.json carries no 'fetched' stamp")
+    sheets = [n for n in wb.sheetnames if n.startswith("Precinct Results")]
+    for sn in sheets:
+        for i, row in enumerate(wb[sn].iter_rows(values_only=True)):
+            if i == 0:
+                need(list(row[:8]) == XL_HDR, f"{sn} header {row[:8]}")
+                continue
+            d = house(row[3])
+            if d is None:
+                continue
+            need(d in range(1, N_DISTRICTS + 1), f"district {d}")
+            pname = row[0]
+            need(pname is not None and str(pname).strip(),
+                 f"{sn}: empty precinct in {row!r}")
+            pname = str(pname)
+            bare, cf = county_of(row[1])
+            ballot = str(row[4]).strip()
+            tot = row[7]
+            need(isinstance(tot, int),
+                 f"{bare} / {pname!r} / {ballot}: non-integer total {tot!r} "
+                 f"(never coerce a blank or a dot to 0)")
+            csum[(cf, d, ballot)] = csum.get((cf, d, ballot), 0) + tot
+            if ballot == "Ballots Cast":
+                continue               # a denominator, not a choice
+            if ballot in XL_SPECIAL:
+                cand, party = XL_SPECIAL[ballot]
+                praw = "NA"
+            else:
+                need(ballot in CAND, f"unknown candidate {ballot!r} in {bare}")
+                cand = CAND[ballot]
+                praw = row[6]
+                need(praw in PARTY, f"unmapped party {praw!r} for {ballot}")
+                party = PARTY[praw]
+                precinct_tot[(d, cand)] = precinct_tot.get((d, cand), 0) + tot
+                ev = exp_votes.get((cf, d, pname, ballot))
+                if ev is not None:
+                    ncmp += 1
+                    if ev != tot:
+                        cmp_bad.append((bare, d, pname, ballot, tot, ev))
+            pid = exp_id.get((cf, d, pname))
+            if pid is None:
+                unmatched.append((bare, d, pname))
+                pid = "NA"
+            rk = (cf, pname, d, cand)
+            need(rk not in seen, f"duplicate workbook row {rk}")
+            seen.add(rk)
+            rows.append({
+                "state": STATE, "state_fips": STATE_FIPS,
+                "county": bare, "county_fips": cf,
+                "precinct": pname, "precinct_id": pid,
+                "district": d, "office": "US House",
+                "candidate": cand, "party": party, "party_raw": praw,
+                "votes": tot, "source_url": src_url, "retrieved": retrieved,
+            })
+
+    print(f"  workbook {os.path.basename(xlsx)}: sheets {sheets}, "
+          f"{len(rows):,} precinct x choice rows")
+    # precinct sums vs the workbook's own county controls, choice by choice
+    bad = [(k, summ.get(k), csum.get(k)) for k in sorted(set(summ) | set(csum))
+           if summ.get(k) != csum.get(k)]
+    need(not bad, f"workbook precinct rows do not sum to its own Summary "
+                  f"Results county rows in {len(bad)} cells, e.g. {bad[:5]}")
+    print(f"  precinct rows equal the workbook's Summary Results in all "
+          f"{len(summ):,} county x district x choice cells (Over/Under and "
+          f"Ballots Cast included)")
+    need(not unmatched, f"{len(unmatched)} workbook precincts have no "
+                        f"same-name export precinct, e.g. {unmatched[:5]}")
+    wb_units = {(r["county_fips"], r["district"], r["precinct"]) for r in rows}
+    need(wb_units == set(exp_id),
+         f"precinct sets differ: only workbook {sorted(wb_units - set(exp_id))[:5]}"
+         f" only export {sorted(set(exp_id) - wb_units)[:5]}")
+    print(f"  all {len(wb_units):,} precinct units join 1:1 to the export by "
+          f"county, district and name (precinct_id taken from the export)")
+    print(f"  cell-by-cell vs the export: {ncmp:,} candidate cells compared, "
+          f"{len(cmp_bad)} differ")
+    for b in cmp_bad[:20]:
+        print(f"    {b}")
+    # The only tolerated disagreement is MEASURED, not declared: the workbook
+    # carrying votes that the export itself shows it lost between county and
+    # precinct scope -- for that county x district x candidate, the workbook's
+    # excess over the export's precinct cells must equal the export's own
+    # county voteCount minus the sum of its own precinctResults. Measured
+    # 2026-11-26: Bingham "MORGAN'S PASTURE 28" and Blaine "016 YALE", Simpson
+    # 2 each in the workbook and 0 in the export, which is exactly the 4-vote
+    # CD 2 shortfall the export carried since election night.
+    excess = {}
+    for b in cmp_bad:
+        k = (b[0], b[1], b[3])
+        excess[k] = excess.get(k, 0) + (b[4] - b[5])
+    odd = [(k, v, exp_short.get(k, 0)) for k, v in excess.items()
+           if v != exp_short.get(k, 0)]
+    need(not odd, f"the workbook and the export disagree on precinct values "
+                  f"by more than the export's own county-vs-precinct "
+                  f"shortfall: {odd[:10]}; cells {cmp_bad[:10]}")
+    if cmp_bad:
+        print(f"  all {len(cmp_bad)} disagreements are the workbook carrying "
+              f"votes the export's own county totals show it lost "
+              f"(+{sum(excess.values())} votes)")
+
+    county_tot, per_county_short = {}, {}
+    for (cf, d, ballot), v in summ.items():
+        if ballot in CAND:
+            key = (d, CAND[ballot])
+            county_tot[key] = county_tot.get(key, 0) + v
+            got = csum.get((cf, d, ballot), 0)
+            per_county_short.setdefault(key, {})[cf] = v - got
+    return rows, precinct_tot, county_tot, per_county_short
+
+
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
     ap = argparse.ArgumentParser()
     ap.add_argument("--raw", default=os.path.join(here, "_raw", "ID"))
     ap.add_argument("--out", default=os.path.join(here, "ID_2026_house_precinct.csv"))
     ap.add_argument("--export", default=None)
+    ap.add_argument("--source", choices=["auto", "excel", "export"],
+                    default="auto",
+                    help="auto = the official workbook when one is in "
+                         "_raw/ID/official/, else the export")
     a = ap.parse_args()
 
     raw = a.raw
@@ -339,6 +552,21 @@ def main():
          f"only-in-census={sorted(set(cen) - set(ids))}")
     print(f"  county ids: all {N_COUNTIES} are 3-digit Idaho county FIPS codes, "
           f"verified name-by-name against the Census file (no index arithmetic)")
+
+    xlsx = newest_workbook(raw)
+    source = a.source
+    if source == "auto":
+        source = "excel" if xlsx else "export"
+    print(f"  source: {source}" + (f" ({xlsx})" if source == "excel" else ""))
+    man_path = os.path.join(raw, "ID_fetch_manifest.json")
+    manifest = json.load(open(man_path, encoding="utf-8")) if os.path.exists(
+        man_path) else {}
+    if source == "excel":
+        need(xlsx, "--source excel but no official/<UTC>.Results_*.xlsx")
+        rows, precinct_tot, county_tot, per_county_short = build_from_excel(
+            xlsx, exp, cen, manifest)
+        return finish(a, rows, published, precinct_tot, county_tot,
+                      per_county_short, residuals, nullv)
 
     rows, seen = [], set()
     county_tot, precinct_tot = {}, {}
@@ -431,7 +659,8 @@ def main():
                         "district": district, "office": "US House",
                         "candidate": cand, "party": party, "party_raw": praw,
                         "votes": p["voteCount"],
-                        "source_url": SRC_URL, "retrieved": RETRIEVED,
+                        "source_url": SRC_URL,
+                        "retrieved": manifest.get("fetched", RETRIEVED),
                     })
 
     need(counties_seen == set(cen), "not every Idaho county produced rows")
@@ -443,14 +672,20 @@ def main():
         got = per_county_prec.get(key, {})
         per_county_short[key] = {cf: pub_by[cf] - got.get(cf, 0) for cf in pub_by}
 
+    return finish(a, rows, published, precinct_tot, county_tot,
+                  per_county_short, residuals, nullv)
+
+
+def finish(a, rows, published, precinct_tot, county_tot, per_county_short,
+           residuals, nullv):
     errs, notes = reconcile(published, precinct_tot, county_tot,
                             per_county_short, residuals)
 
     units = {(r["county_fips"], r["precinct"], r["district"]) for r in rows}
     names = {(r["county_fips"], r["precinct"]) for r in rows}
-    print(f"\nrows={len(rows)} counties={len(counties_seen)} "
+    print(f"\nrows={len(rows)} counties={len({r['county_fips'] for r in rows})} "
           f"precinct_units={len(units)} unique_precinct_names_per_county="
-          f"{len(names)} virtual_units={len(virtual_units)}")
+          f"{len(names)}")
     print(f"state total (precinct rows): {sum(r['votes'] for r in rows):,}")
 
     for n in notes:

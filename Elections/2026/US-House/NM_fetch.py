@@ -96,6 +96,21 @@ that will serve a script before relying on the dates.
 Official results are republished in the SAME app under a NEW election id, not
 at a new path -- which is why --eid exists and why nothing here hard-codes one.
 `--eid auto` reads the id off the SoS's own 2026 results page.
+
+MEASURED 2026-11-26, AFTER THE NOV 24 STATE CANVASS -- USE THE LIVE FEED:
+  * The live page (no eid) now heads itself "Official Results", last updated
+    11/24/2026 2:58 PM MT, and the live GetMapData feed carries the canvassed
+    numbers: every (county, StatePrecinctID, candidate) cell equals the
+    archive pull of eid 2917 ("2026 General Election Official Results").
+  * The ARCHIVE pull of eid 2917 is DEFECTIVE as a precinct file: 35
+    precincts come back with an EMPTY PrecinctName (Bernalillo, Sandoval, San
+    Juan, Santa Fe), and 7 Lincoln precincts appear TWICE in CD 1 under two
+    names ('023' and 'PRECINCT 023') with identical votes, so a naive sum
+    over-counts CD 1 by 1,751 votes.  The content assertions here and the
+    (county, name) keying in NM_build.py both reject it, loudly.
+  So the certified build is: `NM_fetch.py _raw/NM --promote` (live feed);
+  `fetch_meta.json` records official=true from the page's own label.
+  `--eid auto` still works as an independent cross-check pull.
 """
 
 import argparse
@@ -190,7 +205,10 @@ def discover_eid():
     html = get(SOS_2026).decode("utf-8", "replace")
     hits = {}
     for m in re.finditer(
-            r'href="[^"]*[Dd]efault\.aspx\?eid=(\d+)"[^>]*>([^<]{3,160})', html):
+            # The 2026 general official link is "/?eid=2917", not
+            # "default.aspx?eid=" like its siblings (seen 2026-11-26), so
+            # accept either form.
+            r'href="[^"]*(?:[Dd]efault\.aspx|/)\?eid=(\d+)"[^>]*>([^<]{3,160})', html):
         label = re.sub(r"\s+", " ", m.group(2)).strip()
         if label:
             hits.setdefault(m.group(1), label)
@@ -296,6 +314,9 @@ def parse_results_page(sw, eid, known_rids):
     return buf.getvalue().encode("utf-8")
 
 
+PAGE = {}   # header of the resultsSW page read by discover_races()
+
+
 def discover_races(eid):
     """Return {district: (raceID, osn)} plus the published control-total CSV.
 
@@ -308,6 +329,14 @@ def discover_races(eid):
     """
     sw_q = "type=FED&map=CTY" + (f"&eid={eid}" if eid else "")
     sw = get(f"{RESULTS_HOST}/resultsSW.aspx?{sw_q}").decode("utf-8", "replace")
+    PAGE["html"] = sw
+    txt = re.sub(r"<[^>]+>", "|", re.sub(r"<script.*?</script>", " ", sw, flags=re.S))
+    txt = re.sub(r"\s*\|[\s|]*", "|", txt)
+    lab = re.search(r"\|((?:Un)?[Oo]fficial Results)\|", txt)
+    upd = re.search(r"\|Results last updated:\|([^|]+)\|", txt)
+    PAGE["label"] = lab.group(1) if lab else None
+    PAGE["results_last_updated"] = upd.group(1).strip() if upd else None
+    print(f"  resultsSW header: {PAGE['label']!r}, last updated {PAGE['results_last_updated']!r}")
     osn = {rid: o for rid, o in
            re.findall(r"BuildCounty\('FED',\s*'(\d+)',\s*'(\d+)'", sw)}
     if not osn:
@@ -544,7 +573,7 @@ def fetch_census(dest):
 
 
 PROMOTE_GLOBS = ("PREC_", "CTY_", CONTROL_CSV,
-                 "census_national_county2020_NM.txt")
+                 "census_national_county2020_NM.txt", "fetch_meta.json")
 
 
 def promote(dest, raw):
@@ -591,13 +620,16 @@ def main():
                   (p.split("=") for p in a.expect.split(","))}
 
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    label = a.label or f"{'eid' + str(eid) if eid else 'unofficial'}_{stamp}"
+    label = a.label or f"{'eid' + str(eid) if eid else 'live'}_{stamp}"
     dest = os.path.join(raw, "snapshots", label)
     os.makedirs(dest, exist_ok=True)
     print(f"  snapshot -> {dest}")
 
     print("[2/7] race ids and published control totals (from resultsCSV.aspx)")
     races, control_csv = discover_races(eid)
+
+    with open(os.path.join(dest, "resultsSW_FED.html"), "w", encoding="utf-8") as fh:
+        fh.write(PAGE.get("html", ""))
 
     print("[3/7] decoy 1: resultsCSV.aspx has no geography, `map` is inert")
     assert_decoys(eid, dest, control_csv)
@@ -620,7 +652,12 @@ def main():
     meta = {
         "retrieved": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "election_id": eid,
-        "official": bool(eid),
+        # An eid pull is the archived official republish; a live pull is
+        # official only when the page itself says "Official Results" (it has
+        # since the 11/24/2026 state canvass).
+        "official": bool(eid) or PAGE.get("label") == "Official Results",
+        "page_label": PAGE.get("label"),
+        "results_last_updated": PAGE.get("results_last_updated"),
         "races": {str(cd): {"raceID": r, "osn": o} for cd, (r, o) in races.items()},
         "precinct_counts": {str(cd): len({(e["CountyName"], e["PrecinctName"])
                                           for e in d})

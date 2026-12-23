@@ -1,0 +1,238 @@
+== MN: SoS voting districts (bdry_votingdistricts)
+    GET 200 application/json;charset=UTF-8 2522B https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_sos/bdry_votingdistricts/FeatureServer/0?f=json
+    GET 200 application/json;charset=UTF-8 34B https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_sos/bdry_votingdistricts/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/geo+json;charset=UTF-8 5182677B https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_sos/bdry_votingdistricts/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=0&resultRecordCount=2000
+    GET 200 application/geo+json;charset=UTF-8 3746845B https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_sos/bdry_votingdistricts/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=2000&resultRecordCount=2000
+    GET 200 application/geo+json;charset=UTF-8 425322B https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_sos/bdry_votingdistricts/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=4000&resultRecordCount=2000
+    GET 200 text/xml;charset=UTF-8 16693B https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_sos/bdry_votingdistricts/FeatureServer/0/metadata
+    saved 4105 = count 4105 in 3 pages; changed files: 6
+    built MN/MN_precincts_2026-10-09.gpkg: 4105 features, EPSG:4326 WGS 84
+== WA: Statewide precincts, 2026 General
+    GET 200 application/zip 28558752B https://www.sos.wa.gov/sites/default/files/2026-10/Statewide_Precincts_2026General_0.zip
+    ogr warnings: 8; first: ...Warning 1: Non closed ring detected. To avoid accepting it, set the OGR_GEOMETRY_ACCEPT_UNCLOSED_RING configuration option to NO
+    built WA/WA_precincts_2026-10-19.gpkg: 8119 features, EPSG:4326 WGS 84
+== AR: Election Precincts (Polygon) Feature Service
+    GET 200 application/json; charset=UTF-8 2563B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11?f=json
+    GET 200 application/json; charset=UTF-8 34B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/geo+json; charset=UTF-8 1428743B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=0&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 756468B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=200&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 1629176B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=400&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 2326862B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=600&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 1656906B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=800&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 1779572B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=1000&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 1796244B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=1200&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 1095118B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=1400&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 2769150B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=1600&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 2305959B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=1800&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 2255571B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=2000&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 2330308B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=2200&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 909949B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=2400&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 725796B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=2600&resultRecordCount=200
+    GET 200 application/geo+json; charset=UTF-8 452826B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=2800&resultRecordCount=200
+    GET 200 text/xml; charset=UTF-8 35152B https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Boundaries/FeatureServer/11/metadata
+    saved 2928 = count 2928 in 15 pages; changed files: 18
+    built AR/AR_precincts_2026-03-12.gpkg: 2928 features, EPSG:4326 WGS 84
+== DE: DE Political Boundaries: Election Districts
+    GET 200 application/json; charset=UTF-8 1876B https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Political_Boundaries/FeatureServer/0?f=json
+    GET 200 application/json; charset=UTF-8 33B https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Political_Boundaries/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/geo+json; charset=UTF-8 2355911B https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Political_Boundaries/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=2000
+    GET 200 text/xml; charset=UTF-8 17593B https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Political_Boundaries/FeatureServer/0/metadata
+    saved 531 = count 531 in 1 pages; changed files: 4
+    built DE/DE_precincts_2023-11.gpkg: 531 features, EPSG:4326 WGS 84
+== KY: Voting Precinct Boundaries (Ky_Districts_Identify_WGS84WM)
+    GET 200 application/json;charset=UTF-8 1813B https://kygisserver.ky.gov/arcgis/rest/services/Temp_Services/Ky_Districts_Identify_WGS84WM/MapServer/0?f=json
+    GET 200 application/json;charset=UTF-8 34B https://kygisserver.ky.gov/arcgis/rest/services/Temp_Services/Ky_Districts_Identify_WGS84WM/MapServer/0/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/geo+json;charset=UTF-8 48964B https://kygisserver.ky.gov/arcgis/rest/services/Temp_Services/Ky_Districts_Identify_WGS84WM/MapServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=2000
+    GET 200 application/geo+json;charset=UTF-8 29646B https://kygisserver.ky.gov/arcgis/rest/services/Temp_Services/Ky_Districts_Identify_WGS84WM/MapServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=2000&resultRecordCount=2000
+    GET 200 text/xml;charset=UTF-8 111875B https://kygisserver.ky.gov/arcgis/rest/services/Temp_Services/Ky_Districts_Identify_WGS84WM/MapServer/0/metadata
+    saved 3194 = count 3194 in 2 pages; changed files: 5
+    built KY/KY_precincts_2026-11-03.gpkg: 3194 features, EPSG:4326 WGS 84
+== MD: Maryland Precincts 2026
+    GET 200 application/json; charset=UTF-8 3142B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2?f=json
+    GET 200 application/json; charset=UTF-8 34B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/geo+json; charset=UTF-8 8975960B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=1000
+    GET 500 text/html; charset=utf-8 331B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=1000&resultRecordCount=1000
+    FAILED: FetchError: HTTP 500 at https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=1000&resultRecordCount=1000
+== MI: 2026 Voting Precincts
+    GET 200 application/json; charset=utf-8 3011B https://services3.arcgis.com/dxRQUfTDNtfqZ301/arcgis/rest/services/VotingPrecinct/FeatureServer/0?f=json
+    GET 200 application/json; charset=utf-8 34B https://services3.arcgis.com/dxRQUfTDNtfqZ301/arcgis/rest/services/VotingPrecinct/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/json; charset=utf-8 7358116B https://services3.arcgis.com/dxRQUfTDNtfqZ301/arcgis/rest/services/VotingPrecinct/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=2000
+    GET 200 application/json; charset=utf-8 6510725B https://services3.arcgis.com/dxRQUfTDNtfqZ301/arcgis/rest/services/VotingPrecinct/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=2000&resultRecordCount=2000
+    GET 200 application/xml 250B https://services3.arcgis.com/dxRQUfTDNtfqZ301/arcgis/rest/services/VotingPrecinct/FeatureServer/0/metadata
+    saved 3895 = count 3895 in 2 pages; changed files: 5
+    built MI/MI_precincts_2026-09-29.gpkg: 3895 features, EPSG:4326 WGS 84
+== MT: Montana Voting Precincts (shapefile)
+    GET 200 application/x-zip-compressed 6671244B https://ftpgeoinfo.msl.mt.gov/data/Spatial/MSDI/AdministrativeBoundaries/MontanaVotingPrecincts_shp.zip
+    built MT/MT_precincts_2026-05-21.gpkg: 728 features, EPSG:6514 NAD83(2011) / Montana
+== ND: NDGISHUB Voter Precincts (2026 precinct parts)
+    GET 200 application/json; charset=utf-8 3303B https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Voter_Precincts/FeatureServer/0?f=json
+    GET 200 application/json; charset=utf-8 33B https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Voter_Precincts/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/json; charset=utf-8 2887032B https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Voter_Precincts/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=2000
+    GET 200 application/xml 17842B https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Voter_Precincts/FeatureServer/0/metadata
+    saved 912 = count 912 in 1 pages; changed files: 4
+    built ND/ND_precincts_2026-05-05.gpkg: 912 features, EPSG:4326 WGS 84
+== SC: 2025 precincts (statewide)
+    GET 200 application/zip 13227864B https://rfa.sc.gov/media/10668
+    built SC/SC_precincts_2025-01-01.gpkg: 2315 features, EPSG:6570 NAD83(2011) / South Carolina (ft)
+== UT: VistaBallotAreas
+    GET 200 application/json; charset=utf-8 3482B https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/VistaBallotAreas/FeatureServer/0?f=json
+    GET 200 application/json; charset=utf-8 34B https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/VistaBallotAreas/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/json; charset=utf-8 6632086B https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/VistaBallotAreas/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=2000
+    GET 200 application/json; charset=utf-8 7934207B https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/VistaBallotAreas/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=2000&resultRecordCount=2000
+    GET 200 application/xml 127731B https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/VistaBallotAreas/FeatureServer/0/metadata
+    saved 3341 = count 3341 in 2 pages; changed files: 5
+    built UT/UT_precincts_2026-11-19.gpkg: 3341 features, EPSG:4326 WGS 84
+== VA: Precinct shapefiles by locality (133 zips)
+    GET 200 text/html; charset=UTF-8 45521B https://www.elections.virginia.gov/casting-a-ballot/redistricting/gis/
+    GET 200 application/zip 224933B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ACCOMACK_COUNTY.zip
+    GET 200 application/zip 322233B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ALBEMARLE_COUNTY.zip
+    GET 200 application/zip 77718B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ALEXANDRIA_CITY.zip
+    GET 200 application/zip 173863B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ALLEGHANY_COUNTY.zip
+    GET 200 application/zip 118639B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/AMELIA_COUNTY.zip
+    GET 200 application/zip 285009B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/AMHERST_COUNTY_20260911.zip
+    GET 200 application/zip 149428B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/APPOMATTOX_COUNTY.zip
+    GET 200 application/zip 275202B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ARLINGTON_COUNTY.zip
+    GET 200 application/zip 406993B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/AUGUSTA_COUNTY.zip
+    GET 200 application/zip 216814B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/BATH_COUNTY.zip
+    GET 200 application/zip 601235B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/BEDFORD_COUNTY.zip
+    GET 200 application/zip 124030B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/BLAND_COUNTY.zip
+    GET 200 application/zip 184820B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/BOTETOURT_COUNTY.zip
+    GET 200 application/zip 26600B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/BRISTOL_CITY.zip
+    GET 200 application/zip 350715B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/BRUNSWICK_COUNTY.zip
+    GET 200 application/zip 290270B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/BUCHANAN_COUNTY_20260911.zip
+    GET 200 application/zip 231129B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/BUCKINGHAM_COUNTY.zip
+    GET 200 application/zip 11250B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/BUENA_VISTA_CITY.zip
+    GET 200 application/zip 251857B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CAMPBELL_COUNTY.zip
+    GET 200 application/zip 224719B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CAROLINE_COUNTY.zip
+    GET 200 application/zip 304493B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CARROLL_COUNTY.zip
+    GET 200 application/zip 161100B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CHARLES_CITY_COUNTY.zip
+    GET 200 application/zip 31986B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CHARLOTTESVILLE_CITY.zip
+    GET 200 application/zip 112725B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CHARLOTTE_COUNTY.zip
+    GET 200 application/zip 331463B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CHESAPEAKE_CITY.zip
+    GET 200 application/zip 988907B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CHESTERFIELD_COUNTY.zip
+    GET 200 application/zip 209880B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CLARKE_COUNTY.zip
+    GET 200 application/zip 30282B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/COLONIAL_HEIGHTS_CITY.zip
+    GET 200 application/zip 16623B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/COVINGTON_CITY.zip
+    GET 200 application/zip 121345B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CRAIG_COUNTY.zip
+    GET 200 application/zip 323159B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CULPEPER_COUNTY.zip
+    GET 200 application/zip 114842B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/CUMBERLAND_COUNTY.zip
+    GET 200 application/zip 83807B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/DANVILLE_CITY.zip
+    GET 200 application/zip 504047B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/DICKENSON_COUNTY.zip
+    GET 200 application/zip 158441B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/DINWIDDIE_COUNTY.zip
+    GET 200 application/zip 20878B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/EMPORIA_CITY.zip
+    GET 200 application/zip 69437B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ESSEX_COUNTY.zip
+    GET 200 application/zip 21228B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/FAIRFAX_CITY.zip
+    GET 200 application/zip 1929103B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/FAIRFAX_COUNTY.zip
+    GET 200 application/zip 13559B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/FALLS_CHURCH_CITY.zip
+    GET 200 application/zip 230391B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/FAUQUIER_COUNTY.zip
+    GET 200 application/zip 158904B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/FLOYD_COUNTY.zip
+    GET 200 application/zip 87335B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/FLUVANNA_COUNTY.zip
+    GET 200 application/zip 19745B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/FRANKLIN_CITY.zip
+    GET 200 application/zip 452704B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/FRANKLIN_COUNTY.zip
+    GET 200 application/zip 28722B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/FREDERICKSBURG_CITY.zip
+    GET 200 application/zip 279690B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/FREDERICK_COUNTY.zip
+    GET 200 application/zip 13462B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/GALAX_CITY.zip
+    GET 200 application/zip 100538B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/GILES_COUNTY.zip
+    GET 200 application/zip 87590B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/GLOUCESTER_COUNTY.zip
+    GET 200 application/zip 499674B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/GOOCHLAND_COUNTY.zip
+    GET 200 application/zip 286797B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/GRAYSON_COUNTY.zip
+    GET 200 application/zip 60860B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/GREENE_COUNTY.zip
+    GET 200 application/zip 144350B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/GREENSVILLE_COUNTY.zip
+    GET 200 application/zip 309959B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/HALIFAX_COUNTY.zip
+    GET 200 application/zip 112113B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/HAMPTON_CITY.zip
+    GET 200 application/zip 375113B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/HANOVER_COUNTY.zip
+    GET 200 application/zip 29216B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/HARRISONBURG_CITY.zip
+    GET 200 application/zip 1286306B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/HENRICO_COUNTY.zip
+    GET 200 application/zip 216780B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/HENRY_COUNTY.zip
+    GET 200 application/zip 52130B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/HIGHLAND_COUNTY_20260911.zip
+    GET 200 application/zip 58054B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/HOPEWELL_CITY.zip
+    GET 200 application/zip 151030B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ISLE_OF_WIGHT_COUNTY.zip
+    GET 200 application/zip 540148B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/JAMES_CITY_COUNTY.zip
+    GET 200 application/zip 97600B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/KING_AND_QUEEN_COUNTY.zip
+    GET 200 application/zip 82988B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/KING_GEORGE_COUNTY.zip
+    GET 200 application/zip 118061B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/KING_WILLIAM_COUNTY.zip
+    GET 200 application/zip 59326B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/LANCASTER_COUNTY.zip
+    GET 200 application/zip 204427B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/LEE_COUNTY.zip
+    GET 200 application/zip 11371B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/LEXINGTON_CITY.zip
+    GET 200 application/zip 1361217B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/LOUDOUN_COUNTY.zip
+    GET 200 application/zip 306723B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/LOUISA_COUNTY.zip
+    GET 200 application/zip 171956B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/LUNENBURG_COUNTY.zip
+    GET 200 application/zip 187063B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/LYNCHBURG_CITY.zip
+    GET 200 application/zip 469091B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/MADISON_COUNTY.zip
+    GET 200 application/zip 20276B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/MANASSAS_CITY.zip
+    GET 200 application/zip 18738B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/MANASSAS_PARK_CITY.zip
+    GET 200 application/zip 20623B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/MARTINSVILLE_CITY.zip
+    GET 200 application/zip 18687B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/MATHEWS_COUNTY.zip
+    GET 200 application/zip 321290B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/MECKLENBURG_COUNTY.zip
+    GET 200 application/zip 59294B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/MIDDLESEX_COUNTY.zip
+    GET 200 application/zip 235864B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/MONTGOMERY_COUNTY.zip
+    GET 200 application/zip 178026B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/NELSON_COUNTY.zip
+    GET 200 application/zip 195045B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/NEWPORT_NEWS_CITY.zip
+    GET 200 application/zip 242007B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/NEW_KENT_COUNTY.zip
+    GET 200 application/zip 262534B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/NORFOLK_CITY.zip
+    GET 200 application/zip 62938B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/NORTHAMPTON_COUNTY.zip
+    GET 200 application/zip 96280B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/NORTHUMBERLAND_COUNTY.zip
+    GET 200 application/zip 13629B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/NORTON_CITY.zip
+    GET 200 application/zip 103788B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/NOTTOWAY_COUNTY.zip
+    GET 200 application/zip 322664B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ORANGE_COUNTY.zip
+    GET 200 application/zip 283030B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/PAGE_COUNTY.zip
+    GET 200 application/zip 199884B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/PATRICK_COUNTY.zip
+    GET 200 application/zip 39011B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/PETERSBURG_CITY.zip
+    GET 200 application/zip 640461B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/PITTSYLVANIA_COUNTY.zip
+    GET 200 application/zip 36259B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/POQUOSON_CITY.zip
+    GET 200 application/zip 76013B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/PORTSMOUTH_CITY.zip
+    GET 200 application/zip 229943B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/POWHATAN_COUNTY.zip
+    GET 200 application/zip 179536B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/PRINCE_EDWARD_COUNTY.zip
+    GET 200 application/zip 124979B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/PRINCE_GEORGE_COUNTY.zip
+    GET 200 application/zip 529036B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/PRINCE_WILLIAM_COUNTY.zip
+    GET 200 application/zip 138621B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/PULASKI_COUNTY.zip
+    GET 200 application/zip 15055B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/RADFORD_CITY.zip
+    GET 200 application/zip 123268B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/RAPPAHANNOCK_COUNTY.zip
+    GET 200 application/zip 335014B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/RICHMOND_CITY.zip
+    GET 200 application/zip 84076B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/RICHMOND_COUNTY.zip
+    GET 200 application/zip 251377B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ROANOKE_CITY.zip
+    GET 200 application/zip 308126B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ROANOKE_COUNTY.zip
+    GET 200 application/zip 319623B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ROCKBRIDGE_COUNTY_20260911.zip
+    GET 200 application/zip 415279B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/ROCKINGHAM_COUNTY.zip
+    GET 200 application/zip 226113B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/RUSSELL_COUNTY_20260911.zip
+    GET 200 application/zip 33004B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/SALEM_CITY.zip
+    GET 200 application/zip 283747B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/SCOTT_COUNTY.zip
+    GET 200 application/zip 178456B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/SHENANDOAH_COUNTY.zip
+    GET 200 application/zip 112886B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/SMYTH_COUNTY.zip
+    GET 200 application/zip 163077B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/SOUTHAMPTON_COUNTY.zip
+    GET 200 application/zip 307920B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/SPOTSYLVANIA_COUNTY.zip
+    GET 200 application/zip 257282B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/STAFFORD_COUNTY.zip
+    GET 200 application/zip 30466B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/STAUNTON_CITY.zip
+    GET 200 application/zip 121333B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/SUFFOLK_CITY.zip
+    GET 200 application/zip 72287B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/SURRY_COUNTY.zip
+    GET 200 application/zip 108773B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/SUSSEX_COUNTY.zip
+    GET 200 application/zip 264737B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/TAZEWELL_COUNTY.zip
+    GET 200 application/zip 223232B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/VIRGINIA_BEACH_CITY.zip
+    GET 200 application/zip 122606B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/WARREN_COUNTY.zip
+    GET 200 application/zip 255240B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/WASHINGTON_COUNTY.zip
+    GET 200 application/zip 19691B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/WAYNESBORO_CITY.zip
+    GET 200 application/zip 73620B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/WESTMORELAND_COUNTY.zip
+    GET 200 application/zip 39033B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/WILLIAMSBURG_CITY.zip
+    GET 200 application/zip 16992B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/WINCHESTER_CITY.zip
+    GET 200 application/zip 203165B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/WISE_COUNTY.zip
+    GET 200 application/zip 181047B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/WYTHE_COUNTY.zip
+    GET 200 application/zip 114670B https://www.elections.virginia.gov/media/redistricting/gis/-zip-files/YORK_COUNTY.zip
+    built VA/VA_precincts_2026-09-11.gpkg: 2532 features, EPSG:3857 WGS 84 / Pseudo-Mercator
+== WI: WI Municipal Wards, July 2026
+    GET 200 application/json; charset=utf-8 2962B https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/arcgis/rest/services/WI_Municipal_Wards_July/FeatureServer/0?f=json
+    GET 200 application/json; charset=utf-8 34B https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/arcgis/rest/services/WI_Municipal_Wards_July/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/json; charset=utf-8 10506377B https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/arcgis/rest/services/WI_Municipal_Wards_July/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=2000
+    GET 200 application/json; charset=utf-8 11434304B https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/arcgis/rest/services/WI_Municipal_Wards_July/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=2000&resultRecordCount=2000
+    GET 200 application/json; charset=utf-8 7139812B https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/arcgis/rest/services/WI_Municipal_Wards_July/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=4000&resultRecordCount=2000
+    GET 200 application/json; charset=utf-8 3850646B https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/arcgis/rest/services/WI_Municipal_Wards_July/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=6000&resultRecordCount=2000
+    GET 200 application/xml 9037B https://services1.arcgis.com/FDsAtKBk8Hy4cAH0/arcgis/rest/services/WI_Municipal_Wards_July/FeatureServer/0/metadata
+    saved 7161 = count 7161 in 4 pages; changed files: 7
+    built WI/WI_precincts_2026-08-26.gpkg: 7161 features, EPSG:4326 WGS 84
+== CA: Statewide mprec (merged precincts), June 2026 primary, v01
+    GET 200 application/zip 298050249B https://statewidedatabase.org/pub/data/P26/state/mprec_state_p26_v01_shp.zip
+    built CA/CA_precincts_2026-06-02.gpkg: 84947 features, EPSG:4269 NAD83
+== TX: Precincts26P (2026 primary election precincts)
+    GET 200 application/json;charset=utf-8 3045B https://data.capitol.texas.gov/api/3/action/package_show?id=precincts
+    GET 200 application/zip 45497861B https://data.capitol.texas.gov/dataset/d04c72b9-16c4-4ab2-8c6d-c666d41e04b7/resource/33ec5b30-ee4d-424f-9769-57b87cb5e311/download/precincts26p.zip
+    built TX/TX_precincts_2026-03-03.gpkg: 9614 features, NAD_1983_Lambert_Conformal_Conic
+done; problems: MD=failed

@@ -1,10 +1,10 @@
 {
-  "stamp": "20261107T221546Z",
-  "precinct_csv": "AllOfficeResults_20261107T221546Z.csv",
-  "district_totals_json": "district_totals_1005_20261107T221546Z.json",
-  "settings_json": "settings_20261107T221546Z.json",
+  "stamp": "20261126T214538Z",
+  "precinct_csv": "AllOfficeResults_20261126T214538Z.csv",
+  "district_totals_json": "district_totals_1005_20261126T214538Z.json",
+  "settings_json": "settings_20261126T214538Z.json",
   "census_county_file": "national_county2020.txt",
   "office_category_id": "1005",
-  "control_feed_write_time": "2026-11-07T16:02:40.393",
+  "control_feed_write_time": "2026-11-18T15:02:44.553",
   "certified": "F"
 }

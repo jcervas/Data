@@ -1,0 +1,39 @@
+{
+  "state": "OR",
+  "current": "unofficial",
+  "want": "certified",
+  "check_after": "2026-11-30",
+  "interval_hours": 24,
+  "access": "ok",
+  "probes": [
+    {
+      "id": "live-feed-stamp-and-archive-zip",
+      "argv": [
+        "python3",
+        "-I",
+        "_pipeline/probes/OR.py"
+      ],
+      "means": "posted"
+    }
+  ],
+  "run": [
+    [
+      "python3",
+      "-I",
+      "OR_fetch.py"
+    ],
+    [
+      "python3",
+      "-I",
+      "OR_build.py",
+      "_raw/OR/api",
+      "OR_2026_house_precinct.csv"
+    ]
+  ],
+  "status_args": {
+    "status": "partial",
+    "validation": "precinct rows of every county transmitting precinct detail equal that county's category=CTY subtotal per candidate per district (asserted by OR_build.py); category=CTY equals the page's district totals in all 6 CDs"
+  },
+  "notes": "Holds the live feed as of 11/26/2026 1:30 PM PT: 4 of 36 counties (Gilliam, Harney, Hood River, Multnomah), 19.58% of the House vote, CDs 4 and 6 absent. The roster trap applies (SCHEMA): the feed returns all 1,318 precincts with zero votes for counties that have not transmitted; OR_build.py emits only counties whose votes sum > 0 and reconcile to their county subtotal. In certified 2024 only 5 counties ever filled in, so this route stays partial. County clerks deliver abstracts for US Representative by the 27th day, ORS 254.545(3) = 2026-11-30 (hence check_after); the SoS canvass is due by the 37th day, ORS 254.555(1) = 2026-12-10. The certified precinct source is the statewide ZIP '2026 General Election Precinct Level Results by County' in records container ESNF/18/1 (siblings 117-171 MB, mixed per-county files); the probe reports when it is filed (archive_zip true) but keeps official false because no parser for it exists yet -- that is a human phase-two task (_status/OR.json phase_two_plan). OR_fetch.py polls the same container each run.",
+  "last_rebuilt": "2026-12-10T16:40:55Z"
+}

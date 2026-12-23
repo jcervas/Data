@@ -1,0 +1,26 @@
+{
+  "state": "FL",
+  "current": "none",
+  "want": "certified",
+  "check_after": "2027-01-15",
+  "interval_hours": 168,
+  "access": "ok",
+  "enabled": false,
+  "disabled_reason": "dos.fl.gov refused the web-fetch tool but answered a plain curl on 11/26; treated as a borderline block until the user clears automated checks",
+  "probes": [
+    {
+      "id": "fl-precinct-page",
+      "url": "https://dos.fl.gov/elections/data-statistics/elections-data/precinct-level-election-results/",
+      "method": "GET",
+      "expect": {
+        "status": 200,
+        "content_type": "html"
+      },
+      "contains": "2026\\s+General\\s+Election",
+      "means": "certified"
+    }
+  ],
+  "run": [],
+  "notes": "Florida posts its precinct-level results file well after certification (the 2024 general file came July 2025). Disabled until the user decides whether automated checks of dos.fl.gov are acceptable; flip enabled to true to turn it on.",
+  "status_args": {}
+}

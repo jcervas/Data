@@ -1,0 +1,22 @@
+== NC: SBE precinct shapefile
+    GET 200 application/x-zip-compressed 24357323B https://s3.amazonaws.com/dl.ncsbe.gov/ShapeFiles/Precinct/SBE_PRECINCTS_20260824.zip
+    built NC/NC_precincts_2026-08-24.gpkg: 2625 features, EPSG:2264 NAD83 / North Carolina (ftUS)
+== MD: Maryland Precincts 2026
+    GET 200 application/json; charset=UTF-8 3142B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2?f=json
+    GET 200 application/json; charset=UTF-8 34B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/geo+json; charset=UTF-8 8975960B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=1000
+    GET 500 text/html; charset=utf-8 331B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=1000&resultRecordCount=1000
+    GET 500 text/html; charset=utf-8 331B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=1000&resultRecordCount=1000
+    page size reduced to 500
+    GET 200 application/geo+json; charset=UTF-8 5619724B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=1000&resultRecordCount=500
+    GET 200 application/geo+json; charset=UTF-8 9270669B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=1500&resultRecordCount=500
+    GET 200 application/geo+json; charset=UTF-8 314953B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=2000&resultRecordCount=500
+    GET 200 text/xml; charset=UTF-8 17320B https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/2/metadata
+    saved 2040 = count 2040 in 4 pages; changed files: 7
+    built MD/MD_precincts_20260713.gpkg: 2040 features, EPSG:4326 WGS 84
+done; all ok
+== IN: Voting District Boundaries 2026
+    built IN/IN_precincts_2026-09-11.gpkg: 5121 features, EPSG:4326 WGS 84
+== SC: 2025 precincts (statewide)
+    built SC/SC_precincts_2025-05-12.gpkg: 2315 features, EPSG:6570 NAD83(2011) / South Carolina (ft)
+done; all ok

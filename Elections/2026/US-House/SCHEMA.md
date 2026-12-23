@@ -117,6 +117,18 @@ costs nothing. Its `votes` must sum to the main file exactly.
   start harvesting counties** — that is the next phase. Record the pattern
   (Clarity/Scytl? one vendor? per-county PDFs?) and the county count.
 - `no_precinct_ever` — state does not report below county, by law or practice.
+- `blocked` — (added November 26, 2026) the state's precinct source exists or
+  is expected, but its host now answers scripted requests with a 403, a
+  Cloudflare / Imperva / WAF challenge or a CAPTCHA. Recorded, never worked
+  around. If an earlier CSV exists it stays, and `notes` says it is stale.
+
+Refresh fields (added November 26, 2026, written by
+`_pipeline/status_update.py`, which is the only thing that should write them):
+`source_version` (the state's own version id, report number, blob GUID or file
+stamp), `source_timestamp` (the state's own "as of" time, ISO-8601 UTC, `null`
+if it prints none), `refreshed` (when the record was last rebuilt) and
+`history[]` (one entry per refresh, so unofficial → certified stays visible).
+`official` is `true` only when the source itself says certified / official.
 
 ## Hard-won traps from the October 2026 pass
 

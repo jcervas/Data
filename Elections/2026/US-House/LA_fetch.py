@@ -71,6 +71,8 @@ import re
 import sys
 import urllib.error
 import urllib.parse
+import time
+import shutil
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -95,12 +97,15 @@ def blob_url(path):
 
 
 def get(url, what):
+    time.sleep(1.0)                     # serial, >= 1 s between requests
     req = urllib.request.Request(url, headers={"User-Agent": UA,
                                                "Accept": "*/*"})
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             body = r.read()
             ctype = r.headers.get("Content-Type", "")
+            print("    %s %s %d B first=%r  %s" % (r.status, ctype, len(body),
+                                                  body[:1], what))
     except urllib.error.HTTPError as e:
         raise SystemExit("%s: HTTP %s for %s" % (what, e.code, url))
     except urllib.error.URLError as e:
@@ -112,6 +117,8 @@ def get(url, what):
             "%s: got HTML (%s) not data from %s -- the blob path is probably "
             "wrong for this election date. Check that "
             "<yyyyMMdd>/ElectionRaces.htm exists for it." % (what, ctype, url))
+    if not body:
+        raise SystemExit("%s: 200 with an empty body from %s" % (what, url))
     return body, ctype
 
 
@@ -163,6 +170,18 @@ def main():
         raise SystemExit("date must be YYYY-MM-DD, got %r" % args.date)
     folder = day.strftime("%Y%m%d")          # prefixWithDateFolder
     out = args.outdir or os.path.join(RAW, folder)
+    # Keep the previous pull: copy it to _raw/LA/snapshots/<folder>/<its
+    # retrieved stamp>/ before overwriting (added 2026-11-26; earlier runs
+    # overwrote the folder in place).
+    old_man = os.path.join(out, "fetch_manifest.json")
+    if os.path.exists(old_man):
+        with open(old_man, encoding="utf-8") as fh:
+            old_ret = json.load(fh).get("retrieved", "unknown")
+        dst = os.path.join(RAW, "snapshots", folder,
+                           old_ret.replace("-", "").replace(":", ""))
+        if not os.path.exists(dst):
+            shutil.copytree(out, dst)
+            print("previous pull kept at %s" % dst)
     os.makedirs(out, exist_ok=True)
     retrieved = datetime.datetime.now(datetime.timezone.utc).strftime(
         "%Y-%m-%dT%H:%M:%SZ")

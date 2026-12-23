@@ -343,7 +343,7 @@ def main():
         })
         flag = "ok" if inside == label and len(sheets) == 1 else "MISMATCH"
         print(f"  {i:2}/66 {label:<16} {len(data):>7}B  sheet says {inside!r:<20} {flag}")
-        time.sleep(0.5)
+        time.sleep(1.1)   # >= 1 s between requests to the host (was 0.5)
 
     # -- 5. the Statewide Export, as an INDEPENDENT CONTROL ----------------- #
     # County-level only, so useless as precinct data -- but SD_build.py checks

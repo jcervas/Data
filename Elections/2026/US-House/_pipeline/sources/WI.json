@@ -1,0 +1,22 @@
+{
+  "state": "WI",
+  "current": "none",
+  "want": "certified",
+  "check_after": "2026-12-01",
+  "interval_hours": 168,
+  "access": "blocked",
+  "probes": [
+    {
+      "id": "wec-results-page",
+      "url": "https://elections.wi.gov/elections/election-results",
+      "method": "HEAD",
+      "expect": {
+        "status": 200
+      },
+      "means": "certified"
+    }
+  ],
+  "run": [],
+  "notes": "The Wisconsin Elections Commission posts its 'Ward by Ward Report' XLSX after the canvass is certified (due December 1). elections.wi.gov is behind a Cloudflare challenge for scripted clients; weekly HEAD only. Ward boundaries (July 2026) are in ../precinct-boundaries.",
+  "status_args": {}
+}

@@ -1,0 +1,16 @@
+== AK: Alaska election precincts (2023 Final)
+    GET 304 - 0B https://www.elections.alaska.gov/doc/maps/AK_Election_Precincts_2023Final.zip
+    raw unchanged; GeoPackage kept
+== ND: NDGISHUB Voter Precincts (2026 precinct parts)
+    GET 200 application/json; charset=utf-8 3303B https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Voter_Precincts/FeatureServer/0?f=json
+    GET 200 application/json; charset=utf-8 33B https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Voter_Precincts/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json
+    unchanged: lastEditDate 1778010917193, 912 features
+    raw unchanged; GeoPackage kept
+== DE: DE Political Boundaries: Election Districts
+    GET 200 application/json; charset=UTF-8 1876B https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Political_Boundaries/FeatureServer/0?f=json
+    GET 200 application/json; charset=UTF-8 33B https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Political_Boundaries/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/geo+json; charset=UTF-8 2355911B https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Political_Boundaries/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=2000
+    GET 200 text/xml; charset=UTF-8 17593B https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Political_Boundaries/FeatureServer/0/metadata
+    saved 531 = count 531 in 1 pages; changed files: 0
+    raw unchanged; GeoPackage kept
+done; all ok

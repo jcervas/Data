@@ -107,7 +107,7 @@ MAGIC = {
 }
 MIN_BYTES = 2048                  # the host's 404 body is ~1245 bytes of HTML
 TIMEOUT = 90
-PAUSE = 0.4                       # serial, polite
+PAUSE = 1.0                       # serial, >= 1 s between requests
 
 
 def now_stamp():

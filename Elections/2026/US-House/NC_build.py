@@ -103,6 +103,9 @@ NAME = {
     "Valerie P. Foushee": "Foushee, Valerie P.",
     "Virginia Foxx": "Foxx, Virginia",
     "Write-In (Miscellaneous)": "Write-In (Miscellaneous)",
+    # added 2026-11-26: a named write-in that first appears in the post-county-
+    # canvass results_pct (Last-Modified 2026-11-14), Wake / CD 2 only
+    "Brian McGinnis (Write-In)": "McGinnis, Brian (Write-In)",
 }
 
 MODE = [("Election Day", "ELECTION DAY"), ("Early Voting", "EARLY"),
@@ -143,6 +146,24 @@ def read_pct(path):
 
 
 def main():
+    if len(sys.argv) >= 2 and sys.argv[1] == "--latest":
+        # For the pipeline's fixed argv (added 2026-11-26): the newest
+        # _raw/NC/pull_<stamp>/ snapshot, output next to this script, and
+        # `retrieved` = that pull's stamp.
+        here = os.path.dirname(os.path.abspath(__file__))
+        pulls = sorted(d for d in os.listdir(os.path.join(here, "_raw", "NC"))
+                       if re.fullmatch(r"pull_\d{8}T\d{6}Z", d))
+        if not pulls:
+            sys.exit("no _raw/NC/pull_<stamp>/ snapshot; run NC_fetch.py")
+        snap = os.path.join(here, "_raw", "NC", pulls[-1])
+        pcts = sorted(f for f in os.listdir(snap) if re.fullmatch(r"results_pct_\d{8}\.txt", f))
+        if len(pcts) != 1:
+            sys.exit(f"{snap}: expected one results_pct_<date>.txt, found {pcts}")
+        st = pulls[-1][5:]
+        sys.argv = [sys.argv[0], os.path.join(snap, pcts[0]),
+                    os.path.join(snap, "national_county2020.txt"),
+                    os.path.join(snap, "enr_results_0.txt"), here,
+                    f"{st[:4]}-{st[4:6]}-{st[6:8]}T{st[9:11]}:{st[11:13]}:{st[13:15]}Z"]
     if len(sys.argv) < 5:
         sys.exit(__doc__.split("\n\n")[1].strip())
     pct_path, fips_path, enr_path, outdir = sys.argv[1:5]

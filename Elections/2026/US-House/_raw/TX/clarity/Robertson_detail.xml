@@ -2,25 +2,25 @@
 <!--Election result snapshot imported from Tabulation System
 -->
 <ElectionResult>
-    <Timestamp>11/3/2026 8:56:55 PM CST</Timestamp>
+    <Timestamp>11/13/2026 8:40:47 AM CST</Timestamp>
     <ElectionName>2026 General Election</ElectionName>
     <ElectionDate>11/3/2026</ElectionDate>
     <Region>Robertson</Region>
-    <VoterTurnout totalVoters="12990" ballotsCast="7138" voterTurnout="54.95">
+    <VoterTurnout totalVoters="12990" ballotsCast="7184" voterTurnout="55.30">
         <Precincts>
-            <Precinct name="Calvert 1" totalVoters="0" ballotsCast="740" voterTurnout="0.00" percentReporting="4" />
-            <Precinct name="Hearne 2" totalVoters="0" ballotsCast="660" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="Calvert 1" totalVoters="0" ballotsCast="742" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="Hearne 2" totalVoters="0" ballotsCast="663" voterTurnout="0.00" percentReporting="4" />
             <Precinct name="Wheelock 3" totalVoters="0" ballotsCast="408" voterTurnout="0.00" percentReporting="4" />
-            <Precinct name="Bald Prairie 4" totalVoters="0" ballotsCast="486" voterTurnout="0.00" percentReporting="4" />
-            <Precinct name="Bremond 5" totalVoters="0" ballotsCast="962" voterTurnout="0.00" percentReporting="4" />
-            <Precinct name="Franklin 6" totalVoters="0" ballotsCast="936" voterTurnout="0.00" percentReporting="4" />
-            <Precinct name="Seale 8" totalVoters="0" ballotsCast="210" voterTurnout="0.00" percentReporting="4" />
-            <Precinct name="Benchley 11" totalVoters="0" ballotsCast="742" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="Bald Prairie 4" totalVoters="0" ballotsCast="487" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="Bremond 5" totalVoters="0" ballotsCast="969" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="Franklin 6" totalVoters="0" ballotsCast="937" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="Seale 8" totalVoters="0" ballotsCast="211" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="Benchley 11" totalVoters="0" ballotsCast="750" voterTurnout="0.00" percentReporting="4" />
             <Precinct name="Elliott 13" totalVoters="0" ballotsCast="238" voterTurnout="0.00" percentReporting="4" />
-            <Precinct name="Easterly 16" totalVoters="0" ballotsCast="174" voterTurnout="0.00" percentReporting="4" />
-            <Precinct name="New Baden 19" totalVoters="0" ballotsCast="467" voterTurnout="0.00" percentReporting="4" />
-            <Precinct name="Teal Center 22" totalVoters="0" ballotsCast="786" voterTurnout="0.00" percentReporting="4" />
-            <Precinct name="Christian Faith 23" totalVoters="0" ballotsCast="329" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="Easterly 16" totalVoters="0" ballotsCast="175" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="New Baden 19" totalVoters="0" ballotsCast="468" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="Teal Center 22" totalVoters="0" ballotsCast="805" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="Christian Faith 23" totalVoters="0" ballotsCast="331" voterTurnout="0.00" percentReporting="4" />
         </Precincts>
     </VoterTurnout>
     <Contest key="0004" text="US Senator" voteFor="1" isQuestion="false" precinctsReporting="13" precinctsReported="13">
@@ -39,19 +39,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Ken Paxton" party="REP" totalVotes="4516">
-            <VoteType name="Early Votes" votes="80">
-                <Precinct name="Calvert 1" votes="6" />
+        <Choice key="001" text="REP Ken Paxton" party="REP" totalVotes="4538">
+            <VoteType name="Early Votes" votes="90">
+                <Precinct name="Calvert 1" votes="7" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
-                <Precinct name="Bald Prairie 4" votes="7" />
+                <Precinct name="Bald Prairie 4" votes="8" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="10" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="15" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="4" />
                 <Precinct name="Christian Faith 23" votes="2" />
             </VoteType>
@@ -70,20 +70,20 @@
                 <Precinct name="Teal Center 22" votes="88" />
                 <Precinct name="Christian Faith 23" votes="127" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1104">
+            <VoteType name="EV Mail" votes="1116">
                 <Precinct name="Calvert 1" votes="96" />
-                <Precinct name="Hearne 2" votes="70" />
+                <Precinct name="Hearne 2" votes="72" />
                 <Precinct name="Wheelock 3" votes="119" />
                 <Precinct name="Bald Prairie 4" votes="81" />
-                <Precinct name="Bremond 5" votes="128" />
+                <Precinct name="Bremond 5" votes="134" />
                 <Precinct name="Franklin 6" votes="150" />
                 <Precinct name="Seale 8" votes="103" />
-                <Precinct name="Benchley 11" votes="168" />
+                <Precinct name="Benchley 11" votes="169" />
                 <Precinct name="Elliott 13" votes="28" />
-                <Precinct name="Easterly 16" votes="39" />
+                <Precinct name="Easterly 16" votes="40" />
                 <Precinct name="New Baden 19" votes="83" />
-                <Precinct name="Teal Center 22" votes="17" />
-                <Precinct name="Christian Faith 23" votes="22" />
+                <Precinct name="Teal Center 22" votes="18" />
+                <Precinct name="Christian Faith 23" votes="23" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -101,8 +101,8 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM James Talarico" party="DEM" totalVotes="2248">
-            <VoteType name="Early Votes" votes="135">
+        <Choice key="002" text="DEM James Talarico" party="DEM" totalVotes="2267">
+            <VoteType name="Early Votes" votes="139">
                 <Precinct name="Calvert 1" votes="10" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
@@ -110,12 +110,12 @@
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="12" />
+                <Precinct name="Benchley 11" votes="13" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="71" />
-                <Precinct name="Christian Faith 23" votes="6" />
+                <Precinct name="Teal Center 22" votes="73" />
+                <Precinct name="Christian Faith 23" votes="7" />
             </VoteType>
             <VoteType name="Election Day" votes="1594">
                 <Precinct name="Calvert 1" votes="177" />
@@ -132,9 +132,9 @@
                 <Precinct name="Teal Center 22" votes="413" />
                 <Precinct name="Christian Faith 23" votes="115" />
             </VoteType>
-            <VoteType name="EV Mail" votes="519">
+            <VoteType name="EV Mail" votes="534">
                 <Precinct name="Calvert 1" votes="71" />
-                <Precinct name="Hearne 2" votes="53" />
+                <Precinct name="Hearne 2" votes="54" />
                 <Precinct name="Wheelock 3" votes="24" />
                 <Precinct name="Bald Prairie 4" votes="13" />
                 <Precinct name="Bremond 5" votes="39" />
@@ -144,7 +144,7 @@
                 <Precinct name="Elliott 13" votes="11" />
                 <Precinct name="Easterly 16" votes="11" />
                 <Precinct name="New Baden 19" votes="15" />
-                <Precinct name="Teal Center 22" votes="120" />
+                <Precinct name="Teal Center 22" votes="134" />
                 <Precinct name="Christian Faith 23" votes="48" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -163,7 +163,7 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="003" text="LIB Ted Brown" party="LIB" totalVotes="209">
+        <Choice key="003" text="LIB Ted Brown" party="LIB" totalVotes="211">
             <VoteType name="Early Votes" votes="2">
                 <Precinct name="Calvert 1" votes="0" />
                 <Precinct name="Hearne 2" votes="0" />
@@ -194,15 +194,15 @@
                 <Precinct name="Teal Center 22" votes="18" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
-            <VoteType name="EV Mail" votes="60">
+            <VoteType name="EV Mail" votes="62">
                 <Precinct name="Calvert 1" votes="1" />
                 <Precinct name="Hearne 2" votes="5" />
                 <Precinct name="Wheelock 3" votes="5" />
                 <Precinct name="Bald Prairie 4" votes="5" />
-                <Precinct name="Bremond 5" votes="6" />
+                <Precinct name="Bremond 5" votes="7" />
                 <Precinct name="Franklin 6" votes="8" />
                 <Precinct name="Seale 8" votes="6" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Benchley 11" votes="12" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="3" />
                 <Precinct name="New Baden 19" votes="3" />
@@ -225,9 +225,9 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="005" text="Write-in" party="NON" totalVotes="21">
-            <VoteType name="Early Votes" votes="1">
-                <Precinct name="Calvert 1" votes="0" />
+        <Choice key="005" text="Write-in" party="NON" totalVotes="22">
+            <VoteType name="Early Votes" votes="2">
+                <Precinct name="Calvert 1" votes="1" />
                 <Precinct name="Hearne 2" votes="0" />
                 <Precinct name="Wheelock 3" votes="0" />
                 <Precinct name="Bald Prairie 4" votes="0" />
@@ -304,19 +304,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Pete Sessions" party="REP" totalVotes="4838">
-            <VoteType name="Early Votes" votes="84">
+        <Choice key="001" text="REP Pete Sessions" party="REP" totalVotes="4858">
+            <VoteType name="Early Votes" votes="92">
                 <Precinct name="Calvert 1" votes="6" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="5" />
+                <Precinct name="New Baden 19" votes="6" />
                 <Precinct name="Teal Center 22" votes="4" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -335,20 +335,20 @@
                 <Precinct name="Teal Center 22" votes="96" />
                 <Precinct name="Christian Faith 23" votes="139" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1192">
+            <VoteType name="EV Mail" votes="1204">
                 <Precinct name="Calvert 1" votes="99" />
-                <Precinct name="Hearne 2" votes="75" />
+                <Precinct name="Hearne 2" votes="78" />
                 <Precinct name="Wheelock 3" votes="131" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="139" />
+                <Precinct name="Bremond 5" votes="145" />
                 <Precinct name="Franklin 6" votes="163" />
                 <Precinct name="Seale 8" votes="107" />
-                <Precinct name="Benchley 11" votes="179" />
+                <Precinct name="Benchley 11" votes="180" />
                 <Precinct name="Elliott 13" votes="30" />
-                <Precinct name="Easterly 16" votes="47" />
+                <Precinct name="Easterly 16" votes="48" />
                 <Precinct name="New Baden 19" votes="88" />
                 <Precinct name="Teal Center 22" votes="21" />
-                <Precinct name="Christian Faith 23" votes="25" />
+                <Precinct name="Christian Faith 23" votes="26" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -366,21 +366,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Casey Shepard" party="DEM" totalVotes="2068">
-            <VoteType name="Early Votes" votes="131">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Casey Shepard" party="DEM" totalVotes="2090">
+            <VoteType name="Early Votes" votes="137">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="5" />
-                <Precinct name="Teal Center 22" votes="72" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="74" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1467">
                 <Precinct name="Calvert 1" votes="168" />
@@ -397,19 +397,19 @@
                 <Precinct name="Teal Center 22" votes="420" />
                 <Precinct name="Christian Faith 23" votes="106" />
             </VoteType>
-            <VoteType name="EV Mail" votes="470">
+            <VoteType name="EV Mail" votes="486">
                 <Precinct name="Calvert 1" votes="68" />
                 <Precinct name="Hearne 2" votes="51" />
                 <Precinct name="Wheelock 3" votes="16" />
                 <Precinct name="Bald Prairie 4" votes="11" />
-                <Precinct name="Bremond 5" votes="33" />
+                <Precinct name="Bremond 5" votes="34" />
                 <Precinct name="Franklin 6" votes="31" />
                 <Precinct name="Seale 8" votes="12" />
-                <Precinct name="Benchley 11" votes="57" />
+                <Precinct name="Benchley 11" votes="58" />
                 <Precinct name="Elliott 13" votes="10" />
                 <Precinct name="Easterly 16" votes="7" />
                 <Precinct name="New Baden 19" votes="11" />
-                <Precinct name="Teal Center 22" votes="116" />
+                <Precinct name="Teal Center 22" votes="130" />
                 <Precinct name="Christian Faith 23" votes="47" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -445,19 +445,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Greg Abbott" party="REP" totalVotes="4766">
-            <VoteType name="Early Votes" votes="84">
+        <Choice key="001" text="REP Greg Abbott" party="REP" totalVotes="4787">
+            <VoteType name="Early Votes" votes="93">
                 <Precinct name="Calvert 1" votes="6" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
-                <Precinct name="Bald Prairie 4" votes="7" />
+                <Precinct name="Bald Prairie 4" votes="8" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="12" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="17" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="4" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -476,20 +476,20 @@
                 <Precinct name="Teal Center 22" votes="99" />
                 <Precinct name="Christian Faith 23" votes="136" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1189">
+            <VoteType name="EV Mail" votes="1201">
                 <Precinct name="Calvert 1" votes="98" />
-                <Precinct name="Hearne 2" votes="76" />
+                <Precinct name="Hearne 2" votes="79" />
                 <Precinct name="Wheelock 3" votes="127" />
                 <Precinct name="Bald Prairie 4" votes="85" />
-                <Precinct name="Bremond 5" votes="147" />
+                <Precinct name="Bremond 5" votes="153" />
                 <Precinct name="Franklin 6" votes="161" />
                 <Precinct name="Seale 8" votes="108" />
-                <Precinct name="Benchley 11" votes="176" />
+                <Precinct name="Benchley 11" votes="177" />
                 <Precinct name="Elliott 13" votes="30" />
-                <Precinct name="Easterly 16" votes="47" />
+                <Precinct name="Easterly 16" votes="48" />
                 <Precinct name="New Baden 19" votes="85" />
                 <Precinct name="Teal Center 22" votes="25" />
-                <Precinct name="Christian Faith 23" votes="24" />
+                <Precinct name="Christian Faith 23" votes="25" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -507,21 +507,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Gina Hinojosa" party="DEM" totalVotes="2117">
-            <VoteType name="Early Votes" votes="128">
-                <Precinct name="Calvert 1" votes="9" />
+        <Choice key="002" text="DEM Gina Hinojosa" party="DEM" totalVotes="2136">
+            <VoteType name="Early Votes" votes="134">
+                <Precinct name="Calvert 1" votes="11" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="69" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="71" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1521">
                 <Precinct name="Calvert 1" votes="167" />
@@ -538,7 +538,7 @@
                 <Precinct name="Teal Center 22" votes="408" />
                 <Precinct name="Christian Faith 23" votes="109" />
             </VoteType>
-            <VoteType name="EV Mail" votes="468">
+            <VoteType name="EV Mail" votes="481">
                 <Precinct name="Calvert 1" votes="67" />
                 <Precinct name="Hearne 2" votes="48" />
                 <Precinct name="Wheelock 3" votes="18" />
@@ -550,7 +550,7 @@
                 <Precinct name="Elliott 13" votes="10" />
                 <Precinct name="Easterly 16" votes="7" />
                 <Precinct name="New Baden 19" votes="14" />
-                <Precinct name="Teal Center 22" votes="112" />
+                <Precinct name="Teal Center 22" votes="125" />
                 <Precinct name="Christian Faith 23" votes="45" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -569,7 +569,7 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="003" text="LIB Pat Dixon" party="LIB" totalVotes="137">
+        <Choice key="003" text="LIB Pat Dixon" party="LIB" totalVotes="140">
             <VoteType name="Early Votes" votes="3">
                 <Precinct name="Calvert 1" votes="1" />
                 <Precinct name="Hearne 2" votes="0" />
@@ -600,19 +600,19 @@
                 <Precinct name="Teal Center 22" votes="18" />
                 <Precinct name="Christian Faith 23" votes="1" />
             </VoteType>
-            <VoteType name="EV Mail" votes="35">
+            <VoteType name="EV Mail" votes="38">
                 <Precinct name="Calvert 1" votes="4" />
                 <Precinct name="Hearne 2" votes="3" />
                 <Precinct name="Wheelock 3" votes="5" />
                 <Precinct name="Bald Prairie 4" votes="1" />
-                <Precinct name="Bremond 5" votes="1" />
+                <Precinct name="Bremond 5" votes="2" />
                 <Precinct name="Franklin 6" votes="3" />
                 <Precinct name="Seale 8" votes="1" />
-                <Precinct name="Benchley 11" votes="10" />
+                <Precinct name="Benchley 11" votes="11" />
                 <Precinct name="Elliott 13" votes="0" />
                 <Precinct name="Easterly 16" votes="1" />
                 <Precinct name="New Baden 19" votes="1" />
-                <Precinct name="Teal Center 22" votes="2" />
+                <Precinct name="Teal Center 22" votes="3" />
                 <Precinct name="Christian Faith 23" votes="3" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -710,19 +710,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Dan Patrick" party="REP" totalVotes="4730">
-            <VoteType name="Early Votes" votes="83">
+        <Choice key="001" text="REP Dan Patrick" party="REP" totalVotes="4752">
+            <VoteType name="Early Votes" votes="92">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
-                <Precinct name="Bald Prairie 4" votes="7" />
+                <Precinct name="Bald Prairie 4" votes="8" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="12" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="17" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="4" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -741,20 +741,20 @@
                 <Precinct name="Teal Center 22" votes="92" />
                 <Precinct name="Christian Faith 23" votes="135" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1169">
+            <VoteType name="EV Mail" votes="1182">
                 <Precinct name="Calvert 1" votes="95" />
-                <Precinct name="Hearne 2" votes="76" />
+                <Precinct name="Hearne 2" votes="79" />
                 <Precinct name="Wheelock 3" votes="128" />
                 <Precinct name="Bald Prairie 4" votes="87" />
-                <Precinct name="Bremond 5" votes="136" />
+                <Precinct name="Bremond 5" votes="142" />
                 <Precinct name="Franklin 6" votes="159" />
                 <Precinct name="Seale 8" votes="108" />
-                <Precinct name="Benchley 11" votes="173" />
+                <Precinct name="Benchley 11" votes="174" />
                 <Precinct name="Elliott 13" votes="28" />
-                <Precinct name="Easterly 16" votes="45" />
+                <Precinct name="Easterly 16" votes="46" />
                 <Precinct name="New Baden 19" votes="88" />
-                <Precinct name="Teal Center 22" votes="21" />
-                <Precinct name="Christian Faith 23" votes="25" />
+                <Precinct name="Teal Center 22" votes="22" />
+                <Precinct name="Christian Faith 23" votes="26" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -772,21 +772,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Vikki Goodwin" party="DEM" totalVotes="2061">
-            <VoteType name="Early Votes" votes="130">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Vikki Goodwin" party="DEM" totalVotes="2080">
+            <VoteType name="Early Votes" votes="136">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="70" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="72" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1461">
                 <Precinct name="Calvert 1" votes="171" />
@@ -803,7 +803,7 @@
                 <Precinct name="Teal Center 22" votes="410" />
                 <Precinct name="Christian Faith 23" votes="107" />
             </VoteType>
-            <VoteType name="EV Mail" votes="470">
+            <VoteType name="EV Mail" votes="483">
                 <Precinct name="Calvert 1" votes="70" />
                 <Precinct name="Hearne 2" votes="44" />
                 <Precinct name="Wheelock 3" votes="20" />
@@ -815,7 +815,7 @@
                 <Precinct name="Elliott 13" votes="10" />
                 <Precinct name="Easterly 16" votes="8" />
                 <Precinct name="New Baden 19" votes="10" />
-                <Precinct name="Teal Center 22" votes="117" />
+                <Precinct name="Teal Center 22" votes="130" />
                 <Precinct name="Christian Faith 23" votes="44" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -834,7 +834,7 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="003" text="LIB Anthony Cristo" party="LIB" totalVotes="112">
+        <Choice key="003" text="LIB Anthony Cristo" party="LIB" totalVotes="114">
             <VoteType name="Early Votes" votes="1">
                 <Precinct name="Calvert 1" votes="0" />
                 <Precinct name="Hearne 2" votes="0" />
@@ -865,15 +865,15 @@
                 <Precinct name="Teal Center 22" votes="7" />
                 <Precinct name="Christian Faith 23" votes="2" />
             </VoteType>
-            <VoteType name="EV Mail" votes="25">
+            <VoteType name="EV Mail" votes="27">
                 <Precinct name="Calvert 1" votes="2" />
                 <Precinct name="Hearne 2" votes="3" />
                 <Precinct name="Wheelock 3" votes="1" />
                 <Precinct name="Bald Prairie 4" votes="0" />
-                <Precinct name="Bremond 5" votes="2" />
+                <Precinct name="Bremond 5" votes="3" />
                 <Precinct name="Franklin 6" votes="4" />
                 <Precinct name="Seale 8" votes="1" />
-                <Precinct name="Benchley 11" votes="7" />
+                <Precinct name="Benchley 11" votes="8" />
                 <Precinct name="Elliott 13" votes="0" />
                 <Precinct name="Easterly 16" votes="2" />
                 <Precinct name="New Baden 19" votes="1" />
@@ -1037,19 +1037,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Mayes Middleton" party="REP" totalVotes="4743">
-            <VoteType name="Early Votes" votes="81">
+        <Choice key="001" text="REP Mayes Middleton" party="REP" totalVotes="4763">
+            <VoteType name="Early Votes" votes="89">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="3" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -1068,20 +1068,20 @@
                 <Precinct name="Teal Center 22" votes="92" />
                 <Precinct name="Christian Faith 23" votes="130" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1174">
+            <VoteType name="EV Mail" votes="1186">
                 <Precinct name="Calvert 1" votes="93" />
-                <Precinct name="Hearne 2" votes="75" />
+                <Precinct name="Hearne 2" votes="78" />
                 <Precinct name="Wheelock 3" votes="129" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="138" />
+                <Precinct name="Bremond 5" votes="144" />
                 <Precinct name="Franklin 6" votes="162" />
                 <Precinct name="Seale 8" votes="107" />
-                <Precinct name="Benchley 11" votes="178" />
+                <Precinct name="Benchley 11" votes="179" />
                 <Precinct name="Elliott 13" votes="29" />
-                <Precinct name="Easterly 16" votes="44" />
+                <Precinct name="Easterly 16" votes="45" />
                 <Precinct name="New Baden 19" votes="86" />
                 <Precinct name="Teal Center 22" votes="21" />
-                <Precinct name="Christian Faith 23" votes="24" />
+                <Precinct name="Christian Faith 23" votes="25" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -1099,21 +1099,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Nathan Johnson" party="DEM" totalVotes="2095">
-            <VoteType name="Early Votes" votes="132">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Nathan Johnson" party="DEM" totalVotes="2116">
+            <VoteType name="Early Votes" votes="138">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="72" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="74" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1494">
                 <Precinct name="Calvert 1" votes="169" />
@@ -1130,19 +1130,19 @@
                 <Precinct name="Teal Center 22" votes="419" />
                 <Precinct name="Christian Faith 23" votes="111" />
             </VoteType>
-            <VoteType name="EV Mail" votes="469">
+            <VoteType name="EV Mail" votes="484">
                 <Precinct name="Calvert 1" votes="72" />
                 <Precinct name="Hearne 2" votes="45" />
                 <Precinct name="Wheelock 3" votes="18" />
                 <Precinct name="Bald Prairie 4" votes="9" />
-                <Precinct name="Bremond 5" votes="30" />
+                <Precinct name="Bremond 5" votes="31" />
                 <Precinct name="Franklin 6" votes="32" />
                 <Precinct name="Seale 8" votes="14" />
                 <Precinct name="Benchley 11" votes="55" />
                 <Precinct name="Elliott 13" votes="10" />
                 <Precinct name="Easterly 16" votes="9" />
                 <Precinct name="New Baden 19" votes="10" />
-                <Precinct name="Teal Center 22" votes="118" />
+                <Precinct name="Teal Center 22" votes="132" />
                 <Precinct name="Christian Faith 23" votes="47" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -1161,7 +1161,7 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="003" text="LIB Tom Oxford" party="LIB" totalVotes="104">
+        <Choice key="003" text="LIB Tom Oxford" party="LIB" totalVotes="105">
             <VoteType name="Early Votes" votes="1">
                 <Precinct name="Calvert 1" votes="0" />
                 <Precinct name="Hearne 2" votes="0" />
@@ -1192,7 +1192,7 @@
                 <Precinct name="Teal Center 22" votes="10" />
                 <Precinct name="Christian Faith 23" votes="2" />
             </VoteType>
-            <VoteType name="EV Mail" votes="30">
+            <VoteType name="EV Mail" votes="31">
                 <Precinct name="Calvert 1" votes="3" />
                 <Precinct name="Hearne 2" votes="5" />
                 <Precinct name="Wheelock 3" votes="3" />
@@ -1200,7 +1200,7 @@
                 <Precinct name="Bremond 5" votes="2" />
                 <Precinct name="Franklin 6" votes="1" />
                 <Precinct name="Seale 8" votes="1" />
-                <Precinct name="Benchley 11" votes="7" />
+                <Precinct name="Benchley 11" votes="8" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="5" />
@@ -1240,19 +1240,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Don Huffines" party="REP" totalVotes="4721">
-            <VoteType name="Early Votes" votes="80">
+        <Choice key="001" text="REP Don Huffines" party="REP" totalVotes="4741">
+            <VoteType name="Early Votes" votes="88">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="2" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -1271,20 +1271,20 @@
                 <Precinct name="Teal Center 22" votes="92" />
                 <Precinct name="Christian Faith 23" votes="129" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1162">
+            <VoteType name="EV Mail" votes="1174">
                 <Precinct name="Calvert 1" votes="92" />
-                <Precinct name="Hearne 2" votes="74" />
+                <Precinct name="Hearne 2" votes="77" />
                 <Precinct name="Wheelock 3" votes="128" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="134" />
+                <Precinct name="Bremond 5" votes="140" />
                 <Precinct name="Franklin 6" votes="158" />
                 <Precinct name="Seale 8" votes="108" />
-                <Precinct name="Benchley 11" votes="181" />
+                <Precinct name="Benchley 11" votes="182" />
                 <Precinct name="Elliott 13" votes="27" />
-                <Precinct name="Easterly 16" votes="44" />
+                <Precinct name="Easterly 16" votes="45" />
                 <Precinct name="New Baden 19" votes="86" />
                 <Precinct name="Teal Center 22" votes="19" />
-                <Precinct name="Christian Faith 23" votes="23" />
+                <Precinct name="Christian Faith 23" votes="24" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -1302,21 +1302,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Sarah Eckhardt" party="DEM" totalVotes="2056">
-            <VoteType name="Early Votes" votes="132">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Sarah Eckhardt" party="DEM" totalVotes="2074">
+            <VoteType name="Early Votes" votes="138">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="72" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="74" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1454">
                 <Precinct name="Calvert 1" votes="167" />
@@ -1333,7 +1333,7 @@
                 <Precinct name="Teal Center 22" votes="404" />
                 <Precinct name="Christian Faith 23" votes="110" />
             </VoteType>
-            <VoteType name="EV Mail" votes="470">
+            <VoteType name="EV Mail" votes="482">
                 <Precinct name="Calvert 1" votes="70" />
                 <Precinct name="Hearne 2" votes="44" />
                 <Precinct name="Wheelock 3" votes="20" />
@@ -1345,7 +1345,7 @@
                 <Precinct name="Elliott 13" votes="11" />
                 <Precinct name="Easterly 16" votes="10" />
                 <Precinct name="New Baden 19" votes="11" />
-                <Precinct name="Teal Center 22" votes="114" />
+                <Precinct name="Teal Center 22" votes="126" />
                 <Precinct name="Christian Faith 23" votes="47" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -1364,7 +1364,7 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="003" text="LIB V. Alonzo Echavarria-Garza" party="LIB" totalVotes="114">
+        <Choice key="003" text="LIB V. Alonzo Echavarria-Garza" party="LIB" totalVotes="116">
             <VoteType name="Early Votes" votes="1">
                 <Precinct name="Calvert 1" votes="0" />
                 <Precinct name="Hearne 2" votes="0" />
@@ -1395,15 +1395,15 @@
                 <Precinct name="Teal Center 22" votes="20" />
                 <Precinct name="Christian Faith 23" votes="3" />
             </VoteType>
-            <VoteType name="EV Mail" votes="24">
+            <VoteType name="EV Mail" votes="26">
                 <Precinct name="Calvert 1" votes="4" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="1" />
                 <Precinct name="Bald Prairie 4" votes="0" />
-                <Precinct name="Bremond 5" votes="2" />
+                <Precinct name="Bremond 5" votes="3" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="0" />
-                <Precinct name="Benchley 11" votes="3" />
+                <Precinct name="Benchley 11" votes="4" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="2" />
@@ -1505,19 +1505,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Dawn Buckingham" party="REP" totalVotes="4717">
-            <VoteType name="Early Votes" votes="79">
+        <Choice key="001" text="REP Dawn Buckingham" party="REP" totalVotes="4737">
+            <VoteType name="Early Votes" votes="87">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="6" />
                 <Precinct name="Bremond 5" votes="16" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="3" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -1536,20 +1536,20 @@
                 <Precinct name="Teal Center 22" votes="91" />
                 <Precinct name="Christian Faith 23" votes="129" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1163">
+            <VoteType name="EV Mail" votes="1175">
                 <Precinct name="Calvert 1" votes="95" />
-                <Precinct name="Hearne 2" votes="69" />
+                <Precinct name="Hearne 2" votes="72" />
                 <Precinct name="Wheelock 3" votes="131" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="135" />
+                <Precinct name="Bremond 5" votes="141" />
                 <Precinct name="Franklin 6" votes="161" />
                 <Precinct name="Seale 8" votes="108" />
-                <Precinct name="Benchley 11" votes="175" />
+                <Precinct name="Benchley 11" votes="176" />
                 <Precinct name="Elliott 13" votes="28" />
-                <Precinct name="Easterly 16" votes="43" />
+                <Precinct name="Easterly 16" votes="44" />
                 <Precinct name="New Baden 19" votes="85" />
                 <Precinct name="Teal Center 22" votes="21" />
-                <Precinct name="Christian Faith 23" votes="24" />
+                <Precinct name="Christian Faith 23" votes="25" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -1567,21 +1567,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Benjamin Flores" party="DEM" totalVotes="2066">
-            <VoteType name="Early Votes" votes="129">
-                <Precinct name="Calvert 1" votes="9" />
+        <Choice key="002" text="DEM Benjamin Flores" party="DEM" totalVotes="2086">
+            <VoteType name="Early Votes" votes="135">
+                <Precinct name="Calvert 1" votes="11" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="9" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="69" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="71" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1468">
                 <Precinct name="Calvert 1" votes="170" />
@@ -1598,19 +1598,19 @@
                 <Precinct name="Teal Center 22" votes="415" />
                 <Precinct name="Christian Faith 23" votes="109" />
             </VoteType>
-            <VoteType name="EV Mail" votes="469">
+            <VoteType name="EV Mail" votes="483">
                 <Precinct name="Calvert 1" votes="71" />
                 <Precinct name="Hearne 2" votes="51" />
                 <Precinct name="Wheelock 3" votes="16" />
                 <Precinct name="Bald Prairie 4" votes="11" />
-                <Precinct name="Bremond 5" votes="29" />
+                <Precinct name="Bremond 5" votes="30" />
                 <Precinct name="Franklin 6" votes="34" />
                 <Precinct name="Seale 8" votes="12" />
                 <Precinct name="Benchley 11" votes="55" />
                 <Precinct name="Elliott 13" votes="9" />
                 <Precinct name="Easterly 16" votes="9" />
                 <Precinct name="New Baden 19" votes="11" />
-                <Precinct name="Teal Center 22" votes="115" />
+                <Precinct name="Teal Center 22" votes="128" />
                 <Precinct name="Christian Faith 23" votes="46" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -1629,7 +1629,7 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="003" text="LIB Neill Snider" party="LIB" totalVotes="100">
+        <Choice key="003" text="LIB Neill Snider" party="LIB" totalVotes="101">
             <VoteType name="Early Votes" votes="1">
                 <Precinct name="Calvert 1" votes="0" />
                 <Precinct name="Hearne 2" votes="0" />
@@ -1660,7 +1660,7 @@
                 <Precinct name="Teal Center 22" votes="8" />
                 <Precinct name="Christian Faith 23" votes="2" />
             </VoteType>
-            <VoteType name="EV Mail" votes="28">
+            <VoteType name="EV Mail" votes="29">
                 <Precinct name="Calvert 1" votes="2" />
                 <Precinct name="Hearne 2" votes="3" />
                 <Precinct name="Wheelock 3" votes="2" />
@@ -1668,7 +1668,7 @@
                 <Precinct name="Bremond 5" votes="2" />
                 <Precinct name="Franklin 6" votes="1" />
                 <Precinct name="Seale 8" votes="2" />
-                <Precinct name="Benchley 11" votes="8" />
+                <Precinct name="Benchley 11" votes="9" />
                 <Precinct name="Elliott 13" votes="2" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="4" />
@@ -1708,19 +1708,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Nate Sheets" party="REP" totalVotes="4688">
-            <VoteType name="Early Votes" votes="78">
+        <Choice key="001" text="REP Nate Sheets" party="REP" totalVotes="4707">
+            <VoteType name="Early Votes" votes="85">
                 <Precinct name="Calvert 1" votes="4" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="16" />
                 <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="2" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -1739,20 +1739,20 @@
                 <Precinct name="Teal Center 22" votes="95" />
                 <Precinct name="Christian Faith 23" votes="131" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1155">
+            <VoteType name="EV Mail" votes="1167">
                 <Precinct name="Calvert 1" votes="90" />
-                <Precinct name="Hearne 2" votes="73" />
+                <Precinct name="Hearne 2" votes="76" />
                 <Precinct name="Wheelock 3" votes="129" />
                 <Precinct name="Bald Prairie 4" votes="86" />
-                <Precinct name="Bremond 5" votes="132" />
+                <Precinct name="Bremond 5" votes="138" />
                 <Precinct name="Franklin 6" votes="160" />
                 <Precinct name="Seale 8" votes="106" />
-                <Precinct name="Benchley 11" votes="179" />
+                <Precinct name="Benchley 11" votes="180" />
                 <Precinct name="Elliott 13" votes="27" />
-                <Precinct name="Easterly 16" votes="45" />
+                <Precinct name="Easterly 16" votes="46" />
                 <Precinct name="New Baden 19" votes="85" />
                 <Precinct name="Teal Center 22" votes="19" />
-                <Precinct name="Christian Faith 23" votes="24" />
+                <Precinct name="Christian Faith 23" votes="25" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -1770,21 +1770,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Clayton Tucker" party="DEM" totalVotes="2094">
-            <VoteType name="Early Votes" votes="131">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Clayton Tucker" party="DEM" totalVotes="2113">
+            <VoteType name="Early Votes" votes="137">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="71" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="73" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1492">
                 <Precinct name="Calvert 1" votes="171" />
@@ -1801,7 +1801,7 @@
                 <Precinct name="Teal Center 22" votes="411" />
                 <Precinct name="Christian Faith 23" votes="107" />
             </VoteType>
-            <VoteType name="EV Mail" votes="471">
+            <VoteType name="EV Mail" votes="484">
                 <Precinct name="Calvert 1" votes="75" />
                 <Precinct name="Hearne 2" votes="47" />
                 <Precinct name="Wheelock 3" votes="18" />
@@ -1813,7 +1813,7 @@
                 <Precinct name="Elliott 13" votes="11" />
                 <Precinct name="Easterly 16" votes="9" />
                 <Precinct name="New Baden 19" votes="10" />
-                <Precinct name="Teal Center 22" votes="115" />
+                <Precinct name="Teal Center 22" votes="128" />
                 <Precinct name="Christian Faith 23" votes="46" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -1832,7 +1832,7 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="003" text="LIB Austin R. Kelly" party="LIB" totalVotes="109">
+        <Choice key="003" text="LIB Austin R. Kelly" party="LIB" totalVotes="111">
             <VoteType name="Early Votes" votes="2">
                 <Precinct name="Calvert 1" votes="0" />
                 <Precinct name="Hearne 2" votes="0" />
@@ -1863,15 +1863,15 @@
                 <Precinct name="Teal Center 22" votes="10" />
                 <Precinct name="Christian Faith 23" votes="2" />
             </VoteType>
-            <VoteType name="EV Mail" votes="32">
+            <VoteType name="EV Mail" votes="34">
                 <Precinct name="Calvert 1" votes="2" />
                 <Precinct name="Hearne 2" votes="2" />
                 <Precinct name="Wheelock 3" votes="2" />
                 <Precinct name="Bald Prairie 4" votes="2" />
-                <Precinct name="Bremond 5" votes="4" />
+                <Precinct name="Bremond 5" votes="5" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="0" />
-                <Precinct name="Benchley 11" votes="8" />
+                <Precinct name="Benchley 11" votes="9" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="4" />
@@ -1911,19 +1911,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Bo French" party="REP" totalVotes="4704">
-            <VoteType name="Early Votes" votes="78">
+        <Choice key="001" text="REP Bo French" party="REP" totalVotes="4724">
+            <VoteType name="Early Votes" votes="86">
                 <Precinct name="Calvert 1" votes="4" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="6" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="2" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -1942,20 +1942,20 @@
                 <Precinct name="Teal Center 22" votes="91" />
                 <Precinct name="Christian Faith 23" votes="131" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1172">
+            <VoteType name="EV Mail" votes="1184">
                 <Precinct name="Calvert 1" votes="92" />
-                <Precinct name="Hearne 2" votes="76" />
+                <Precinct name="Hearne 2" votes="79" />
                 <Precinct name="Wheelock 3" votes="130" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="135" />
+                <Precinct name="Bremond 5" votes="141" />
                 <Precinct name="Franklin 6" votes="164" />
                 <Precinct name="Seale 8" votes="108" />
-                <Precinct name="Benchley 11" votes="181" />
+                <Precinct name="Benchley 11" votes="182" />
                 <Precinct name="Elliott 13" votes="26" />
-                <Precinct name="Easterly 16" votes="44" />
+                <Precinct name="Easterly 16" votes="45" />
                 <Precinct name="New Baden 19" votes="86" />
                 <Precinct name="Teal Center 22" votes="19" />
-                <Precinct name="Christian Faith 23" votes="23" />
+                <Precinct name="Christian Faith 23" votes="24" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -1973,21 +1973,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Jon Rosenthal" party="DEM" totalVotes="2069">
-            <VoteType name="Early Votes" votes="129">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Jon Rosenthal" party="DEM" totalVotes="2089">
+            <VoteType name="Early Votes" votes="135">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="7" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="70" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="72" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1478">
                 <Precinct name="Calvert 1" votes="169" />
@@ -2004,7 +2004,7 @@
                 <Precinct name="Teal Center 22" votes="410" />
                 <Precinct name="Christian Faith 23" votes="107" />
             </VoteType>
-            <VoteType name="EV Mail" votes="462">
+            <VoteType name="EV Mail" votes="476">
                 <Precinct name="Calvert 1" votes="72" />
                 <Precinct name="Hearne 2" votes="42" />
                 <Precinct name="Wheelock 3" votes="17" />
@@ -2016,7 +2016,7 @@
                 <Precinct name="Elliott 13" votes="12" />
                 <Precinct name="Easterly 16" votes="9" />
                 <Precinct name="New Baden 19" votes="10" />
-                <Precinct name="Teal Center 22" votes="117" />
+                <Precinct name="Teal Center 22" votes="131" />
                 <Precinct name="Christian Faith 23" votes="48" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -2035,7 +2035,7 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="003" text="LIB Arthur DiBianca" party="LIB" totalVotes="108">
+        <Choice key="003" text="LIB Arthur DiBianca" party="LIB" totalVotes="110">
             <VoteType name="Early Votes" votes="2">
                 <Precinct name="Calvert 1" votes="0" />
                 <Precinct name="Hearne 2" votes="0" />
@@ -2066,15 +2066,15 @@
                 <Precinct name="Teal Center 22" votes="10" />
                 <Precinct name="Christian Faith 23" votes="5" />
             </VoteType>
-            <VoteType name="EV Mail" votes="26">
+            <VoteType name="EV Mail" votes="28">
                 <Precinct name="Calvert 1" votes="3" />
                 <Precinct name="Hearne 2" votes="4" />
                 <Precinct name="Wheelock 3" votes="2" />
                 <Precinct name="Bald Prairie 4" votes="0" />
-                <Precinct name="Bremond 5" votes="3" />
+                <Precinct name="Bremond 5" votes="4" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="0" />
-                <Precinct name="Benchley 11" votes="3" />
+                <Precinct name="Benchley 11" votes="4" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="1" />
                 <Precinct name="New Baden 19" votes="4" />
@@ -2114,19 +2114,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Jimmy Blacklock" party="REP" totalVotes="4727">
-            <VoteType name="Early Votes" votes="80">
+        <Choice key="001" text="REP Jimmy Blacklock" party="REP" totalVotes="4746">
+            <VoteType name="Early Votes" votes="87">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="6" />
                 <Precinct name="Bremond 5" votes="17" />
                 <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="3" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -2145,20 +2145,20 @@
                 <Precinct name="Teal Center 22" votes="92" />
                 <Precinct name="Christian Faith 23" votes="129" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1175">
+            <VoteType name="EV Mail" votes="1187">
                 <Precinct name="Calvert 1" votes="97" />
-                <Precinct name="Hearne 2" votes="79" />
+                <Precinct name="Hearne 2" votes="82" />
                 <Precinct name="Wheelock 3" votes="126" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="137" />
+                <Precinct name="Bremond 5" votes="143" />
                 <Precinct name="Franklin 6" votes="161" />
                 <Precinct name="Seale 8" votes="105" />
-                <Precinct name="Benchley 11" votes="183" />
+                <Precinct name="Benchley 11" votes="184" />
                 <Precinct name="Elliott 13" votes="28" />
-                <Precinct name="Easterly 16" votes="45" />
+                <Precinct name="Easterly 16" votes="46" />
                 <Precinct name="New Baden 19" votes="83" />
                 <Precinct name="Teal Center 22" votes="20" />
-                <Precinct name="Christian Faith 23" votes="23" />
+                <Precinct name="Christian Faith 23" votes="24" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -2176,21 +2176,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Maggie Ellis" party="DEM" totalVotes="2044">
-            <VoteType name="Early Votes" votes="128">
-                <Precinct name="Calvert 1" votes="9" />
+        <Choice key="002" text="DEM Maggie Ellis" party="DEM" totalVotes="2065">
+            <VoteType name="Early Votes" votes="134">
+                <Precinct name="Calvert 1" votes="11" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="69" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="71" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1467">
                 <Precinct name="Calvert 1" votes="168" />
@@ -2207,19 +2207,19 @@
                 <Precinct name="Teal Center 22" votes="411" />
                 <Precinct name="Christian Faith 23" votes="108" />
             </VoteType>
-            <VoteType name="EV Mail" votes="449">
+            <VoteType name="EV Mail" votes="464">
                 <Precinct name="Calvert 1" votes="66" />
                 <Precinct name="Hearne 2" votes="40" />
                 <Precinct name="Wheelock 3" votes="19" />
                 <Precinct name="Bald Prairie 4" votes="10" />
-                <Precinct name="Bremond 5" votes="28" />
+                <Precinct name="Bremond 5" votes="29" />
                 <Precinct name="Franklin 6" votes="29" />
                 <Precinct name="Seale 8" votes="12" />
-                <Precinct name="Benchley 11" votes="54" />
+                <Precinct name="Benchley 11" votes="55" />
                 <Precinct name="Elliott 13" votes="11" />
                 <Precinct name="Easterly 16" votes="8" />
                 <Precinct name="New Baden 19" votes="12" />
-                <Precinct name="Teal Center 22" votes="114" />
+                <Precinct name="Teal Center 22" votes="127" />
                 <Precinct name="Christian Faith 23" votes="46" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -2255,19 +2255,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP James P. Sullivan" party="REP" totalVotes="4814">
-            <VoteType name="Early Votes" votes="82">
+        <Choice key="001" text="REP James P. Sullivan" party="REP" totalVotes="4835">
+            <VoteType name="Early Votes" votes="90">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="12" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="17" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="3" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -2286,20 +2286,20 @@
                 <Precinct name="Teal Center 22" votes="104" />
                 <Precinct name="Christian Faith 23" votes="134" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1195">
+            <VoteType name="EV Mail" votes="1208">
                 <Precinct name="Calvert 1" votes="95" />
-                <Precinct name="Hearne 2" votes="76" />
+                <Precinct name="Hearne 2" votes="79" />
                 <Precinct name="Wheelock 3" votes="130" />
                 <Precinct name="Bald Prairie 4" votes="89" />
-                <Precinct name="Bremond 5" votes="138" />
+                <Precinct name="Bremond 5" votes="145" />
                 <Precinct name="Franklin 6" votes="164" />
                 <Precinct name="Seale 8" votes="110" />
-                <Precinct name="Benchley 11" votes="182" />
+                <Precinct name="Benchley 11" votes="183" />
                 <Precinct name="Elliott 13" votes="29" />
-                <Precinct name="Easterly 16" votes="46" />
+                <Precinct name="Easterly 16" votes="47" />
                 <Precinct name="New Baden 19" votes="88" />
                 <Precinct name="Teal Center 22" votes="24" />
-                <Precinct name="Christian Faith 23" votes="24" />
+                <Precinct name="Christian Faith 23" votes="25" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -2317,21 +2317,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Chari Kelly" party="DEM" totalVotes="2059">
-            <VoteType name="Early Votes" votes="133">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Chari Kelly" party="DEM" totalVotes="2079">
+            <VoteType name="Early Votes" votes="139">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="73" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="75" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1467">
                 <Precinct name="Calvert 1" votes="168" />
@@ -2348,7 +2348,7 @@
                 <Precinct name="Teal Center 22" votes="412" />
                 <Precinct name="Christian Faith 23" votes="108" />
             </VoteType>
-            <VoteType name="EV Mail" votes="459">
+            <VoteType name="EV Mail" votes="473">
                 <Precinct name="Calvert 1" votes="72" />
                 <Precinct name="Hearne 2" votes="46" />
                 <Precinct name="Wheelock 3" votes="19" />
@@ -2356,11 +2356,11 @@
                 <Precinct name="Bremond 5" votes="31" />
                 <Precinct name="Franklin 6" votes="28" />
                 <Precinct name="Seale 8" votes="11" />
-                <Precinct name="Benchley 11" votes="55" />
+                <Precinct name="Benchley 11" votes="56" />
                 <Precinct name="Elliott 13" votes="10" />
                 <Precinct name="Easterly 16" votes="8" />
                 <Precinct name="New Baden 19" votes="11" />
-                <Precinct name="Teal Center 22" votes="110" />
+                <Precinct name="Teal Center 22" votes="123" />
                 <Precinct name="Christian Faith 23" votes="48" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -2396,19 +2396,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Kyle Hawkins" party="REP" totalVotes="4769">
-            <VoteType name="Early Votes" votes="80">
+        <Choice key="001" text="REP Kyle Hawkins" party="REP" totalVotes="4789">
+            <VoteType name="Early Votes" votes="88">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="2" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -2427,20 +2427,20 @@
                 <Precinct name="Teal Center 22" votes="93" />
                 <Precinct name="Christian Faith 23" votes="131" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1186">
+            <VoteType name="EV Mail" votes="1198">
                 <Precinct name="Calvert 1" votes="95" />
-                <Precinct name="Hearne 2" votes="76" />
+                <Precinct name="Hearne 2" votes="79" />
                 <Precinct name="Wheelock 3" votes="132" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="137" />
+                <Precinct name="Bremond 5" votes="143" />
                 <Precinct name="Franklin 6" votes="162" />
                 <Precinct name="Seale 8" votes="108" />
-                <Precinct name="Benchley 11" votes="180" />
+                <Precinct name="Benchley 11" votes="181" />
                 <Precinct name="Elliott 13" votes="29" />
-                <Precinct name="Easterly 16" votes="48" />
+                <Precinct name="Easterly 16" votes="49" />
                 <Precinct name="New Baden 19" votes="87" />
                 <Precinct name="Teal Center 22" votes="20" />
-                <Precinct name="Christian Faith 23" votes="24" />
+                <Precinct name="Christian Faith 23" votes="25" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -2458,21 +2458,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Kristen Hawkins" party="DEM" totalVotes="2111">
-            <VoteType name="Early Votes" votes="133">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Kristen Hawkins" party="DEM" totalVotes="2132">
+            <VoteType name="Early Votes" votes="139">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="73" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="75" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1508">
                 <Precinct name="Calvert 1" votes="173" />
@@ -2489,19 +2489,19 @@
                 <Precinct name="Teal Center 22" votes="424" />
                 <Precinct name="Christian Faith 23" votes="111" />
             </VoteType>
-            <VoteType name="EV Mail" votes="470">
+            <VoteType name="EV Mail" votes="485">
                 <Precinct name="Calvert 1" votes="72" />
                 <Precinct name="Hearne 2" votes="45" />
                 <Precinct name="Wheelock 3" votes="17" />
                 <Precinct name="Bald Prairie 4" votes="11" />
-                <Precinct name="Bremond 5" votes="31" />
+                <Precinct name="Bremond 5" votes="32" />
                 <Precinct name="Franklin 6" votes="31" />
                 <Precinct name="Seale 8" votes="13" />
-                <Precinct name="Benchley 11" votes="57" />
+                <Precinct name="Benchley 11" votes="58" />
                 <Precinct name="Elliott 13" votes="10" />
                 <Precinct name="Easterly 16" votes="7" />
                 <Precinct name="New Baden 19" votes="11" />
-                <Precinct name="Teal Center 22" votes="119" />
+                <Precinct name="Teal Center 22" votes="132" />
                 <Precinct name="Christian Faith 23" votes="46" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -2537,19 +2537,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Brett Busby" party="REP" totalVotes="4790">
-            <VoteType name="Early Votes" votes="81">
+        <Choice key="001" text="REP Brett Busby" party="REP" totalVotes="4810">
+            <VoteType name="Early Votes" votes="89">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="8" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="16" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="3" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -2568,20 +2568,20 @@
                 <Precinct name="Teal Center 22" votes="99" />
                 <Precinct name="Christian Faith 23" votes="130" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1189">
+            <VoteType name="EV Mail" votes="1201">
                 <Precinct name="Calvert 1" votes="97" />
-                <Precinct name="Hearne 2" votes="76" />
+                <Precinct name="Hearne 2" votes="79" />
                 <Precinct name="Wheelock 3" votes="128" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="140" />
+                <Precinct name="Bremond 5" votes="146" />
                 <Precinct name="Franklin 6" votes="163" />
                 <Precinct name="Seale 8" votes="108" />
-                <Precinct name="Benchley 11" votes="183" />
+                <Precinct name="Benchley 11" votes="184" />
                 <Precinct name="Elliott 13" votes="29" />
-                <Precinct name="Easterly 16" votes="43" />
+                <Precinct name="Easterly 16" votes="44" />
                 <Precinct name="New Baden 19" votes="87" />
                 <Precinct name="Teal Center 22" votes="22" />
-                <Precinct name="Christian Faith 23" votes="25" />
+                <Precinct name="Christian Faith 23" votes="26" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -2599,21 +2599,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Gisela D. Triana" party="DEM" totalVotes="2058">
-            <VoteType name="Early Votes" votes="132">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Gisela D. Triana" party="DEM" totalVotes="2079">
+            <VoteType name="Early Votes" votes="138">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="5" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="73" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="75" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1461">
                 <Precinct name="Calvert 1" votes="167" />
@@ -2630,19 +2630,19 @@
                 <Precinct name="Teal Center 22" votes="414" />
                 <Precinct name="Christian Faith 23" votes="108" />
             </VoteType>
-            <VoteType name="EV Mail" votes="465">
+            <VoteType name="EV Mail" votes="480">
                 <Precinct name="Calvert 1" votes="69" />
                 <Precinct name="Hearne 2" votes="47" />
                 <Precinct name="Wheelock 3" votes="20" />
                 <Precinct name="Bald Prairie 4" votes="11" />
-                <Precinct name="Bremond 5" votes="29" />
+                <Precinct name="Bremond 5" votes="30" />
                 <Precinct name="Franklin 6" votes="31" />
                 <Precinct name="Seale 8" votes="12" />
-                <Precinct name="Benchley 11" votes="54" />
+                <Precinct name="Benchley 11" votes="55" />
                 <Precinct name="Elliott 13" votes="10" />
                 <Precinct name="Easterly 16" votes="10" />
                 <Precinct name="New Baden 19" votes="11" />
-                <Precinct name="Teal Center 22" votes="115" />
+                <Precinct name="Teal Center 22" votes="128" />
                 <Precinct name="Christian Faith 23" votes="46" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -2678,19 +2678,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Thomas Smith" party="REP" totalVotes="4757">
-            <VoteType name="Early Votes" votes="83">
+        <Choice key="001" text="REP Thomas Smith" party="REP" totalVotes="4778">
+            <VoteType name="Early Votes" votes="91">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="8" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="4" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -2709,20 +2709,20 @@
                 <Precinct name="Teal Center 22" votes="95" />
                 <Precinct name="Christian Faith 23" votes="130" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1182">
+            <VoteType name="EV Mail" votes="1195">
                 <Precinct name="Calvert 1" votes="93" />
-                <Precinct name="Hearne 2" votes="76" />
+                <Precinct name="Hearne 2" votes="79" />
                 <Precinct name="Wheelock 3" votes="132" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="140" />
+                <Precinct name="Bremond 5" votes="146" />
                 <Precinct name="Franklin 6" votes="161" />
                 <Precinct name="Seale 8" votes="109" />
-                <Precinct name="Benchley 11" votes="179" />
+                <Precinct name="Benchley 11" votes="180" />
                 <Precinct name="Elliott 13" votes="28" />
-                <Precinct name="Easterly 16" votes="43" />
+                <Precinct name="Easterly 16" votes="44" />
                 <Precinct name="New Baden 19" votes="86" />
-                <Precinct name="Teal Center 22" votes="24" />
-                <Precinct name="Christian Faith 23" votes="23" />
+                <Precinct name="Teal Center 22" votes="25" />
+                <Precinct name="Christian Faith 23" votes="24" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -2740,21 +2740,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Okey Anyiam" party="DEM" totalVotes="1967">
-            <VoteType name="Early Votes" votes="127">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Okey Anyiam" party="DEM" totalVotes="1986">
+            <VoteType name="Early Votes" votes="133">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="4" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="7" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="70" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="72" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1403">
                 <Precinct name="Calvert 1" votes="159" />
@@ -2771,19 +2771,19 @@
                 <Precinct name="Teal Center 22" votes="412" />
                 <Precinct name="Christian Faith 23" votes="107" />
             </VoteType>
-            <VoteType name="EV Mail" votes="437">
+            <VoteType name="EV Mail" votes="450">
                 <Precinct name="Calvert 1" votes="68" />
                 <Precinct name="Hearne 2" votes="41" />
                 <Precinct name="Wheelock 3" votes="17" />
                 <Precinct name="Bald Prairie 4" votes="10" />
-                <Precinct name="Bremond 5" votes="27" />
+                <Precinct name="Bremond 5" votes="28" />
                 <Precinct name="Franklin 6" votes="29" />
                 <Precinct name="Seale 8" votes="12" />
                 <Precinct name="Benchley 11" votes="48" />
                 <Precinct name="Elliott 13" votes="8" />
                 <Precinct name="Easterly 16" votes="7" />
                 <Precinct name="New Baden 19" votes="10" />
-                <Precinct name="Teal Center 22" votes="114" />
+                <Precinct name="Teal Center 22" votes="126" />
                 <Precinct name="Christian Faith 23" votes="46" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -2802,7 +2802,7 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="003" text="LIB Mark Ash" party="LIB" totalVotes="130">
+        <Choice key="003" text="LIB Mark Ash" party="LIB" totalVotes="131">
             <VoteType name="Early Votes" votes="1">
                 <Precinct name="Calvert 1" votes="0" />
                 <Precinct name="Hearne 2" votes="0" />
@@ -2833,7 +2833,7 @@
                 <Precinct name="Teal Center 22" votes="11" />
                 <Precinct name="Christian Faith 23" votes="3" />
             </VoteType>
-            <VoteType name="EV Mail" votes="31">
+            <VoteType name="EV Mail" votes="32">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="4" />
                 <Precinct name="Wheelock 3" votes="0" />
@@ -2841,7 +2841,7 @@
                 <Precinct name="Bremond 5" votes="2" />
                 <Precinct name="Franklin 6" votes="3" />
                 <Precinct name="Seale 8" votes="0" />
-                <Precinct name="Benchley 11" votes="6" />
+                <Precinct name="Benchley 11" votes="7" />
                 <Precinct name="Elliott 13" votes="2" />
                 <Precinct name="Easterly 16" votes="3" />
                 <Precinct name="New Baden 19" votes="3" />
@@ -2881,19 +2881,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Kevin Patrick Yeary" party="REP" totalVotes="4764">
-            <VoteType name="Early Votes" votes="82">
+        <Choice key="001" text="REP Kevin Patrick Yeary" party="REP" totalVotes="4783">
+            <VoteType name="Early Votes" votes="89">
                 <Precinct name="Calvert 1" votes="6" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="15" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="3" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -2912,20 +2912,20 @@
                 <Precinct name="Teal Center 22" votes="99" />
                 <Precinct name="Christian Faith 23" votes="130" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1181">
+            <VoteType name="EV Mail" votes="1193">
                 <Precinct name="Calvert 1" votes="93" />
-                <Precinct name="Hearne 2" votes="74" />
+                <Precinct name="Hearne 2" votes="77" />
                 <Precinct name="Wheelock 3" votes="130" />
                 <Precinct name="Bald Prairie 4" votes="86" />
-                <Precinct name="Bremond 5" votes="140" />
+                <Precinct name="Bremond 5" votes="146" />
                 <Precinct name="Franklin 6" votes="160" />
                 <Precinct name="Seale 8" votes="109" />
-                <Precinct name="Benchley 11" votes="184" />
+                <Precinct name="Benchley 11" votes="185" />
                 <Precinct name="Elliott 13" votes="30" />
-                <Precinct name="Easterly 16" votes="45" />
+                <Precinct name="Easterly 16" votes="46" />
                 <Precinct name="New Baden 19" votes="86" />
                 <Precinct name="Teal Center 22" votes="21" />
-                <Precinct name="Christian Faith 23" votes="23" />
+                <Precinct name="Christian Faith 23" votes="24" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -2943,21 +2943,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Audra Riley" party="DEM" totalVotes="2032">
-            <VoteType name="Early Votes" votes="130">
-                <Precinct name="Calvert 1" votes="8" />
+        <Choice key="002" text="DEM Audra Riley" party="DEM" totalVotes="2053">
+            <VoteType name="Early Votes" votes="136">
+                <Precinct name="Calvert 1" votes="10" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="72" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="74" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1450">
                 <Precinct name="Calvert 1" votes="169" />
@@ -2974,19 +2974,19 @@
                 <Precinct name="Teal Center 22" votes="408" />
                 <Precinct name="Christian Faith 23" votes="108" />
             </VoteType>
-            <VoteType name="EV Mail" votes="452">
+            <VoteType name="EV Mail" votes="467">
                 <Precinct name="Calvert 1" votes="69" />
                 <Precinct name="Hearne 2" votes="46" />
                 <Precinct name="Wheelock 3" votes="18" />
                 <Precinct name="Bald Prairie 4" votes="12" />
-                <Precinct name="Bremond 5" votes="28" />
+                <Precinct name="Bremond 5" votes="29" />
                 <Precinct name="Franklin 6" votes="30" />
                 <Precinct name="Seale 8" votes="12" />
-                <Precinct name="Benchley 11" votes="53" />
+                <Precinct name="Benchley 11" votes="54" />
                 <Precinct name="Elliott 13" votes="9" />
                 <Precinct name="Easterly 16" votes="7" />
                 <Precinct name="New Baden 19" votes="11" />
-                <Precinct name="Teal Center 22" votes="112" />
+                <Precinct name="Teal Center 22" votes="125" />
                 <Precinct name="Christian Faith 23" votes="45" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -3022,19 +3022,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP John Messinger" party="REP" totalVotes="4712">
-            <VoteType name="Early Votes" votes="79">
+        <Choice key="001" text="REP John Messinger" party="REP" totalVotes="4731">
+            <VoteType name="Early Votes" votes="86">
                 <Precinct name="Calvert 1" votes="4" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="15" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="2" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -3053,20 +3053,20 @@
                 <Precinct name="Teal Center 22" votes="94" />
                 <Precinct name="Christian Faith 23" votes="131" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1157">
+            <VoteType name="EV Mail" votes="1169">
                 <Precinct name="Calvert 1" votes="94" />
-                <Precinct name="Hearne 2" votes="72" />
+                <Precinct name="Hearne 2" votes="75" />
                 <Precinct name="Wheelock 3" votes="127" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="134" />
+                <Precinct name="Bremond 5" votes="140" />
                 <Precinct name="Franklin 6" votes="160" />
                 <Precinct name="Seale 8" votes="106" />
-                <Precinct name="Benchley 11" votes="178" />
+                <Precinct name="Benchley 11" votes="179" />
                 <Precinct name="Elliott 13" votes="28" />
-                <Precinct name="Easterly 16" votes="44" />
+                <Precinct name="Easterly 16" votes="45" />
                 <Precinct name="New Baden 19" votes="84" />
                 <Precinct name="Teal Center 22" votes="20" />
-                <Precinct name="Christian Faith 23" votes="22" />
+                <Precinct name="Christian Faith 23" votes="23" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -3084,21 +3084,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Holly Taylor" party="DEM" totalVotes="2095">
-            <VoteType name="Early Votes" votes="129">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Holly Taylor" party="DEM" totalVotes="2117">
+            <VoteType name="Early Votes" votes="135">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="70" />
-                <Precinct name="Christian Faith 23" votes="4" />
+                <Precinct name="Teal Center 22" votes="72" />
+                <Precinct name="Christian Faith 23" votes="5" />
             </VoteType>
             <VoteType name="Election Day" votes="1489">
                 <Precinct name="Calvert 1" votes="169" />
@@ -3115,19 +3115,19 @@
                 <Precinct name="Teal Center 22" votes="413" />
                 <Precinct name="Christian Faith 23" votes="111" />
             </VoteType>
-            <VoteType name="EV Mail" votes="477">
+            <VoteType name="EV Mail" votes="493">
                 <Precinct name="Calvert 1" votes="72" />
                 <Precinct name="Hearne 2" votes="47" />
                 <Precinct name="Wheelock 3" votes="20" />
                 <Precinct name="Bald Prairie 4" votes="11" />
-                <Precinct name="Bremond 5" votes="32" />
+                <Precinct name="Bremond 5" votes="33" />
                 <Precinct name="Franklin 6" votes="28" />
                 <Precinct name="Seale 8" votes="12" />
-                <Precinct name="Benchley 11" votes="56" />
+                <Precinct name="Benchley 11" votes="57" />
                 <Precinct name="Elliott 13" votes="11" />
                 <Precinct name="Easterly 16" votes="10" />
                 <Precinct name="New Baden 19" votes="12" />
-                <Precinct name="Teal Center 22" votes="117" />
+                <Precinct name="Teal Center 22" votes="131" />
                 <Precinct name="Christian Faith 23" votes="49" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -3163,19 +3163,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Charles Schwertner" party="REP" totalVotes="4757">
-            <VoteType name="Early Votes" votes="84">
+        <Choice key="001" text="REP Charles Schwertner" party="REP" totalVotes="4777">
+            <VoteType name="Early Votes" votes="92">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="8" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="6" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="5" />
+                <Precinct name="New Baden 19" votes="6" />
                 <Precinct name="Teal Center 22" votes="5" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -3194,20 +3194,20 @@
                 <Precinct name="Teal Center 22" votes="94" />
                 <Precinct name="Christian Faith 23" votes="133" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1188">
+            <VoteType name="EV Mail" votes="1200">
                 <Precinct name="Calvert 1" votes="94" />
-                <Precinct name="Hearne 2" votes="80" />
+                <Precinct name="Hearne 2" votes="83" />
                 <Precinct name="Wheelock 3" votes="132" />
                 <Precinct name="Bald Prairie 4" votes="87" />
-                <Precinct name="Bremond 5" votes="139" />
+                <Precinct name="Bremond 5" votes="145" />
                 <Precinct name="Franklin 6" votes="162" />
                 <Precinct name="Seale 8" votes="106" />
                 <Precinct name="Benchley 11" votes="181" />
                 <Precinct name="Elliott 13" votes="28" />
-                <Precinct name="Easterly 16" votes="46" />
+                <Precinct name="Easterly 16" votes="47" />
                 <Precinct name="New Baden 19" votes="86" />
-                <Precinct name="Teal Center 22" votes="21" />
-                <Precinct name="Christian Faith 23" votes="26" />
+                <Precinct name="Teal Center 22" votes="22" />
+                <Precinct name="Christian Faith 23" votes="27" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -3225,21 +3225,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Paul Thomasson" party="DEM" totalVotes="2085">
-            <VoteType name="Early Votes" votes="128">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Paul Thomasson" party="DEM" totalVotes="2104">
+            <VoteType name="Early Votes" votes="134">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="5" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="8" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="2" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="5" />
-                <Precinct name="Teal Center 22" votes="71" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="73" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1493">
                 <Precinct name="Calvert 1" votes="171" />
@@ -3256,19 +3256,19 @@
                 <Precinct name="Teal Center 22" votes="421" />
                 <Precinct name="Christian Faith 23" votes="108" />
             </VoteType>
-            <VoteType name="EV Mail" votes="464">
+            <VoteType name="EV Mail" votes="477">
                 <Precinct name="Calvert 1" votes="74" />
                 <Precinct name="Hearne 2" votes="45" />
                 <Precinct name="Wheelock 3" votes="18" />
                 <Precinct name="Bald Prairie 4" votes="12" />
-                <Precinct name="Bremond 5" votes="28" />
+                <Precinct name="Bremond 5" votes="29" />
                 <Precinct name="Franklin 6" votes="29" />
                 <Precinct name="Seale 8" votes="14" />
-                <Precinct name="Benchley 11" votes="55" />
+                <Precinct name="Benchley 11" votes="56" />
                 <Precinct name="Elliott 13" votes="11" />
                 <Precinct name="Easterly 16" votes="7" />
                 <Precinct name="New Baden 19" votes="13" />
-                <Precinct name="Teal Center 22" votes="115" />
+                <Precinct name="Teal Center 22" votes="126" />
                 <Precinct name="Christian Faith 23" votes="43" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -3304,19 +3304,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Trey Wharton" party="REP" totalVotes="4782">
-            <VoteType name="Early Votes" votes="83">
+        <Choice key="001" text="REP Trey Wharton" party="REP" totalVotes="4803">
+            <VoteType name="Early Votes" votes="91">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="8" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="16" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="5" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="6" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="4" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -3335,20 +3335,20 @@
                 <Precinct name="Teal Center 22" votes="98" />
                 <Precinct name="Christian Faith 23" votes="132" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1185">
+            <VoteType name="EV Mail" votes="1198">
                 <Precinct name="Calvert 1" votes="97" />
-                <Precinct name="Hearne 2" votes="75" />
+                <Precinct name="Hearne 2" votes="78" />
                 <Precinct name="Wheelock 3" votes="125" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="142" />
+                <Precinct name="Bremond 5" votes="149" />
                 <Precinct name="Franklin 6" votes="161" />
                 <Precinct name="Seale 8" votes="110" />
-                <Precinct name="Benchley 11" votes="182" />
+                <Precinct name="Benchley 11" votes="183" />
                 <Precinct name="Elliott 13" votes="29" />
-                <Precinct name="Easterly 16" votes="48" />
+                <Precinct name="Easterly 16" votes="49" />
                 <Precinct name="New Baden 19" votes="85" />
                 <Precinct name="Teal Center 22" votes="20" />
-                <Precinct name="Christian Faith 23" votes="23" />
+                <Precinct name="Christian Faith 23" votes="24" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -3366,21 +3366,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Andie Ho" party="DEM" totalVotes="1991">
-            <VoteType name="Early Votes" votes="127">
-                <Precinct name="Calvert 1" votes="9" />
+        <Choice key="002" text="DEM Andie Ho" party="DEM" totalVotes="2009">
+            <VoteType name="Early Votes" votes="133">
+                <Precinct name="Calvert 1" votes="11" />
                 <Precinct name="Hearne 2" votes="5" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="7" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="2" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="71" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="73" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1421">
                 <Precinct name="Calvert 1" votes="163" />
@@ -3397,7 +3397,7 @@
                 <Precinct name="Teal Center 22" votes="408" />
                 <Precinct name="Christian Faith 23" votes="109" />
             </VoteType>
-            <VoteType name="EV Mail" votes="443">
+            <VoteType name="EV Mail" votes="455">
                 <Precinct name="Calvert 1" votes="65" />
                 <Precinct name="Hearne 2" votes="44" />
                 <Precinct name="Wheelock 3" votes="17" />
@@ -3405,11 +3405,11 @@
                 <Precinct name="Bremond 5" votes="26" />
                 <Precinct name="Franklin 6" votes="28" />
                 <Precinct name="Seale 8" votes="11" />
-                <Precinct name="Benchley 11" votes="54" />
+                <Precinct name="Benchley 11" votes="55" />
                 <Precinct name="Elliott 13" votes="10" />
                 <Precinct name="Easterly 16" votes="6" />
                 <Precinct name="New Baden 19" votes="11" />
-                <Precinct name="Teal Center 22" votes="115" />
+                <Precinct name="Teal Center 22" votes="126" />
                 <Precinct name="Christian Faith 23" votes="45" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -3445,19 +3445,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Scott Brister" party="REP" totalVotes="4761">
-            <VoteType name="Early Votes" votes="80">
+        <Choice key="001" text="REP Scott Brister" party="REP" totalVotes="4782">
+            <VoteType name="Early Votes" votes="88">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="17" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="2" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -3476,20 +3476,20 @@
                 <Precinct name="Teal Center 22" votes="95" />
                 <Precinct name="Christian Faith 23" votes="131" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1182">
+            <VoteType name="EV Mail" votes="1195">
                 <Precinct name="Calvert 1" votes="96" />
-                <Precinct name="Hearne 2" votes="73" />
+                <Precinct name="Hearne 2" votes="76" />
                 <Precinct name="Wheelock 3" votes="131" />
                 <Precinct name="Bald Prairie 4" votes="89" />
-                <Precinct name="Bremond 5" votes="138" />
+                <Precinct name="Bremond 5" votes="145" />
                 <Precinct name="Franklin 6" votes="162" />
                 <Precinct name="Seale 8" votes="108" />
-                <Precinct name="Benchley 11" votes="179" />
+                <Precinct name="Benchley 11" votes="180" />
                 <Precinct name="Elliott 13" votes="30" />
-                <Precinct name="Easterly 16" votes="46" />
+                <Precinct name="Easterly 16" votes="47" />
                 <Precinct name="New Baden 19" votes="87" />
                 <Precinct name="Teal Center 22" votes="21" />
-                <Precinct name="Christian Faith 23" votes="22" />
+                <Precinct name="Christian Faith 23" votes="23" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -3507,21 +3507,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Jerry Zimmerer" party="DEM" totalVotes="2090">
-            <VoteType name="Early Votes" votes="132">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Jerry Zimmerer" party="DEM" totalVotes="2109">
+            <VoteType name="Early Votes" votes="138">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="7" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="73" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="75" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1491">
                 <Precinct name="Calvert 1" votes="170" />
@@ -3538,7 +3538,7 @@
                 <Precinct name="Teal Center 22" votes="423" />
                 <Precinct name="Christian Faith 23" votes="108" />
             </VoteType>
-            <VoteType name="EV Mail" votes="467">
+            <VoteType name="EV Mail" votes="480">
                 <Precinct name="Calvert 1" votes="71" />
                 <Precinct name="Hearne 2" votes="46" />
                 <Precinct name="Wheelock 3" votes="18" />
@@ -3546,11 +3546,11 @@
                 <Precinct name="Bremond 5" votes="31" />
                 <Precinct name="Franklin 6" votes="29" />
                 <Precinct name="Seale 8" votes="12" />
-                <Precinct name="Benchley 11" votes="57" />
+                <Precinct name="Benchley 11" votes="58" />
                 <Precinct name="Elliott 13" votes="9" />
                 <Precinct name="Easterly 16" votes="8" />
                 <Precinct name="New Baden 19" votes="11" />
-                <Precinct name="Teal Center 22" votes="115" />
+                <Precinct name="Teal Center 22" votes="127" />
                 <Precinct name="Christian Faith 23" votes="49" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -3586,19 +3586,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Scott K. Field" party="REP" totalVotes="4736">
-            <VoteType name="Early Votes" votes="79">
+        <Choice key="001" text="REP Scott K. Field" party="REP" totalVotes="4756">
+            <VoteType name="Early Votes" votes="87">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="16" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="4" />
+                <Precinct name="New Baden 19" votes="5" />
                 <Precinct name="Teal Center 22" votes="2" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -3617,20 +3617,20 @@
                 <Precinct name="Teal Center 22" votes="94" />
                 <Precinct name="Christian Faith 23" votes="129" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1171">
+            <VoteType name="EV Mail" votes="1183">
                 <Precinct name="Calvert 1" votes="95" />
-                <Precinct name="Hearne 2" votes="73" />
+                <Precinct name="Hearne 2" votes="76" />
                 <Precinct name="Wheelock 3" votes="130" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="133" />
+                <Precinct name="Bremond 5" votes="139" />
                 <Precinct name="Franklin 6" votes="164" />
                 <Precinct name="Seale 8" votes="108" />
-                <Precinct name="Benchley 11" votes="176" />
+                <Precinct name="Benchley 11" votes="177" />
                 <Precinct name="Elliott 13" votes="31" />
-                <Precinct name="Easterly 16" votes="44" />
+                <Precinct name="Easterly 16" votes="45" />
                 <Precinct name="New Baden 19" votes="87" />
                 <Precinct name="Teal Center 22" votes="19" />
-                <Precinct name="Christian Faith 23" votes="23" />
+                <Precinct name="Christian Faith 23" votes="24" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -3648,21 +3648,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Tom Baker" party="DEM" totalVotes="2083">
-            <VoteType name="Early Votes" votes="131">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Tom Baker" party="DEM" totalVotes="2104">
+            <VoteType name="Early Votes" votes="137">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="7" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="9" />
+                <Precinct name="Benchley 11" votes="10" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="6" />
-                <Precinct name="Teal Center 22" votes="72" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="74" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1484">
                 <Precinct name="Calvert 1" votes="167" />
@@ -3679,19 +3679,19 @@
                 <Precinct name="Teal Center 22" votes="414" />
                 <Precinct name="Christian Faith 23" votes="109" />
             </VoteType>
-            <VoteType name="EV Mail" votes="468">
+            <VoteType name="EV Mail" votes="483">
                 <Precinct name="Calvert 1" votes="72" />
                 <Precinct name="Hearne 2" votes="49" />
                 <Precinct name="Wheelock 3" votes="18" />
                 <Precinct name="Bald Prairie 4" votes="12" />
-                <Precinct name="Bremond 5" votes="32" />
+                <Precinct name="Bremond 5" votes="33" />
                 <Precinct name="Franklin 6" votes="28" />
                 <Precinct name="Seale 8" votes="12" />
-                <Precinct name="Benchley 11" votes="55" />
+                <Precinct name="Benchley 11" votes="56" />
                 <Precinct name="Elliott 13" votes="9" />
                 <Precinct name="Easterly 16" votes="9" />
                 <Precinct name="New Baden 19" votes="11" />
-                <Precinct name="Teal Center 22" votes="115" />
+                <Precinct name="Teal Center 22" votes="128" />
                 <Precinct name="Christian Faith 23" votes="46" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -3727,19 +3727,19 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP April Farris" party="REP" totalVotes="4749">
-            <VoteType name="Early Votes" votes="80">
+        <Choice key="001" text="REP April Farris" party="REP" totalVotes="4770">
+            <VoteType name="Early Votes" votes="88">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="7" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="16" />
-                <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="11" />
+                <Precinct name="Franklin 6" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="5" />
+                <Precinct name="New Baden 19" votes="6" />
                 <Precinct name="Teal Center 22" votes="2" />
                 <Precinct name="Christian Faith 23" votes="4" />
             </VoteType>
@@ -3758,20 +3758,20 @@
                 <Precinct name="Teal Center 22" votes="98" />
                 <Precinct name="Christian Faith 23" votes="132" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1171">
+            <VoteType name="EV Mail" votes="1184">
                 <Precinct name="Calvert 1" votes="94" />
-                <Precinct name="Hearne 2" votes="76" />
+                <Precinct name="Hearne 2" votes="79" />
                 <Precinct name="Wheelock 3" votes="129" />
                 <Precinct name="Bald Prairie 4" votes="88" />
-                <Precinct name="Bremond 5" votes="135" />
+                <Precinct name="Bremond 5" votes="142" />
                 <Precinct name="Franklin 6" votes="163" />
                 <Precinct name="Seale 8" votes="107" />
-                <Precinct name="Benchley 11" votes="175" />
+                <Precinct name="Benchley 11" votes="176" />
                 <Precinct name="Elliott 13" votes="31" />
-                <Precinct name="Easterly 16" votes="45" />
+                <Precinct name="Easterly 16" votes="46" />
                 <Precinct name="New Baden 19" votes="87" />
                 <Precinct name="Teal Center 22" votes="18" />
-                <Precinct name="Christian Faith 23" votes="23" />
+                <Precinct name="Christian Faith 23" votes="24" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -3789,21 +3789,21 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Marc M. Meyer" party="DEM" totalVotes="2056">
-            <VoteType name="Early Votes" votes="130">
-                <Precinct name="Calvert 1" votes="10" />
+        <Choice key="002" text="DEM Marc M. Meyer" party="DEM" totalVotes="2076">
+            <VoteType name="Early Votes" votes="136">
+                <Precinct name="Calvert 1" votes="12" />
                 <Precinct name="Hearne 2" votes="6" />
                 <Precinct name="Wheelock 3" votes="3" />
                 <Precinct name="Bald Prairie 4" votes="7" />
                 <Precinct name="Bremond 5" votes="7" />
                 <Precinct name="Franklin 6" votes="2" />
                 <Precinct name="Seale 8" votes="3" />
-                <Precinct name="Benchley 11" votes="10" />
+                <Precinct name="Benchley 11" votes="11" />
                 <Precinct name="Elliott 13" votes="1" />
                 <Precinct name="Easterly 16" votes="0" />
                 <Precinct name="New Baden 19" votes="5" />
-                <Precinct name="Teal Center 22" votes="71" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="Teal Center 22" votes="73" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="1459">
                 <Precinct name="Calvert 1" votes="164" />
@@ -3820,7 +3820,7 @@
                 <Precinct name="Teal Center 22" votes="408" />
                 <Precinct name="Christian Faith 23" votes="107" />
             </VoteType>
-            <VoteType name="EV Mail" votes="467">
+            <VoteType name="EV Mail" votes="481">
                 <Precinct name="Calvert 1" votes="73" />
                 <Precinct name="Hearne 2" votes="47" />
                 <Precinct name="Wheelock 3" votes="19" />
@@ -3828,11 +3828,11 @@
                 <Precinct name="Bremond 5" votes="30" />
                 <Precinct name="Franklin 6" votes="29" />
                 <Precinct name="Seale 8" votes="13" />
-                <Precinct name="Benchley 11" votes="55" />
+                <Precinct name="Benchley 11" votes="56" />
                 <Precinct name="Elliott 13" votes="9" />
                 <Precinct name="Easterly 16" votes="8" />
                 <Precinct name="New Baden 19" votes="11" />
-                <Precinct name="Teal Center 22" votes="116" />
+                <Precinct name="Teal Center 22" votes="129" />
                 <Precinct name="Christian Faith 23" votes="45" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -3868,21 +3868,21 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Lee Harris" party="REP" totalVotes="5356">
-            <VoteType name="Early Votes" votes="102">
+        <Choice key="001" text="REP Lee Harris" party="REP" totalVotes="5382">
+            <VoteType name="Early Votes" votes="111">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="9" />
                 <Precinct name="Wheelock 3" votes="4" />
                 <Precinct name="Bald Prairie 4" votes="12" />
                 <Precinct name="Bremond 5" votes="14" />
                 <Precinct name="Franklin 6" votes="11" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="12" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="17" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="5" />
-                <Precinct name="Teal Center 22" votes="16" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="New Baden 19" votes="6" />
+                <Precinct name="Teal Center 22" votes="17" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="3940">
                 <Precinct name="Calvert 1" votes="402" />
@@ -3899,20 +3899,20 @@
                 <Precinct name="Teal Center 22" votes="234" />
                 <Precinct name="Christian Faith 23" votes="155" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1314">
+            <VoteType name="EV Mail" votes="1331">
                 <Precinct name="Calvert 1" votes="123" />
-                <Precinct name="Hearne 2" votes="93" />
+                <Precinct name="Hearne 2" votes="95" />
                 <Precinct name="Wheelock 3" votes="136" />
                 <Precinct name="Bald Prairie 4" votes="94" />
-                <Precinct name="Bremond 5" votes="136" />
+                <Precinct name="Bremond 5" votes="142" />
                 <Precinct name="Franklin 6" votes="164" />
                 <Precinct name="Seale 8" votes="103" />
-                <Precinct name="Benchley 11" votes="198" />
+                <Precinct name="Benchley 11" votes="200" />
                 <Precinct name="Elliott 13" votes="34" />
-                <Precinct name="Easterly 16" votes="50" />
+                <Precinct name="Easterly 16" votes="51" />
                 <Precinct name="New Baden 19" votes="88" />
-                <Precinct name="Teal Center 22" votes="59" />
-                <Precinct name="Christian Faith 23" votes="36" />
+                <Precinct name="Teal Center 22" votes="64" />
+                <Precinct name="Christian Faith 23" votes="37" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -3947,21 +3947,21 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Bryan F. 'Rusty' Russ Jr." party="REP" totalVotes="5422">
-            <VoteType name="Early Votes" votes="100">
+        <Choice key="001" text="REP Bryan F. 'Rusty' Russ Jr." party="REP" totalVotes="5452">
+            <VoteType name="Early Votes" votes="112">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="9" />
                 <Precinct name="Wheelock 3" votes="4" />
-                <Precinct name="Bald Prairie 4" votes="8" />
+                <Precinct name="Bald Prairie 4" votes="9" />
                 <Precinct name="Bremond 5" votes="14" />
-                <Precinct name="Franklin 6" votes="10" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="12" />
+                <Precinct name="Franklin 6" votes="11" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="17" />
                 <Precinct name="Elliott 13" votes="2" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="5" />
-                <Precinct name="Teal Center 22" votes="20" />
-                <Precinct name="Christian Faith 23" votes="6" />
+                <Precinct name="New Baden 19" votes="6" />
+                <Precinct name="Teal Center 22" votes="22" />
+                <Precinct name="Christian Faith 23" votes="7" />
             </VoteType>
             <VoteType name="Election Day" votes="3990">
                 <Precinct name="Calvert 1" votes="398" />
@@ -3978,20 +3978,20 @@
                 <Precinct name="Teal Center 22" votes="262" />
                 <Precinct name="Christian Faith 23" votes="173" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1332">
+            <VoteType name="EV Mail" votes="1350">
                 <Precinct name="Calvert 1" votes="119" />
-                <Precinct name="Hearne 2" votes="95" />
+                <Precinct name="Hearne 2" votes="97" />
                 <Precinct name="Wheelock 3" votes="137" />
                 <Precinct name="Bald Prairie 4" votes="93" />
-                <Precinct name="Bremond 5" votes="141" />
+                <Precinct name="Bremond 5" votes="147" />
                 <Precinct name="Franklin 6" votes="168" />
                 <Precinct name="Seale 8" votes="103" />
-                <Precinct name="Benchley 11" votes="199" />
+                <Precinct name="Benchley 11" votes="201" />
                 <Precinct name="Elliott 13" votes="32" />
-                <Precinct name="Easterly 16" votes="51" />
+                <Precinct name="Easterly 16" votes="52" />
                 <Precinct name="New Baden 19" votes="88" />
-                <Precinct name="Teal Center 22" votes="64" />
-                <Precinct name="Christian Faith 23" votes="42" />
+                <Precinct name="Teal Center 22" votes="70" />
+                <Precinct name="Christian Faith 23" votes="43" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -4026,21 +4026,21 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Joe David Scarpinato" party="REP" totalVotes="5026">
-            <VoteType name="Early Votes" votes="108">
+        <Choice key="001" text="REP Joe David Scarpinato" party="REP" totalVotes="5056">
+            <VoteType name="Early Votes" votes="119">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="9" />
                 <Precinct name="Wheelock 3" votes="4" />
-                <Precinct name="Bald Prairie 4" votes="12" />
+                <Precinct name="Bald Prairie 4" votes="13" />
                 <Precinct name="Bremond 5" votes="14" />
-                <Precinct name="Franklin 6" votes="9" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="12" />
+                <Precinct name="Franklin 6" votes="10" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="17" />
                 <Precinct name="Elliott 13" votes="5" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="5" />
-                <Precinct name="Teal Center 22" votes="23" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="New Baden 19" votes="6" />
+                <Precinct name="Teal Center 22" votes="24" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="3657">
                 <Precinct name="Calvert 1" votes="366" />
@@ -4057,20 +4057,20 @@
                 <Precinct name="Teal Center 22" votes="246" />
                 <Precinct name="Christian Faith 23" votes="166" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1261">
+            <VoteType name="EV Mail" votes="1280">
                 <Precinct name="Calvert 1" votes="114" />
-                <Precinct name="Hearne 2" votes="101" />
+                <Precinct name="Hearne 2" votes="104" />
                 <Precinct name="Wheelock 3" votes="134" />
                 <Precinct name="Bald Prairie 4" votes="84" />
-                <Precinct name="Bremond 5" votes="132" />
+                <Precinct name="Bremond 5" votes="139" />
                 <Precinct name="Franklin 6" votes="150" />
                 <Precinct name="Seale 8" votes="101" />
-                <Precinct name="Benchley 11" votes="197" />
+                <Precinct name="Benchley 11" votes="199" />
                 <Precinct name="Elliott 13" votes="26" />
                 <Precinct name="Easterly 16" votes="47" />
                 <Precinct name="New Baden 19" votes="74" />
-                <Precinct name="Teal Center 22" votes="62" />
-                <Precinct name="Christian Faith 23" votes="39" />
+                <Precinct name="Teal Center 22" votes="68" />
+                <Precinct name="Christian Faith 23" votes="40" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -4088,7 +4088,7 @@
                 <Precinct name="Christian Faith 23" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="003" text="Write-in" party="NON" totalVotes="757">
+        <Choice key="003" text="Write-in" party="NON" totalVotes="758">
             <VoteType name="Early Votes" votes="13">
                 <Precinct name="Calvert 1" votes="1" />
                 <Precinct name="Hearne 2" votes="0" />
@@ -4119,7 +4119,7 @@
                 <Precinct name="Teal Center 22" votes="27" />
                 <Precinct name="Christian Faith 23" votes="18" />
             </VoteType>
-            <VoteType name="EV Mail" votes="142">
+            <VoteType name="EV Mail" votes="143">
                 <Precinct name="Calvert 1" votes="16" />
                 <Precinct name="Hearne 2" votes="4" />
                 <Precinct name="Wheelock 3" votes="7" />
@@ -4129,7 +4129,7 @@
                 <Precinct name="Seale 8" votes="12" />
                 <Precinct name="Benchley 11" votes="11" />
                 <Precinct name="Elliott 13" votes="7" />
-                <Precinct name="Easterly 16" votes="6" />
+                <Precinct name="Easterly 16" votes="7" />
                 <Precinct name="New Baden 19" votes="16" />
                 <Precinct name="Teal Center 22" votes="2" />
                 <Precinct name="Christian Faith 23" votes="5" />
@@ -4167,21 +4167,21 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Barbara W. Axtell" party="REP" totalVotes="5427">
-            <VoteType name="Early Votes" votes="107">
+        <Choice key="001" text="REP Barbara W. Axtell" party="REP" totalVotes="5455">
+            <VoteType name="Early Votes" votes="118">
                 <Precinct name="Calvert 1" votes="6" />
                 <Precinct name="Hearne 2" votes="9" />
                 <Precinct name="Wheelock 3" votes="5" />
-                <Precinct name="Bald Prairie 4" votes="13" />
+                <Precinct name="Bald Prairie 4" votes="14" />
                 <Precinct name="Bremond 5" votes="14" />
-                <Precinct name="Franklin 6" votes="10" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="12" />
+                <Precinct name="Franklin 6" votes="11" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="17" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="5" />
-                <Precinct name="Teal Center 22" votes="19" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="New Baden 19" votes="6" />
+                <Precinct name="Teal Center 22" votes="20" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="3980">
                 <Precinct name="Calvert 1" votes="409" />
@@ -4198,20 +4198,20 @@
                 <Precinct name="Teal Center 22" votes="233" />
                 <Precinct name="Christian Faith 23" votes="168" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1340">
+            <VoteType name="EV Mail" votes="1357">
                 <Precinct name="Calvert 1" votes="126" />
-                <Precinct name="Hearne 2" votes="92" />
+                <Precinct name="Hearne 2" votes="94" />
                 <Precinct name="Wheelock 3" votes="137" />
                 <Precinct name="Bald Prairie 4" votes="95" />
-                <Precinct name="Bremond 5" votes="142" />
+                <Precinct name="Bremond 5" votes="148" />
                 <Precinct name="Franklin 6" votes="173" />
                 <Precinct name="Seale 8" votes="105" />
-                <Precinct name="Benchley 11" votes="203" />
+                <Precinct name="Benchley 11" votes="205" />
                 <Precinct name="Elliott 13" votes="34" />
-                <Precinct name="Easterly 16" votes="48" />
+                <Precinct name="Easterly 16" votes="49" />
                 <Precinct name="New Baden 19" votes="89" />
-                <Precinct name="Teal Center 22" votes="58" />
-                <Precinct name="Christian Faith 23" votes="38" />
+                <Precinct name="Teal Center 22" votes="63" />
+                <Precinct name="Christian Faith 23" votes="39" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -4246,21 +4246,21 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Stephanie M. Sanders" party="REP" totalVotes="5416">
-            <VoteType name="Early Votes" votes="106">
+        <Choice key="001" text="REP Stephanie M. Sanders" party="REP" totalVotes="5444">
+            <VoteType name="Early Votes" votes="117">
                 <Precinct name="Calvert 1" votes="5" />
                 <Precinct name="Hearne 2" votes="9" />
                 <Precinct name="Wheelock 3" votes="5" />
-                <Precinct name="Bald Prairie 4" votes="12" />
+                <Precinct name="Bald Prairie 4" votes="13" />
                 <Precinct name="Bremond 5" votes="14" />
-                <Precinct name="Franklin 6" votes="10" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="12" />
+                <Precinct name="Franklin 6" votes="11" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="17" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="5" />
-                <Precinct name="Teal Center 22" votes="19" />
-                <Precinct name="Christian Faith 23" votes="6" />
+                <Precinct name="New Baden 19" votes="6" />
+                <Precinct name="Teal Center 22" votes="20" />
+                <Precinct name="Christian Faith 23" votes="7" />
             </VoteType>
             <VoteType name="Election Day" votes="3966">
                 <Precinct name="Calvert 1" votes="409" />
@@ -4277,20 +4277,20 @@
                 <Precinct name="Teal Center 22" votes="231" />
                 <Precinct name="Christian Faith 23" votes="170" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1344">
+            <VoteType name="EV Mail" votes="1361">
                 <Precinct name="Calvert 1" votes="125" />
-                <Precinct name="Hearne 2" votes="93" />
+                <Precinct name="Hearne 2" votes="95" />
                 <Precinct name="Wheelock 3" votes="138" />
                 <Precinct name="Bald Prairie 4" votes="95" />
-                <Precinct name="Bremond 5" votes="142" />
+                <Precinct name="Bremond 5" votes="148" />
                 <Precinct name="Franklin 6" votes="171" />
                 <Precinct name="Seale 8" votes="106" />
-                <Precinct name="Benchley 11" votes="204" />
+                <Precinct name="Benchley 11" votes="206" />
                 <Precinct name="Elliott 13" votes="35" />
-                <Precinct name="Easterly 16" votes="51" />
+                <Precinct name="Easterly 16" votes="52" />
                 <Precinct name="New Baden 19" votes="89" />
-                <Precinct name="Teal Center 22" votes="58" />
-                <Precinct name="Christian Faith 23" votes="37" />
+                <Precinct name="Teal Center 22" votes="63" />
+                <Precinct name="Christian Faith 23" votes="38" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -4325,21 +4325,21 @@
             <Precinct name="Teal Center 22" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Mindy Brewer Turner" party="REP" totalVotes="5443">
-            <VoteType name="Early Votes" votes="108">
+        <Choice key="001" text="REP Mindy Brewer Turner" party="REP" totalVotes="5470">
+            <VoteType name="Early Votes" votes="118">
                 <Precinct name="Calvert 1" votes="6" />
                 <Precinct name="Hearne 2" votes="9" />
                 <Precinct name="Wheelock 3" votes="5" />
-                <Precinct name="Bald Prairie 4" votes="12" />
+                <Precinct name="Bald Prairie 4" votes="13" />
                 <Precinct name="Bremond 5" votes="14" />
-                <Precinct name="Franklin 6" votes="10" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Benchley 11" votes="12" />
+                <Precinct name="Franklin 6" votes="11" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Benchley 11" votes="16" />
                 <Precinct name="Elliott 13" votes="4" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="5" />
-                <Precinct name="Teal Center 22" votes="21" />
-                <Precinct name="Christian Faith 23" votes="5" />
+                <Precinct name="New Baden 19" votes="6" />
+                <Precinct name="Teal Center 22" votes="22" />
+                <Precinct name="Christian Faith 23" votes="6" />
             </VoteType>
             <VoteType name="Election Day" votes="3991">
                 <Precinct name="Calvert 1" votes="411" />
@@ -4356,20 +4356,20 @@
                 <Precinct name="Teal Center 22" votes="239" />
                 <Precinct name="Christian Faith 23" votes="173" />
             </VoteType>
-            <VoteType name="EV Mail" votes="1344">
+            <VoteType name="EV Mail" votes="1361">
                 <Precinct name="Calvert 1" votes="126" />
-                <Precinct name="Hearne 2" votes="93" />
+                <Precinct name="Hearne 2" votes="95" />
                 <Precinct name="Wheelock 3" votes="136" />
                 <Precinct name="Bald Prairie 4" votes="96" />
-                <Precinct name="Bremond 5" votes="141" />
+                <Precinct name="Bremond 5" votes="147" />
                 <Precinct name="Franklin 6" votes="173" />
                 <Precinct name="Seale 8" votes="105" />
-                <Precinct name="Benchley 11" votes="201" />
+                <Precinct name="Benchley 11" votes="203" />
                 <Precinct name="Elliott 13" votes="36" />
-                <Precinct name="Easterly 16" votes="49" />
+                <Precinct name="Easterly 16" votes="50" />
                 <Precinct name="New Baden 19" votes="90" />
-                <Precinct name="Teal Center 22" votes="58" />
-                <Precinct name="Christian Faith 23" votes="40" />
+                <Precinct name="Teal Center 22" votes="63" />
+                <Precinct name="Christian Faith 23" votes="41" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -4394,10 +4394,10 @@
             <Precinct name="Benchley 11" votes="0" />
             <Precinct name="Elliott 13" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Rodney Hancock" party="REP" totalVotes="1304">
-            <VoteType name="Early Votes" votes="26">
+        <Choice key="001" text="REP Rodney Hancock" party="REP" totalVotes="1313">
+            <VoteType name="Early Votes" votes="31">
                 <Precinct name="Hearne 2" votes="9" />
-                <Precinct name="Benchley 11" votes="12" />
+                <Precinct name="Benchley 11" votes="17" />
                 <Precinct name="Elliott 13" votes="5" />
             </VoteType>
             <VoteType name="Election Day" votes="946">
@@ -4405,9 +4405,9 @@
                 <Precinct name="Benchley 11" votes="387" />
                 <Precinct name="Elliott 13" votes="180" />
             </VoteType>
-            <VoteType name="EV Mail" votes="332">
-                <Precinct name="Hearne 2" votes="93" />
-                <Precinct name="Benchley 11" votes="205" />
+            <VoteType name="EV Mail" votes="336">
+                <Precinct name="Hearne 2" votes="95" />
+                <Precinct name="Benchley 11" votes="207" />
                 <Precinct name="Elliott 13" votes="34" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -4422,7 +4422,7 @@
             <Precinct name="Bremond 5" votes="0" />
             <Precinct name="Teal Center 22" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Casey Czajkowski" party="REP" totalVotes="756">
+        <Choice key="001" text="REP Casey Czajkowski" party="REP" totalVotes="762">
             <VoteType name="Early Votes" votes="16">
                 <Precinct name="Bremond 5" votes="14" />
                 <Precinct name="Teal Center 22" votes="2" />
@@ -4431,8 +4431,8 @@
                 <Precinct name="Bremond 5" votes="507" />
                 <Precinct name="Teal Center 22" votes="79" />
             </VoteType>
-            <VoteType name="EV Mail" votes="154">
-                <Precinct name="Bremond 5" votes="137" />
+            <VoteType name="EV Mail" votes="160">
+                <Precinct name="Bremond 5" votes="143" />
                 <Precinct name="Teal Center 22" votes="17" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -4440,18 +4440,18 @@
                 <Precinct name="Teal Center 22" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM James Taylor" party="DEM" totalVotes="941">
-            <VoteType name="Early Votes" votes="93">
+        <Choice key="002" text="DEM James Taylor" party="DEM" totalVotes="959">
+            <VoteType name="Early Votes" votes="95">
                 <Precinct name="Bremond 5" votes="11" />
-                <Precinct name="Teal Center 22" votes="82" />
+                <Precinct name="Teal Center 22" votes="84" />
             </VoteType>
             <VoteType name="Election Day" votes="681">
                 <Precinct name="Bremond 5" votes="236" />
                 <Precinct name="Teal Center 22" votes="445" />
             </VoteType>
-            <VoteType name="EV Mail" votes="167">
-                <Precinct name="Bremond 5" votes="41" />
-                <Precinct name="Teal Center 22" votes="126" />
+            <VoteType name="EV Mail" votes="183">
+                <Precinct name="Bremond 5" votes="42" />
+                <Precinct name="Teal Center 22" votes="141" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Bremond 5" votes="0" />
@@ -4466,12 +4466,12 @@
             <Precinct name="Seale 8" votes="0" />
             <Precinct name="Christian Faith 23" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Carla Barker" party="REP" totalVotes="1395">
-            <VoteType name="Early Votes" votes="30">
+        <Choice key="001" text="REP Carla Barker" party="REP" totalVotes="1399">
+            <VoteType name="Early Votes" votes="33">
                 <Precinct name="Calvert 1" votes="8" />
-                <Precinct name="Bald Prairie 4" votes="12" />
-                <Precinct name="Seale 8" votes="4" />
-                <Precinct name="Christian Faith 23" votes="6" />
+                <Precinct name="Bald Prairie 4" votes="13" />
+                <Precinct name="Seale 8" votes="5" />
+                <Precinct name="Christian Faith 23" votes="7" />
             </VoteType>
             <VoteType name="Election Day" votes="997">
                 <Precinct name="Calvert 1" votes="431" />
@@ -4479,11 +4479,11 @@
                 <Precinct name="Seale 8" votes="71" />
                 <Precinct name="Christian Faith 23" votes="169" />
             </VoteType>
-            <VoteType name="EV Mail" votes="368">
+            <VoteType name="EV Mail" votes="369">
                 <Precinct name="Calvert 1" votes="129" />
                 <Precinct name="Bald Prairie 4" votes="95" />
                 <Precinct name="Seale 8" votes="105" />
-                <Precinct name="Christian Faith 23" votes="39" />
+                <Precinct name="Christian Faith 23" votes="40" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -4499,10 +4499,10 @@
             <Precinct name="Benchley 11" votes="0" />
             <Precinct name="Elliott 13" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Ramona (Monie) Aguirre" party="REP" totalVotes="1330">
-            <VoteType name="Early Votes" votes="26">
+        <Choice key="001" text="REP Ramona (Monie) Aguirre" party="REP" totalVotes="1339">
+            <VoteType name="Early Votes" votes="31">
                 <Precinct name="Hearne 2" votes="9" />
-                <Precinct name="Benchley 11" votes="13" />
+                <Precinct name="Benchley 11" votes="18" />
                 <Precinct name="Elliott 13" votes="4" />
             </VoteType>
             <VoteType name="Election Day" votes="966">
@@ -4510,9 +4510,9 @@
                 <Precinct name="Benchley 11" votes="379" />
                 <Precinct name="Elliott 13" votes="180" />
             </VoteType>
-            <VoteType name="EV Mail" votes="338">
-                <Precinct name="Hearne 2" votes="101" />
-                <Precinct name="Benchley 11" votes="201" />
+            <VoteType name="EV Mail" votes="342">
+                <Precinct name="Hearne 2" votes="103" />
+                <Precinct name="Benchley 11" votes="203" />
                 <Precinct name="Elliott 13" votes="36" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -4529,12 +4529,12 @@
             <Precinct name="Easterly 16" votes="0" />
             <Precinct name="New Baden 19" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Melanie Green" party="REP" totalVotes="1735">
-            <VoteType name="Early Votes" votes="22">
+        <Choice key="001" text="REP Melanie Green" party="REP" totalVotes="1738">
+            <VoteType name="Early Votes" votes="24">
                 <Precinct name="Wheelock 3" votes="5" />
-                <Precinct name="Franklin 6" votes="10" />
+                <Precinct name="Franklin 6" votes="11" />
                 <Precinct name="Easterly 16" votes="1" />
-                <Precinct name="New Baden 19" votes="6" />
+                <Precinct name="New Baden 19" votes="7" />
             </VoteType>
             <VoteType name="Election Day" votes="1263">
                 <Precinct name="Wheelock 3" votes="219" />
@@ -4542,10 +4542,10 @@
                 <Precinct name="Easterly 16" votes="104" />
                 <Precinct name="New Baden 19" votes="309" />
             </VoteType>
-            <VoteType name="EV Mail" votes="450">
+            <VoteType name="EV Mail" votes="451">
                 <Precinct name="Wheelock 3" votes="137" />
                 <Precinct name="Franklin 6" votes="173" />
-                <Precinct name="Easterly 16" votes="50" />
+                <Precinct name="Easterly 16" votes="51" />
                 <Precinct name="New Baden 19" votes="90" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -4561,7 +4561,7 @@
             <Precinct name="Bremond 5" votes="0" />
             <Precinct name="Teal Center 22" votes="0" />
         </VoteType>
-        <Choice key="001" text="REP Debbie Zan" party="REP" totalVotes="752">
+        <Choice key="001" text="REP Debbie Zan" party="REP" totalVotes="758">
             <VoteType name="Early Votes" votes="15">
                 <Precinct name="Bremond 5" votes="13" />
                 <Precinct name="Teal Center 22" votes="2" />
@@ -4570,8 +4570,8 @@
                 <Precinct name="Bremond 5" votes="492" />
                 <Precinct name="Teal Center 22" votes="93" />
             </VoteType>
-            <VoteType name="EV Mail" votes="152">
-                <Precinct name="Bremond 5" votes="137" />
+            <VoteType name="EV Mail" votes="158">
+                <Precinct name="Bremond 5" votes="143" />
                 <Precinct name="Teal Center 22" votes="15" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
@@ -4579,18 +4579,18 @@
                 <Precinct name="Teal Center 22" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="DEM Fredrick Webber" party="DEM" totalVotes="958">
-            <VoteType name="Early Votes" votes="96">
+        <Choice key="002" text="DEM Fredrick Webber" party="DEM" totalVotes="976">
+            <VoteType name="Early Votes" votes="98">
                 <Precinct name="Bremond 5" votes="12" />
-                <Precinct name="Teal Center 22" votes="84" />
+                <Precinct name="Teal Center 22" votes="86" />
             </VoteType>
             <VoteType name="Election Day" votes="685">
                 <Precinct name="Bremond 5" votes="250" />
                 <Precinct name="Teal Center 22" votes="435" />
             </VoteType>
-            <VoteType name="EV Mail" votes="177">
-                <Precinct name="Bremond 5" votes="44" />
-                <Precinct name="Teal Center 22" votes="133" />
+            <VoteType name="EV Mail" votes="193">
+                <Precinct name="Bremond 5" votes="45" />
+                <Precinct name="Teal Center 22" votes="148" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Bremond 5" votes="0" />
@@ -4603,7 +4603,7 @@
             <Precinct name="Calvert 1" votes="0" />
             <Precinct name="Bremond 5" votes="0" />
         </VoteType>
-        <Choice key="001" text="For" party="NON" totalVotes="336">
+        <Choice key="001" text="For" party="NON" totalVotes="337">
             <VoteType name="Early Votes" votes="8">
                 <Precinct name="Calvert 1" votes="0" />
                 <Precinct name="Bremond 5" votes="8" />
@@ -4612,16 +4612,16 @@
                 <Precinct name="Calvert 1" votes="4" />
                 <Precinct name="Bremond 5" votes="263" />
             </VoteType>
-            <VoteType name="EV Mail" votes="61">
+            <VoteType name="EV Mail" votes="62">
                 <Precinct name="Calvert 1" votes="1" />
-                <Precinct name="Bremond 5" votes="60" />
+                <Precinct name="Bremond 5" votes="61" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
                 <Precinct name="Bremond 5" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="Against" party="NON" totalVotes="518">
+        <Choice key="002" text="Against" party="NON" totalVotes="522">
             <VoteType name="Early Votes" votes="11">
                 <Precinct name="Calvert 1" votes="0" />
                 <Precinct name="Bremond 5" votes="11" />
@@ -4630,9 +4630,9 @@
                 <Precinct name="Calvert 1" votes="7" />
                 <Precinct name="Bremond 5" votes="393" />
             </VoteType>
-            <VoteType name="EV Mail" votes="107">
+            <VoteType name="EV Mail" votes="111">
                 <Precinct name="Calvert 1" votes="3" />
-                <Precinct name="Bremond 5" votes="104" />
+                <Precinct name="Bremond 5" votes="108" />
             </VoteType>
             <VoteType name="Provisional" votes="0">
                 <Precinct name="Calvert 1" votes="0" />
@@ -4658,9 +4658,9 @@
                 <Precinct name="Seale 8" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="Against" party="NON" totalVotes="120">
-            <VoteType name="Early Votes" votes="2">
-                <Precinct name="Seale 8" votes="2" />
+        <Choice key="002" text="Against" party="NON" totalVotes="121">
+            <VoteType name="Early Votes" votes="3">
+                <Precinct name="Seale 8" votes="3" />
             </VoteType>
             <VoteType name="Election Day" votes="45">
                 <Precinct name="Seale 8" votes="45" />
@@ -4691,9 +4691,9 @@
                 <Precinct name="Seale 8" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="Against" party="NON" totalVotes="135">
-            <VoteType name="Early Votes" votes="2">
-                <Precinct name="Seale 8" votes="2" />
+        <Choice key="002" text="Against" party="NON" totalVotes="136">
+            <VoteType name="Early Votes" votes="3">
+                <Precinct name="Seale 8" votes="3" />
             </VoteType>
             <VoteType name="Election Day" votes="51">
                 <Precinct name="Seale 8" votes="51" />
@@ -4724,9 +4724,9 @@
                 <Precinct name="Seale 8" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="Against" party="NON" totalVotes="143">
-            <VoteType name="Early Votes" votes="3">
-                <Precinct name="Seale 8" votes="3" />
+        <Choice key="002" text="Against" party="NON" totalVotes="144">
+            <VoteType name="Early Votes" votes="4">
+                <Precinct name="Seale 8" votes="4" />
             </VoteType>
             <VoteType name="Election Day" votes="55">
                 <Precinct name="Seale 8" votes="55" />
@@ -4757,9 +4757,9 @@
                 <Precinct name="Seale 8" votes="0" />
             </VoteType>
         </Choice>
-        <Choice key="002" text="Against" party="NON" totalVotes="137">
-            <VoteType name="Early Votes" votes="3">
-                <Precinct name="Seale 8" votes="3" />
+        <Choice key="002" text="Against" party="NON" totalVotes="138">
+            <VoteType name="Early Votes" votes="4">
+                <Precinct name="Seale 8" votes="4" />
             </VoteType>
             <VoteType name="Election Day" votes="58">
                 <Precinct name="Seale 8" votes="58" />

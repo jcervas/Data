@@ -3,6 +3,11 @@
 
     python3 -I SD_build.py <counties_dir> <statewide_xlsx> \
                            <statewide_races_html> <census_county_file> <out.csv>
+    python3 -I SD_build.py --latest     # the snapshot in _raw/SD/LATEST_SNAPSHOT.txt
+                                        # -> SD_2026_house_precinct.csv (pipeline form)
+
+`retrieved` is the snapshot's own fetch_manifest.json `fetched_utc` when the
+counties dir sits inside a snapshot (the Nov 7 constant otherwise).
 
 South Dakota has ONE at-large US House seat, so district = 1 on every row.
 
@@ -230,9 +235,23 @@ def read_statewide(path):
 
 # --------------------------------------------------------------------------- #
 def main():
+    global RETRIEVED
+    if sys.argv[1:] == ["--latest"]:
+        here = os.path.dirname(os.path.abspath(__file__))
+        raw = os.path.join(here, "_raw", "SD")
+        snap = os.path.join(raw, "snapshots", open(os.path.join(raw, "LATEST_SNAPSHOT.txt")).read().strip())
+        sys.argv[1:] = [os.path.join(snap, "counties"), os.path.join(snap, "Statewide_Results.xlsx"),
+                        os.path.join(snap, "statewide_races_page.html"),
+                        os.path.join(snap, "census_national_county2020.txt"),
+                        os.path.join(here, "SD_2026_house_precinct.csv")]
     if len(sys.argv) != 6:
         sys.exit(__doc__)
     cdir, sw_xlsx, races_html, census, out_csv = sys.argv[1:6]
+    man = os.path.join(os.path.dirname(os.path.abspath(cdir)), "fetch_manifest.json")
+    if os.path.exists(man):
+        st = json.load(open(man))["fetched_utc"]          # e.g. 20261126T215850Z
+        RETRIEVED = f"{st[0:4]}-{st[4:6]}-{st[6:8]}T{st[9:11]}:{st[11:13]}:{st[13:15]}Z"
+    print(f"retrieved {RETRIEVED}")
 
     fips = load_fips(census)
     pub = load_published(races_html)

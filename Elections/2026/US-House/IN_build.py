@@ -294,10 +294,15 @@ def main():
     import datetime
     ap = argparse.ArgumentParser(
         description="Build IN_2026_house_precinct.csv from the IN ENR export.")
-    ap.add_argument("source", help="AllOfficeResults*.csv from _raw/IN/")
-    ap.add_argument("control", help="district_totals_1005*.json from _raw/IN/")
-    ap.add_argument("census", help="national_county2020.txt")
-    ap.add_argument("out", help="output CSV path")
+    ap.add_argument("source", nargs="?", help="AllOfficeResults*.csv from _raw/IN/")
+    ap.add_argument("control", nargs="?", help="district_totals_1005*.json from _raw/IN/")
+    ap.add_argument("census", nargs="?", help="national_county2020.txt")
+    ap.add_argument("out", nargs="?", help="output CSV path")
+    ap.add_argument(
+        "--latest", action="store_true",
+        help="take the three inputs from _raw/IN/IN_latest.json (the snapshot "
+             "IN_fetch.py wrote last) and write IN_2026_house_precinct.csv next "
+             "to this script; for the pipeline's fixed argv")
     ap.add_argument(
         "--retrieved", metavar="ISO",
         help="value for the retrieved column, ISO-8601 UTC. Default is the "
@@ -306,7 +311,19 @@ def main():
              "Pass the manifest's fetched_utc to reproduce a build byte for "
              "byte.")
     a = ap.parse_args()
-    src, control, census, out = a.source, a.control, a.census, a.out
+    if a.latest:
+        here = os.path.dirname(os.path.abspath(__file__))
+        raw = os.path.join(here, "_raw", "IN")
+        with open(os.path.join(raw, "IN_latest.json"), encoding="utf-8") as fh:
+            lt = json.load(fh)
+        src = os.path.join(raw, lt["precinct_csv"])
+        control = os.path.join(raw, lt["district_totals_json"])
+        census = os.path.join(raw, lt["census_county_file"])
+        out = os.path.join(here, "IN_2026_house_precinct.csv")
+    else:
+        if not all([a.source, a.control, a.census, a.out]):
+            ap.error("give all four paths, or --latest")
+        src, control, census, out = a.source, a.control, a.census, a.out
 
     fips = load_fips(census)
     wt, pub_d, pub_c = load_control(control)

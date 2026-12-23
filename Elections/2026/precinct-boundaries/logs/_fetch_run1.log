@@ -1,0 +1,30 @@
+== IN: Voting District Boundaries 2026
+    GET 200 application/json;charset=UTF-8 3253B https://gisdata.in.gov/server/rest/services/Hosted/Voting_District_Boundaries_2026/FeatureServer/0?f=json
+    GET 200 application/json;charset=UTF-8 34B https://gisdata.in.gov/server/rest/services/Hosted/Voting_District_Boundaries_2026/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/geo+json;charset=UTF-8 6296209B https://gisdata.in.gov/server/rest/services/Hosted/Voting_District_Boundaries_2026/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=0&resultRecordCount=2000
+    GET 200 application/geo+json;charset=UTF-8 4688795B https://gisdata.in.gov/server/rest/services/Hosted/Voting_District_Boundaries_2026/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=2000&resultRecordCount=2000
+    GET 200 application/geo+json;charset=UTF-8 2727724B https://gisdata.in.gov/server/rest/services/Hosted/Voting_District_Boundaries_2026/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=4000&resultRecordCount=2000
+    saved 5121 = count 5121 in 3 pages; changed files: 5
+    ogr warnings: 25; first: ...Warning 1: Field IN_precincts.shape_leng: Lossy conversion occurred when trying to set 32 bit integer field from real value 0.12634458000000001.
+    built IN/IN_precincts_2026-09-11.gpkg: 5121 features, EPSG:4326 WGS 84
+== LA: Louisiana precinct shapefiles
+    GET 200 text/html; charset=utf-8 44132B https://redist.legis.la.gov/default_ShapeFiles2020
+    GET 200 application/x-zip-compressed 16047802B https://redist.legis.la.gov/2026_Files/Shapefiles/2026%20Precinct%20Shapefiles%20(01-27-2026).zip
+    built LA/LA_precincts_2026-01-27.gpkg: 3574 features, EPSG:4269 NAD83
+== MN: SoS voting districts (bdry_votingdistricts)
+    GET 200 application/json;charset=UTF-8 2522B https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_sos/bdry_votingdistricts/FeatureServer/0?f=json
+    GET 200 application/json;charset=UTF-8 34B https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_sos/bdry_votingdistricts/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json
+    GET 200 application/geo+json;charset=UTF-8 5182677B https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_sos/bdry_votingdistricts/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=0&resultRecordCount=2000
+    GET 200 application/geo+json;charset=UTF-8 3746845B https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_sos/bdry_votingdistricts/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=2000&resultRecordCount=2000
+    GET 200 application/geo+json;charset=UTF-8 425322B https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_sos/bdry_votingdistricts/FeatureServer/0/query?where=1%3D1&outFields=%2A&f=geojson&orderByFields=objectid+ASC&resultOffset=4000&resultRecordCount=2000
+    saved 4105 = count 4105 in 3 pages; changed files: 5
+Traceback (most recent call last):
+  File "/Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/precinct-boundaries/fetch_boundaries.py", line 630, in <module>
+    sys.exit(main())
+  File "/Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/precinct-boundaries/fetch_boundaries.py", line 610, in main
+    entry["build"] = build_gpkg(st, src, files)
+  File "/Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/precinct-boundaries/fetch_boundaries.py", line 543, in build_gpkg
+    vintage = vintage_of(st, src, recs)
+  File "/Users/cervas/Library/CloudStorage/GoogleDrive-jcervas@andrew.cmu.edu/My Drive/GitHub/Data/Elections/2026/precinct-boundaries/fetch_boundaries.py", line 462, in vintage_of
+    return datetime.datetime.fromtimestamp(t / 1000, datetime.timezone.utc).strftime("%Y-%m-%d")
+TypeError: unsupported operand type(s) for /: 'NoneType' and 'int'

@@ -117,6 +117,7 @@ class Fail(SystemExit):
 
 def get(url, what):
     """One serial GET. Returns (body, headers). Raises on an empty body."""
+    time.sleep(1.0)                     # serial, >= 1 s between requests
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     print(f"  GET {url}")
     try:
@@ -134,7 +135,7 @@ def get(url, what):
                    f"Treating empty-but-well-formed as failure.")
     print(f"      {code}  {len(body):,} bytes  "
           f"{hdrs.get('Content-Type','?')}  "
-          f"last-modified={hdrs.get('Last-Modified','?')}")
+          f"last-modified={hdrs.get('Last-Modified','?')}  first={body[:1]!r}")
     return body, hdrs
 
 
