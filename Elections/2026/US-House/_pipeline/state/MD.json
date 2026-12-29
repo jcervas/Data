@@ -1,11 +1,11 @@
 {
-  "last_probe": "2026-12-23T04:42:17Z",
+  "last_probe": "2026-12-29T11:26:29Z",
   "last_result": {
     "probe_id": "md-2026-election-data",
     "found": true,
     "blocked": false,
     "official": true,
-    "fingerprint": "sha256:6727c9d622e7a972ce7833325d4ef0eb89b2e32d43250bc0b10f4fc9b8360064",
+    "fingerprint": "sha256:18180e864d4db39fda1dea86c725842c22e60f1f35e1f5aad0526bfc784cb37a",
     "version": null,
     "timestamp": null,
     "detail": "HTTP 200 text/html",
@@ -200,11 +200,63 @@
       "official": true,
       "fingerprint": "sha256:6727c9d622e7a972ce7833325d4ef0eb89b2e32d43250bc0b10f4fc9b8360064",
       "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-24T04:40:15Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:79d09f641562b27826e9a1f147c22a786265bdfb6854636ddec06da60f2c1c93",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-25T04:59:21Z",
+      "probe_id": "md-2026-election-data",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP None IncompleteRead: IncompleteRead(0 bytes read)"
+    },
+    {
+      "at": "2026-12-26T10:40:06Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:c0c9641e1a6192d8b10f13383b5b0d43b33d239acc3cf4865335bfe7e885136a",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-27T10:40:16Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:30e3fa9f5da39fc036a3f702e9c80e35fbce66d240b32abf45d0ad6d1db8bc45",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-28T11:19:47Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:c876c93efb231c8b6cd2c211faa91b299c364ef5d4aac00afe34ca4f5bf1568b",
+      "detail": "HTTP 200 text/html"
+    },
+    {
+      "at": "2026-12-29T11:26:29Z",
+      "probe_id": "md-2026-election-data",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "sha256:18180e864d4db39fda1dea86c725842c22e60f1f35e1f5aad0526bfc784cb37a",
+      "detail": "HTTP 200 text/html"
     }
   ],
   "attention_sent": [
-    "norun:sha256:3208130ab3b6c8b28696ad6b272254ab604e59d196c524dc7abf1e262f3435bf",
-    "norun:sha256:8d8dcf2fcd679f66d769e954c2f090052c3996d94d08f83ef112d5f9d5523c7d",
     "norun:sha256:ac7c132297d6c8051cc475da34230a225eae7e84076a376ddece77c8948bfa83",
     "norun:sha256:7ccc9b748117cd1647c6085da3dab20a5e86abacf431564f1238b486d01689c6",
     "norun:sha256:88e2a2c79dd370a8b0ad876d09fef6459c2b83db47cd70ebfbebd1b383eb7136",
@@ -219,6 +271,11 @@
     "norun:sha256:29b96599e03c009e952596f6656f0cbfe6e68279c54d3df43f97f24caae0f18b",
     "norun:sha256:a4b50af2559e9165520687f444d640202ade0cf241b8f63405b6d8c8ceef3144",
     "norun:sha256:0106219a4eb993a323ad0512e31ef6a9b73d805304f11770aa11e50623fa4ce5",
-    "norun:sha256:6727c9d622e7a972ce7833325d4ef0eb89b2e32d43250bc0b10f4fc9b8360064"
+    "norun:sha256:6727c9d622e7a972ce7833325d4ef0eb89b2e32d43250bc0b10f4fc9b8360064",
+    "norun:sha256:79d09f641562b27826e9a1f147c22a786265bdfb6854636ddec06da60f2c1c93",
+    "norun:sha256:c0c9641e1a6192d8b10f13383b5b0d43b33d239acc3cf4865335bfe7e885136a",
+    "norun:sha256:30e3fa9f5da39fc036a3f702e9c80e35fbce66d240b32abf45d0ad6d1db8bc45",
+    "norun:sha256:c876c93efb231c8b6cd2c211faa91b299c364ef5d4aac00afe34ca4f5bf1568b",
+    "norun:sha256:18180e864d4db39fda1dea86c725842c22e60f1f35e1f5aad0526bfc784cb37a"
   ]
 }

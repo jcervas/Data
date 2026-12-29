@@ -1,5 +1,5 @@
 {
-  "last_probe": "2026-12-23T04:42:19Z",
+  "last_probe": "2026-12-29T11:26:32Z",
   "last_result": {
     "probe_id": "cd2-final-workbook-linked",
     "found": false,
@@ -203,6 +203,60 @@
     },
     {
       "at": "2026-12-23T04:42:19Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-24T04:40:18Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-25T04:59:23Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-26T10:40:09Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-27T10:40:19Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-28T11:19:50Z",
+      "probe_id": "cd2-final-workbook-linked",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-29T11:26:32Z",
       "probe_id": "cd2-final-workbook-linked",
       "found": false,
       "blocked": true,

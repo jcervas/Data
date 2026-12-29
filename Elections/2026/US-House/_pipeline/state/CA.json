@@ -1,5 +1,5 @@
 {
-  "last_probe": "2026-12-22T04:40:06Z",
+  "last_probe": "2026-12-29T05:39:10Z",
   "last_result": {
     "probe_id": "swdb-g26-state-index",
     "found": false,
@@ -32,6 +32,15 @@
     },
     {
       "at": "2026-12-22T04:40:06Z",
+      "probe_id": "swdb-g26-state-index",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP 404 HTTP 404"
+    },
+    {
+      "at": "2026-12-29T05:39:10Z",
       "probe_id": "swdb-g26-state-index",
       "found": false,
       "blocked": false,

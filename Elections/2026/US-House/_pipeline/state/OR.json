@@ -1,5 +1,5 @@
 {
-  "last_probe": "2026-12-23T04:57:28Z",
+  "last_probe": "2026-12-29T16:58:39Z",
   "last_result": {
     "probe_id": "live-feed-stamp-and-archive-zip",
     "found": false,
@@ -212,6 +212,60 @@
     },
     {
       "at": "2026-12-23T04:57:28Z",
+      "probe_id": "live-feed-stamp-and-archive-zip",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": null,
+      "detail": "results host HTTP 404; no stamp or not the 11/3/2026 election"
+    },
+    {
+      "at": "2026-12-24T10:40:13Z",
+      "probe_id": "live-feed-stamp-and-archive-zip",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": null,
+      "detail": "results host HTTP 404; no stamp or not the 11/3/2026 election"
+    },
+    {
+      "at": "2026-12-25T12:16:57Z",
+      "probe_id": "live-feed-stamp-and-archive-zip",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": null,
+      "detail": "results host HTTP 404; no stamp or not the 11/3/2026 election"
+    },
+    {
+      "at": "2026-12-26T16:43:47Z",
+      "probe_id": "live-feed-stamp-and-archive-zip",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": null,
+      "detail": "results host HTTP 404; no stamp or not the 11/3/2026 election"
+    },
+    {
+      "at": "2026-12-27T16:41:38Z",
+      "probe_id": "live-feed-stamp-and-archive-zip",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": null,
+      "detail": "results host HTTP 404; no stamp or not the 11/3/2026 election"
+    },
+    {
+      "at": "2026-12-28T16:47:43Z",
+      "probe_id": "live-feed-stamp-and-archive-zip",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": null,
+      "detail": "results host HTTP 404; no stamp or not the 11/3/2026 election"
+    },
+    {
+      "at": "2026-12-29T16:58:39Z",
       "probe_id": "live-feed-stamp-and-archive-zip",
       "found": false,
       "blocked": false,

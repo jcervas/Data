@@ -1,5 +1,5 @@
 {
-  "last_probe": "2026-12-23T04:57:27Z",
+  "last_probe": "2026-12-29T16:58:38Z",
   "last_result": {
     "probe_id": "tally-mo-pilot-election-info",
     "found": true,
@@ -140,6 +140,60 @@
     },
     {
       "at": "2026-12-23T04:57:27Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-24T10:40:09Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-25T12:16:45Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "probe exit 1: elf._sock.recv_into(b)\n  File \"/Users/cervas/anaconda3/lib/python3.10/ssl.py\", line 1274, in recv_into\n    return self.read(nbytes, buffer)\n  File \"/Users/cervas/anaconda3/lib/python3.10/ssl.py\", line 1130, in read\n    return self._sslobj.read(len, buffer)\nTimeoutError: The read operation timed out\n"
+    },
+    {
+      "at": "2026-12-26T16:43:45Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-27T16:41:36Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-28T16:47:39Z",
+      "probe_id": "tally-mo-pilot-election-info",
+      "found": true,
+      "blocked": false,
+      "official": true,
+      "fingerprint": "c33a559f-6e4c-4003-9bd4-8ce03abe6739|2026-12-04T20:12:57.8043275Z|True",
+      "detail": "'2026 Missouri General Election' isOfficial=True"
+    },
+    {
+      "at": "2026-12-29T16:58:38Z",
       "probe_id": "tally-mo-pilot-election-info",
       "found": true,
       "blocked": false,

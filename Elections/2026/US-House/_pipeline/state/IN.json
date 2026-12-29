@@ -1,5 +1,5 @@
 {
-  "last_probe": "2026-12-23T04:41:18Z",
+  "last_probe": "2026-12-29T11:26:19Z",
   "last_result": {
     "probe_id": "enr-settings-certified",
     "found": false,
@@ -239,6 +239,60 @@
     },
     {
       "at": "2026-12-23T04:41:18Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-24T04:40:06Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-25T04:44:10Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-26T04:40:05Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-27T10:40:06Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-28T10:50:35Z",
+      "probe_id": "enr-settings-certified",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /\"Certified\"\\s*:\\s*\"T\"/ not on page"
+    },
+    {
+      "at": "2026-12-29T11:26:19Z",
       "probe_id": "enr-settings-certified",
       "found": false,
       "blocked": false,

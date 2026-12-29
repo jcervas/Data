@@ -1,5 +1,5 @@
 {
-  "last_probe": "2026-12-18T04:44:28Z",
+  "last_probe": "2026-12-25T04:59:26Z",
   "last_result": {
     "probe_id": "mvic-precinct-zip",
     "found": false,
@@ -41,6 +41,15 @@
     },
     {
       "at": "2026-12-18T04:44:28Z",
+      "probe_id": "mvic-precinct-zip",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
+    },
+    {
+      "at": "2026-12-25T04:59:26Z",
       "probe_id": "mvic-precinct-zip",
       "found": false,
       "blocked": true,

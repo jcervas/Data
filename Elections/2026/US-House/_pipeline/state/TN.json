@@ -1,5 +1,5 @@
 {
-  "last_probe": "2026-12-23T04:57:38Z",
+  "last_probe": "2026-12-29T16:58:56Z",
   "last_result": {
     "probe_id": "tn-all-by-precinct-xlsx",
     "found": false,
@@ -239,6 +239,60 @@
     },
     {
       "at": "2026-12-23T04:57:38Z",
+      "probe_id": "tn-all-by-precinct-xlsx",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP 403 (this host's way of saying not posted)"
+    },
+    {
+      "at": "2026-12-24T10:40:22Z",
+      "probe_id": "tn-all-by-precinct-xlsx",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP 403 (this host's way of saying not posted)"
+    },
+    {
+      "at": "2026-12-25T12:17:03Z",
+      "probe_id": "tn-all-by-precinct-xlsx",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP 403 (this host's way of saying not posted)"
+    },
+    {
+      "at": "2026-12-26T16:44:44Z",
+      "probe_id": "tn-all-by-precinct-xlsx",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP 403 (this host's way of saying not posted)"
+    },
+    {
+      "at": "2026-12-27T16:43:32Z",
+      "probe_id": "tn-all-by-precinct-xlsx",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP 403 (this host's way of saying not posted)"
+    },
+    {
+      "at": "2026-12-28T17:06:54Z",
+      "probe_id": "tn-all-by-precinct-xlsx",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "HTTP 403 (this host's way of saying not posted)"
+    },
+    {
+      "at": "2026-12-29T16:58:56Z",
       "probe_id": "tn-all-by-precinct-xlsx",
       "found": false,
       "blocked": false,

@@ -31,3 +31,8 @@ Appended by check_and_fetch.py; delete a line once handled.
 - 2026-12-22T04:40:13Z **KS**: certified source is up (https://sos.ks.gov/elections/election-results.html) but this state has no fetch/build scripts yet; write them, then add `run`
 - 2026-12-22T04:40:19Z **MD**: certified source is up (https://elections.maryland.gov/elections/2026/election_data/index.html) but this state has no fetch/build scripts yet; write them, then add `run`
 - 2026-12-23T04:42:17Z **MD**: certified source is up (https://elections.maryland.gov/elections/2026/election_data/index.html) but this state has no fetch/build scripts yet; write them, then add `run`
+- 2026-12-24T04:40:15Z **MD**: certified source is up (https://elections.maryland.gov/elections/2026/election_data/index.html) but this state has no fetch/build scripts yet; write them, then add `run`
+- 2026-12-26T10:40:06Z **MD**: certified source is up (https://elections.maryland.gov/elections/2026/election_data/index.html) but this state has no fetch/build scripts yet; write them, then add `run`
+- 2026-12-27T10:40:16Z **MD**: certified source is up (https://elections.maryland.gov/elections/2026/election_data/index.html) but this state has no fetch/build scripts yet; write them, then add `run`
+- 2026-12-28T11:19:47Z **MD**: certified source is up (https://elections.maryland.gov/elections/2026/election_data/index.html) but this state has no fetch/build scripts yet; write them, then add `run`
+- 2026-12-29T11:26:29Z **MD**: certified source is up (https://elections.maryland.gov/elections/2026/election_data/index.html) but this state has no fetch/build scripts yet; write them, then add `run`

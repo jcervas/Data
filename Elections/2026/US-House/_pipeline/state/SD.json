@@ -1,5 +1,5 @@
 {
-  "last_probe": "2026-12-23T04:57:35Z",
+  "last_probe": "2026-12-29T16:58:53Z",
   "last_result": {
     "probe_id": "home-page-official-label",
     "found": false,
@@ -239,6 +239,60 @@
     },
     {
       "at": "2026-12-23T04:57:35Z",
+      "probe_id": "home-page-official-label",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /(?<![Uu]n)Official Results/ not on page"
+    },
+    {
+      "at": "2026-12-24T10:40:19Z",
+      "probe_id": "home-page-official-label",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /(?<![Uu]n)Official Results/ not on page"
+    },
+    {
+      "at": "2026-12-25T12:17:01Z",
+      "probe_id": "home-page-official-label",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /(?<![Uu]n)Official Results/ not on page"
+    },
+    {
+      "at": "2026-12-26T16:43:52Z",
+      "probe_id": "home-page-official-label",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /(?<![Uu]n)Official Results/ not on page"
+    },
+    {
+      "at": "2026-12-27T16:41:52Z",
+      "probe_id": "home-page-official-label",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /(?<![Uu]n)Official Results/ not on page"
+    },
+    {
+      "at": "2026-12-28T17:06:54Z",
+      "probe_id": "home-page-official-label",
+      "found": false,
+      "blocked": false,
+      "official": null,
+      "fingerprint": null,
+      "detail": "200 but /(?<![Uu]n)Official Results/ not on page"
+    },
+    {
+      "at": "2026-12-29T16:58:53Z",
       "probe_id": "home-page-official-label",
       "found": false,
       "blocked": false,

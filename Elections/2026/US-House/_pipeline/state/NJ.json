@@ -1,5 +1,5 @@
 {
-  "last_probe": "2026-12-22T10:40:04Z",
+  "last_probe": "2026-12-28T11:19:53Z",
   "last_result": {
     "probe_id": "state-election-night-county-directory",
     "found": false,
@@ -95,6 +95,33 @@
     },
     {
       "at": "2026-12-22T10:40:04Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-24T10:40:10Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-26T10:40:13Z",
+      "probe_id": "state-election-night-county-directory",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 200"
+    },
+    {
+      "at": "2026-12-28T11:19:53Z",
       "probe_id": "state-election-night-county-directory",
       "found": false,
       "blocked": true,

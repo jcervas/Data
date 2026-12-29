@@ -1,5 +1,5 @@
 {
-  "last_probe": "2026-12-23T04:41:26Z",
+  "last_probe": "2026-12-29T11:26:27Z",
   "last_result": {
     "probe_id": "certified-county-csvs",
     "found": false,
@@ -239,6 +239,60 @@
     },
     {
       "at": "2026-12-23T04:41:26Z",
+      "probe_id": "certified-county-csvs",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "fcf72e1c03a7ac7a",
+      "detail": "118 of 120 posted; missing BREATHITT, ROWAN"
+    },
+    {
+      "at": "2026-12-24T04:40:14Z",
+      "probe_id": "certified-county-csvs",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "fcf72e1c03a7ac7a",
+      "detail": "118 of 120 posted; missing BREATHITT, ROWAN"
+    },
+    {
+      "at": "2026-12-25T04:44:18Z",
+      "probe_id": "certified-county-csvs",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "fcf72e1c03a7ac7a",
+      "detail": "118 of 120 posted; missing BREATHITT, ROWAN"
+    },
+    {
+      "at": "2026-12-26T04:40:12Z",
+      "probe_id": "certified-county-csvs",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "fcf72e1c03a7ac7a",
+      "detail": "118 of 120 posted; missing BREATHITT, ROWAN"
+    },
+    {
+      "at": "2026-12-27T10:40:14Z",
+      "probe_id": "certified-county-csvs",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "fcf72e1c03a7ac7a",
+      "detail": "118 of 120 posted; missing BREATHITT, ROWAN"
+    },
+    {
+      "at": "2026-12-28T11:19:46Z",
+      "probe_id": "certified-county-csvs",
+      "found": false,
+      "blocked": false,
+      "official": false,
+      "fingerprint": "fcf72e1c03a7ac7a",
+      "detail": "118 of 120 posted; missing BREATHITT, ROWAN"
+    },
+    {
+      "at": "2026-12-29T11:26:27Z",
       "probe_id": "certified-county-csvs",
       "found": false,
       "blocked": false,

@@ -1,14 +1,14 @@
 {
-  "last_probe": "2026-12-17T22:42:46Z",
+  "last_probe": "2026-12-24T22:43:59Z",
   "last_result": {
     "probe_id": "oh-official-precinct-xlsx",
     "found": false,
-    "blocked": false,
+    "blocked": true,
     "official": null,
     "fingerprint": null,
     "version": null,
     "timestamp": null,
-    "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known",
+    "detail": "blocked: HTTP 403",
     "url": "https://www.ohiosos.gov/globalassets/elections/2026/gen/official/statewide-races-precint-level.xlsx"
   },
   "probes": [
@@ -47,6 +47,15 @@
       "official": null,
       "fingerprint": null,
       "detail": "HTTP None unreachable: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "at": "2026-12-24T22:43:59Z",
+      "probe_id": "oh-official-precinct-xlsx",
+      "found": false,
+      "blocked": true,
+      "official": null,
+      "fingerprint": null,
+      "detail": "blocked: HTTP 403"
     }
   ],
   "blocked_since": "2026-12-10T22:45:31Z",
